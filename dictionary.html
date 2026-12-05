@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Old Chinese Dictionary (上古漢語辭典／字典) — Ngraax (雅言)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<!-- SEO-START -->
+<meta name="description" content="Search 6,000+ Old Chinese character readings and 1,800+ classical words by Traditional Chinese, Simplified Chinese, Modern Chinese concepts, English, or Ngraax spelling with live 3-era pronunciations. 支援繁體、簡體、現代詞與英語反查上古漢語。">
+<meta name="keywords" content="Old Chinese dictionary, Archaic Chinese dictionary, 上古漢語辭典, 上古汉语词典, 上古音字典, 上古漢語反查, 英語查上古漢語, Ngraax dictionary, 雅言字表">
+<link rel="canonical" href="https://ngraax.org/dictionary.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ngraax (雅言) — Living Old Chinese">
+<meta property="og:title" content="Old Chinese Dictionary (上古漢語辭典／字典) — Ngraax (雅言)">
+<meta property="og:description" content="Search 6,000+ Old Chinese character readings and 1,800+ classical words by Traditional Chinese, Simplified Chinese, Modern Chinese concepts, English, or Ngraax spelling with live 3-era pronunciations. 支援繁體、簡體、現代詞與英語反查上古漢語。">
+<meta property="og:url" content="https://ngraax.org/dictionary.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Old Chinese Dictionary (上古漢語辭典／字典) — Ngraax (雅言)">
+<meta name="twitter:description" content="Search 6,000+ Old Chinese character readings and 1,800+ classical words by Traditional Chinese, Simplified Chinese, Modern Chinese concepts, English, or Ngraax spelling with live 3-era pronunciations. 支援繁體、簡體、現代詞與英語反查上古漢語。">
+
+<!-- SEO-END -->
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-seal">雅</span>
+      <div><div class="brand-title">NGRAAX</div><div class="brand-sub">Living Old Chinese</div></div>
+    </a>
+    <div class="nav-right"><div class="nav-menu">
+      <a class="nav-item" href="index.html">Home</a>
+      <a class="nav-item active" href="dictionary.html">Dictionary</a>
+      <a class="nav-item" href="evolution.html">Evolution</a>
+      <a class="nav-item" href="papers.html">Papers</a>
+      <a class="nav-item" href="learn.html">Learn</a>
+      <a class="nav-item" href="ime.html">IME</a>
+      <a class="nav-item" href="phagspa.html">’Phags-pa</a>
+    </div>
+      <div class="lang-switch" aria-label="Language Switcher">
+        <button type="button" class="lang-btn active" data-lang="en" onclick="setNgraaxLang('en')">EN</button>
+        <button type="button" class="lang-btn" data-lang="zh" onclick="setNgraaxLang('zh')">中文</button>
+      </div></div>
+  </div>
+</nav>
+
+<header class="page-hero" style="padding:48px 0 38px;">
+  <div class="wrap">
+    <div class="hero-kicker">Full Lexical &amp; Phonological Database</div>
+    <h1 style="font-size:clamp(2rem,4vw,2.9rem);">Ngraax (雅言) <em>Dictionary</em></h1>
+    <p class="lead" style="margin-bottom:0;">
+      Search <strong>6,000+ audited character readings</strong> and <strong>1,800+ classical vocabulary entries</strong> using Traditional Chinese, Simplified Chinese, Modern Chinese concepts, English keywords, or Ngraax spelling — with live 3-era historical pronunciations.
+    </p>
+  </div>
+</header>
+
+<section class="light-sec" style="padding-top:36px;">
+  <div class="wrap">
+    <div class="dict-search-box">
+      <form class="search-form" onsubmit="event.preventDefault(); runDictSearch(true);">
+        <input id="dict-input" class="dict-search-input" type="text" placeholder="Type 龍, 龙, 朋友, 說話, dragon, water, ngraax, or tleng..." autocomplete="off" oninput="runDictSearch(false)">
+        <button class="search-btn" type="submit" style="background:var(--obsidian);color:var(--gold);">Search</button>
+      </form>
+      <div class="quick-chips" style="margin-top:12px;">
+        <span class="quick-chips-lbl" style="color:var(--ink-muted);">Examples:</span>
+        <button type="button" class="q-chip" style="background:var(--paper);color:var(--ink);border-color:var(--line-light);" onclick="setQuery('龍')">龍</button>
+        <button type="button" class="q-chip" style="background:var(--paper);color:var(--ink);border-color:var(--line-light);" onclick="setQuery('彻')">彻 (Simpl.)</button>
+        <button type="button" class="q-chip" style="background:var(--paper);color:var(--ink);border-color:var(--line-light);" onclick="setQuery('朋友')">朋友 (Concept)</button>
+        <button type="button" class="q-chip" style="background:var(--paper);color:var(--ink);border-color:var(--line-light);" onclick="setQuery('dragon')">dragon (EN)</button>
+        <button type="button" class="q-chip" style="background:var(--paper);color:var(--ink);border-color:var(--line-light);" onclick="setQuery('water')">water (EN)</button>
+        <button type="button" class="q-chip" style="background:var(--paper);color:var(--ink);border-color:var(--line-light);" onclick="setQuery('ly.r')">ly.r- (Ngraax)</button>
+        <button type="button" class="q-chip" style="background:var(--paper);color:var(--ink);border-color:var(--line-light);" onclick="setQuery('tl')">tl- (tɬ)</button>
+      </div>
+      <div class="dict-tabs">
+        <div class="dict-tab-group">
+          <button id="tab-all" class="d-tab active" onclick="setTab('all')">All</button>
+          <button id="tab-chars" class="d-tab" onclick="setTab('chars')">Characters</button>
+          <button id="tab-vocab" class="d-tab" onclick="setTab('vocab')">Vocabulary</button>
+        </div>
+        <div id="dict-status" class="dict-status">Loading database...</div>
+      </div>
+    </div>
+
+    <div id="dict-results" class="dict-grid"></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div><strong>NGRAAX · 雅言</strong> — Living Old Chinese Revival</div>
+    <div>Broad-century diachronic model · c. 10th c. BCE – 2nd c. CE</div>
+  </div>
+</footer>
+
+<script src="dict_data.js"></script>
+<script>
+let currentTab = 'all';
+const FEATURED_CHARS = ['雅','言','龍','道','天','風','學','徹','治','女','聽','水','山','心','人','君','子','仁'];
+
+function s2tStr(str) {
+  const m = window.S2T_MAP || {};
+  let out = '';
+  for (const ch of str) out += (m[ch] || ch);
+  return out;
+}
+
+function derive3Eras(earlyIpa, earlySp) {
+  // Early: pure length (ː), no RTR (ˤ), separated lə.r/nə.r/hə.ŋr
+  const eIpa = earlyIpa.replace(/ˤ/g, '');
+  const eSp = earlySp;
+
+  // Middle: keep length + RTR, fuse lə.r->ɭ, nə.r->ɳ, hə.ŋr->sr
+  let mIpa = earlyIpa;
+  let mSp = earlySp;
+  if (mIpa.startsWith('lə.rˤ')) { mIpa = 'ɭˤ' + mIpa.slice(5); mSp = mSp.replace(/^ly\.r/, 'lr'); }
+  else if (mIpa.startsWith('lə.r')) { mIpa = 'ɭ' + mIpa.slice(4); mSp = mSp.replace(/^ly\.r/, 'lr'); }
+  else if (mIpa.startsWith('nə.rˤ')) { mIpa = 'ɳˤ' + mIpa.slice(5); mSp = mSp.replace(/^ny\.r/, 'nr'); }
+  else if (mIpa.startsWith('nə.r')) { mIpa = 'ɳ' + mIpa.slice(4); mSp = mSp.replace(/^ny\.r/, 'nr'); }
+  else if (mIpa.startsWith('hə.ŋr')) { mIpa = 'sr' + mIpa.slice(5); mSp = mSp.replace(/^hy\.ngr/, 'sr'); }
+
+  // Late: drop length (ː), keep RTR, fortition (ɭ->dr, ɬ->tʰ, tɬ->tʰr, hr->tʰ), rising coda -> ʔ
+  let lIpa = mIpa.replace(/ː/g, '');
+  let lSp = mSp.replace(/([aeiouy])/g, '$1');
+  if (lIpa.startsWith('ɭˤ')) { lIpa = 'dˤr' + lIpa.slice(2); lSp = lSp.replace(/^lr/, 'dr'); }
+  else if (lIpa.startsWith('ɭ')) { lIpa = 'dr' + lIpa.slice(1); lSp = lSp.replace(/^lr/, 'dr'); }
+  else if (lIpa.startsWith('tɬˤ')) { lIpa = 'tʰˤr' + lIpa.slice(3); lSp = lSp.replace(/^tl/, 'thr'); }
+  else if (lIpa.startsWith('tɬ')) { lIpa = 'tʰr' + lIpa.slice(2); lSp = lSp.replace(/^tl/, 'thr'); }
+  else if (lIpa.startsWith('ɬˤ')) { lIpa = 'tʰˤ' + lIpa.slice(2); lSp = lSp.replace(/^lh/, 'th'); }
+  else if (lIpa.startsWith('ɬ')) { lIpa = 'tʰ' + lIpa.slice(1); lSp = lSp.replace(/^lh/, 'th'); }
+  else if (lIpa.startsWith('hrˤ') || lIpa.startsWith('r̥ˤ')) { lIpa = 'tʰˤ' + lIpa.slice(3); lSp = lSp.replace(/^rh/, 'th'); }
+  else if (lIpa.startsWith('hr') || lIpa.startsWith('r̥')) { lIpa = 'tʰ' + lIpa.slice(2); lSp = lSp.replace(/^rh/, 'th'); }
+
+  if (/[xç]$/.test(lIpa)) { lIpa = lIpa.replace(/[xç]$/, 'ʔ'); lSp = lSp.replace(/x$/, 'q'); }
+  else if (/mb$/.test(lIpa)) { lIpa = lIpa.replace(/mb$/, 'mʔ'); lSp = lSp.replace(/mb$/, 'mq'); }
+  else if (/nd$/.test(lIpa)) { lIpa = lIpa.replace(/nd$/, 'nʔ'); lSp = lSp.replace(/nd$/, 'nq'); }
+  else if (/ŋg$/.test(lIpa)) { lIpa = lIpa.replace(/ŋg$/, 'ŋʔ'); lSp = lSp.replace(/ngg$/, 'ngq'); }
+  else if (/rd$/.test(lIpa)) { lIpa = lIpa.replace(/rd$/, 'rʔ'); lSp = lSp.replace(/rd$/, 'rq'); }
+  else if (/h$/.test(lIpa)) { lIpa = lIpa.replace(/h$/, 's'); }
+
+  return { eIpa, eSp, mIpa, mSp, lIpa, lSp };
+}
+
+function escHtml(s) {
+  return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+function setQuery(q) {
+  const inp = document.getElementById('dict-input');
+  if (inp) inp.value = q;
+  runDictSearch(true);
+}
+
+function setTab(t) {
+  currentTab = t;
+  ['all','chars','vocab'].forEach(k => {
+    const el = document.getElementById('tab-' + k);
+    if (el) el.classList.toggle('active', k === t);
+  });
+  runDictSearch(false);
+}
+
+function renderCharCard(c) {
+  const [han, ipa, sp, mc, gl, en] = c;
+  const d = derive3Eras(ipa, sp);
+  return `<div class="d-card">
+    <div class="d-head">
+      <div class="d-han">${escHtml(han)}</div>
+      <span class="d-badge">${escHtml(mc || 'Character')}</span>
+    </div>
+    <div class="d-eras">
+      <div class="d-era-col">
+        <span class="d-era-lbl">Early · 10–8c BCE</span>
+        <span class="d-era-sp">${escHtml(d.eSp)}</span>
+        <span class="d-era-ipa">[${escHtml(d.eIpa)}]</span>
+      </div>
+      <div class="d-era-col e-mid">
+        <span class="d-era-lbl">Middle · 8–3c BCE</span>
+        <span class="d-era-sp">${escHtml(d.mSp)}</span>
+        <span class="d-era-ipa">[${escHtml(d.mIpa)}]</span>
+      </div>
+      <div class="d-era-col e-late">
+        <span class="d-era-lbl">Late · 2c BCE–2c CE</span>
+        <span class="d-era-sp">${escHtml(d.lSp)}</span>
+        <span class="d-era-ipa">[${escHtml(d.lIpa)}]</span>
+      </div>
+    </div>
+    ${en ? `<div class="d-en">${escHtml(en)}</div>` : ''}
+    ${gl ? `<div class="d-meta">${escHtml(gl)}</div>` : ''}
+  </div>`;
+}
+
+function renderVocabCard(v) {
+  const [cat, modern, pref, sp, alt, en] = v;
+  const charsHtml = Array.from(pref).map(ch =>
+    `<span class="d-char-link" title="Look up ${escHtml(ch)}" onclick="setQuery('${escHtml(ch)}')">${escHtml(ch)}</span>`
+  ).join('');
+  return `<div class="d-card vocab-card">
+    <div class="d-head">
+      <div>
+        <div style="font-size:0.78rem;color:var(--ink-muted);margin-bottom:2px;">Modern: <strong style="color:var(--ink-soft);">${escHtml(modern)}</strong></div>
+        <div class="d-vocab-word">${charsHtml}</div>
+      </div>
+      <span class="d-badge v-badge">${escHtml(cat || 'Vocab')}</span>
+    </div>
+    ${sp ? `<div class="mono" style="font-size:0.92rem;font-weight:600;color:var(--jade);background:var(--paper);padding:7px 10px;border-radius:8px;">${escHtml(sp)}</div>` : ''}
+    ${alt ? `<div class="d-meta"><strong>Variants / Notes:</strong> ${escHtml(alt)}</div>` : ''}
+    ${en ? `<div class="d-en">${escHtml(en)}</div>` : ''}
+  </div>`;
+}
+
+function runDictSearch(updateUrl) {
+  const CHARS = window.NGRAAX_CHARS || [];
+  const VOCAB = window.NGRAAX_VOCAB || [];
+  const raw = (document.getElementById('dict-input').value || '').trim();
+  if (updateUrl && window.history && window.history.replaceState) {
+    const url = raw ? ('?q=' + encodeURIComponent(raw)) : window.location.pathname;
+    window.history.replaceState(null, '', url);
+  }
+
+  const resEl = document.getElementById('dict-results');
+  const stEl = document.getElementById('dict-status');
+
+  if (!raw) {
+    // Show featured showcase characters + sample vocabulary
+    const featChars = CHARS.filter(c => FEATURED_CHARS.includes(c[0])).slice(0, 18);
+    const featVocab = VOCAB.slice(0, 12);
+    let html = '';
+    if (currentTab === 'all' || currentTab === 'chars') html += featChars.map(renderCharCard).join('');
+    if (currentTab === 'all' || currentTab === 'vocab') html += featVocab.map(renderVocabCard).join('');
+    stEl.textContent = `Database ready · ${CHARS.length.toLocaleString()} readings · ${VOCAB.length.toLocaleString()} words`;
+    resEl.innerHTML = html;
+    return;
+  }
+
+  const qLow = raw.toLowerCase();
+  const qTrad = s2tStr(raw);
+  const qTradLow = qTrad.toLowerCase();
+  const isLatin = /^[a-z0-9.\-ʔˤː\s]+$/i.test(raw);
+
+  // Score & filter characters
+  let charHits = [];
+  if (currentTab === 'all' || currentTab === 'chars') {
+    for (let i = 0; i < CHARS.length; i++) {
+      const c = CHARS[i];
+      const [han, ipa, sp, mc, gl, en] = c;
+      let score = 0;
+      if (han === raw || han === qTrad) score = 100;
+      else if (qTrad.includes(han) && qTrad.length <= 8) score = 85;
+      else if (isLatin) {
+        const spL = sp.toLowerCase();
+        const enL = en.toLowerCase();
+        if (spL === qLow) score = 95;
+        else if (spL.startsWith(qLow)) score = 75;
+        else if (enL.split(/\s+/).includes(qLow)) score = 80;
+        else if (enL.includes(qLow) && qLow.length >= 3) score = 55;
+        else if (spL.includes(qLow) && qLow.length >= 2) score = 45;
+      } else {
+        if (gl.includes(raw) || gl.includes(qTrad)) score = 60;
+        else if (mc.includes(raw) || mc.includes(qTrad)) score = 50;
+      }
+      if (score > 0) charHits.push([score, c]);
+    }
+    charHits.sort((a,b) => b[0] - a[0]);
+  }
+
+  // Score & filter vocabulary
+  let vocabHits = [];
+  if (currentTab === 'all' || currentTab === 'vocab') {
+    for (let i = 0; i < VOCAB.length; i++) {
+      const v = VOCAB[i];
+      const [cat, modern, pref, sp, alt, en] = v;
+      let score = 0;
+      if (modern === raw || modern === qTrad || pref === raw || pref === qTrad) score = 100;
+      else if (modern.includes(raw) || modern.includes(qTrad) || pref.includes(raw) || pref.includes(qTrad)) score = 82;
+      else if (alt.includes(raw) || alt.includes(qTrad)) score = 65;
+      else if (isLatin) {
+        const spL = sp.toLowerCase();
+        const enL = en.toLowerCase();
+        if (enL.split(/\s+/).includes(qLow)) score = 80;
+        else if (spL.includes(qLow) && qLow.length >= 2) score = 70;
+        else if (enL.includes(qLow) && qLow.length >= 3) score = 55;
+      }
+      if (score > 0) vocabHits.push([score, v]);
+    }
+    vocabHits.sort((a,b) => b[0] - a[0]);
+  }
+
+  const total = charHits.length + vocabHits.length;
+  const shownChars = charHits.slice(0, currentTab === 'chars' ? 80 : 36).map(x => x[1]);
+  const shownVocab = vocabHits.slice(0, currentTab === 'vocab' ? 80 : 36).map(x => x[1]);
+
+  const tabAll = document.getElementById('tab-all');
+  const tabC = document.getElementById('tab-chars');
+  const tabV = document.getElementById('tab-vocab');
+  if (tabAll) tabAll.textContent = `All (${total})`;
+  if (tabC) tabC.textContent = `Characters (${charHits.length})`;
+  if (tabV) tabV.textContent = `Vocabulary (${vocabHits.length})`;
+
+  if (total === 0) {
+    stEl.textContent = `0 matches for "${raw}"`;
+    resEl.innerHTML = `<div class="d-empty" style="grid-column:1/-1;">
+      <p style="font-size:1.05rem;color:var(--ink);font-weight:600;margin-bottom:6px;">No exact entries found for “${escHtml(raw)}”</p>
+      <p style="font-size:0.88rem;">Try a single character (e.g. 龍, 彻), a Modern Chinese concept (e.g. 朋友, 說話), an English keyword (e.g. dragon, water), or a Ngraax spelling (e.g. ngraax, ly.r).</p>
+    </div>`;
+    return;
+  }
+
+  const convNote = (qTrad !== raw) ? ` (→ ${qTrad})` : '';
+  stEl.textContent = `${total} matches for "${raw}"${convNote}`;
+
+  let cards = [];
+  // If multi-char Chinese or English concept, put vocab first when exact/strong, else interleave cleanly
+  if ((raw.length >= 2 && !isLatin) && shownVocab.length > 0) {
+    cards = shownVocab.map(renderVocabCard).concat(shownChars.map(renderCharCard));
+  } else {
+    cards = shownChars.map(renderCharCard).concat(shownVocab.map(renderVocabCard));
+  }
+  resEl.innerHTML = cards.join('');
+}
+
+// Auto-read ?q= on initial page load
+(function initDict() {
+  const params = new URLSearchParams(window.location.search);
+  const q = params.get('q') || '';
+  const inp = document.getElementById('dict-input');
+  if (inp && q) inp.value = q;
+  runDictSearch(false);
+})();
+</script>
+<script src="lang.js"></script>
+</body>
+</html>

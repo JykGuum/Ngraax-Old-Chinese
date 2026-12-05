@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ngraax (雅言) — Living Old Chinese | 上古漢語口語復興與全庫辭典</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<!-- SEO-START -->
+<meta name="description" content="Ngraax (雅言, ŋˤraːx) is a speakable revival of Old Chinese (上古漢語／上古汉语／先秦漢語). Explore how Confucius and Zhou-dynasty Chinese sounded with a 3-stage sound engine, 6,000+ reading dictionary, Rime IME, and 20 working papers.">
+<meta name="keywords" content="Ngraax, 雅言, Old Chinese, Living Old Chinese, Spoken Old Chinese, Archaic Chinese, 上古漢語, 上古汉语, 上古音, 先秦漢語, 孔子說話, 周代漢語, 詩經古音, 切韻, Qieyun, Baxter Sagart, Old Chinese pronunciation">
+<link rel="canonical" href="https://ngraax.org/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ngraax (雅言) — Living Old Chinese">
+<meta property="og:title" content="Ngraax (雅言) — Living Old Chinese | 上古漢語口語復興與全庫辭典">
+<meta property="og:description" content="Ngraax (雅言, ŋˤraːx) is a speakable revival of Old Chinese (上古漢語／上古汉语／先秦漢語). Explore how Confucius and Zhou-dynasty Chinese sounded with a 3-stage sound engine, 6,000+ reading dictionary, Rime IME, and 20 working papers.">
+<meta property="og:url" content="https://ngraax.org/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ngraax (雅言) — Living Old Chinese | 上古漢語口語復興與全庫辭典">
+<meta name="twitter:description" content="Ngraax (雅言, ŋˤraːx) is a speakable revival of Old Chinese (上古漢語／上古汉语／先秦漢語). Explore how Confucius and Zhou-dynasty Chinese sounded with a 3-stage sound engine, 6,000+ reading dictionary, Rime IME, and 20 working papers.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Ngraax (雅言) — Living Old Chinese",
+  "alternateName": ["雅言", "上古漢語雅言", "Living Old Chinese", "Spoken Old Chinese"],
+  "url": "https://ngraax.org/",
+  "inLanguage": ["en", "zh-Hant", "zh-Hans"],
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://ngraax.org/dictionary.html?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<!-- SEO-END -->
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-seal">雅</span>
+      <div><div class="brand-title">NGRAAX</div><div class="brand-sub">Living Old Chinese</div></div>
+    </a>
+    <div class="nav-right"><div class="nav-menu">
+      <a class="nav-item active" href="index.html">Home</a>
+      <a class="nav-item" href="dictionary.html">Dictionary</a>
+      <a class="nav-item" href="evolution.html">Evolution</a>
+      <a class="nav-item" href="papers.html">Papers</a>
+      <a class="nav-item" href="learn.html">Learn</a>
+      <a class="nav-item" href="ime.html">IME</a>
+      <a class="nav-item" href="phagspa.html">’Phags-pa</a>
+    </div>
+      <div class="lang-switch" aria-label="Language Switcher">
+        <button type="button" class="lang-btn active" data-lang="en" onclick="setNgraaxLang('en')">EN</button>
+        <button type="button" class="lang-btn" data-lang="zh" onclick="setNgraaxLang('zh')">中文</button>
+      </div></div>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-kicker">Spoken Pre-Qin &amp; Han Chinese · Diachronic Revival</div>
+        <h1>Before Mandarin, Chinese Sounded Like <em>Old Tibetan &amp; Khmer</em>.</h1>
+        <p class="lead">
+          <strong>Ngraax</strong> (<span class="mono">ŋˤraːx</span>, “Elegant Speech / 雅言”) is a full-scale, speakable revival of Old Chinese — engineered from excavated bamboo slips and living-language typology to derive <strong>1,400 years of Chinese sound change</strong> down to 601 CE <em>Qieyun</em> with <strong>98.9% empirical accuracy</strong>.
+        </p>
+
+        <div class="hero-search-wrap">
+          <div class="hero-search-label">
+            <span>Quick Dictionary Lookup · 6,000+ Readings &amp; 1,800+ Words</span>
+            <span>繁 / 简 / English / Ngraax</span>
+          </div>
+          <form class="search-form" onsubmit="goDictSearch(event)">
+            <input id="home-search-input" class="search-input" type="text" placeholder="Search 龍, 龙, 朋友, dragon, water, or ngraax..." autocomplete="off">
+            <button class="search-btn" type="submit">Search →</button>
+          </form>
+          <div class="quick-chips">
+            <span class="quick-chips-lbl">Try:</span>
+            <a class="q-chip" href="dictionary.html?q=%E9%BE%8D">龍</a>
+            <a class="q-chip" href="dictionary.html?q=%E5%AD%A6">学</a>
+            <a class="q-chip" href="dictionary.html?q=dragon">dragon</a>
+            <a class="q-chip" href="dictionary.html?q=water">water</a>
+            <a class="q-chip" href="dictionary.html?q=%E6%9C%8B%E5%8F%8B">朋友</a>
+            <a class="q-chip" href="dictionary.html?q=ngraax">ngraax</a>
+          </div>
+        </div>
+
+        <div class="hero-cta" style="margin-top:20px;">
+          <a class="btn btn-gold" href="#evolution">Explore the Sound Engine</a>
+          <a class="btn btn-outline" href="evolution.html">View Evolution Matrix →</a>
+        </div>
+      </div>
+      <div class="hero-plaque">
+        <div class="plaque-top">
+          <div class="plaque-han">雅言</div>
+          <div class="plaque-badge">OLD CHINESE → TODAY</div>
+        </div>
+        <div class="plaque-pron">Ngraax Ngan</div>
+        <div class="plaque-ipa">[ŋˤraːx · ŋan] · “Standard Court Speech”</div>
+        <div class="plaque-chain">
+          <div class="chain-row highlight"><span class="chain-era">Early · c. 10th–8th c. BCE</span><span class="chain-val">ŋraːx · ŋan</span></div>
+          <div class="chain-row"><span class="chain-era">Middle · c. 8th–3rd c. BCE</span><span class="chain-val">ŋˤraːx · ŋan</span></div>
+          <div class="chain-row"><span class="chain-era">Late · c. 2nd c. BCE–2nd c. CE</span><span class="chain-val">ŋˤraʔ · ŋan</span></div>
+          <div class="chain-row"><span class="chain-era">601 CE · Qieyun Middle Chinese</span><span class="chain-val">ŋˠaX · ŋɨɐn</span></div>
+          <div class="chain-row"><span class="chain-era">Today · Modern Mandarin</span><span class="chain-val">yǎ yán</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="metrics">
+      <div><div class="metric-val">6,000+</div><div class="metric-lbl">Audited Readings (5,000+ Characters)</div></div>
+      <div><div class="metric-val">98.9%</div><div class="metric-lbl">Empirical Derivation Accuracy to Qieyun</div></div>
+      <div><div class="metric-val">0 Tones</div><div class="metric-lbl">Pure Clusters, Minor Syllables &amp; Codas</div></div>
+      <div><div class="metric-val">3 Eras</div><div class="metric-lbl">c. 10th c. BCE → c. 2nd c. CE Continuous</div></div>
+    </div>
+  </div>
+</header>
+
+<section id="evolution" class="light-sec">
+  <div class="wrap">
+    <div class="sec-tag">Interactive 3-Stage Sound Engine</div>
+    <h2 class="sec-h2">An Evolution Engine — Never Skipping the Middle Step</h2>
+    <p class="sec-lead">Step chronologically across three broad historical eras — from transparent archaic roots, to compressed/fused clusters, to late fortited colloquial speech. Fine-grained feature switches stay tucked away unless you want to experiment.</p>
+
+    <div class="switchboard">
+      <div class="sb-top" style="border-bottom:none; padding-bottom:0; margin-bottom:0;">
+        <div class="track-desc" id="track-desc"><strong>Early Period (c. 10th–8th c. BCE · approx. Western Zhou):</strong> Pure vowel length (<span class="mono">ː</span>), no RTR (<span class="mono">ˤ</span>), transparent separated roots (<span class="mono">lə.r, nə.r, hə.ŋr</span>).</div>
+        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+          <span id="custom-tag" class="custom-tag">Custom Mix</span>
+          <div class="toggle-pill">
+            <button id="btn-wz" class="t-btn active" onclick="applyPreset('wz')">
+              <span class="era-main">Early</span>
+              <span class="era-sub">c. 10th–8th c. BCE</span>
+            </button>
+            <button id="btn-mid" class="t-btn" onclick="applyPreset('mid')">
+              <span class="era-main">Middle</span>
+              <span class="era-sub">c. 8th–3rd c. BCE</span>
+            </button>
+            <button id="btn-cq" class="t-btn" onclick="applyPreset('cq')">
+              <span class="era-main">Late</span>
+              <span class="era-sub">c. 2nd c. BCE–2nd c. CE</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <button id="adv-toggle" class="adv-toggle-btn" onclick="toggleAdv()">
+          <span id="adv-arrow">▸</span> Fine-Tune Individual Features (Optional)
+        </button>
+      </div>
+
+      <div id="adv-panel" class="adv-panel">
+        <div class="adv-hint-bar">
+          <span>Green badges mark <strong>Recommended</strong> settings for the selected era; other combinations remain freely testable.</span>
+          <button class="reset-btn" onclick="applyPreset(lastEra)">Reset to Era Default</button>
+        </div>
+        <div class="sb-checks">
+          <label class="sw-chip on" id="lbl-len"><input type="checkbox" id="sw-len" checked onchange="onSwitchChange('len')"> Vowel Length (<span class="mono">ː</span>)<span class="rec-tag" id="rec-len">Rec: ON</span></label>
+          <label class="sw-chip" id="lbl-rtr"><input type="checkbox" id="sw-rtr" onchange="onSwitchChange('rtr')"> Pharyngeal RTR (<span class="mono">ˤ</span>)<span class="rec-tag not-rec" id="rec-rtr">Rec: OFF</span></label>
+          <label class="sw-chip" id="lbl-fuse"><input type="checkbox" id="sw-fuse" onchange="onSwitchChange('fuse')"> Cluster Fusion (<span class="mono">lə.r→ɭ, nə.r→ɳ, hə.ŋr→sr</span>)<span class="rec-tag not-rec" id="rec-fuse">Rec: OFF</span></label>
+          <label class="sw-chip" id="lbl-fort"><input type="checkbox" id="sw-fort" onchange="onSwitchChange('fort')"> Late Fortition (<span class="mono">ɭ→dr, ɬ→tʰ, tɬ→tʰr, hr→tʰ</span>)<span class="rec-tag not-rec" id="rec-fort">Rec: OFF</span></label>
+          <label class="sw-chip" id="lbl-glot"><input type="checkbox" id="sw-glot" onchange="onSwitchChange('glot')"> Rising Coda → <span class="mono">-ʔ</span><span class="rec-tag not-rec" id="rec-glot">Rec: OFF</span></label>
+        </div>
+        <div id="warn-banner" class="warn-banner"></div>
+      </div>
+    </div>
+
+    <div id="evo-grid" class="evo-grid"></div>
+  </div>
+</section>
+
+<section class="light-sec" style="background: var(--paper-2);">
+  <div class="wrap">
+    <div class="sec-tag">Confucius, Laozi &amp; Lost Rhymes</div>
+    <h2 class="sec-h2">What Confucius Sounded Like — and Rhymes Mandarin Broke</h2>
+    <p class="sec-lead">Hear the classics the whole world recognizes, then watch <em>Book of Odes</em> rhymes shattered in Modern Mandarin snap cleanly back into place.</p>
+    <div class="tabs">
+      <button class="tab-btn active" onclick="showPoem(0, this)">Confucius · Golden Rule (論語)</button>
+      <button class="tab-btn" onclick="showPoem(1, this)">Laozi · Dao De Jing Ch. 1</button>
+      <button class="tab-btn" onclick="showPoem(2, this)">Broken Rhyme #1: cǎi vs yǒu</button>
+      <button class="tab-btn" onclick="showPoem(3, this)">Broken Rhyme #2: yǐ / sì / yòu / zhǐ</button>
+    </div>
+    <div id="poem-stage" class="poem-stage"></div>
+  </div>
+</section>
+
+<section class="light-sec">
+  <div class="wrap">
+    <div class="sec-tag">Explore the Site</div>
+    <h2 class="sec-h2">An Actively Growing Living-Language Platform</h2>
+    <p class="sec-lead">Dive deeper into each module via the top menu — new lessons, audio recordings, and downloadable tools are rolling out continuously.</p>
+    <div class="grid-3">
+      <div class="card">
+        <span class="badge">Live Page</span>
+        <h3>4-Era Evolution Matrix</h3>
+        <p>Inspect the full onset, division, and tonogenesis matrices verified across 6,000+ readings straight down to 601 CE Qieyun.</p>
+        <div style="margin-top:14px;"><a class="btn btn-gold" style="padding:8px 14px;font-size:0.84rem;" href="evolution.html">Open Evolution Matrix →</a></div>
+      </div>
+      <div class="card">
+        <span class="badge soon">Expanding Portal</span>
+        <h3>Learn &amp; Pre-Qin Grammar</h3>
+        <p>Step-by-step pronunciation modules, Pre-Qin sentence patterns, and graded classical readings — expanding lesson by lesson.</p>
+        <div style="margin-top:14px;"><a class="btn btn-gold" style="padding:8px 14px;font-size:0.84rem;" href="learn.html">Visit Learning Portal →</a></div>
+      </div>
+      <div class="card">
+        <span class="badge">Multi-Stage Stack</span>
+        <h3>Rime Input Method (IME)</h3>
+        <p>Type Classical Chinese directly in Old Chinese phonology across all three continuous stages (Archaic, Compressed, and Fortited).</p>
+        <div style="margin-top:14px;"><a class="btn btn-gold" style="padding:8px 14px;font-size:0.84rem;" href="ime.html">View IME Details →</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer>
+  <div class="wrap foot-row">
+    <div><div class="foot-brand">Ngraax · 雅言</div><div>Independent Spoken Old Chinese Revival</div></div>
+    <div class="mono" style="font-size:0.78rem;">5,000+ Characters · 6,000+ Audited Readings · Multi-Page Architecture</div>
+  </div>
+</footer>
+
+
+
+<script>
+function goDictSearch(e) {
+  e.preventDefault();
+  const q = (document.getElementById('home-search-input').value || '').trim();
+  window.location.href = q ? ('dictionary.html?q=' + encodeURIComponent(q)) : 'dictionary.html';
+}
+
+const PRESETS = {
+  wz:  { len: true,  rtr: false, fuse: false, fort: false, glot: false },
+  mid: { len: true,  rtr: true,  fuse: true,  fort: false, glot: false },
+  cq:  { len: false, rtr: true,  fuse: true,  fort: true,  glot: true  }
+};
+
+let state = { ...PRESETS.wz };
+let activePreset = 'wz';
+let lastEra = 'wz';
+let advOpen = false;
+let currentPoem = 0;
+
+function toggleAdv() {
+  advOpen = !advOpen;
+  const p = document.getElementById('adv-panel');
+  const a = document.getElementById('adv-arrow');
+  if (p) p.classList.toggle('open', advOpen);
+  if (a) a.textContent = advOpen ? '▾' : '▸';
+}
+
+const EVO_WORDS = [
+  {
+    han: "治", en: "Govern / Regulate", mand: "Mandarin: zhì",
+    trail: "Western Zhou lə.rə → Eastern Zhou ɭə → Han drə → MC ɖɨ → zhì",
+    note: "Full 3-era chain: separated lə.r fuses into [ɭ] in Spring & Autumn / Warring States, then fortifies to dr- in Han.",
+    render(st) {
+      if (st.fort) return { sp: "dry", ipa: "drə" };
+      if (st.fuse) return { sp: "lry", ipa: "ɭə" };
+      return { sp: "ly.ry", ipa: "lə.rə" };
+    }
+  },
+  {
+    han: "女", en: "Woman / Maiden", mand: "Mandarin: nǚ",
+    trail: "Western Zhou nə.rax → Eastern Zhou ɳax → Han ɳaʔ → MC ɳɨʌX → nǚ",
+    note: "Separated nə.r fuses into retroflex nasal [ɳ], and rising coda -x merges to -ʔ by Han.",
+    render(st) {
+      const coda = st.glot ? "ʔ" : "x";
+      if (st.fuse) return { sp: "nrax", ipa: "ɳa" + coda };
+      return { sp: "ny.rax", ipa: "nə.ra" + coda };
+    }
+  },
+  {
+    han: "所", en: "Place / That which", mand: "Mandarin: suǒ",
+    trail: "Western Zhou hə.ŋrax → Eastern Zhou srax → Han sraʔ → MC ʂɨʌX → suǒ",
+    note: "Transparent nasal root hə.ŋr compresses into crisp sr- in Spring & Autumn / Warring States.",
+    render(st) {
+      const coda = st.glot ? "ʔ" : "x";
+      if (st.fuse) return { sp: "srax", ipa: "sra" + coda };
+      return { sp: "hy.ngrax", ipa: "hə.ŋra" + coda };
+    }
+  },
+  {
+    han: "天", en: "Heaven / Sky", mand: "Mandarin: tiān",
+    trail: "Western Zhou ɬiːŋ → Eastern Zhou ɬˤiːŋ → Han tʰˤiŋ → MC tʰen → tiān",
+    note: "A-class word: pure length in Western Zhou, length + RTR in Eastern Zhou, pure RTR + tʰ fortition in Han.",
+    render(st) {
+      const ini = st.fort ? "tʰ" : "ɬ";
+      const rtr = st.rtr ? "ˤ" : "";
+      const len = st.len ? "ː" : "";
+      const spIni = st.fort ? "th" : "lh";
+      const spV = st.len ? "ii" : "i";
+      return { sp: spIni + spV + "ng", ipa: ini + rtr + "i" + len + "ŋ" };
+    }
+  },
+  {
+    han: "徹", en: "Penetrate / Clear", mand: "Mandarin: chè",
+    trail: "Western Zhou tɬet → Eastern Zhou tɬet → Han tʰret → MC ʈʰjɛt → chè",
+    note: "Flat lateral affricate tɬ (spelled tl-) shifts cleanly to retroflex tʰr- in Han.",
+    render(st) {
+      if (st.fort) return { sp: "thret", ipa: "tʰret" };
+      return { sp: "tlet", ipa: "tɬet" };
+    }
+  },
+  {
+    han: "體", en: "Body / Form", mand: "Mandarin: tǐ",
+    trail: "Western Zhou hriːç → Eastern Zhou hrˤiːç → Han tʰˤiʔ → MC tʰeiX → tǐ",
+    note: "A-class pre-aspirated hr- shows Length, RTR, Fortition (→ tʰ), and rising coda (-ç → -ʔ) across all three eras.",
+    render(st) {
+      const ini = st.fort ? "tʰ" : "hr";
+      const rtr = st.rtr ? "ˤ" : "";
+      const len = st.len ? "ː" : "";
+      const coda = st.glot ? "ʔ" : "ç";
+      const spIni = st.fort ? "th" : "hr";
+      const spV = st.len ? "ii" : "i";
+      return { sp: spIni + spV + "x", ipa: ini + rtr + "i" + len + coda };
+    }
+  },
+  {
+    han: "道", en: "Dao · The Way", mand: "Mandarin: dào",
+    trail: "Western Zhou kə.luːx → Eastern Zhou kə.lˤuːx → Han kə.lˤuʔ → MC dɑuX → dào",
+    note: "A-class classic: pure length (uː) in Western Zhou, length + RTR (ˤuː) in Eastern Zhou, pure RTR (ˤu) in Han.",
+    render(st) {
+      const rtr = st.rtr ? "ˤ" : "";
+      const len = st.len ? "ː" : "";
+      const coda = st.glot ? "ʔ" : "x";
+      const spV = st.len ? "uu" : "u";
+      return { sp: "ky.l" + spV + "x", ipa: "kə.l" + rtr + "u" + len + coda };
+    }
+  },
+  {
+    han: "龍", en: "Dragon", mand: "Mandarin: lóng",
+    trail: "Western Zhou bə.roŋ → Eastern Zhou bə.roŋ → Han roŋ → MC ljoŋ → lóng",
+    note: "Voiced labial presyllable bə. remains stable across Zhou speech, explaining bronze labial links.",
+    render(st) {
+      return { sp: "by.rong", ipa: "bə.roŋ" };
+    }
+  }
+];
+
+const POEMS = [
+  {
+    han: "己所不欲，勿施於人。",
+    bad: "Mandarin: jǐ suǒ bù yù, wù shī yú rén",
+    good: "Confucius · Analects 15.24",
+    en: "“Do not impose on others what you yourself do not desire.”",
+    note: "Confucius’s Golden Rule: hear voiceless lateral 施 (lhai), crisp stop endings (欲 jok, 勿 mut), and 所 shifting between Western Zhou hy.ngrax and Eastern Zhou / Han srax.",
+    render(st) {
+      const suo = st.fuse ? "srax" : "hy.ngrax";
+      return `kyx ${suo} py jok, mut lhai a ning.`;
+    }
+  },
+  {
+    han: "道可道，非常道。名可名，非常名。",
+    bad: "Mandarin: dào kě dào, fēi cháng dào",
+    good: "Laozi · Dao De Jing, Ch. 1",
+    en: "“The Dao that can be spoken is not the constant Dao; the Name that can be named is not the constant Name.”",
+    note: "Watch A-class 道 (ky.luux → ky.lux) and 可 (khaaix → khaix) drop vowel length in the Han era while keeping RTR distinction.",
+    render(st) {
+      const dao = st.len ? "ky.luux" : "ky.lux";
+      const ke  = st.len ? "khaaix"  : "khaix";
+      return `${dao} ${ke} ${dao}, pyi dang ${dao}. / meng ${ke} meng, pyi dang meng.`;
+    }
+  },
+  {
+    han: "參差荇菜，左右采之。窈窕淑女，琴瑟友之。",
+    bad: "Mandarin: ✗ cǎi vs yǒu (Broken Rhyme)",
+    good: "Ngraax: ✓ cyyx vs wyx (-yx Pure Rhyme)",
+    en: "“Uneven grows the water-mallow, left and right we gather (采) it. Graceful maiden, with zither and lute we befriend (友) her.” (Shijing)",
+    note: "In Mandarin, 采 (cǎi) and 友 (yǒu) don’t rhyme at all. In Ngraax, they lock cleanly on -yx — while 淑女 compresses from Western Zhou ny.rax to nrax.",
+    render(st) {
+      const nv = st.fuse ? "nrax" : "ny.rax";
+      const cai = st.len ? "cyyx" : "cyx";
+      const cai2 = st.len ? "cyys" : "cys";
+      const yao = st.len ? "eeux leeux" : "eux leux";
+      return `crum crai ${st.len?'graangg':'grangg'} ${cai2}, ${st.len?'tsaaix':'tsaix'} wyx ${cai} ty. / ${yao} diuk ${nv}, y.gym srik wyx ty.`;
+    }
+  },
+  {
+    han: "白露未已，在水之涘。道阻且右，宛在水中沚。",
+    bad: "Mandarin: ✗ yǐ / sì / yòu / zhǐ (Shattered)",
+    good: "Ngraax: ✓ jyx / sy.ryx / wyx / tyx (4× -yx!)",
+    en: "“The white dew has not yet dried (已), on the riverbank (涘). The road winds right (右), there in the islet (沚).” (Shijing · Jian Jia)",
+    note: "Four rhyming lines shattered in Mandarin (yòu sticks out). In Ngraax, all four end in an identical -yx coda.",
+    render(st) {
+      const bai = st.len ? "braak" : "brak";
+      const lu  = st.len ? "ky.raaks" : "ky.raks";
+      const zai = st.len ? "dzyyx" : "dzyx";
+      const dao = st.len ? "ky.luux" : "ky.lux";
+      return `${bai} ${lu} myts jyx, ${zai} stuix ty sy.ryx. / ${dao} tsrax ceax wyx, ond ${zai} stuix trung tyx.`;
+    }
+  }
+];
+
+function syncSwitchUI() {
+  const keys = ['len', 'rtr', 'fuse', 'fort', 'glot'];
+  const eraRef = PRESETS[lastEra] || PRESETS.wz;
+  keys.forEach(k => {
+    const cb = document.getElementById('sw-' + k);
+    const lb = document.getElementById('lbl-' + k);
+    const rt = document.getElementById('rec-' + k);
+    if (cb) cb.checked = state[k];
+    if (lb) lb.classList.toggle('on', state[k]);
+    if (rt) {
+      const isRecOn = eraRef[k];
+      rt.textContent = isRecOn ? 'Rec: ON' : 'Rec: OFF';
+      rt.classList.toggle('not-rec', !isRecOn);
+    }
+  });
+
+  const wb = document.getElementById('warn-banner');
+  if (wb) {
+    let warns = [];
+    if (!state.len && !state.rtr) {
+      warns.push("Not recommended: turning off both Vowel Length (ː) and RTR (ˤ) collapses the A/B class distinction — keep at least one active.");
+    }
+    if (state.fort && !state.fuse) {
+      warns.push("Not recommended: Late Fortition (ɭ→dr) presupposes Cluster Fusion (lə.r→ɭ) first so the intermediate stage isn’t skipped.");
+    }
+    wb.textContent = warns.join(" ");
+    wb.classList.toggle('show', warns.length > 0);
+  }
+
+  activePreset = null;
+  for (const [pname, pval] of Object.entries(PRESETS)) {
+    if (keys.every(k => state[k] === pval[k])) { activePreset = pname; break; }
+  }
+  ['wz', 'mid', 'cq'].forEach(p => {
+    const b = document.getElementById('btn-' + p);
+    if (b) b.classList.toggle('active', activePreset === p);
+  });
+  const ct = document.getElementById('custom-tag');
+  if (ct) ct.classList.toggle('show', activePreset === null);
+
+  const descMap = {
+    wz:  '<strong>Early Period (c. 10th–8th c. BCE · approx. Western Zhou):</strong> Pure vowel length (<span class="mono">ː</span>), no RTR (<span class="mono">ˤ</span>), transparent separated roots (<span class="mono">lə.r, nə.r, hə.ŋr</span>).',
+    mid: '<strong>Middle Period (c. 8th–3rd c. BCE · approx. Spring &amp; Autumn – Warring States):</strong> Vowel Length (<span class="mono">ː</span>) and RTR (<span class="mono">ˤ</span>) coexist; separated clusters fuse into <span class="mono">ɭ, ɳ, sr</span>.',
+    cq:  '<strong>Late Period (c. 2nd c. BCE – 2nd c. CE · approx. Han Dynasty):</strong> Vowel length recedes (carried by RTR <span class="mono">ˤ</span>); laterals/hr fortify into stops (<span class="mono">dr, tʰ, tʰr</span>) and rising codas merge to <span class="mono">-ʔ</span>.'
+  };
+  const dEl = document.getElementById('track-desc');
+  if (dEl) {
+    dEl.innerHTML = activePreset
+      ? descMap[activePreset]
+      : '<strong>Custom Feature Mix:</strong> Overriding individual era defaults — check the green Rec badges below for historically natural pairings.';
+  }
+}
+
+function applyPreset(p) {
+  lastEra = p;
+  state = { ...PRESETS[p] };
+  syncSwitchUI();
+  renderEvo();
+  showPoem(currentPoem);
+}
+
+function onSwitchChange(changedKey) {
+  ['len', 'rtr', 'fuse', 'fort', 'glot'].forEach(k => {
+    const cb = document.getElementById('sw-' + k);
+    if (cb) state[k] = cb.checked;
+  });
+  if (changedKey === 'fort' && state.fort && !state.fuse) {
+    state.fuse = true;
+  }
+  syncSwitchUI();
+  renderEvo();
+  showPoem(currentPoem);
+}
+
+function renderEvo() {
+  const grid = document.getElementById('evo-grid');
+  if (!grid) return;
+  const cls = activePreset === 'mid' ? 'mid' : (activePreset === 'cq' ? 'cq' : '');
+  grid.innerHTML = EVO_WORDS.map(w => {
+    const p = w.render(state);
+    return `<div class="evo-card">
+      <div class="evo-head"><div class="evo-han">${w.han}</div><div><div class="evo-en">${w.en}</div><div class="evo-mand">${w.mand}</div></div></div>
+      <div class="evo-pron ${cls}"><span class="evo-sp">${p.sp}</span><span class="evo-ipa">[${p.ipa}]</span></div>
+      <div class="evo-trail">${w.trail}</div>
+      <div class="evo-note">${w.note}</div>
+    </div>`;
+  }).join('');
+}
+
+function showPoem(idx, btn) {
+  currentPoem = idx;
+  if (btn) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+  }
+  const el = document.getElementById('poem-stage');
+  if (!el) return;
+  const p = POEMS[idx];
+  const cls = activePreset === 'mid' ? 'mid' : (activePreset === 'cq' ? 'cq' : '');
+  const label = activePreset === 'wz' ? 'Early · c. 10th–8th c. BCE'
+              : activePreset === 'mid' ? 'Middle · c. 8th–3rd c. BCE'
+              : activePreset === 'cq' ? 'Late · c. 2nd c. BCE–2nd c. CE'
+              : 'Custom Feature Mix';
+  el.innerHTML = `<div class="poem-top-badges">
+      <span class="poem-tag ${cls}">${label}</span>
+      <span class="rc-bad">${p.bad}</span>
+      <span class="rc-good">${p.good}</span>
+    </div>
+    <div class="poem-han">${p.han}</div>
+    <div class="poem-sp ${cls}">${p.render(state)}</div>
+    <div class="poem-en">${p.en}</div>
+    <div class="poem-note">${p.note}</div>`;
+}
+
+syncSwitchUI();
+renderEvo();
+showPoem(0);
+</script>
+<script src="lang.js"></script>
+</body>
+</html>
