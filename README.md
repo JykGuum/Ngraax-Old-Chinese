@@ -24,6 +24,14 @@ Rather than treating Old Chinese as a static, unpronounceable spreadsheet notati
 
 ---
 
+> **Default Pronunciation Policy**: While Ngraax models all three continuous eras (Early, Middle, Late), it **explicitly encourages the earliest traceable Western Zhou reading (`Early · c. 10th–8th c. BCE`) as the default** — including all archaic minor-syllable/pre-initial forms (`lə.r`, `nə.r`, `hə.ŋr`, `sə.ŋr`) and oral rising codas (`-x/-ç/-mb/-nd/-ŋg/-rd`) enabled by default.
+
+> **預設讀音原則**：雅言雖完整呈現三期連續演變，但**預設鼓勵採用可追溯的最早古音讀法（偏西周早期）**，包含原本所有古層／彩蛋讀法（如次音節前冠 `lə.r / nə.r / hə.ŋr / sə.ŋr`、純元音長短對立與口腔上聲韻尾）**一律設為預設主讀**；中晚期作為歷史演變對照與口語等價變體。
+
+> **Stability Commitment & Annual Scholarly Review**: The core phonological architecture and spelling rules are **permanently locked**, and **over 99% of the 6,000+ lexicon (~99.9% of everyday high-frequency characters) is permanently frozen** — what you learn today stays valid for good. At the same time, Ngraax conducts an **annual scholarly review** incorporating new historical linguistics research and newly excavated bronze & bamboo inscriptions to refine rare edge cases (<1%) and expand classical vocabulary transparently.
+
+> **穩定性承諾與年度學術修訂**：雅言的核心音系架構與拼寫規則已**永久鎖定**，全表 **99% 以上（高頻常用字達 99.9% 級別）已完全定型穩定**——你今天學會的讀音與拼寫不會作廢；同時，團隊會**每年定期追蹤最新歷史語言學研究與出土金文簡帛材料**，僅針對極少數（<1%）冷僻懸案做精準微調與詞彙增補，兼顧長遠穩定與學術前沿。
+
 ## Live Portal & Modules · 線上入口與核心模組
 
 | Module / 模組 | Live Link | Description / 說明 |
