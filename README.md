@@ -1,7 +1,8 @@
 <div align="center">
-  <img src="logo-seal.png" alt="Ngraax (雅言) Bronze-Script Seal" width="140" />
-  <h1>NGRAAX (雅言) — Living Old Chinese</h1>
+  <img src="logo-seal.png" alt="Ngraax (雅言) Ancient Seal" width="140" />
+  <h1>NGRAAX · 雅言 — Living Old Chinese（上古漢語口語復興）</h1>
   <p><strong>A speakable, first-principles diachronic revival of Pre-Qin &amp; Han Old Chinese</strong></p>
+  <p><strong>可開口交流的先秦兩漢上古漢語口語系統 · 音韻演變引擎 · Rime 輸入法 · 豎排八思巴文</strong></p>
   <p>
     <a href="https://ngraax.org"><img src="https://img.shields.io/badge/Live%20Site-ngraax.org-C43B2E?style=for-the-badge" alt="Live Site"></a>
     <a href="https://ngraax.org/dictionary.html"><img src="https://img.shields.io/badge/Dictionary-6,000%2B%20Readings-1F6F6B?style=for-the-badge" alt="Dictionary"></a>
@@ -13,45 +14,53 @@
 
 ---
 
-## Overview
+## Overview · 專案簡介（上古漢語／上古汉语）
 
 **Ngraax** (`ŋˤraːx`, **雅言**, *"Standard Court Speech"*) is an independent, full-scale, speakable revival of Old Chinese engineered from **living-language typology (Uniformitarian Principle)**, **excavated bronze & bamboo inscriptions**, and **full-lexicon collision auditing** across 6,000+ readings (5,000+ unique characters) and 1,800+ classical vocabulary entries.
 
 Rather than treating Old Chinese as a static, unpronounceable spreadsheet notation, Ngraax models **1,400 years of continuous sound change** down to 601 CE *Qieyun* Middle Chinese with **98.9% empirical accuracy** — never skipping intermediate articulatory stages.
 
+**雅言（Ngraax）**是一套面向真實口語交流與朗誦的**上古漢語／上古汉语**復興體系（涵蓋西周、春秋戰國至兩漢三階段連續語音演變），而非僅供紙面查表的靜態擬音（拟音）。系統從真實語言類型學、出土金文簡帛材料與《詩經》早詩韻文出發，覆蓋 **5,000+ 漢字、6,000+ 讀音、1,800+ 先秦古漢語詞彙**，並與中古《切韻》（切韵）音系建立高達 **98.9%** 的嚴格音變推導對應；同時提供線上字典、三期語音演變模擬器、**Rime 上古漢語輸入法（支援小狼毫／鼠鬚管／同文）**、20 篇上古音韻學專題論文與豎排**八思巴文**拼寫範例。
+
 ---
 
-## Live Portal & Modules
+## Live Portal & Modules · 線上入口與核心模組
 
-| Module | Live Link | Description |
+| Module / 模組 | Live Link | Description / 說明 |
 | :--- | :--- | :--- |
-| **Home & Sound Engine** | [ngraax.org](https://ngraax.org/) | Interactive 3-era sound engine, rhyme restoration showcase & quick dictionary lookup |
-| **Full Dictionary** | [ngraax.org/dictionary.html](https://ngraax.org/dictionary.html) | Instant search across 6,000+ readings & 1,800+ classical words (Traditional, Simplified, Modern concepts, English & Ngraax spelling) |
-| **Evolution Matrix** | [ngraax.org/evolution.html](https://ngraax.org/evolution.html) | Continuous 3-stage onset, division & tonogenesis derivation matrix |
-| **Working Papers (20)** | [ngraax.org/papers.html](https://ngraax.org/papers.html) | 20 first-principles phonological monographs backed by epigraphic statistics & collision audits |
-| **Learn Ngraax** | [ngraax.org/learn.html](https://ngraax.org/learn.html) | Step-by-step introduction to vowels, voicing, laterals, toneless codas & pre-Qin grammar |
-| **Rime IME** | [ngraax.org/ime.html](https://ngraax.org/ime.html) | Multi-stage Rime input method supporting Early, Middle & Late spellings |
-| **Vertical ’Phags-pa** | [ngraax.org/phagspa.html](https://ngraax.org/phagspa.html) | Traditional vertical right-to-left ’Phags-pa orthography & calligraphy specimens |
+| **Home & Sound Engine · 首頁與語音引擎** | [ngraax.org](https://ngraax.org/) | Interactive 3-era sound engine & *Shijing* rhyme restoration · 三期上古音演變開關與《詩經》押韻還原 |
+| **Full Dictionary · 上古漢語線上字典** | [ngraax.org/dictionary.html](https://ngraax.org/dictionary.html) | Search 6,000+ readings & 1,800+ words (Traditional/Simplified/English/Ngraax) · 支援繁體、簡體、現代漢語釋義、英文與雅言拼寫即時檢索 |
+| **Evolution Matrix · 歷時演變總表** | [ngraax.org/evolution.html](https://ngraax.org/evolution.html) | Continuous 3-stage onset, division & tonogenesis matrix · 聲母、四等與聲調起源連續三階段演變矩陣 |
+| **Working Papers (20) · 音韻專論（20 篇）** | [ngraax.org/papers.html](https://ngraax.org/papers.html) | 20 first-principles phonological monographs backed by epigraphic statistics · 涵蓋長短元音、咽化（RTR）、流音複輔音與上聲韻尾等核心考證 |
+| **Learn Ngraax · 雅言入門教程** | [ngraax.org/learn.html](https://ngraax.org/learn.html) | Step-by-step guide to vowels, voicing, laterals & pre-Qin grammar · 零基礎發音規則與先秦語法上手指南 |
+| **Rime IME · Rime 輸入法** | [ngraax.org/ime.html](https://ngraax.org/ime.html) | Multi-stage Rime input method (Early / Middle / Late spellings) · 支援早、中、晚三期連續拼寫的 Rime（小狼毫／鼠鬚管／同文）方案 |
+| **Vertical ’Phags-pa · 豎排八思巴文** | [ngraax.org/phagspa.html](https://ngraax.org/phagspa.html) | Traditional vertical right-to-left ’Phags-pa orthography specimens · 傳統右行直排八思巴文拼寫與書法展示 |
 
 ---
 
-## Three Continuous Historical Eras
+## Three Continuous Historical Eras · 三大連續歷史階段
 
 Ngraax uses rigorous **broad century spans** rather than artificial single-year dynastic cutoffs:
 
-| Era | Broad Century Span | Approx. Historical Anchor | Active Phonological Profile |
+| Era / 階段 | Broad Century Span | Approx. Historical Anchor / 參考時期 | Active Phonological Profile / 核心音系特徵 |
 | :--- | :--- | :--- | :--- |
-| **Early Period** | `c. 10th–8th c. BCE` | approx. Western Zhou | Pure vowel length (`ː`), transparent minor syllables (`lə.r`, `nə.r`, `hə.ŋr`), oral Rising codas (`-x/-ç`, `-mb/-nd/-ŋg/-rd`) |
-| **Middle Period** | `c. 8th–3rd c. BCE` | approx. Spring & Autumn – Warring States | Length (`ː`) + Pharyngeal RTR (`ˤ`) register complex, fused retroflexes (`ɭ`, `ɳ`, `sr`), oral Rising codas |
-| **Late Period** | `c. 2nd c. BCE – 2nd c. CE` | approx. Han Dynasty | RTR (`ˤ`) replaces length, late fortition (`ɭ→dr`, `ɬ→tʰ`, `tɬ→tʰr`, `hr→tʰ`), Rising codas debuccalize to `-ʔ` (`-mʔ/-nʔ/-ŋʔ/-rʔ`) |
+| **Early Period（早期）** | `c. 10th–8th c. BCE` | approx. Western Zhou（約西周） | Pure vowel length (`ː`), transparent minor syllables (`lə.r`, `nə.r`, `hə.ŋr`), oral Rising codas (`-x/-ç`, `-mb/-nd/-ŋg/-rd`) |
+| **Middle Period（中期）** | `c. 8th–3rd c. BCE` | approx. Spring & Autumn – Warring States（約春秋戰國） | Length (`ː`) + Pharyngeal RTR (`ˤ`) register complex, fused retroflexes (`ɭ`, `ɳ`, `sr`), oral Rising codas |
+| **Late Period（晚期）** | `c. 2nd c. BCE – 2nd c. CE` | approx. Han Dynasty（約兩漢） | RTR (`ˤ`) replaces length, late fortition (`ɭ→dr`, `ɬ→tʰ`, `tɬ→tʰr`, `hr→tʰ`), Rising codas debuccalize to `-ʔ` (`-mʔ/-nʔ/-ŋʔ/-rʔ`) |
 
 ---
 
-## Empirical Highlights
+## Empirical Highlights · 核心數據與證據鏈
 
-- **98.9% Qieyun Derivation Accuracy**: Level `98.8%` · Rising `99.0%` · Departing `99.0%` · Entering `99.1%` · Type B no-`r` → Div III `99.6%` · Type A no-`r` → Div I/IV `98.6%` · Type A gutturals `ʔˤ/χ/ʁ` → 影曉匣 `182/182 (100%)`.
-- **First-Principles Evidence Hierarchy**: Excavated Bronze & Bamboo Inscriptions > Unaltered Early Poetry > Paleographic Phonetic Series > Han–Wei Glosses > *Qieyun* (601 CE) > Modern Reconstructions.
-- **Zero-Latency Bilingual UI**: Instant `EN | 中文` switching across all 7 pages, with full scholarly monographs published in English.
+- **98.9% Qieyun Derivation Accuracy（切韻演變準確率 98.9%）**: Level `98.8%` · Rising `99.0%` · Departing `99.0%` · Entering `99.1%` · Type B no-`r` → Div III `99.6%` · Type A no-`r` → Div I/IV `98.6%` · Type A gutturals `ʔˤ/χ/ʁ` → 影曉匣 `182/182 (100%)`.
+- **First-Principles Evidence Hierarchy（證據優先級）**: 出土金文簡帛 > 先秦早詩押韻 > 古文字諧聲 > 漢魏聲訓注音 > 601 CE《切韻》 > 現代各家擬音。
+- **Zero-Latency Bilingual UI（雙語介面）**: Instant `EN | 中文` switching across all 7 pages, with full scholarly monographs published in English.
+
+---
+
+## Keywords · 檢索關鍵詞
+
+`Old Chinese` · `Archaic Chinese` · `Historical Linguistics` · `Chinese Phonology` · `Qieyun` · `Shijing` · `Rime Input Method` · `Phags-pa` · `上古漢語` · `上古汉语` · `古漢語` · `古汉语` · `上古音` · `先秦漢語` · `先秦汉语` · `雅言` · `漢語音韻學` · `汉语音韵学` · `上古音擬音` · `上古音拟音` · `詩經古音` · `诗经古音` · `切韻` · `切韵` · `Rime輸入法` · `Rime输入法` · `八思巴文`
 
 ---
 
