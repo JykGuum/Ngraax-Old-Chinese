@@ -9,17 +9,17 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <!-- SEO-START -->
-<meta name="description" content="Search 6,000+ Old Chinese character readings and 1,800+ classical words by Traditional Chinese, Simplified Chinese, Modern Chinese concepts, English, or Ngraax spelling with live 3-era pronunciations. 支援繁體、簡體、現代詞與英語反查上古漢語。">
+<meta name="description" content="Search 6,709 Old Chinese character readings (5,426 unique characters) and 3,758 classical vocabulary entries by Traditional Chinese, Simplified Chinese, Modern Chinese concepts, English, or Ngraax spelling with live 3-era pronunciations. 支援繁體、簡體、現代詞與英語反查上古漢語。">
 <meta name="keywords" content="Old Chinese dictionary, Archaic Chinese dictionary, 上古漢語辭典, 上古汉语词典, 上古音字典, 上古漢語反查, 英語查上古漢語, Ngraax dictionary, 雅言字表">
 <link rel="canonical" href="https://ngraax.org/dictionary.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ngraax (雅言) — Living Old Chinese">
 <meta property="og:title" content="Old Chinese Dictionary (上古漢語辭典／字典) — Ngraax (雅言)">
-<meta property="og:description" content="Search 6,000+ Old Chinese character readings and 1,800+ classical words by Traditional Chinese, Simplified Chinese, Modern Chinese concepts, English, or Ngraax spelling with live 3-era pronunciations. 支援繁體、簡體、現代詞與英語反查上古漢語。">
+<meta property="og:description" content="Search 6,709 Old Chinese character readings (5,426 unique characters) and 3,758 classical vocabulary entries by Traditional Chinese, Simplified Chinese, Modern Chinese concepts, English, or Ngraax spelling with live 3-era pronunciations. 支援繁體、簡體、現代詞與英語反查上古漢語。">
 <meta property="og:url" content="https://ngraax.org/dictionary.html">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Old Chinese Dictionary (上古漢語辭典／字典) — Ngraax (雅言)">
-<meta name="twitter:description" content="Search 6,000+ Old Chinese character readings and 1,800+ classical words by Traditional Chinese, Simplified Chinese, Modern Chinese concepts, English, or Ngraax spelling with live 3-era pronunciations. 支援繁體、簡體、現代詞與英語反查上古漢語。">
+<meta name="twitter:description" content="Search 6,709 Old Chinese character readings (5,426 unique characters) and 3,758 classical vocabulary entries by Traditional Chinese, Simplified Chinese, Modern Chinese concepts, English, or Ngraax spelling with live 3-era pronunciations. 支援繁體、簡體、現代詞與英語反查上古漢語。">
 
 <!-- SEO-END -->
 <link rel="icon" type="image/png" href="favicon.png">
@@ -54,7 +54,7 @@
     <div class="hero-kicker">Full Lexical &amp; Phonological Database</div>
     <h1 style="font-size:clamp(2rem,4vw,2.9rem);">Ngraax (雅言) <em>Dictionary</em></h1>
     <p class="lead" style="margin-bottom:0;">
-      Search <strong>6,000+ audited character readings</strong> and <strong>1,800+ classical vocabulary entries</strong> using Traditional Chinese, Simplified Chinese, Modern Chinese concepts, English keywords, or Ngraax spelling — with live 3-era historical pronunciations.
+      Search <strong>6,709 audited character readings</strong> (5,426 characters) and <strong>3,758 classical vocabulary entries</strong> using Traditional Chinese, Simplified Chinese, Modern Chinese concepts, English keywords, or Ngraax spelling — with live 3-era historical pronunciations.
     </p>
   </div>
 </header>
@@ -93,7 +93,7 @@
 <footer class="footer">
   <div class="wrap footer-inner">
     <div><strong>NGRAAX · 雅言</strong> — Living Old Chinese Revival</div>
-    <div>Broad-century diachronic model · c. 10th c. BCE – 2nd c. CE</div>
+    <div>5,426 Characters · 6,709 Readings · 3,758 Vocabulary · <a href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">GitHub</a></div>
   </div>
 </footer>
 
@@ -122,24 +122,25 @@ function derive3Eras(earlyIpa, earlySp) {
   else if (mIpa.startsWith('nə.rˤ')) { mIpa = 'ɳˤ' + mIpa.slice(5); mSp = mSp.replace(/^ny\.r/, 'nr'); }
   else if (mIpa.startsWith('nə.r')) { mIpa = 'ɳ' + mIpa.slice(4); mSp = mSp.replace(/^ny\.r/, 'nr'); }
   else if (mIpa.startsWith('hə.ŋr')) { mIpa = 'sr' + mIpa.slice(5); mSp = mSp.replace(/^hy\.ngr/, 'sr'); }
+  else if (mIpa.startsWith('sə.ŋr')) { mIpa = 'sr' + mIpa.slice(5); mSp = mSp.replace(/^sy\.ngr/, 'sr'); }
 
-  // Late: drop length (ː), keep RTR, fortition (ɭ->dr, ɬ->tʰ, tɬ->tʰr, hr->tʰ), rising coda -> ʔ
+  // Late: drop length (ː), keep RTR, fortition (ɭ->dr, ɬ->tʰ, tɬ->tʰr, hr->tʰr/tʰ), IPA rising coda -> ʔ (orthography retains oral rising codas)
   let lIpa = mIpa.replace(/ː/g, '');
-  let lSp = mSp.replace(/([aeiouy])/g, '$1');
+  let lSp = mSp.replace(/([aeiouy])\1/g, '$1');
   if (lIpa.startsWith('ɭˤ')) { lIpa = 'dˤr' + lIpa.slice(2); lSp = lSp.replace(/^lr/, 'dr'); }
   else if (lIpa.startsWith('ɭ')) { lIpa = 'dr' + lIpa.slice(1); lSp = lSp.replace(/^lr/, 'dr'); }
   else if (lIpa.startsWith('tɬˤ')) { lIpa = 'tʰˤr' + lIpa.slice(3); lSp = lSp.replace(/^tl/, 'thr'); }
   else if (lIpa.startsWith('tɬ')) { lIpa = 'tʰr' + lIpa.slice(2); lSp = lSp.replace(/^tl/, 'thr'); }
   else if (lIpa.startsWith('ɬˤ')) { lIpa = 'tʰˤ' + lIpa.slice(2); lSp = lSp.replace(/^lh/, 'th'); }
   else if (lIpa.startsWith('ɬ')) { lIpa = 'tʰ' + lIpa.slice(1); lSp = lSp.replace(/^lh/, 'th'); }
-  else if (lIpa.startsWith('hrˤ') || lIpa.startsWith('r̥ˤ')) { lIpa = 'tʰˤ' + lIpa.slice(3); lSp = lSp.replace(/^rh/, 'th'); }
-  else if (lIpa.startsWith('hr') || lIpa.startsWith('r̥')) { lIpa = 'tʰ' + lIpa.slice(2); lSp = lSp.replace(/^rh/, 'th'); }
+  else if (lIpa.startsWith('hrˤ') || lIpa.startsWith('r̥ˤ')) { lIpa = 'tʰˤ' + lIpa.slice(3); lSp = lSp.replace(/^(?:hr|rh)/, 'th'); }
+  else if (lIpa.startsWith('hr') || lIpa.startsWith('r̥')) { lIpa = 'tʰr' + lIpa.slice(2); lSp = lSp.replace(/^(?:hr|rh)/, 'thr'); }
 
-  if (/[xç]$/.test(lIpa)) { lIpa = lIpa.replace(/[xç]$/, 'ʔ'); lSp = lSp.replace(/x$/, 'q'); }
-  else if (/mb$/.test(lIpa)) { lIpa = lIpa.replace(/mb$/, 'mʔ'); lSp = lSp.replace(/mb$/, 'mq'); }
-  else if (/nd$/.test(lIpa)) { lIpa = lIpa.replace(/nd$/, 'nʔ'); lSp = lSp.replace(/nd$/, 'nq'); }
-  else if (/ŋg$/.test(lIpa)) { lIpa = lIpa.replace(/ŋg$/, 'ŋʔ'); lSp = lSp.replace(/ngg$/, 'ngq'); }
-  else if (/rd$/.test(lIpa)) { lIpa = lIpa.replace(/rd$/, 'rʔ'); lSp = lSp.replace(/rd$/, 'rq'); }
+  if (/[xç]$/.test(lIpa)) { lIpa = lIpa.replace(/[xç]$/, 'ʔ'); }
+  else if (/mb$/.test(lIpa)) { lIpa = lIpa.replace(/mb$/, 'mʔ'); }
+  else if (/nd$/.test(lIpa)) { lIpa = lIpa.replace(/nd$/, 'nʔ'); }
+  else if (/ŋg$/.test(lIpa)) { lIpa = lIpa.replace(/ŋg$/, 'ŋʔ'); }
+  else if (/rd$/.test(lIpa)) { lIpa = lIpa.replace(/rd$/, 'rʔ'); }
   else if (/h$/.test(lIpa)) { lIpa = lIpa.replace(/h$/, 's'); }
 
   return { eIpa, eSp, mIpa, mSp, lIpa, lSp };
@@ -194,21 +195,25 @@ function renderCharCard(c) {
   </div>`;
 }
 
+const CLASSICAL_VOCAB_CATS = new Set(['實詞複詞','歷史專名','官職稱謂','凝固虛詞','聯綿重言']);
 function renderVocabCard(v) {
   const [cat, modern, pref, sp, alt, en] = v;
+  const isClassical = CLASSICAL_VOCAB_CATS.has(cat);
+  const topLbl = isClassical ? 'Gloss:' : 'Modern:';
+  const altLbl = isClassical ? 'IPA &amp; Citation:' : 'Variants / Notes:';
   const charsHtml = Array.from(pref).map(ch =>
     `<span class="d-char-link" title="Look up ${escHtml(ch)}" onclick="setQuery('${escHtml(ch)}')">${escHtml(ch)}</span>`
   ).join('');
   return `<div class="d-card vocab-card">
     <div class="d-head">
       <div>
-        <div style="font-size:0.78rem;color:var(--ink-muted);margin-bottom:2px;">Modern: <strong style="color:var(--ink-soft);">${escHtml(modern)}</strong></div>
+        <div style="font-size:0.78rem;color:var(--ink-muted);margin-bottom:2px;">${topLbl} <strong style="color:var(--ink-soft);">${escHtml(modern)}</strong></div>
         <div class="d-vocab-word">${charsHtml}</div>
       </div>
       <span class="d-badge v-badge">${escHtml(cat || 'Vocab')}</span>
     </div>
     ${sp ? `<div class="mono" style="font-size:0.92rem;font-weight:600;color:var(--jade);background:var(--paper);padding:7px 10px;border-radius:8px;">${escHtml(sp)}</div>` : ''}
-    ${alt ? `<div class="d-meta"><strong>Variants / Notes:</strong> ${escHtml(alt)}</div>` : ''}
+    ${alt ? `<div class="d-meta"><strong>${altLbl}</strong> ${escHtml(alt)}</div>` : ''}
     ${en ? `<div class="d-en">${escHtml(en)}</div>` : ''}
   </div>`;
 }

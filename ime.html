@@ -9,17 +9,17 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <!-- SEO-START -->
-<meta name="description" content="Type Classical and Modern Chinese using Old Chinese Ngraax spelling on Windows, macOS, Linux, iOS, and Android via Rime. 支援三階段拼寫的 Rime 上古漢語雅言輸入法。">
+<meta name="description" content="Type Classical and Modern Chinese in Old Chinese via Rime (Rev 7 · 5,426 characters, 6,709 readings, 2,204 multi-character compounds, 13,331 entries). 支援三階段拼寫與多字連打的 Rime 上古漢語雅言輸入法。">
 <meta name="keywords" content="Old Chinese IME, Old Chinese keyboard, 上古漢語輸入法, 上古音輸入法, 雅言輸入法, Rime 上古漢語, 同文輸入法">
 <link rel="canonical" href="https://ngraax.org/ime.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ngraax (雅言) — Living Old Chinese">
 <meta property="og:title" content="Old Chinese Rime IME (上古漢語輸入法) — Ngraax (雅言)">
-<meta property="og:description" content="Type Classical and Modern Chinese using Old Chinese Ngraax spelling on Windows, macOS, Linux, iOS, and Android via Rime. 支援三階段拼寫的 Rime 上古漢語雅言輸入法。">
+<meta property="og:description" content="Type Classical and Modern Chinese in Old Chinese via Rime (Rev 7 · 5,426 characters, 6,709 readings, 2,204 multi-character compounds, 13,331 entries). 支援三階段拼寫與多字連打的 Rime 上古漢語雅言輸入法。">
 <meta property="og:url" content="https://ngraax.org/ime.html">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Old Chinese Rime IME (上古漢語輸入法) — Ngraax (雅言)">
-<meta name="twitter:description" content="Type Classical and Modern Chinese using Old Chinese Ngraax spelling on Windows, macOS, Linux, iOS, and Android via Rime. 支援三階段拼寫的 Rime 上古漢語雅言輸入法。">
+<meta name="twitter:description" content="Type Classical and Modern Chinese in Old Chinese via Rime (Rev 7 · 5,426 characters, 6,709 readings, 2,204 multi-character compounds, 13,331 entries). 支援三階段拼寫與多字連打的 Rime 上古漢語雅言輸入法。">
 
 <!-- SEO-END -->
 <link rel="icon" type="image/png" href="favicon.png">
@@ -76,10 +76,28 @@
         </tbody>
       </table>
     </div>
-    <div class="card clickable" style="max-width:680px;" onclick="openModule('ime_dl')">
-      <span class="badge soon">Package Update In Progress</span>
-      <h3>Downloadable Multi-Stage Rime Package</h3>
-      <p>The updated Rime dictionary packing all three continuous stages plus <span class="mono">tl-</span> spellings is being finalized and will be posted here for one-click download.</p><div class="card-cta">Check Release Status →<div style="margin-top:16px;"><a class="btn btn-gold" href="ngraax_rime_ime.zip" download>Download 3-Stage Rime IME (.zip) ↓</a></div></div>
+    <div class="card" style="max-width:820px;cursor:default;">
+      <span class="badge">Available Now · 2026-12-11 (Rev 7)</span>
+      <h3>Download 3-Stage Rime IME Package</h3>
+      <p>Synced to the <strong>Rev 7 master lexicon</strong>: <strong>5,426</strong> unique characters, <strong>6,709</strong> audited readings, <strong>9,933</strong> lowercase three-stage single-character codes (omit the presyllable dot when typing, e.g. <span class="mono">y.kun</span> → <span class="mono">ykun</span>), <strong>2,204</strong> multi-character compounds (+<strong>1,194</strong> fused shorthand codes), and <strong>13,331</strong> total dictionary entries — plus a rebuilt 6,709-reading reverse-lookup table (<span class="mono">yayan_note.dict.yaml</span>).</p>
+      <ul style="margin:12px 0 0 18px;font-size:0.9rem;color:var(--ink-soft);line-height:1.7;">
+        <li>Removes deprecated glottalized rising <span class="mono">-q</span> codes; all three stages keep pure oral rising codas (<span class="mono">-x / -mb / -nd / -ngg / -rd</span>).</li>
+        <li>Separates pre-aspirated <span class="mono">hr-</span> (<span class="mono">rh-/th-</span> variants) from uvular <span class="mono">χr-</span>, and locks 崇／俟 initials to <span class="mono">dzr-</span>.</li>
+        <li>Drops untypeable dotted entries and weights candidates by Pre-Qin <em>Four Books</em> character frequency.</li>
+      </ul>
+      <div style="margin-top:18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+        <a class="btn btn-gold" href="ngraax_rime_ime.zip" download>Download 3-Stage Rime IME (.zip · 188 KB) ↓</a>
+        <a class="btn btn-outline" style="color:var(--ink);border-color:var(--line-light);" href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener">Browse Repository on GitHub →</a>
+      </div>
+      <div style="margin-top:20px;padding:16px 20px;border-radius:10px;background:var(--paper);border:1px solid var(--line-light);font-size:0.88rem;color:var(--ink-soft);line-height:1.7;">
+        <div style="font-weight:700;color:var(--ink);margin-bottom:6px;">4-Step Installation (Upgrade or Fresh Install)</div>
+        <ol style="margin:0 0 0 18px;">
+          <li>Open your Rime user folder — <strong>Windows (Weasel / 小狼毫)</strong>: tray icon → User Folder; <strong>macOS (Squirrel / 鼠鬚管)</strong>: menu bar → User Settings; <strong>Android (Trime / 同文)</strong>: <span class="mono">rime/</span> directory; <strong>iOS (Hamster / 倉)</strong>: Files → On My iPhone → Hamster → Rime.</li>
+          <li>Unzip and copy all <strong>5 <span class="mono">.yaml</span> files</strong> into that folder (overwrite existing files when upgrading).</li>
+          <li>First-time install only: add <span class="mono">- schema: yayan</span> under <span class="mono">schema_list</span> in <span class="mono">default.custom.yaml</span>.</li>
+          <li>Click <strong>Deploy (重新部署)</strong>. Press <span class="mono">`</span> (left of <span class="mono">1</span>) to reverse-look up Ngraax spellings and polyphone glosses via Mandarin Flypy double pinyin (小鶴雙拼).</li>
+        </ol>
+      </div>
     </div>
   </div>
 </section>
@@ -88,7 +106,7 @@
 <footer>
   <div class="wrap foot-row">
     <div><div class="foot-brand">Ngraax · 雅言</div><div>Independent Spoken Old Chinese Revival</div></div>
-    <div class="mono" style="font-size:0.78rem;">5,000+ Characters · 6,000+ Audited Readings · Multi-Page Architecture</div>
+    <div class="mono" style="font-size:0.78rem;">5,426 Characters · 6,709 Readings · 3,758 Vocabulary · <a href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">GitHub</a></div>
   </div>
 </footer>
 
@@ -124,9 +142,9 @@ const MODULES = {
   audio: { badge:"Audio Library · Planned", title:"Spoken Ngraax Audio Recordings",
         body:"Native-pace recordings of showcase words, 3-stage sound shifts, and classical passages are planned and will be embedded directly into the Sound Engine and Learning Portal.",
         note:"Status: Recording & integration planned." },
-  ime_dl: { badge:"Multi-Stage Rime IME · Packaging", title:"Downloadable Multi-Stage Rime Package",
-        body:"The updated Rime schema (supporting Stage 1 Archaic, Stage 2 Compressed, and Stage 3 Fortited spellings plus tl- updates across 6,000+ readings) is currently being finalized.",
-        note:"Once packaged, the direct .zip download and 2-minute install guide for Windows, macOS, iOS, and Android will appear right here." }
+  ime_dl: { badge:"Available Now · 2026-12-11 (Rev 7)", title:"Downloadable Multi-Stage Rime Package",
+        body:"The 2026-12-11 Rev 7 Rime package is live with 5,426 characters, 6,709 audited readings, 9,933 three-stage single-character codes, 2,204 multi-character compounds (+1,194 fused shorthand codes), and a rebuilt 6,709-reading reverse-lookup table. Deprecated -q rising codas and hr-/χr- overlaps have been removed.",
+        note:"Visit the IME page (ime.html) to download ngraax_rime_ime.zip directly and follow the 4-step setup guide." }
 };
 function openModule(id) {
   const m = MODULES[id];

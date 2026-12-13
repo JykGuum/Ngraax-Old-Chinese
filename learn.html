@@ -62,7 +62,7 @@
     <div class="sec-tag">Curriculum Roadmap</div>
     <h2 class="sec-h2">Five Core Modules</h2>
     <p class="sec-lead">Each module builds strictly on the previous one with zero unexplained symbols. Web lessons and audio clips will be published here progressively.</p>
-    <div style="margin:16px 0 22px;padding:14px 18px;border-radius:10px;border:1px solid rgba(212,175,106,0.35);background:rgba(212,175,106,0.06);font-size:0.9rem;line-height:1.65;color:#D6DCE6;"><strong style="color:#E6C78A;">Stability Guarantee &amp; Annual Living Updates:</strong> Core phonology and orthography are permanently locked — over 99% of all 6,000+ readings (~99.9% of everyday characters) are frozen so what you learn stays valid for good, while annual scholarly reviews incorporate new linguistic research and newly excavated inscriptions for rare edge cases.</div>
+    <div class="stability-banner" style="margin:16px 0 22px;padding:14px 18px;border-radius:10px;border:1px solid rgba(154,119,53,0.42);background:rgba(212,175,106,0.13);font-size:0.9rem;line-height:1.65;color:var(--ink-soft);"><strong style="color:#7A5618;">Stability Guarantee &amp; Annual Living Updates:</strong> Core phonology and orthography are permanently locked — over 99% of all 6,709 readings (~99.9% of everyday characters) are frozen so what you learn stays valid for good, while annual scholarly reviews incorporate new linguistic research and newly excavated inscriptions for rare edge cases.</div>
     <div class="grid-3">
       <div class="card clickable" onclick="openModule('m1')">
         <span class="badge">Module 01 · Phonology</span>
@@ -102,7 +102,7 @@
 <footer>
   <div class="wrap foot-row">
     <div><div class="foot-brand">Ngraax · 雅言</div><div>Independent Spoken Old Chinese Revival</div></div>
-    <div class="mono" style="font-size:0.78rem;">5,000+ Characters · 6,000+ Audited Readings · Multi-Page Architecture</div>
+    <div class="mono" style="font-size:0.78rem;">5,426 Characters · 6,709 Readings · 3,758 Vocabulary · <a href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">GitHub</a></div>
   </div>
 </footer>
 
@@ -138,9 +138,9 @@ const MODULES = {
   audio: { badge:"Audio Library · Planned", title:"Spoken Ngraax Audio Recordings",
         body:"Native-pace recordings of showcase words, 3-stage sound shifts, and classical passages are planned and will be embedded directly into the Sound Engine and Learning Portal.",
         note:"Status: Recording & integration planned." },
-  ime_dl: { badge:"Multi-Stage Rime IME · Packaging", title:"Downloadable Multi-Stage Rime Package",
-        body:"The updated Rime schema (supporting Stage 1 Archaic, Stage 2 Compressed, and Stage 3 Fortited spellings plus tl- updates across 6,000+ readings) is currently being finalized.",
-        note:"Once packaged, the direct .zip download and 2-minute install guide for Windows, macOS, iOS, and Android will appear right here." }
+  ime_dl: { badge:"Available Now · 2026-12-11 (Rev 7)", title:"Downloadable Multi-Stage Rime Package",
+        body:"The 2026-12-11 Rev 7 Rime package is live with 5,426 characters, 6,709 audited readings, 9,933 three-stage single-character codes, 2,204 multi-character compounds (+1,194 fused shorthand codes), and a rebuilt 6,709-reading reverse-lookup table. Deprecated -q rising codas and hr-/χr- overlaps have been removed.",
+        note:"Visit the IME page (ime.html) to download ngraax_rime_ime.zip directly and follow the 4-step setup guide." }
 };
 function openModule(id) {
   const m = MODULES[id];
