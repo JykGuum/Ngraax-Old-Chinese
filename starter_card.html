@@ -1043,8 +1043,8 @@ html[lang="zh-Hant"] .cs-title {
           <span class="zh">雅言（Ngraax）· 上古漢語口語復興</span>
         </h1>
         <p class="mast-sub">
-          <span class="en">One-Page Quick-Start Reference — Speak Zhou-era Old Chinese with no tones, zero install.</span>
-          <span class="zh">一頁式新手上手速查卡——免裝軟體、不背四聲，直接開口讀兩周之際上古漢語。</span>
+          <span class="en">Offline reference sheet · reconstructed Old Chinese (non-tonal).</span>
+          <span class="zh">兩周之際上古漢語構擬單頁速查表（不設聲調對立）。</span>
         </p>
       </div>
     </div>
@@ -1065,8 +1065,8 @@ html[lang="zh-Hant"] .cs-title {
     <div class="cs-head">
       <h2 class="cs-title">
         <span class="cs-num">01</span>
-        <span class="en">Read the Spelling in 60 Seconds</span>
-        <span class="zh">60 秒看懂拼寫規則</span>
+        <span class="en">Spelling &amp; Pronunciation Overview</span>
+        <span class="zh">拼寫與讀音規則總覽（約 1 分鐘）</span>
       </h2>
       <span class="cs-note">
         <span class="en">Every example verified in Rev.7 snapshot</span>
@@ -1109,8 +1109,8 @@ html[lang="zh-Hant"] .cs-title {
 
       <div class="rule-box">
         <div class="rb-title">
-          <span class="en">C. No Four Tones — Pronounce the Coda</span>
-          <span class="zh">C. 無四聲：看韻尾辨類</span>
+          <span class="en">C. Non-Tonal Coda Contrasts</span>
+          <span class="zh">C. 不設聲調對立：依韻尾分組</span>
         </div>
         <ul class="rb-list">
           <li><span class="tag-k"><span class="en">Plain</span><span class="zh">平收</span></span> <span class="en">vowel / resonant:</span><span class="zh">元音或響音尾：</span> 言 <span class="mono">ngan</span> <span class="ipa">[ŋan]</span> · 西 <span class="mono">syyr</span> <span class="ipa">[sˤəːr]</span></li>
@@ -1140,7 +1140,7 @@ html[lang="zh-Hant"] .cs-title {
       <h2 class="cs-title">
         <span class="cs-num">02</span>
         <span class="en">Three Classic Lines to Speak Aloud</span>
-        <span class="zh">三句經典開口練句</span>
+        <span class="zh">三則經典誦讀例句</span>
       </h2>
       <span class="cs-note">
         <span class="en">Context-checked readings &amp; glosses (* marks selected polyphone)</span>
@@ -1217,7 +1217,7 @@ html[lang="zh-Hant"] .cs-title {
       <h2 class="cs-title">
         <span class="cs-num">03</span>
         <span class="en">12 High-Frequency Core Words</span>
-        <span class="zh">12 個超高頻單字速查表</span>
+        <span class="zh">12 個高頻核心字例</span>
       </h2>
       <span class="cs-note">
         <span class="en">Nature (top row) · Human &amp; Mind (bottom row)</span>
@@ -1369,8 +1369,8 @@ html[lang="zh-Hant"] .cs-title {
     ctx.fillStyle = '#505561';
     ctx.font = '400 16px ' + sans;
     ctx.fillText(
-      zh ? '一頁式新手上手速查卡 · 免裝軟體、不背四聲，開口讀兩周漢語'
-         : 'One-Page Quick-Start Reference · No tones, zero install',
+      zh ? '兩周之際上古漢語構擬單頁速查表（不設聲調對立）。'
+         : 'Offline reference sheet · reconstructed Old Chinese (non-tonal).',
       L + 96, y + 66
     );
 
@@ -1416,7 +1416,7 @@ html[lang="zh-Hant"] .cs-title {
     // Section 01: Rules (2x2)
     secHead(
       '01',
-      zh ? '60 秒看懂拼寫規則' : 'Read the Spelling in 60 Seconds',
+      zh ? '拼寫與讀音規則總覽（約 1 分鐘）' : 'Spelling & Pronunciation Overview',
       zh ? '全數例字取自修訂版 7 核驗字表' : 'All examples verified in Rev.7 snapshot'
     );
 
@@ -1505,7 +1505,7 @@ html[lang="zh-Hant"] .cs-title {
     y += bh1 + 14;
 
     // Box C
-    box(L, y, bw, bh2, zh ? 'C. 無四聲：看韻尾辨類' : 'C. No Four Tones — Pronounce the Coda');
+    box(L, y, bw, bh2, zh ? 'C. 不設聲調對立：依韻尾分組' : 'C. Non-Tonal Coda Contrasts');
     ctx.fillStyle = '#2D313A';
     ctx.font = '400 14px ' + ipa;
     var cLines = zh ? [
@@ -1551,7 +1551,7 @@ html[lang="zh-Hant"] .cs-title {
     // Section 02: 3 Classic Lines
     secHead(
       '02',
-      zh ? '三句經典開口練句' : 'Three Classic Lines to Speak Aloud',
+      zh ? '三則經典誦讀例句' : 'Three Classic Lines to Speak Aloud',
       zh ? '逐字對照語境釋義（* 表選定之多音字）' : 'Context-checked glosses (* marks selected polyphone)'
     );
 
@@ -1634,7 +1634,7 @@ html[lang="zh-Hant"] .cs-title {
     // Section 03: 12 Core Words (6x2)
     secHead(
       '03',
-      zh ? '12 個超高頻單字速查表' : '12 High-Frequency Core Words',
+      zh ? '12 個高頻核心字例' : '12 High-Frequency Core Words',
       zh ? '上排：天地自然 · 下排：人我言道' : 'Nature (top row) · Human & Mind (bottom row)'
     );
 
