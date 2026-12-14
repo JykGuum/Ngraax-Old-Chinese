@@ -7,13 +7,13 @@
 <title>Ngraax (雅言) · Spoken Old Chinese | 上古漢語口語復興</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20fill%3D%27%239E2A22%27/%3E%3Crect%20x%3D%275%27%20y%3D%275%27%20width%3D%2754%27%20height%3D%2754%27%20fill%3D%27none%27%20stroke%3D%27%23FCF9F3%27%20stroke-opacity%3D%270.52%27%20stroke-width%3D%272%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2745%27%20text-anchor%3D%27middle%27%20fill%3D%27%23FCF9F3%27%20font-family%3D%27serif%27%20font-size%3D%2736%27%20font-weight%3D%27700%27%3E%E9%9B%85%3C/text%3E%3C/svg%3E">
 <!-- SEO-START -->
-<meta name="description" content="Ngraax (雅言, ŋˤraːx) · Spoken Old Chinese (~Western–Eastern Zhou). Try your first sentence in minutes and consult 5,426 characters, 6,709 audited readings, 3,615 words, Rime IME, and working papers.">
+<meta name="description" content="Ngraax (雅言, ŋˤraːx) · Spoken Old Chinese (~Western–Eastern Zhou). A philologically grounded reconstruction built to be read aloud: 5,426 characters, 6,709 audited readings, 3,615 words, Rime IME, and working papers.">
 <meta name="keywords" content="Ngraax, 雅言, Spoken Old Chinese, Old Chinese, Archaic Chinese, 上古漢語, 上古汉语, 上古音, 兩周漢語, 周代漢語, 詩經古音, Old Chinese pronunciation">
 <link rel="canonical" href="https://ngraax.org/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ngraax (雅言) · Spoken Old Chinese">
 <meta property="og:title" content="Ngraax (雅言) · Spoken Old Chinese | 上古漢語口語復興">
-<meta property="og:description" content="Ngraax (雅言, ŋˤraːx) · Spoken Old Chinese (~Western–Eastern Zhou). Try your first sentence in minutes and consult 5,426 characters, 6,709 audited readings, 3,615 words, Rime IME, and working papers.">
+<meta property="og:description" content="Ngraax (雅言, ŋˤraːx) · Spoken Old Chinese (~Western–Eastern Zhou). A philologically grounded reconstruction built to be read aloud: 5,426 characters, 6,709 audited readings, 3,615 words, Rime IME, and working papers.">
 <meta property="og:url" content="https://ngraax.org/">
 <meta property="og:image" content="https://ngraax.org/social-preview.png">
 <meta property="og:image:width" content="1280">
@@ -22,7 +22,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://ngraax.org/social-preview.png">
 <meta name="twitter:title" content="Ngraax (雅言) · Spoken Old Chinese | 上古漢語口語復興">
-<meta name="twitter:description" content="Ngraax (雅言, ŋˤraːx) · Spoken Old Chinese (~Western–Eastern Zhou). Try your first sentence in minutes and consult 5,426 characters, 6,709 audited readings, 3,615 words, Rime IME, and working papers.">
+<meta name="twitter:description" content="Ngraax (雅言, ŋˤraːx) · Spoken Old Chinese (~Western–Eastern Zhou). A philologically grounded reconstruction built to be read aloud: 5,426 characters, 6,709 audited readings, 3,615 words, Rime IME, and working papers.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -38,7 +38,12 @@
     "en",
     "zh-Hant"
   ],
-  "description": "Ngraax (雅言, ŋˤraːx) — Spoken Old Chinese (~Western–Eastern Zhou). 5,426 characters, 6,709 audited readings, and 3,615 words.",
+  "description": "Ngraax (雅言, ŋˤraːx) — Spoken Old Chinese (~Western–Eastern Zhou), a philologically grounded phonological reconstruction designed for reading and recitation. 5,426 characters, 6,709 audited readings, and 3,615 words.",
+  "identifier": "https://doi.org/10.5281/zenodo.25197275",
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.25197275",
+    "https://github.com/JykGuum/Ngraax-Old-Chinese"
+  ],
   "potentialAction": {
     "@type": "SearchAction",
     "target": "https://ngraax.org/dictionary.html?q={search_term_string}",
@@ -549,7 +554,7 @@ html[lang="zh-Hant"] .plaque-badge {
   flex-wrap: wrap;
 }
 
-/* 60-Second Interactive Sentence Bar */
+/* Interactive Reading Specimen Bar */
 .try-strip {
   margin-top: 20px;
   background: var(--silk);
@@ -1440,7 +1445,18 @@ html[lang="zh-Hant"] .card h3 {
   margin-top: 20px;
   font-size: 0.81rem;
   color: var(--muted);
-  line-height: 1.55;
+  line-height: 1.58;
+}
+
+.team-note a {
+  color: var(--ink-soft);
+  border-bottom: 1px solid var(--rule-strong);
+  transition: color 0.14s ease, border-color 0.14s ease;
+}
+
+.team-note a:hover {
+  color: var(--red);
+  border-bottom-color: var(--red);
 }
 
 /* Footer: flat archival colophon */
@@ -1497,6 +1513,7 @@ html[lang="zh-Hant"] .foot-brand {
 .foot-links {
   margin-top: 5px;
   font-size: 0.77rem;
+  line-height: 1.75;
 }
 
 .foot-links a {
@@ -1519,8 +1536,9 @@ html[lang="zh-Hant"] .foot-brand {
   padding-top: 11px;
   border-top: 1px solid rgba(252, 249, 243, 0.14);
   font-size: 0.74rem;
-  color: rgba(252, 249, 243, 0.58);
-  line-height: 1.5;
+  color: rgba(252, 249, 243, 0.64);
+  line-height: 1.58;
+  overflow-wrap: anywhere;
 }
 
 .foot-exp a {
@@ -1793,17 +1811,17 @@ html[lang="zh-Hant"] .foot-brand {
           <span class="zh">雅言（Ngraax）· 上古漢語口語復興 · 兩周之際</span>
         </div>
         <h1>
-          <span class="en">Before Mandarin, “water” was <em>stuix</em> — not <em>shuǐ</em>.</span>
-          <span class="zh">三千年前，「水」不念 <em>shuǐ</em>，<span class="nowrap">念 <em>stuix</em>。</span></span>
+          <span class="en">Old Chinese, <em>reconstructed</em> to be spoken.</span>
+          <span class="zh">以考據為本，<span class="nowrap">可實際誦讀的上古漢語。</span></span>
         </h1>
         <p class="lead">
-          <span class="en"><strong>Ngraax</strong> (<span class="ipa">ŋˤraːx</span>, 雅言) is a spoken revival of Old Chinese centered on the <strong>~Western–Eastern Zhou</strong> period. Instead of four tones, it distinguishes words by consonant clusters, unstressed minor syllables, and six long/short vowels across <strong>5,426 characters</strong>, <strong>6,709 audited readings</strong>, and <strong>3,615 words</strong>.</span>
-          <span class="zh"><strong>雅言（Ngraax</strong>，<span class="ipa">ŋˤraːx</span><strong>）</strong>以<strong>兩周之際</strong>為基準，將上古漢語整理為可實際開口使用的口語系統。它不靠四聲辨義，而靠輔音叢、輕短前置音節與六組長短元音區分詞形，收錄 <strong>5,426 字</strong>、<strong>6,709 讀項</strong>與 <strong>3,615 詞</strong>。</span>
+          <span class="en"><strong>Ngraax</strong> (<span class="ipa">ŋˤraːx</span>, 雅言) is a philologically grounded reconstruction of Old Chinese centered on the <strong>~Western–Eastern Zhou</strong> period, built for reading aloud. This reconstruction posits no lexical tone; it distinguishes forms by syllable structure, consonant clusters, unstressed minor syllables, six long/short vowels, and coda consonants (resonants, fricatives, and stops) across <strong>5,426 characters</strong>, <strong>6,709 audited readings</strong>, and <strong>3,615 words</strong>.</span>
+          <span class="zh"><strong>雅言（Ngraax</strong>，<span class="ipa">ŋˤraːx</span><strong>）</strong>是以文獻考據為本、錨定<strong>兩周之際</strong>的上古漢語口語復興構擬方案。本構擬不設詞彙聲調對立，而以音節結構、輔音叢、輕短前置音節、六組長短元音及韻尾輔音（響音、擦音與塞音）區分詞形；全庫收錄 <strong>5,426 字</strong>、<strong>6,709 讀項</strong>與 <strong>3,615 詞</strong>。</span>
         </p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="learn.html">
-            <span class="en">Read your first sentence (3 min)&nbsp;→</span>
-            <span class="zh">3 分鐘試讀第一句 →</span>
+            <span class="en">Introductory guide (approx. 3 min)&nbsp;→</span>
+            <span class="zh">入門導讀（約 3 分鐘） →</span>
           </a>
           <a class="hero-sub-link" href="starter_card.html">
             <span class="en">Open the 1-page printable starter card</span>
@@ -1812,7 +1830,7 @@ html[lang="zh-Hant"] .foot-brand {
         </div>
       </div>
 
-      <aside class="hero-plaque" aria-label="Verified Sound Specimens">
+      <aside class="hero-plaque" aria-label="Reconstructed Reading Specimens">
         <div class="plaque-top">
           <div class="plaque-title-group">
             <span class="plaque-han">雅言</span>
@@ -1825,8 +1843,8 @@ html[lang="zh-Hant"] .foot-brand {
         </div>
         <div class="plaque-ipa-line">
           <span class="ipa">[ŋˤraːx · ŋan]</span>
-          <span class="en"> · Standard Zhou speech · 4 contrasts</span>
-          <span class="zh"> · 兩周通語基準 · 四項音系特徵示例</span>
+          <span class="en"> · Reconstructed baseline · 4 structural features</span>
+          <span class="zh"> · 構擬基準示例 · 四項音系特徵</span>
         </div>
         <div class="specimen-list">
           <div class="spec-row">
@@ -1864,8 +1882,8 @@ html[lang="zh-Hant"] .foot-brand {
       <div class="try-head">
         <div class="try-label-group">
           <span id="try-heading" class="try-kicker">
-            <span class="en">60-second try</span>
-            <span class="zh">60 秒試玩一句</span>
+            <span class="en">Reading specimens</span>
+            <span class="zh">例句逐字檢覽</span>
           </span>
           <span class="try-hint">
             <span class="en">Select any character for spelling, IPA, Middle Chinese position, and gloss in context.</span>
@@ -1914,15 +1932,15 @@ html[lang="zh-Hant"] .foot-brand {
       <div class="try-actions">
         <a class="inline-go" href="learn.html">
           <span class="en">Continue to pronunciation guide →</span>
-          <span class="zh">繼續學發音 →</span>
+          <span class="zh">閱讀發音指南 →</span>
         </a>
         <a class="inline-go subtle" href="ngraax_seal_card.html">
-          <span class="en">Make a red seal card →</span>
-          <span class="zh">做自己的紅印圖卡 →</span>
+          <span class="en">Create a vermilion seal card →</span>
+          <span class="zh">製作朱紅詩印圖卡 →</span>
         </a>
         <a class="inline-go subtle" href="starter_card.html">
-          <span class="en">Save the 1-page starter card →</span>
-          <span class="zh">存下這三句的一頁速查卡 →</span>
+          <span class="en">View the 1-page starter card →</span>
+          <span class="zh">查看一頁式速查卡 →</span>
         </a>
       </div>
     </div>
@@ -1932,27 +1950,27 @@ html[lang="zh-Hant"] .foot-brand {
 <section id="start-path" class="light-sec alt">
   <div class="wrap">
     <h2 class="sec-h2">
-      <span class="sec-num" aria-hidden="true"><span class="en">I.</span><span class="zh">一、</span></span><span class="en">Three Steps In</span><span class="zh">三步上手</span>
+      <span class="sec-num" aria-hidden="true"><span class="en">I.</span><span class="zh">一、</span></span><span class="en">Orientation</span><span class="zh">閱讀路徑</span>
     </h2>
     <p class="sec-lead">
-      <span class="en">No phonology background or software install is required to start. The first two steps take under five minutes; full reference tools follow below.</span>
-      <span class="zh">無須先備音韻學基礎，也不必先安裝軟體。前兩步五分鐘內即可走完，需要查證或打字再進後段大廳。</span>
+      <span class="en">No prior training in historical phonology or software installation is required. The introductory guide and reference sheet take about five minutes; full research and lookup tools follow below.</span>
+      <span class="zh">閱讀本系統無須先備歷史音韻學訓練，亦不必先行安裝軟體。前兩項為簡要導覽（約 5 分鐘），完整辭典與研究檔案列於下方。</span>
     </p>
     <div class="steps-grid">
       <article class="step-card">
         <div class="step-num">01</div>
         <h3>
-          <span class="en">Core sound rules in 3 minutes</span>
-          <span class="zh">3 分鐘摸懂核心讀音規律</span>
+          <span class="en">Core phonology overview (approx. 3 min)</span>
+          <span class="zh">核心音系導讀（約 3 分鐘）</span>
         </h3>
         <p>
-          <span class="en">Six pure vowels, A/B length and pharyngeal <span class="ipa">ˤ</span>, voiceless laterals, minor syllables, and coda endings used in place of tones.</span>
-          <span class="zh">掌握六組長短元音、A 類咽化 <span class="ipa">ˤ</span>、清邊音、輕短前置音節，以及古韻尾如何取代四聲。</span>
+          <span class="en">Six pure vowels, Type A/B length and pharyngeal <span class="ipa">ˤ</span>, voiceless laterals, minor syllables, and the non-tonal coda consonants preceding later Middle Chinese tonogenesis.</span>
+          <span class="zh">說明六組長短元音、A／B 類對立與咽化 <span class="ipa">ˤ</span>、清邊音、輕短前置音節，以及本構擬中先於中古聲調產生的各類韻尾輔音。</span>
         </p>
         <div class="step-links">
           <a class="step-link" href="learn.html">
-            <span class="en">Open learn guide →</span>
-            <span class="zh">前往入門頁 →</span>
+            <span class="en">Read pronunciation guide →</span>
+            <span class="zh">閱讀入門指南 →</span>
           </a>
         </div>
       </article>
@@ -1960,12 +1978,12 @@ html[lang="zh-Hant"] .foot-brand {
       <article class="step-card">
         <div class="step-num">02</div>
         <h3>
-          <span class="en">Starter sheet or seal card</span>
-          <span class="zh">帶走速查卡或詩印（免裝軟體）</span>
+          <span class="en">Reference sheet and seal card</span>
+          <span class="zh">單頁速查卡與詩印圖卡</span>
         </h3>
         <p>
-          <span class="en">Keep an offline A4 printable reference sheet on hand, or set a name or short classical line as a red seal card with verified readings.</span>
-          <span class="zh">存一張離線可讀、可印成 A4 單頁的速查卡，或製作附核實讀音的朱紅詩印圖卡。</span>
+          <span class="en">Keep an offline A4 printable reference sheet on hand, or typeset a name or short classical excerpt as a vermilion seal card with Rev.7 reconstructed readings.</span>
+          <span class="zh">備存可離線閱覽與列印的 A4 單頁速查表，或將姓名與先秦短句排印為附修訂版 7 構擬讀音的朱紅詩印圖卡。</span>
         </p>
         <div class="step-links">
           <a class="step-link" href="ngraax_seal_card.html">
@@ -1983,7 +2001,7 @@ html[lang="zh-Hant"] .foot-brand {
         <div class="step-num">03</div>
         <h3>
           <span class="en">Dictionary, IME, and papers</span>
-          <span class="zh">進入辭典、輸入法與資料集</span>
+          <span class="zh">辭典、輸入法與專論資料</span>
         </h3>
         <p>
           <span class="en">Consult all 6,709 readings and 3,615 words, type characters with the Rime IME, read working papers, or inspect the public dataset.</span>
@@ -2008,7 +2026,7 @@ html[lang="zh-Hant"] .foot-brand {
         <span class="zh">快速辭典查詢</span>
       </div>
       <div class="hall-search-note">
-        <span class="en">Jump straight to any entry in the Rev.7 lexicon.</span>
+        <span class="en">Search any entry directly in the Rev.7 lexicon.</span>
         <span class="zh">直接檢索修訂版 7 全庫字條與詞條。</span>
       </div>
     </div>
@@ -2145,8 +2163,8 @@ html[lang="zh-Hant"] .foot-brand {
           </div>
         </div>
         <p class="bench-desc">
-          <span class="en">Retaining vowel length, minor syllables, and distinct codas preserves lexical contrast at real-text frequencies without introducing later tones.</span>
-          <span class="zh">保留長短元音、輕短前置音節與多元韻尾後，無須引入後起聲調即可在真實文本頻率下維持較低同音歧義。</span>
+          <span class="en">Retaining vowel length, minor syllables, and contrastive codas preserves lexical distinction at running-text frequencies without positing later tones.</span>
+          <span class="zh">保留長短元音、輕短前置音節與區別性韻尾後，無須引入後起聲調即可在連續文本頻率下維持較低同音歧義。</span>
         </p>
       </article>
 
@@ -2253,8 +2271,8 @@ html[lang="zh-Hant"] .foot-brand {
         <span class="dir-kicker">03</span>
         <h3><span class="en">Red Seal Poetry Card</span><span class="zh">詩印紅章圖卡</span></h3>
         <p>
-          <span class="en">Pair a name or classical phrase with verified Zhou-era spelling and IPA as a vermilion seal card.</span>
-          <span class="zh">將姓名或先秦短句配對已核實的兩周拼寫與 IPA，排成朱紅印章圖卡。</span>
+          <span class="en">Pair a name or classical phrase with Rev.7 reconstructed spelling and IPA (~Western–Eastern Zhou) as a vermilion seal card.</span>
+          <span class="zh">將姓名或先秦短句配對修訂版 7 兩周之際構擬拼寫與 IPA，排印為朱紅印章圖卡。</span>
         </p>
         <span class="dir-go"><span class="en">Open seal card →</span><span class="zh">前往製作 →</span></span>
       </a>
@@ -2371,8 +2389,8 @@ html[lang="zh-Hant"] .foot-brand {
     </div>
 
     <p class="team-note">
-      <span class="en"><strong>About JykGuum:</strong> Jointly developed under <strong>JykGuum</strong> by two collaborators from different cultures and different continents. Default baseline: <strong>~Western–Eastern Zhou</strong>.</span>
-      <span class="zh"><strong>關於 JykGuum：</strong>由兩位來自不同文化與不同大洲的合作者於 <strong>JykGuum</strong> 名下共同開發，預設基準為<strong>兩周之際</strong>通語。</span>
+      <span class="en"><strong>About JykGuum &amp; Archival Record:</strong> Jointly developed under <strong>JykGuum</strong> by two collaborators from different cultures and continents (default baseline: <strong>~Western–Eastern Zhou</strong> reconstruction). Permanent Zenodo archive: <a class="mono nowrap" href="https://doi.org/10.5281/zenodo.25197275" target="_blank" rel="noopener">DOI: 10.5281/zenodo.25197275</a>.</span>
+      <span class="zh"><strong>關於 JykGuum 與永久歸檔：</strong>由兩位來自不同文化與大洲的合作者於 <strong>JykGuum</strong> 名下共同開發（預設構擬基準：<strong>兩周之際</strong>）。Zenodo 永久識別碼：<a class="mono nowrap" href="https://doi.org/10.5281/zenodo.25197275" target="_blank" rel="noopener">DOI: 10.5281/zenodo.25197275</a>。</span>
     </p>
   </div>
 </section>
@@ -2401,19 +2419,20 @@ html[lang="zh-Hant"] .foot-brand {
           <a href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener">GitHub</a>
           <a href="https://huggingface.co/datasets/JykGuum/ngraax-old-chinese" target="_blank" rel="noopener">Hugging Face</a>
           <a href="https://www.kaggle.com/datasets/jykguum/ngraax-spoken-old-chinese-dataset" target="_blank" rel="noopener">Kaggle</a>
+          <a class="mono nowrap" href="https://doi.org/10.5281/zenodo.25197275" target="_blank" rel="noopener">DOI: 10.5281/zenodo.25197275</a>
         </div>
       </div>
     </div>
     <div class="foot-exp">
-      <span class="en">Experimental reference: <a href="evolution.html">Diachronic evolution chart</a> (lower reliability than the default ~Western–Eastern Zhou standard).</span>
-      <span class="zh">實驗性參考：<a href="evolution.html">歷時演變對照頁</a>（可靠度不如預設兩周通語）。</span>
+      <span class="en">Citation: JykGuum (2026). <em>Ngraax (雅言) · Spoken Old Chinese</em> (v1.6). Zenodo. <a href="https://doi.org/10.5281/zenodo.25197275" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.25197275</a> &middot; Experimental reference: <a href="evolution.html">Diachronic evolution chart</a> (lower reliability than the default ~Western–Eastern Zhou reconstruction).</span>
+      <span class="zh">建議引用：JykGuum (2026). <em>Ngraax (雅言) · Spoken Old Chinese</em> (v1.6). Zenodo. <a href="https://doi.org/10.5281/zenodo.25197275" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.25197275</a> · 實驗性參考：<a href="evolution.html">歷時演變對照頁</a>（可靠度低於預設兩周之際構擬基準）。</span>
     </div>
   </div>
 </footer>
 
 <script>
 (function() {
-  var PRESET_LINES = [{"full_ipa":"[kˤroːn kˤroːn tsʰa ku, dzˤəːx ə.gˤaːi tə tu]","full_sp":"kroon kroon ca ku, dzyyx y.gaai ty tu","key":"guanju","label_en":"Shijing · Guanju","label_zh":"《詩經·關雎》","tip_en":"Doubled kroon-kroon imitates the birds’ call (not a door bolt); y.gaai opens with a light schwa minor syllable ə.; ty links “river” to “islet” (“of”).","tip_zh":"「關關」為水鳥和鳴擬聲詞，並非門閂；「河」起首帶輕短前置音節 ə.（拼作 y.）；「之」在此作定語助詞「的」。","tokens":[{"gen":"ospreys’ call (onomatopoeia)","gzh":"水鳥和鳴聲（聯綿擬聲）","han":"關","id":1157,"ipa":"kˤroːn","mc":"見合二刪平","mk":false,"nen":"Reduplicated onomatopoeia for ospreys calling here, not the literal noun “door bolt”.","nzh":"此處為疊音擬聲詞「關關」，形容水鳥和鳴，不取「門閂」義。","sp":"kroon","t":"c"},{"gen":"ospreys’ call (reduplicated)","gzh":"水鳥和鳴聲（疊音）","han":"關","id":1157,"ipa":"kˤroːn","mc":"見合二刪平","mk":false,"nen":"Paired with the first syllable; doubled oo (oː) marks an A-class long vowel with ˤ.","nzh":"與前字連讀為疊音擬聲詞；長元音 oo（oː）伴隨 A 類咽化 ˤ。","sp":"kroon","t":"c"},{"gen":"osprey (first syllable)","gzh":"雎鳩，水鳥名（首字）","han":"雎","id":3125,"ipa":"tsʰa","mc":"清開三魚平","mk":false,"nen":"Spelled c for aspirated [tsʰ], like ts in English “cats” with a puff of air.","nzh":"拼寫 c 代表送氣清塞擦音 [tsʰ]，並非英語 k 或 s。","sp":"ca","t":"c"},{"gen":"osprey / waterbird","gzh":"雎鳩，水鳥／鳩鴿類","han":"鳩","id":1876,"ipa":"ku","mc":"見三C尤平","mk":false,"nen":"B-class short vowel u with no pharyngealization ˤ.","nzh":"B 類短元音 u，無咽化符號 ˤ，讀作平收短音。","sp":"ku","t":"c"},{"ch":"，","en":",","t":"p"},{"gen":"at, reside on (be at)","gzh":"在、居於（存在義）","han":"在","id":106,"ipa":"dzˤəːx","mc":"從開一咍上","mk":false,"nen":"Voiced onset dz-, A-class long central yy (əː), and rising-source fricative coda -x.","nzh":"全濁聲母 dz-、A 類長央元音 yy（əː），句尾 -x 為古上聲軟顎擦尾。","sp":"dzyyx","t":"c"},{"gen":"the Yellow River","gzh":"黃河（早期多專指黃河）","han":"河","id":784,"ipa":"ə.gˤaːi","mc":"匣開一歌平","mk":false,"nen":"The dot marks an unstressed schwa minor syllable y. (ə.) leading into main root gaai.","nzh":"圓點前的 y. 表示輕短弱音節 ə.，輕觸帶入主幹 gaai 即可。","sp":"y.gaai","t":"c"},{"gen":"of (attributive linker)","gzh":"的（定語結構助詞）","han":"之","id":1,"ipa":"tə","mc":"章開三之平","mk":false,"nen":"Links “river” to “islet” (“of”) here; in Analects 1.1 it functions as object pronoun “it”.","nzh":"此處連接「河」與「洲」，作「的」；在《論語》「學而時習之」中則作代詞「它」。","sp":"ty","t":"c"},{"gen":"river islet, sandbar","gzh":"水中沙洲、陸地","han":"洲","id":4713,"ipa":"tu","mc":"章三尤平","mk":false,"nen":"Rhymes directly with 鳩 ku on a crisp short B-class -u vowel.","nzh":"與「鳩」ku 同押 -u 韻尾，B 類短元音收束俐落。","sp":"tu","t":"c"}],"trans_en":"“Ospreys call kroon-kroon on the islet in the Yellow River.”","trans_zh":"水鳥關關和鳴，居於黃河沙洲之上。"},{"full_ipa":"[daŋs dend nak stuiç]","full_sp":"dangs dend nak stuix","key":"daodejing","label_en":"Daodejing · Ch. 8","label_zh":"《道德經·第八章》","tip_en":"Polyphone 上 selects dangs “highest” here (not verb dangg “ascend”); 若 means “like” here (not second-person “you”).","tip_zh":"「上」為多音字，此處取最高／上等義 dangs（非動詞「上升」dangg）；「若」此處為「如同」，非第二人稱「你」。","tokens":[{"gen":"highest, supreme (status)","gzh":"最高、上等（方位／等次義）","han":"上","id":49,"ipa":"daŋs","mc":"常開三陽去","mk":true,"nen":"Polyphone choice: #49 dangs [daŋs] (“highest, above”), distinct from verb #48 dangg [daŋg] (“to rise”).","nzh":"多音選項：此處取 #49 dangs [daŋs]（等次高、上面）；動詞「上升」另讀 #48 dangg [daŋg]。","sp":"dangs","t":"c"},{"gen":"goodness, excellence","gzh":"良善、美善","han":"善","id":188,"ipa":"dend","mc":"常開三仙上","mk":false,"nen":"Voiced d- onset; coda -nd retains an audible oral stop release underlying the later rising tone.","nzh":"全濁 d- 起首，鼻音後帶濁塞釋放 -nd，是古上聲的口腔韻尾來源之一。","sp":"dend","t":"c"},{"gen":"like, resemble","gzh":"如同、好像","han":"若","id":98,"ipa":"nak","mc":"日開三陽入","mk":false,"nen":"Means “like, resemble” in this clause (not the pronoun “you”); closes cleanly on -k.","nzh":"依文意取「如、像」，切勿誤讀字表首義的第二人稱「你」；以短促入聲 -k 收尾。","sp":"nak","t":"c"},{"gen":"water","gzh":"水","han":"水","id":215,"ipa":"stuiç","mc":"書合三脂上","mk":false,"nen":"Starts with crisp cluster st-; final -x surfaces as palatal fricative [ç] after i.","nzh":"起首為清晰的雙輔音叢 st-，尾音 -x 在高前元音 i 後音值為硬顎擦音 [ç]。","sp":"stuix","t":"c"}],"trans_en":"“The highest goodness is like water.”","trans_zh":"至高的良善就像水一樣。"},{"full_ipa":"[gˤruːk nə də sləp tə]","full_sp":"gruuk ny dy slyp ty","key":"analects","label_en":"Analects · 1.1","label_zh":"《論語·學而》","tip_en":"學 selects gruuk “learn” (vs. gruuks “teach”); 習 selects slyp “practice” (vs. slip “blowing wind”); 之 is object pronoun “it” here.","tip_zh":"「學」取學習義 gruuk（別於去聲「教導」gruuks）；「習」取溫習義 slyp（別於風吹貌 slip）；「之」此處為代詞「它」。","tokens":[{"gen":"learn, study","gzh":"學習、效法","han":"學","id":726,"ipa":"gˤruːk","mc":"匣二江入","mk":true,"nen":"Polyphone choice: #726 gruuk [gˤruːk] (“to learn”); suffixing -s yields #727 gruuks [gˤruːks] (“to teach”).","nzh":"多音選項：此處取 #726 gruuk [gˤruːk]（學習）；加後綴 -s 的 #727 gruuks [gˤruːks] 義為「教導」。","sp":"gruuk","t":"c"},{"gen":"and, then (conjunction)","gzh":"並且、順承連詞","han":"而","id":13,"ipa":"nə","mc":"日開三之平","mk":false,"nen":"Single y writes short central vowel [ə] (like the a in “sofa”), with nasal onset n-.","nzh":"單寫 y 讀作短央元音 [ə]（似英語 sofa 尾音），聲母保鼻音 n-。","sp":"ny","t":"c"},{"gen":"in due time, regularly","gzh":"按時、及時","han":"時","id":180,"ipa":"də","mc":"常開三之平","mk":false,"nen":"Used adverbially (“at the proper times”); voiced onset d- with short central vowel [ə].","nzh":"此處作副詞「按時、及時」，全濁 d- 配短央元音 y（ə）。","sp":"dy","t":"c"},{"gen":"practice, review","gzh":"溫習、練習","han":"習","id":1325,"ipa":"sləp","mc":"邪開三侵入","mk":true,"nen":"Polyphone choice: #1325 slyp [sləp] (“practice, review”); #1324 slip [slip] describes blowing wind.","nzh":"多音選項：此處取 #1325 slyp [sləp]（溫習、練習）；#1324 slip [slip] 專指「習習谷風」風吹貌。","sp":"slyp","t":"c"},{"gen":"it (object pronoun)","gzh":"它（賓語代詞，指所學）","han":"之","id":1,"ipa":"tə","mc":"章開三之平","mk":false,"nen":"Follows verb 習 as object pronoun “it” (same reading as “of” in Guanju, different role).","nzh":"置於動詞「習」後作賓語代詞「它」，與《關雎》「在河之洲」作「的」同音不同職。","sp":"ty","t":"c"}],"trans_en":"“To learn and practice it in due time.”","trans_zh":"學習之後，按時反覆溫習它。"}];
+  var PRESET_LINES = [{"full_ipa":"[kˤroːn kˤroːn tsʰa ku, dzˤəːx ə.gˤaːi tə tu]","full_sp":"kroon kroon ca ku, dzyyx y.gaai ty tu","key":"guanju","label_en":"Shijing · Guanju","label_zh":"《詩經·關雎》","tip_en":"Doubled kroon-kroon imitates the birds’ call (not a door bolt); y.gaai opens with a light schwa minor syllable ə.; ty links “river” to “islet” (“of”).","tip_zh":"「關關」為水鳥和鳴擬聲詞，並非門閂；「河」起首帶輕短前置音節 ə.（拼作 y.）；「之」在此作定語助詞「的」。","tokens":[{"gen":"ospreys’ call (onomatopoeia)","gzh":"水鳥和鳴聲（聯綿擬聲）","han":"關","id":1157,"ipa":"kˤroːn","mc":"見合二刪平","mk":false,"nen":"Reduplicated onomatopoeia for ospreys calling here, not the literal noun “door bolt”.","nzh":"此處為疊音擬聲詞「關關」，形容水鳥和鳴，不取「門閂」義。","sp":"kroon","t":"c"},{"gen":"ospreys’ call (reduplicated)","gzh":"水鳥和鳴聲（疊音）","han":"關","id":1157,"ipa":"kˤroːn","mc":"見合二刪平","mk":false,"nen":"Paired with the first syllable; doubled oo (oː) marks an A-class long vowel with ˤ.","nzh":"與前字連讀為疊音擬聲詞；長元音 oo（oː）伴隨 A 類咽化 ˤ。","sp":"kroon","t":"c"},{"gen":"osprey (first syllable)","gzh":"雎鳩，水鳥名（首字）","han":"雎","id":3125,"ipa":"tsʰa","mc":"清開三魚平","mk":false,"nen":"Spelled c for aspirated [tsʰ], like ts in English “cats” with a puff of air.","nzh":"拼寫 c 代表送氣清塞擦音 [tsʰ]，並非英語 k 或 s。","sp":"ca","t":"c"},{"gen":"osprey / waterbird","gzh":"雎鳩，水鳥／鳩鴿類","han":"鳩","id":1876,"ipa":"ku","mc":"見三C尤平","mk":false,"nen":"B-class short vowel u with no pharyngealization ˤ.","nzh":"B 類短元音 u，無咽化符號 ˤ，讀作平收短音。","sp":"ku","t":"c"},{"ch":"，","en":",","t":"p"},{"gen":"at, reside on (be at)","gzh":"在、居於（存在義）","han":"在","id":106,"ipa":"dzˤəːx","mc":"從開一咍上","mk":false,"nen":"Voiced onset dz-, A-class long central yy (əː), and rising-source fricative coda -x.","nzh":"全濁聲母 dz-、A 類長央元音 yy（əː），韻尾 -x 於本構擬中為對應中古上聲的軟顎擦尾。","sp":"dzyyx","t":"c"},{"gen":"the Yellow River","gzh":"黃河（早期多專指黃河）","han":"河","id":784,"ipa":"ə.gˤaːi","mc":"匣開一歌平","mk":false,"nen":"The dot marks an unstressed schwa minor syllable y. (ə.) leading into main root gaai.","nzh":"圓點前的 y. 表示輕短弱音節 ə.，輕觸帶入主幹 gaai 即可。","sp":"y.gaai","t":"c"},{"gen":"of (attributive linker)","gzh":"的（定語結構助詞）","han":"之","id":1,"ipa":"tə","mc":"章開三之平","mk":false,"nen":"Links “river” to “islet” (“of”) here; in Analects 1.1 it functions as object pronoun “it”.","nzh":"此處連接「河」與「洲」，作「的」；在《論語》「學而時習之」中則作代詞「它」。","sp":"ty","t":"c"},{"gen":"river islet, sandbar","gzh":"水中沙洲、陸地","han":"洲","id":4713,"ipa":"tu","mc":"章三尤平","mk":false,"nen":"Rhymes directly with 鳩 ku on a crisp short B-class -u vowel.","nzh":"與「鳩」ku 同押 -u 韻尾，B 類短元音收束俐落。","sp":"tu","t":"c"}],"trans_en":"“Ospreys call kroon-kroon on the islet in the Yellow River.”","trans_zh":"水鳥關關和鳴，居於黃河沙洲之上。"},{"full_ipa":"[daŋs dend nak stuiç]","full_sp":"dangs dend nak stuix","key":"daodejing","label_en":"Daodejing · Ch. 8","label_zh":"《道德經·第八章》","tip_en":"Polyphone 上 selects dangs “highest” here (not verb dangg “ascend”); 若 means “like” here (not second-person “you”).","tip_zh":"「上」為多音字，此處取最高／上等義 dangs（非動詞「上升」dangg）；「若」此處為「如同」，非第二人稱「你」。","tokens":[{"gen":"highest, supreme (status)","gzh":"最高、上等（方位／等次義）","han":"上","id":49,"ipa":"daŋs","mc":"常開三陽去","mk":true,"nen":"Polyphone choice: #49 dangs [daŋs] (“highest, above”), distinct from verb #48 dangg [daŋg] (“to rise”).","nzh":"多音選項：此處取 #49 dangs [daŋs]（等次高、上面）；動詞「上升」另讀 #48 dangg [daŋg]。","sp":"dangs","t":"c"},{"gen":"goodness, excellence","gzh":"良善、美善","han":"善","id":188,"ipa":"dend","mc":"常開三仙上","mk":false,"nen":"Voiced d- onset; coda -nd retains an audible oral stop release underlying the later rising tone.","nzh":"全濁 d- 起首，鼻音後帶濁塞釋放 -nd，於本構擬中為對應中古上聲的口腔韻尾之一。","sp":"dend","t":"c"},{"gen":"like, resemble","gzh":"如同、好像","han":"若","id":98,"ipa":"nak","mc":"日開三陽入","mk":false,"nen":"Means “like, resemble” in this clause (not the pronoun “you”); closes cleanly on -k.","nzh":"依文意取「如、像」，切勿誤讀字表首義的第二人稱「你」；以短促入聲 -k 收尾。","sp":"nak","t":"c"},{"gen":"water","gzh":"水","han":"水","id":215,"ipa":"stuiç","mc":"書合三脂上","mk":false,"nen":"Starts with crisp cluster st-; final -x surfaces as palatal fricative [ç] after i.","nzh":"起首為清晰的雙輔音叢 st-，尾音 -x 在高前元音 i 後音值為硬顎擦音 [ç]。","sp":"stuix","t":"c"}],"trans_en":"“The highest goodness is like water.”","trans_zh":"至高的良善就像水一樣。"},{"full_ipa":"[gˤruːk nə də sləp tə]","full_sp":"gruuk ny dy slyp ty","key":"analects","label_en":"Analects · 1.1","label_zh":"《論語·學而》","tip_en":"學 selects gruuk “learn” (vs. gruuks “teach”); 習 selects slyp “practice” (vs. slip “blowing wind”); 之 is object pronoun “it” here.","tip_zh":"「學」取學習義 gruuk（別於去聲「教導」gruuks）；「習」取溫習義 slyp（別於風吹貌 slip）；「之」此處為代詞「它」。","tokens":[{"gen":"learn, study","gzh":"學習、效法","han":"學","id":726,"ipa":"gˤruːk","mc":"匣二江入","mk":true,"nen":"Polyphone choice: #726 gruuk [gˤruːk] (“to learn”); suffixing -s yields #727 gruuks [gˤruːks] (“to teach”).","nzh":"多音選項：此處取 #726 gruuk [gˤruːk]（學習）；加後綴 -s 的 #727 gruuks [gˤruːks] 義為「教導」。","sp":"gruuk","t":"c"},{"gen":"and, then (conjunction)","gzh":"並且、順承連詞","han":"而","id":13,"ipa":"nə","mc":"日開三之平","mk":false,"nen":"Single y writes short central vowel [ə] (like the a in “sofa”), with nasal onset n-.","nzh":"單寫 y 讀作短央元音 [ə]（似英語 sofa 尾音），聲母保鼻音 n-。","sp":"ny","t":"c"},{"gen":"in due time, regularly","gzh":"按時、及時","han":"時","id":180,"ipa":"də","mc":"常開三之平","mk":false,"nen":"Used adverbially (“at the proper times”); voiced onset d- with short central vowel [ə].","nzh":"此處作副詞「按時、及時」，全濁 d- 配短央元音 y（ə）。","sp":"dy","t":"c"},{"gen":"practice, review","gzh":"溫習、練習","han":"習","id":1325,"ipa":"sləp","mc":"邪開三侵入","mk":true,"nen":"Polyphone choice: #1325 slyp [sləp] (“practice, review”); #1324 slip [slip] describes blowing wind.","nzh":"多音選項：此處取 #1325 slyp [sləp]（溫習、練習）；#1324 slip [slip] 專指「習習谷風」風吹貌。","sp":"slyp","t":"c"},{"gen":"it (object pronoun)","gzh":"它（賓語代詞，指所學）","han":"之","id":1,"ipa":"tə","mc":"章開三之平","mk":false,"nen":"Follows verb 習 as object pronoun “it” (same reading as “of” in Guanju, different role).","nzh":"置於動詞「習」後作賓語代詞「它」，與《關雎》「在河之洲」作「的」同音不同職。","sp":"ty","t":"c"}],"trans_en":"“To learn and practice it in due time.”","trans_zh":"學習之後，按時反覆溫習它。"}];
   var curLine = 0;
   var curTok = 0;
 

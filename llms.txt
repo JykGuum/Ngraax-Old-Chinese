@@ -1,21 +1,23 @@
 # Ngraax (雅言, ŋˤraːx) · Spoken Old Chinese
 
-> 雅言（Ngraax）· 上古漢語口語復興（兩周之際）. Historically constrained, speakable Old Chinese (~Western–Eastern Zhou), co-developed under JykGuum.
+> 雅言（Ngraax）· 上古漢語口語復興（兩周之際）. A philologically constrained Old Chinese phonological reconstruction (~Western–Eastern Zhou) designed for spoken recitation, co-developed under JykGuum.
 
 ## Core Overview
-- **Positioning**: Not an arbitrary conlang or invented smoothing. Every reading is strictly anchored in primary philological evidence (pre-Qin rhymes, phonetic series, excavated manuscripts, Han glosses, and Qieyun correspondences), on equal footing with mainstream reconstructions.
-- **Chronological Default**: Each entry targets its earliest evidence-backed stage (roughly centered around the Western–Eastern Zhou transition, with earlier items traced to Western Zhou and later words anchored in Eastern Zhou), unified into a single practical default compromise for reading pre-Qin texts aloud and communicating. An experimental, hypothetical 3-stage sound-shift demo is provided separately for illustration only.
-- **Empirical Benchmarks**: Across five compared Old Chinese systems on internal quantitative evaluations documented in the working papers, Ngraax reduces weighted articulatory transition cost by roughly 42%–54% and degraded compound ambiguity by 2.6×–5.3× (backed by 30 English working papers; standalone benchmark verification scripts scheduled for upcoming release).
+- **Positioning**: A philologically constrained phonological reconstruction, not an a priori constructed language. Readings are constrained by the same primary sources used across mainstream Old Chinese scholarship (pre-Qin rhymes, phonetic series, excavated manuscripts, Han glosses, and Qieyun correspondences), while prioritizing phonetic explicitness and feasibility for reading aloud. This reconstruction posits no lexical tone; contrasts are carried by syllable structure, onset clusters, unstressed minor syllables, six vowel-length pairs, and coda consonants (resonants, fricatives, and stops).
+- **Chronological Default**: Each entry targets its earliest evidence-backed stage (roughly centered around the Western–Eastern Zhou transition, with earlier items traced to Western Zhou and later words anchored in Eastern Zhou), unified into a single default reconstruction baseline for reading and reciting pre-Qin texts. An experimental, hypothetical 3-stage sound-shift demo is provided separately for illustration only.
+- **Empirical Benchmarks**: Across five compared Old Chinese systems in internal rule-based evaluations documented in the working papers, Ngraax records roughly 42%–54% lower weighted phonotactic junction cost (a symbolic rule metric, not a biomechanical or fluid simulation) and 2.6×–5.3× lower degraded compound ambiguity (documented across 30 English working papers; standalone benchmark verification scripts scheduled for an upcoming release).
 - **Scale (Rev 7)**: 5,426 unique characters, 6,709 audited readings, 3,615 unique vocabulary entries (3,769 vocabulary rows), Rime three-stage input method, and 30 English working papers. Ongoing blind statistical audit (n = 180) reports 0/180 hard phonological errors (95% Wilson CI upper bound: 2.1%).
-- **Authorship & License**: Co-developed under JykGuum by two collaborators from completely different cultures and continents (one bringing a deep background in Old Chinese paleography and classical texts). MIT License.
+- **Authorship & License**: Co-developed under JykGuum by two collaborators from different cultures and continents, combining training in Old Chinese paleography and classical texts with computational and typological analysis. MIT License.
 - **Source Code**: https://github.com/JykGuum/Ngraax-Old-Chinese
+- **Zenodo DOI**: https://doi.org/10.5281/zenodo.25197275
+- **Suggested Citation**: JykGuum (2026). Ngraax (雅言) · Spoken Old Chinese (v1.6). Zenodo. https://doi.org/10.5281/zenodo.25197275
 - **Hugging Face Dataset**: https://huggingface.co/datasets/JykGuum/ngraax-old-chinese
 - **Kaggle Dataset**: https://www.kaggle.com/datasets/jykguum/ngraax-spoken-old-chinese-dataset
 
 ## Core Pages & Open Data Files
-- [Home](https://ngraax.org/): Quick first-sentence introduction and portal to core Ngraax tools (~Western–Eastern Zhou default).
+- [Home](https://ngraax.org/): Overview, interactive reading specimens, corpus checks, and portal to core Ngraax tools (~Western–Eastern Zhou reconstruction baseline).
 - [1-Page Starter Card](https://ngraax.org/starter_card.html): Offline printable A4 quick-reference card covering key spelling and pronunciation cues.
-- [Learn Ngraax (Dual-Layer Pronunciation Guide)](https://ngraax.org/learn.html): Dual-layer (Beginner / Dual / Scholar) guide to vowels, voicing, laterals, 273 presyllables, toneless codas, live -s derivation, and annotated classical readings.
+- [Learn Ngraax (Dual-Layer Pronunciation Guide)](https://ngraax.org/learn.html): Dual-layer (Beginner / Dual / Scholar) guide to vowels, voicing, laterals, 273 presyllables, non-tonal coda contrasts, live -s derivation, and annotated classical readings.
 - [Old Chinese Classics (36 Annotated Texts)](https://ngraax.org/classics/index.html): 36 static pre-Qin poetry and prose pages (Shijing, Chuci, Laozi, Lunyu, Mengzi, Daxue, Zhuangzi) with character-by-character Ngraax IPA, spelling, and reading notes.
 - [Seal Card Studio](https://ngraax.org/ngraax_seal_card.html): Offline bilingual poetry and seal card generator with Rev 7 readings, optional local ancient-script font hooks, and PNG export.
 - [Full Dictionary](https://ngraax.org/dictionary.html): Search 5,426 characters (6,709 readings) and 3,615 unique vocabulary entries across Traditional/Simplified Chinese, English glosses, and Ngraax spelling.
@@ -26,6 +28,7 @@
 - [Evolution Matrix (Experimental Reference)](https://ngraax.org/evolution.html): Experimental hypothetical 3-stage onset, division, and tonogenesis illustration down to Qieyun Middle Chinese.
 
 ## Working Papers (30 Standalone English Monographs)
+*(Titles reproduced verbatim from the published working paper pages.)*
 - [NP-01: Why Our Rising Tone Ends in -x/-ç Instead of Stamping *-ʔ Everywhere](https://ngraax.org/papers/np-01.html) (Codas & Tonogenesis) — ≥20.5% text density · 163 RTR minimal pairs · Western Zhou OR 3.13 → 2.73 → 1.33
 - [NP-02: Post-Nasal Voiced Stops (-mb, -nd, -ŋg, -rd): Why -mp/-nt/-ŋk Broke in Fast Speech](https://ngraax.org/papers/np-02.html) (Codas & Tonogenesis) — 448 rows (-nd 198 · -ŋg 146 · -mb 87 · -rd 17) · 69 A-class RTR nasal pairs
 - [NP-03: Type A Isn't Length vs. Pharyngealization — Real Register Languages Use Both](https://ngraax.org/papers/np-03.html) (A/B & Vowels) — 98.6% A no-r → Div I/IV · 72.9% A with-r → Div II · 99.6% B no-r → Div III
