@@ -1,0 +1,16 @@
+# 雅言（Ngraax）· 上古漢語口語復興 · 兩周之際
+# JykGuum · https://github.com/JykGuum/Ngraax-Old-Chinese
+# Put this recipe and the five source files at repository root.
+# If stored in rime/, stage the five files at the package root before publishing.
+---
+recipe:
+  Rx: ngraax
+  args: []
+  description: >-
+    Ngraax (雅言) · Spoken Old Chinese · ~Western-Eastern Zhou
+install_files: >-
+  yayan.dict.yaml
+  yayan.schema.yaml
+  yayan_flypy.schema.yaml
+  yayan_note.dict.yaml
+  yayan_note.schema.yaml

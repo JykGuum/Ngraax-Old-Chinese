@@ -1,0 +1,13340 @@
+# Rime dictionary: Ngraax (雅言) 3-Stage All-Inclusive Edition (Rev 7 + Unified Vocab)
+# encoding: utf-8
+---
+name: yayan
+version: "2026.12.11"
+sort: by_weight
+use_preset_vocabulary: false
+...
+
+之	ty	49999
+以	lyx	49998
+不	py	49996
+其	gy	49993
+也	laix	49991
+曰	wat	49990
+子	tsyx	49989
+而	ny	49987
+人	ning	49986
+有	wyx	49985
+公	kjoong	49980
+於	a	49976
+君	ykun	49965
+為	wai	47730
+王	wang	46526
+于	wa	42716
+大	laats	42304
+無	ma	42268
+晉	tsings	41745
+者	teax	40883
+侯	goo	38403
+使	sryx	38094
+可	khaaix	36459
+夫	pa	36299
+矣	qyx	35751
+是	dex	34827
+師	sri	33569
+齊	dzyyi	33512
+則	tsyyk	33471
+乎	ghaa	32981
+與	jax	32866
+國	kwyyk	32747
+君	kun	32477
+月	ngwat	32132
+何	gaai	32015
+將	tsang	31955
+焉	an	31945
+楚	crax	31532
+如	na	30898
+吾	nga	30414
+諸	ta	30376
+鄭	drengs	29156
+我	ngaaix	27913
+伯	praak	27321
+民	min	26964
+及	gryp	26547
+故	kaas	26490
+能	nyy	26031
+必	pik	25933
+若	nak	25667
+三	suum	25599
+天	lhiing	25418
+所	hyngrax	25352
+公	kjong	24990
+事	tsrys	24927
+伐	mbat	24490
+二	nis	24157
+謂	wyts	24131
+命	mring	24027
+行	gaang	24005
+十	gip	23592
+叔	stiuk	23575
+言	ngan	23572
+孫	suun	23269
+知	tre	23063
+年	niing	22990
+從	tsong	22943
+臣	gin	22791
+氏	kdex	22603
+宋	suungs	22448
+禮	riix	22210
+衛	wrats	21902
+在	dzyyx	21864
+乃	nyyx	21164
+大	lats	21152
+聞	mun	21142
+下	graax	21079
+夏	ghraax	20922
+成	deng	20881
+死	slix	20873
+歸	kwyi	20873
+先	syyn	20801
+出	thuts	20773
+殺	srats	20620
+自	dzits	20605
+至	tiks	20523
+請	cengg	20458
+今	kum	20426
+文	myn	20239
+得	tyyk	20238
+見	keens	20156
+亦	jak	20046
+對	tyyps	19922
+欲	jok	19858
+來	ryy	19834
+一	it	19784
+陳	lyrin	19727
+盟	mrang	19694
+入	nyp	19603
+未	myts	19492
+侯	go	19201
+非	pyi	19122
+告	kuuks	19111
+父	pax	19108
+敢	kaamb	18847
+又	wys	18629
+會	kwaats	18599
+問	ymuns	18519
+皆	krii	18503
+道	kyluux	18481
+孟	mraangs	18353
+後	ghoox	18322
+五	yngaax	18279
+所	srax	18253
+可	khaix	18229
+弗	pyt	18219
+周	tiu	18108
+德	tyyk	18001
+以	jyx	17997
+不	pyx	17995
+不	phry	17994
+其	ky	17992
+子	tsys	17988
+有	wys	17984
+於	aa	17975
+用	longs	17834
+遂	sluts	17834
+卒	tsut	17805
+日	nik	17768
+春	thun	17689
+生	sreng	17675
+吳	ngwaa	17614
+秋	ciu	17555
+朝	trau	17517
+且	tsa	17465
+王	wangs	17281
+然	nan	17223
+上	dangg	17212
+小	seux	17207
+立	ryp	17187
+此	cex	17039
+四	slits	17020
+冬	tuung	17015
+善	dend	16772
+季	kwits	16757
+齊	dzyi	16756
+則	tsyk	16735
+食	slyks	16708
+中	trung	16636
+士	dzryx	16631
+爲	wai	16597
+秦	dzing	16529
+乎	gha	16490
+武	max	16467
+大	thaats	16443
+國	kwyk	16373
+取	cox	16335
+求	gu	16275
+許	hmax	16264
+惡	aa	16209
+罪	dzuuix	16197
+心	sym	16181
+為	wais	16181
+亡	mang	16161
+政	tengs	16161
+寡	kwraax	16139
+何	gai	16007
+正	teng	16005
+城	deng	15999
+書	sta	15919
+奔	puun	15915
+樂	ngraauks	15897
+司	lhy	15859
+仲	drungs	15816
+軍	kun	15798
+仁	ning	15680
+亂	roons	15584
+信	snings	15570
+令	riing	15562
+使	srys	15557
+敗	praats	15555
+相	sang	15535
+猶	ju	15452
+已	jyx	15349
+難	naai	15253
+天	thiing	15250
+夫	ba	15226
+帥	sruts	15178
+執	tip	15172
+百	praak	15074
+門	myyn	15048
+女	nyrax	15001
+義	ngai	14971
+馬	mraax	14964
+六	kyruk	14907
+辭	sly	14888
+好	huux	14858
+過	kwaai	14848
+服	bryks	14816
+復	mbuks	14800
+明	mrang	14765
+魯	raax	14654
+受	dux	14636
+齊	tsyi	14635
+齊	dzyyis	14634
+趙	dreux	14618
+多	taai	14607
+與	jas	14529
+與	ja	14528
+乎	haa	14524
+失	lhik	14515
+利	rits	14454
+同	loong	14444
+七	cit	14409
+哉	tsyy	14386
+雖	sxwi	14359
+何	gaaix	14350
+既	kyts	14331
+戰	tars	14322
+將	tsangs	14302
+將	cang	14301
+實	dik	14278
+懼	gwas	14278
+孔	khoongg	14234
+陳	lrin	14203
+親	cing	14184
+主	tox	14138
+莫	maaks	14128
+平	breng	14106
+長	trangg	14105
+反	pand	14073
+申	lhin	14057
+重	drong	14034
+疾	dzik	14016
+居	ka	14012
+陽	lang	13993
+獻	hngars	13992
+謀	my	13985
+我	ngaix	13956
+地	laais	13952
+吾	ngaa	13949
+蔡	caats	13854
+己	kyx	13848
+外	ngwaats	13820
+室	stik	13811
+唯	wi	13806
+足	tsoks	13797
+聽	lheeng	13793
+去	khax	13771
+夷	lyi	13767
+九	kux	13680
+棄	khits	13677
+時	dy	13675
+甲	kraap	13668
+宣	sxwar	13668
+伯	prak	13660
+志	tys	13652
+葬	tsaang	13635
+曹	dzuu	13599
+敬	krengs	13590
+守	stux	13578
+八	preet	13576
+尹	wind	13575
+官	kwaan	13468
+乘	mlyng	13439
+邾	tro	13433
+惠	wiits	13369
+作	tsaaks	13358
+位	wryps	13358
+世	lhats	13343
+桓	waar	13336
+田	liing	13331
+弟	liix	13318
+家	kraa	13315
+伯	praaks	13304
+克	khyyk	13266
+右	wyx	13249
+故	kas	13245
+昭	tau	13224
+邑	qyp	13207
+召	daus	13187
+止	tyx	13151
+能	nyys	13130
+安	aan	13105
+還	swen	13100
+三	suums	13094
+固	kaas	13086
+喪	smaang	13067
+戎	nong	13058
+車	shea	13054
+南	nyym	13042
+所	hngaax	13039
+方	pang	13016
+能	ny	13015
+東	toong	13015
+由	lu	13003
+事	dzryx	12938
+身	lhing	12822
+神	mlin	12822
+宮	kung	12810
+三	sum	12799
+詩	sty	12792
+卿	khrang	12771
+舍	lheax	12767
+行	gaangs	12760
+行	ygraang	12759
+行	graangs	12758
+越	wat	12737
+天	thing	12709
+其	kys	12684
+名	meng	12682
+物	ymut	12681
+西	syyr	12677
+救	skus	12671
+怨	on	12668
+獲	wraaks	12636
+左	tsaaix	12624
+舉	kjax	12602
+山	sran	12599
+圍	wyi	12599
+往	wangg	12567
+逆	ngrak	12545
+知	tres	12538
+孫	suuns	12504
+丘	khwy	12503
+里	ryx	12493
+或	wyyk	12487
+免	mrand	12486
+眾	tung	12485
+從	cong	12478
+從	dzong	12477
+從	dzongs	12476
+待	dyyx	12472
+盡	tsind	12466
+老	kyruux	12455
+北	pyyk	12453
+患	groons	12453
+叔	stuk	12438
+憂	u	12435
+余	la	12426
+怒	naax	12410
+始	lhyx	12401
+刑	gheeng	12393
+誰	dui	12392
+宗	tsuung	12386
+侵	cym	12379
+華	wraa	12350
+昔	sak	12343
+愛	yyts	12311
+莒	krax	12309
+母	myx	12306
+處	thax	12295
+易	leks	12287
+力	kyryk	12278
+水	stuix	12245
+說	lhots	12232
+功	koong	12231
+穆	mriuk	12228
+史	sryx	12219
+天	lhing	12200
+共	gongs	12200
+賢	giin	12190
+向	qhangs	12189
+下	graas	12186
+姬	kjy	12174
+土	thaax	12173
+姓	sengs	12170
+終	tung	12166
+備	bryks	12138
+觀	ykoon	12132
+治	lyry	12113
+御	ngax	12113
+兵	prang	12105
+出	thut	12096
+聞	muns	12093
+少	steux	12091
+滅	met	12090
+成	mydeng	12084
+高	kaau	12079
+勝	lhyng	12079
+徒	daa	12075
+定	teengs	12054
+夏	graas	12053
+先	syyns	12040
+問	muns	12037
+次	tsis	12016
+辰	dyn	12008
+行	gang	12002
+於是	a dex	12000
+所以	hyngrax lyx	12000
+柰何	naats gaai	12000
+是以	dex lyx	12000
+然而	nan ny	12000
+且夫	ceax ba	12000
+然則	nan tsyyk	12000
+雖然	sxwi nan	12000
+可以	khaaix lyx	12000
+不如	py nas	12000
+何以	gaai lyx	12000
+而後	ny ghoox	12000
+是故	dex kaas	12000
+所謂	hyngrax wyts	12000
+可謂	khaaix wyts	12000
+至於	tiks a	12000
+如此	na cex	12000
+與其	jax gy	12000
+已矣	jyx qyx	12000
+何如	gaai na	12000
+不亦	py jak	12000
+古者	kaax teax	12000
+如是	na dex	12000
+以上	lyx dangs	12000
+已而	jys ny	12000
+以來	lyx myryy	12000
+其次	gy cis	12000
+不必	py pik	12000
+若夫	nak ba	12000
+其中	gy trung	12000
+因而	in ny	12000
+無乃	ma nyyx	12000
+得無	tyyk ma	12000
+善哉	dend tsyy	12000
+何必	gaai pik	12000
+若何	nak gaai	12000
+當今	taang kum	12000
+既而	kyts ny	12000
+當世	taang lhats	12000
+庶幾	staks kyi	12000
+久之	kwyx ty	12000
+猶若	ju nak	12000
+以往	lyx wangg	12000
+頃之	khwengg ty	12000
+莫非	maak pyi	12000
+一旦	it taans	12000
+于今	wa kum	12000
+胡為	gaa wai	12000
+無已	ma jyx	12000
+譬如	pheks na	12000
+安在	aan dzyyx	12000
+何若	gaai nak	12000
+固然	kaas nan	12000
+非特	pyi dyyk	12000
+不獨	py dook	12000
+何傷	gaai lhang	12000
+不敢當	py kaamb taang	12000
+有頃	wyx khwengg	12000
+各自	kaak dzits	12000
+無何	ma gaai	12000
+今茲	kum tsy	12000
+將來	tsang myryy	12000
+不意	py yks	12000
+方且	pang ceax	12000
+於戲	aa haa	12000
+何用	gaai longs	12000
+不日	py nik	12000
+于嗟	wa tsea	12000
+奚若	gee nak	12000
+何居	gaai ky	12000
+不圖	py daa	12000
+何者	gaai teax	12000
+毋乃	ma nyyx	12000
+斯須	se so	12000
+嗚呼哀哉	aa haa yyi tsyy	12000
+忽而	hmyyt ny	12000
+無庸	ma long	12000
+不遑	py waang	12000
+云爾	wyn nex	12000
+比及	pis gryp	12000
+否則	pyx tsyyk	12000
+奈何	naats gaai	12000
+辛	sing	11975
+學	gruuk	11944
+退	hnyyps	11942
+見	geens	11935
+見	kreens	11934
+思	sy	11932
+殺	srat	11931
+殺	saat	11930
+殺	lhyks	11929
+內	nyyps	11911
+聘	phengs	11896
+豈	khyix	11894
+良	rang	11893
+請	mydzeng	11889
+文	myns	11886
+五	ngaax	11881
+子	sjyx	11868
+來	myryy	11853
+來	myryyks	11852
+來	myryyk	11851
+爾	nex	11838
+施	lhai	11837
+陳	drin	11836
+賜	sleks	11834
+兄	qhwrang	11827
+遠	wand	11824
+害	gaats	11809
+忠	trung	11808
+稷	tsyk	11799
+祀	sjyx	11798
+致	triks	11797
+數	srox	11783
+進	tsings	11768
+封	pong	11764
+納	nyyp	11751
+禍	gwaaix	11745
+社	deax	11734
+元	ngon	11709
+當	taang	11707
+和	ghooi	11690
+陳	lyrins	11686
+父	mbax	11679
+襄	snang	11670
+甚	dymb	11659
+產	syngrand	11658
+玉	ngok	11649
+告	kuuk	11646
+視	dix	11645
+韓	gaar	11637
+孫	sun	11634
+狄	lheek	11631
+教	skraau	11624
+濟	tsiix	11622
+道	luus	11616
+常	dang	11605
+射	leaks	11593
+美	mryix	11586
+古	kaax	11580
+庚	kraang	11575
+後	ghoos	11565
+即	tsik	11560
+私	syi	11557
+忘	mang	11553
+路	myraaks	11552
+午	ngaax	11545
+興	shyng	11532
+初	cra	11515
+予	lax	11515
+石	dak	11512
+益	qek	11511
+會	gwaats	11506
+穀	kook	11506
+斯	se	11506
+因	in	11501
+年	ning	11495
+聖	lhengs	11491
+耳	nyx	11479
+弗	put	11474
+拜	pruuts	11464
+役	wek	11459
+廢	paps	11452
+勞	raau	11447
+辟	pek	11443
+適	stek	11443
+佐	tsaais	11440
+生	sengs	11434
+木	ymook	11429
+聲	lheng	11424
+周	tu	11423
+莊	tsrang	11420
+亥	gyyx	11414
+卒	tsuut	11408
+卒	cuut	11407
+上	dangs	11403
+報	puus	11394
+虞	ngwa	11391
+首	lhux	11383
+火	hmyyix	11367
+彼	paix	11360
+戌	smit	11359
+比	pix	11353
+章	tang	11333
+異	jyks	11331
+飲	qumb	11324
+制	tets	11323
+孝	hruus	11313
+妻	cyyi	11305
+爲	wais	11304
+合	gyyp	11293
+祭	tsets	11289
+加	khraa	11275
+且	ceax	11272
+中	trungs	11271
+立	wryps	11270
+族	dzook	11267
+脩	sliu	11260
+郤	khrak	11259
+圖	daa	11258
+朝	drau	11252
+降	kruungs	11251
+富	pyks	11250
+辱	nok	11250
+分	pyn	11248
+遷	can	11242
+食	mlyk	11235
+吉	kit	11231
+巳	sjyx	11225
+宋	sungs	11224
+庶	staks	11221
+臧	tsaang	11221
+勿	mut	11216
+器	khryts	11214
+萬	mans	11211
+癸	kwix	11211
+凡	bam	11209
+順	mjuns	11207
+丁	teeng	11192
+卜	pook	11182
+陵	ryng	11175
+范	mbamb	11173
+稱	thyng	11168
+商	stang	11168
+望	mang	11165
+間	kreen	11165
+近	gynd	11154
+丑	hynrux	11149
+犯	bamb	11147
+姜	kjang	11147
+久	kwyx	11146
+衣	yi	11140
+威	ui	11136
+取	cos	11126
+州	tu	11126
+攻	koong	11118
+梁	rang	11108
+度	daaks	11106
+禮	rix	11105
+正	tengs	11096
+后	ghoox	11087
+亡	ma	11084
+欒	byroon	11083
+病	brangs	11080
+酒	tsux	11067
+魏	nguis	11060
+壬	nym	11056
+令	myring	11049
+令	myrings	11048
+河	ygaai	11046
+諫	kraans	11046
+畏	ui	11037
+群	gun	11035
+牛	ngwy	11034
+寅	ling	11028
+惡	aaks	11024
+惡	aak	11023
+厚	groox	11003
+千	ciing	11002
+戊	mus	11001
+相	sangs	10998
+願	ngons	10990
+屬	toks	10989
+動	doongg	10981
+討	thuux	10978
+賦	pas	10976
+養	jangg	10974
+宰	tsyyx	10973
+奉	bongg	10970
+前	dzeen	10965
+樂	raauk	10952
+樂	ngraauk	10951
+喜	qhyx	10950
+貴	kuts	10948
+已	jys	10944
+已	kys	10943
+政	teng	10940
+百	mraak	10933
+在	dzyx	10932
+舜	stuns	10917
+鼓	kwaax	10913
+云	wyn	10909
+色	sryk	10904
+餘	la	10904
+丙	prangg	10903
+男	nyym	10895
+張	trang	10891
+違	wyi	10880
+起	ykhyx	10876
+靈	reeng	10871
+貳	nis	10870
+婦	mybyx	10865
+法	pap	10863
+許	hngax	10863
+歲	sxwats	10862
+許	hngaax	10862
+友	wyx	10856
+乙	qrit	10852
+魚	nga	10851
+帝	teeks	10849
+朔	syngrak	10832
+信	lhin	10829
+賞	stangg	10820
+節	tsiik	10818
+女	nrax	10800
+義	ngais	10794
+語	ngax	10789
+皇	waang	10784
+任	nym	10784
+遇	ngros	10784
+女	nyras	10776
+賓	pin	10776
+女	nax	10775
+儀	ngai	10773
+虎	haax	10770
+慶	khrang	10768
+敗	braats	10766
+保	puux	10762
+復	buk	10755
+服	byk	10747
+苟	koox	10746
+福	pyk	10745
+淫	lym	10744
+難	naar	10740
+難	naars	10739
+白	braak	10739
+啟	kheex	10735
+過	kwaais	10731
+孰	duk	10714
+敵	deek	10710
+杞	khyx	10709
+奔	puuns	10694
+盈	leng	10686
+長	drang	10684
+長	drangs	10683
+新	sycing	10683
+哀	yyi	10683
+管	kwaand	10676
+郊	kraau	10652
+地	lees	10651
+離	rai	10648
+好	huus	10645
+簡	kraand	10627
+姑	kaa	10619
+居	kas	10614
+幾	kyi	10614
+居	ky	10613
+景	krangg	10613
+酉	jux	10606
+帥	srut	10605
+嘗	ydang	10592
+寧	neeng	10591
+勇	longg	10586
+發	pats	10585
+原	ngwar	10584
+直	dryk	10583
+乃	nyx	10582
+宜	ngai	10579
+黃	gwaang	10573
+足	tsok	10568
+反	phan	10568
+反	braand	10567
+各	kaak	10566
+重	drongg	10565
+重	drongs	10564
+莫	maak	10563
+祿	yrook	10562
+爭	tsreeng	10556
+金	kym	10552
+風	pym	10552
+本	puund	10552
+敝	bets	10552
+去	khas	10542
+守	stus	10541
+平	ben	10541
+逐	lyruk	10541
+速	sook	10541
+鄉	qhang	10540
+下	grax	10539
+期	ky	10535
+廟	mraus	10531
+毋	ma	10529
+職	tyk	10528
+作	tsaak	10525
+尊	tsuun	10524
+臨	byrum	10523
+奚	gee	10520
+懷	gruui	10516
+荀	sxwin	10514
+唯	wix	10505
+聽	lheengs	10504
+唯	luix	10504
+通	lhoong	10499
+傷	lhang	10498
+恐	khongg	10483
+氣	khyts	10482
+邦	proong	10481
+賈	ykaax	10474
+除	lyra	10473
+改	kjyyx	10473
+夜	jeaks	10466
+夏	ghrax	10461
+縣	gween	10448
+方	bang	10447
+寵	hrongg	10447
+卯	mruux	10442
+弱	neuk	10442
+乘	mlyngs	10438
+賊	kdzyyk	10431
+務	mos	10410
+兩	pyrangg	10407
+目	muk	10404
+先	syn	10400
+晏	vraans	10399
+獨	dook	10397
+野	leax	10394
+再	tsyys	10385
+財	dzyy	10384
+右	wys	10380
+獻	sngaar	10379
+鄙	pryx	10373
+澤	lyraak	10362
+載	tsyyx	10357
+紀	kyx	10355
+名	mengs	10353
+盜	laaus	10353
+輕	kheng	10348
+林	rym	10347
+厲	myrats	10339
+尚	dang	10336
+息	syk	10331
+惟	wi	10330
+貢	koongs	10330
+吏	rys	10325
+智	tres	10324
+車	ka	10317
+讓	nangs	10317
+逃	laau	10313
+登	tyyng	10308
+戒	kryyks	10305
+達	laat	10304
+弟	lyyix	10293
+燕	een	10293
+弟	liis	10292
+寇	khoos	10291
+慎	dyns	10280
+雨	gwax	10274
+工	koong	10273
+況	qhwangs	10268
+危	ngoi	10259
+胥	sa	10255
+眾	tungs	10252
+喪	smaangs	10246
+偃	and	10243
+夕	sjak	10240
+叛	baans	10240
+桓	waan	10239
+客	khraak	10238
+左	tsaais	10235
+流	ru	10233
+太	thaats	10232
+昭	dau	10223
+滕	lyyng	10223
+盡	dzind	10221
+寶	puux	10221
+內	nyyp	10218
+稽	kii	10218
+強	gang	10215
+質	trits	10215
+交	kreeu	10212
+咎	gux	10211
+幣	bets	10204
+衰	croi	10199
+布	paas	10193
+爵	tseuk	10187
+存	dzyyn	10187
+卑	pe	10186
+羊	jang	10183
+少	steus	10182
+承	dyng	10180
+說	lot	10179
+說	lhot	10178
+征	teng	10173
+當	taangs	10170
+手	hnux	10170
+代	lyyks	10170
+舊	gwyx	10167
+府	pox	10166
+建	kars	10160
+堯	ngeeu	10160
+嘉	kraai	10158
+舍	lheas	10150
+赤	shak	10150
+處	thas	10146
+暴	baaus	10144
+海	hmyyx	10141
+易	lek	10138
+賢	giins	10137
+高	kaaus	10134
+游	yru	10131
+罰	bat	10128
+數	sros	10126
+數	cok	10125
+數	srok	10124
+賤	dzans	10123
+由	ju	10122
+蔡	saat	10121
+廣	kwaangg	10120
+蔡	ceets	10120
+得	tyk	10119
+示	sdis	10117
+康	khaang	10116
+奪	loots	10113
+他	lhaai	10113
+具	gos	10107
+陰	qum	10096
+面	mens	10096
+召	draus	10090
+勝	lhyngs	10086
+鬼	kuix	10082
+見	kens	10078
+經	keeng	10075
+坐	dzooix	10071
+祝	tuks	10067
+絕	dzot	10066
+彊	kang	10065
+庸	long	10064
+還	wreen	10063
+還	wreens	10062
+定	deeng	10061
+遺	lui	10061
+定	deengs	10060
+遠	wans	10059
+口	khoox	10054
+市	ydyx	10053
+干	kaan	10051
+恭	krong	10050
+授	dus	10040
+擇	lyraak	10034
+旅	rax	10032
+觀	ykoons	10031
+都	taa	10031
+應	qyng	10017
+視	dis	10012
+越	waat	10012
+孤	kwaa	10012
+視	sdis	10011
+祖	tsaax	10011
+意	yks	10005
+送	soongs	10000
+和	ghoois	9997
+變	prons	9993
+獸	stus	9989
+御	ngas	9988
+御	ngraas	9987
+狐	gwaa	9984
+首	lhus	9978
+怒	naas	9973
+貞	treng	9971
+凶	qhong	9971
+恥	hynryx	9971
+教	kraaus	9967
+輿	ja	9966
+肉	nuks	9964
+分	pyns	9963
+分	byns	9962
+對	typs	9961
+害	gaat	9960
+弓	kwyng	9960
+極	gyk	9957
+擊	keek	9956
+免	myns	9953
+次	cis	9951
+草	cuux	9951
+次	cyi	9950
+隨	sloi	9949
+歌	kaai	9948
+禦	ngax	9946
+徵	tryx	9944
+曲	khox	9944
+怨	ons	9943
+黨	taangg	9943
+形	gheeng	9941
+容	jong	9939
+曾	tsyyng	9938
+率	sruts	9937
+羽	wax	9932
+察	creet	9930
+厥	kwat	9929
+禹	wax	9926
+疆	kang	9925
+隱	ynd	9921
+戮	yriuk	9920
+旦	taans	9919
+來	ry	9917
+湯	lang	9916
+益	lyt	9914
+走	tsoox	9913
+戎	nung	9913
+置	tryks	9909
+胡	gaa	9909
+丁	treeng	9907
+果	kooix	9907
+背	pyyks	9901
+藏	dzaang	9899
+就	dzus	9897
+畢	pit	9895
+妾	cap	9893
+半	paans	9892
+衣	yis	9891
+鳥	tiiux	9891
+類	ruts	9889
+光	kwaang	9887
+飲	qums	9883
+龍	byrong	9879
+川	shun	9877
+伍	yngaax	9872
+共	krong	9871
+禁	krym	9870
+窮	gung	9864
+忌	gys	9864
+祭	tsreets	9860
+設	hnget	9855
+邪	jea	9854
+誅	tro	9853
+體	hriix	9852
+聚	dzox	9846
+爾	nyyrd	9845
+興	shyngs	9839
+微	myi	9839
+殷	yn	9837
+解	kreex	9836
+忍	nynd	9834
+勞	raaus	9826
+深	lhum	9826
+壽	ndux	9825
+薄	baak	9822
+戚	tsiuk	9820
+徐	sla	9819
+華	wraas	9817
+比	pis	9816
+華	hwraa	9816
+比	bis	9815
+獲	wraak	9815
+祥	sjang	9815
+粟	sok	9810
+學	gruuks	9807
+讎	du	9807
+皮	bai	9800
+加	kraai	9798
+情	dzeng	9798
+發	pat	9792
+列	rat	9790
+稱	thyngs	9787
+施	lais	9784
+思	sys	9783
+施	lhais	9782
+妻	cyyis	9780
+毀	hmaix	9778
+收	stiu	9777
+虢	kwraak	9777
+單	dar	9764
+辟	bek	9762
+度	daak	9761
+辟	beek	9761
+僕	book	9760
+災	tsyy	9751
+降	gruung	9738
+鄉	qhangs	9735
+貪	hyngruum	9734
+升	styng	9733
+恤	sxwit	9733
+茲	tsy	9728
+縣	gweens	9726
+貨	hwaais	9725
+兩	pyrangs	9722
+更	kraang	9722
+厚	groos	9718
+律	pyrut	9716
+象	slangg	9715
+適	teek	9714
+適	dreek	9713
+適	deek	9712
+禽	gum	9708
+矢	lhix	9702
+介	kreets	9701
+畜	shuks	9699
+假	ykraax	9699
+哭	khook	9696
+宿	suks	9692
+揚	lang	9689
+衆	tung	9686
+負	byx	9685
+賂	raaks	9685
+射	mleaks	9684
+賓	pins	9683
+射	lak	9683
+休	qhos	9682
+射	mlak	9682
+屬	tok	9680
+屬	ndok	9679
+屬	tos	9678
+釋	lhak	9676
+顧	kwaax	9672
+虛	qha	9670
+急	kryp	9667
+喜	qhys	9665
+姦	kraan	9664
+它	lhaai	9658
+罷	braix	9658
+氣	qhyts	9653
+養	jangs	9653
+專	ton	9653
+強	gangg	9650
+尸	lhi	9650
+嬰	eng	9647
+追	trui	9646
+鮮	san	9646
+戍	stos	9642
+典	tyynd	9640
+盛	deng	9630
+恆	gyyng	9629
+繼	kees	9629
+敖	ngaau	9627
+論	ruun	9625
+沈	stumb	9625
+助	dzras	9625
+空	khoong	9620
+臺	dyy	9619
+傳	dron	9618
+鞅	angg	9617
+風	pyms	9615
+離	rees	9615
+幸	greengg	9615
+離	rais	9613
+勤	gyn	9611
+忘	mangs	9608
+任	nyms	9607
+尼	nyri	9605
+間	kreens	9604
+嗣	slys	9604
+陰	qums	9603
+勸	ykhons	9603
+否	pyx	9601
+除	lyras	9596
+蒲	baa	9596
+考	khjuux	9594
+近	gyns	9593
+性	sengs	9592
+尚	dangs	9591
+江	kroong	9589
+直	dryks	9586
+尺	thak	9586
+豹	preeuks	9586
+傅	paks	9585
+蓋	kaats	9581
+輕	khengs	9579
+覆	phuks	9573
+庭	leeng	9568
+費	phyts	9568
+坐	dzoois	9566
+清	ceng	9565
+訓	shuns	9564
+向	hnangs	9560
+要	eu	9560
+向	qhang	9559
+業	ngap	9559
+幾	kyix	9557
+幾	gyi	9556
+告	kuks	9555
+計	kiits	9550
+展	trand	9548
+材	dzyy	9547
+諾	naak	9545
+景	wrangg	9544
+參	crum	9544
+論	ruuns	9540
+恐	khongs	9534
+饗	qhang	9530
+寒	gaan	9527
+伏	byks	9521
+狄	leeuk	9518
+獄	ngrok	9517
+奉	bongs	9517
+永	wrangg	9516
+司	thy	9515
+塞	syyks	9515
+鼎	teengg	9514
+惑	wyyk	9512
+爭	tsreengs	9511
+黑	hmyyk	9510
+乾	gar	9509
+虞	ngwas	9506
+牲	sreng	9505
+冠	koon	9504
+期	gy	9502
+占	tem	9500
+約	qeuk	9496
+翟	leek	9496
+圖	daas	9493
+墨	ymyyk	9493
+輔	bax	9490
+汝	nax	9489
+等	tyyx	9489
+音	qym	9488
+濟	tsiis	9485
+濟	tsyyix	9484
+朱	to	9482
+術	mlut	9478
+疑	ngy	9478
+貧	bryn	9478
+毛	ymaau	9477
+寢	cimb	9477
+雍	qong	9477
+禁	kryms	9473
+廣	kwaangs	9471
+步	mybaas	9468
+端	toor	9468
+崔	cuui	9468
+應	qyngs	9464
+燕	eens	9464
+薛	sngat	9464
+舟	tu	9463
+張	trangs	9462
+閒	green	9458
+劉	myru	9452
+鄰	yryn	9450
+豐	phung	9450
+斷	toond	9449
+倉	caang	9447
+積	tseks	9446
+斗	toox	9445
+雨	was	9445
+驕	kau	9444
+臨	byrums	9442
+唐	laang	9442
+淵	vviing	9430
+理	ryx	9427
+管	koond	9427
+屈	gwryt	9427
+敢	kamb	9423
+郭	kwaak	9423
+權	gron	9420
+丞	dyng	9415
+遇	ngong	9415
+弔	tiius	9403
+經	keengs	9402
+稽	khiix	9401
+掌	tangg	9391
+隸	yrees	9391
+顏	ngraan	9391
+結	kiit	9390
+鍾	tong	9388
+載	tsyyks	9384
+語	ngas	9384
+厭	em	9384
+載	dzyyks	9383
+帶	taats	9381
+襲	slyp	9381
+顯	heend	9376
+亟	khyks	9376
+修	sliu	9375
+昏	hmuun	9374
+駟	slits	9374
+悔	hmyyx	9373
+識	styks	9371
+咎	kuu	9370
+農	nuung	9370
+僖	qhy	9370
+齊	tsryyi	9370
+壽	ndus	9368
+戶	waax	9368
+關	kroon	9368
+撫	phax	9368
+樹	ndox	9367
+暴	baauk	9363
+序	slax	9360
+須	so	9359
+兼	keem	9358
+造	tsuus	9354
+革	kryyk	9354
+靡	mai	9354
+霸	praaks	9351
+内	nyyps	9350
+邪	sjea	9349
+呼	haa	9345
+解	krees	9343
+解	greex	9342
+寧	neengs	9342
+解	grees	9341
+榮	wreng	9337
+走	tsoos	9336
+星	seeng	9336
+鳴	mreng	9335
+量	rang	9325
+藏	dzaangs	9322
+休	qhu	9321
+錢	tsand	9315
+更	kraangs	9313
+蔑	meet	9311
+深	lhums	9309
+達	thaat	9307
+胥	sax	9306
+化	hwraais	9305
+耕	kreeng	9303
+廷	leengs	9302
+慮	ras	9302
+示	kde	9300
+會	kwats	9299
+錢	dzan	9290
+井	tsengg	9290
+審	stymb	9288
+壹	it	9286
+恃	dyx	9285
+柔	nu	9282
+困	khuuns	9282
+祁	gi	9280
+湯	lhang	9279
+湯	lhaang	9278
+湯	lhaangs	9277
+誠	deng	9276
+賈	kraax	9273
+雞	kee	9273
+賈	kraas	9272
+笑	lhaus	9269
+肉	nuk	9267
+放	pangg	9265
+囚	slu	9262
+薦	tsyyns	9259
+匹	phik	9257
+遺	luix	9256
+徹	lyret	9256
+遺	luis	9255
+踐	dzand	9253
+鬭	tooks	9253
+率	rut	9252
+皆	kri	9251
+率	srut	9251
+斬	tsramb	9251
+丕	phry	9249
+巫	yma	9248
+抑	i	9246
+鐘	tong	9244
+句	kos	9243
+道	kylux	9240
+誅	tros	9240
+堂	daang	9237
+收	sxiu	9236
+傳	drons	9233
+尉	ut	9233
+溫	uun	9233
+傳	trons	9232
+留	myru	9232
+角	krook	9229
+甯	neengs	9229
+夢	myng	9226
+奪	yloot	9224
+苦	kaax	9224
+斂	kyramb	9223
+蓋	gaap	9220
+逐	lyruks	9220
+逐	liu	9219
+倍	byyx	9219
+維	wi	9217
+避	beks	9217
+原	ngon	9215
+衰	srui	9214
+衰	cuui	9213
+趨	co	9213
+築	truk	9213
+衰	sooi	9212
+簡	kreend	9210
+積	tsek	9205
+肆	slyts	9205
+鹿	myrook	9204
+狀	dzrangs	9203
+祝	tuk	9202
+移	lai	9201
+殷	ynd	9200
+舒	lha	9200
+占	tems	9199
+殷	vryyn	9199
+果	krooi	9198
+邢	geeng	9195
+質	tik	9194
+鮑	bruux	9194
+質	tis	9193
+嬖	peeks	9192
+絳	kruungs	9191
+乞	khyts	9190
+監	kraam	9189
+崩	pyyng	9189
+考	khuux	9185
+徙	sai	9184
+崇	dzrung	9183
+折	dee	9182
+廷	leeng	9181
+孟	mrangs	9176
+空	khoongs	9175
+謁	qat	9173
+參	srum	9171
+參	cuum	9170
+畜	shuk	9170
+畜	thruk	9169
+悅	lot	9169
+縱	tsong	9165
+隱	yns	9164
+衡	graang	9163
+甘	kaam	9163
+後	ghox	9161
+紂	drux	9161
+別	pret	9155
+翼	jyk	9155
+虐	ngauk	9152
+帛	braak	9150
+青	ceeng	9149
+戈	kooi	9147
+假	kraas	9146
+假	graas	9145
+假	kraak	9144
+悼	daaus	9143
+五	yngax	9139
+盛	dengs	9137
+約	qeuks	9135
+席	sdak	9135
+末	maat	9131
+精	tseng	9130
+京	krang	9130
+桑	saang	9127
+薨	hmyyng	9127
+疏	sra	9125
+丈	drangg	9124
+沒	muut	9124
+侍	dys	9124
+圉	ngax	9123
+禱	tuux	9116
+羽	was	9115
+徵	tryng	9115
+振	tyn	9115
+寸	cuuns	9114
+徵	dryng	9114
+徵	mydryng	9113
+骨	kuut	9111
+習	slip	9111
+駕	kraais	9111
+才	dzyy	9110
+范	bamb	9108
+牧	myk	9108
+娶	cos	9108
+到	taaus	9107
+犬	khwiind	9107
+列	ret	9105
+牢	ruu	9104
+貲	tse	9103
+辨	brend	9102
+咸	gryym	9101
+曾	dzyyng	9097
+決	kweet	9097
+險	qhamb	9094
+彌	me	9094
+味	myts	9093
+玄	wiin	9092
+曲	khok	9091
+館	kwaans	9091
+闕	khwat	9090
+米	miix	9089
+聚	dzos	9089
+讒	dzryym	9088
+齒	thyx	9087
+謹	kynd	9082
+血	hmiik	9082
+閉	piits	9082
+盍	gaap	9081
+尾	myix	9079
+散	saand	9078
+斷	toons	9076
+斷	doond	9075
+斷	doons	9074
+巧	khruux	9074
+荆	kreng	9073
+瑕	graa	9072
+純	tund	9071
+側	tsryk	9071
+塞	syyk	9070
+毀	hmais	9069
+博	paak	9067
+造	cuus	9065
+仕	dzryx	9065
+造	dzuux	9064
+愚	ngo	9063
+侈	thaix	9060
+堅	kiin	9058
+焚	bun	9056
+簋	krux	9055
+績	tseek	9055
+均	kwin	9054
+蘇	saa	9054
+某	myx	9053
+回	wyyi	9052
+伊	i	9050
+援	wan	9050
+幼	ius	9049
+蔽	pets	9046
+赦	lheaks	9045
+給	kyp	9043
+委	qwai	9039
+睦	mruk	9039
+閒	kreen	9037
+采	cyyx	9037
+閒	kreens	9036
+剛	kaang	9036
+僑	gau	9036
+覆	buks	9032
+傅	bos	9032
+桀	kat	9032
+覆	phuk	9031
+踰	lo	9030
+勉	mrand	9026
+背	byyks	9024
+畝	myx	9023
+鉏	dzra	9023
+池	ylrai	9020
+荒	hmaang	9019
+朋	byyng	9018
+劍	kams	9018
+種	ktongg	9017
+省	sengg	9017
+飾	lhyk	9016
+婁	ro	9016
+亟	kyk	9015
+階	krii	9010
+郢	lengg	9010
+蠻	mroon	9009
+朕	lyryngg	9005
+指	mykix	9004
+罕	haand	9004
+留	myrus	9003
+戚	cuuk	9003
+賴	myraats	9003
+寘	tes	9002
+效	mygraaus	9001
+鄫	dzyng	9001
+德	tyk	9000
+顧	kwaas	8999
+號	ygaau	8999
+短	toord	8999
+彊	gang	8996
+要	qeus	8995
+宿	suk	8995
+彊	gangg	8995
+兆	lyraux	8995
+要	qeu	8994
+幽	iu	8992
+甥	sreng	8992
+資	tsi	8989
+靜	dzengg	8988
+泉	dzar	8988
+怠	lyyx	8987
+殆	lyyx	8987
+泰	thaats	8984
+蕩	laangg	8984
+賄	hwyyx	8981
+尉	uts	8980
+補	paax	8980
+徙	saix	8979
+奈	naats	8979
+連	ran	8974
+谷	kjook	8973
+並	braangg	8973
+乾	kaar	8968
+偪	pryk	8967
+尸	lhyi	8965
+靖	dzengg	8965
+冠	koons	8963
+腹	puk	8963
+別	bret	8962
+竭	gat	8962
+追	tuui	8961
+索	saak	8959
+璧	pek	8959
+龜	kwry	8959
+宴	eens	8959
+黨	tangg	8958
+涉	dap	8956
+辯	brend	8955
+慈	dzy	8953
+竊	ceet	8950
+罷	brai	8949
+羞	snu	8949
+罷	braaix	8948
+班	praan	8948
+葉	lap	8947
+龢	ghooi	8946
+被	bais	8945
+廉	rem	8942
+沃	aauk	8939
+議	ngai	8937
+遊	yru	8937
+兮	ai	8936
+履	rix	8936
+蠡	ree	8934
+持	dry	8933
+疏	sras	8932
+責	tsreeks	8932
+洩	lats	8930
+尋	slym	8928
+勢	hngets	8927
+引	lind	8925
+呼	haas	8924
+苦	khaax	8923
+苦	gaax	8922
+樹	dos	8922
+豫	las	8922
+驪	re	8919
+決	hweet	8916
+量	rangs	8916
+塗	laa	8916
+并	peng	8911
+殖	dyk	8911
+寬	khwaan	8910
+辨	breens	8909
+震	tyns	8908
+折	tet	8905
+饑	kyi	8905
+折	det	8904
+素	saas	8902
+完	ghoon	8902
+損	sxwyynd	8898
+懿	vriks	8897
+注	tos	8896
+薳	waix	8892
+譽	ja	8891
+環	gwreen	8891
+逞	tleng	8891
+差	crai	8885
+伏	byk	8884
+俗	sjok	8882
+投	doo	8882
+遣	khend	8881
+并	pengs	8874
+衡	gwraang	8874
+并	beengg	8873
+繫	keeks	8871
+倍	byyks	8870
+散	saans	8861
+匄	kaats	8858
+曷	gaat	8857
+操	caau	8857
+堪	khuum	8854
+詐	tsraaks	8850
+冉	namb	8850
+枝	ke	8845
+牟	mu	8842
+買	mraaix	8840
+集	dzyp	8840
+痛	lhoongs	8839
+慝	hnyyk	8838
+靡	maix	8837
+肆	slyps	8832
+童	doong	8832
+昌	thang	8829
+衷	trung	8829
+皋	kuu	8828
+戾	ryyts	8825
+迎	ngrang	8822
+嚴	ngam	8822
+籍	dzak	8822
+丹	taan	8821
+規	kwe	8819
+仇	gu	8819
+偏	phen	8819
+監	kraams	8816
+嗇	sryk	8815
+緩	waand	8815
+屈	kut	8814
+屈	khut	8813
+屈	gut	8812
+徹	tlet	8811
+鬥	tooks	8810
+旣	kyts	8809
+壯	tsrangs	8808
+匡	khwang	8808
+吳	ngwa	8807
+盧	byraa	8807
+識	styk	8806
+旱	gaard	8806
+捷	dzap	8806
+飢	kryi	8805
+雲	wyn	8804
+愈	lox	8803
+盾	mlund	8802
+忍	nyns	8801
+沈	drum	8796
+沈	drums	8795
+冶	jeax	8795
+號	gaaus	8794
+敏	mryx	8793
+煩	bon	8792
+斂	kyrams	8790
+雩	wa	8789
+式	lhyk	8786
+孺	nos	8786
+戴	tyyks	8785
+譬	pheks	8783
+俘	phu	8781
+蒯	khruuts	8780
+循	slun	8779
+攝	tap	8777
+彭	paang	8775
+操	caaus	8772
+著	traks	8772
+熟	duk	8771
+優	u	8771
+純	dun	8770
+訟	sjong	8770
+純	duun	8769
+純	tsry	8768
+趨	coks	8768
+趨	cok	8767
+殃	ang	8765
+眉	mri	8763
+費	pryts	8763
+習	slyp	8762
+束	stok	8761
+便	pen	8760
+否	bryx	8760
+誘	lux	8758
+棘	kryk	8757
+縱	tsongs	8756
+廬	yra	8756
+桀	grat	8755
+縱	tsoongg	8755
+巢	dzraau	8755
+索	sraak	8754
+冢	trongg	8753
+樊	ban	8752
+敖	ngaaus	8750
+儉	gamb	8750
+鄢	and	8745
+旬	swin	8743
+舅	gux	8742
+嬴	leng	8740
+婁	gyrox	8739
+贊	tsaans	8739
+眉	mryn	8738
+婁	roo	8738
+歎	hnaar	8738
+婁	roox	8737
+薪	sing	8737
+舞	kymax	8736
+佞	niings	8736
+防	mbang	8735
+招	tau	8734
+閉	piit	8733
+破	phaais	8732
+引	lins	8732
+飛	ypyi	8732
+蒙	moong	8732
+滋	tsy	8732
+躬	kung	8731
+萊	ryy	8731
+宅	draak	8730
+祈	ygyn	8729
+竟	krangs	8729
+弑	lhyks	8727
+繫	geeks	8726
+治	lry	8721
+蛇	lai	8721
+邇	nex	8719
+柳	rux	8716
+采	cyys	8712
+俱	ko	8711
+屋	ook	8711
+失	thik	8709
+舂	stong	8709
+鮮	sand	8709
+試	lhyks	8709
+味	maat	8708
+鮮	sex	8708
+校	graaus	8707
+蒐	sru	8707
+旗	gy	8706
+種	ktongs	8704
+呂	kyrax	8702
+舌	mlat	8702
+夙	suk	8697
+肖	saus	8696
+晝	troos	8694
+匱	gruts	8694
+垂	doi	8692
+悔	hmyys	8688
+厭	ems	8687
+厭	ep	8686
+沙	sraai	8686
+陶	luu	8685
+單	dard	8683
+單	ytaar	8682
+責	tsreek	8679
+開	kheex	8676
+涖	ryps	8676
+譽	jas	8674
+接	tsap	8674
+黍	lhax	8672
+豆	doos	8671
+蕭	siiu	8670
+鄧	dyyngs	8667
+蒍	waix	8666
+祠	sly	8664
+遣	khens	8664
+效	greeus	8664
+便	ben	8663
+便	bens	8662
+濮	pook	8662
+雍	qongs	8660
+芮	nyps	8659
+筮	dats	8658
+烝	tyng	8655
+蟲	lyrung	8654
+漢	hnaar	8654
+隕	wrynd	8653
+踐	dzend	8652
+壺	gwaa	8651
+誓	dets	8651
+爰	wan	8648
+箕	ky	8648
+協	ghiip	8645
+被	phai	8644
+被	baix	8643
+鄆	wyns	8642
+迎	ngrangs	8641
+宫	kung	8641
+捕	baas	8640
+猛	mraangg	8640
+連	rand	8637
+格	kraak	8637
+連	raans	8636
+滑	kuut	8636
+據	kas	8635
+秉	prangg	8635
+敦	doon	8633
+馳	lyrai	8633
+揖	qip	8632
+徇	swin	8632
+委	qoix	8630
+委	qois	8629
+憚	daars	8629
+豕	lhaix	8628
+狗	ykoox	8627
+逸	let	8624
+肖	seu	8623
+僞	ngwais	8622
+掩	amb	8620
+罔	mangg	8619
+潰	gwyyts	8618
+充	thung	8617
+削	seuks	8616
+雷	ruui	8615
+印	ins	8615
+賀	gaais	8615
+馮	byng	8613
+俟	syryx	8611
+旁	baang	8609
+省	srengg	8608
+輒	trep	8608
+釁	hmyns	8608
+特	dyyk	8607
+羣	gun	8604
+鳩	ku	8604
+開	khyyi	8603
+輸	lho	8603
+刺	ceks	8596
+析	se	8595
+放	pangs	8592
+弘	wyyng	8590
+竭	nggrat	8589
+狂	gwang	8589
+羞	lhu	8588
+肅	siuk	8588
+犨	thu	8588
+蒲	baax	8587
+圃	paaks	8587
+蘇	sngaa	8585
+斃	bets	8582
+藥	lauk	8579
+環	wreens	8578
+軫	tynd	8578
+冀	kryis	8575
+竹	truk	8573
+延	lan	8572
+奠	diings	8571
+牡	mux	8571
+徼	keeu	8571
+牆	dzang	8571
+耐	nyys	8570
+庫	khaas	8569
+艾	ngats	8569
+雜	dzyyp	8568
+署	das	8567
+隧	sluts	8566
+刻	khyyk	8565
+錯	caaks	8563
+葉	lhap	8562
+鎮	tring	8562
+請	dzeng	8560
+旁	praang	8560
+稟	pyrymb	8559
+競	grangs	8559
+庇	pis	8558
+苗	mau	8556
+全	dzon	8554
+芻	cro	8553
+謗	paangs	8552
+郡	guns	8551
+拔	boots	8551
+藉	dzeaks	8550
+李	yryx	8549
+著	dra	8543
+著	dras	8542
+屯	trun	8542
+肱	kwyyng	8542
+著	trak	8541
+著	drak	8540
+似	slyx	8540
+饋	gruts	8539
+黔	gym	8537
+基	ky	8536
+來	ryyks	8533
+耐	nyy	8533
+段	doons	8533
+來	ryyk	8532
+削	seuk	8531
+佗	laai	8531
+蛇	mleai	8528
+鐸	laak	8527
+禾	ghooi	8526
+允	lund	8525
+魋	duui	8525
+譖	tsryms	8524
+洗	syynd	8523
+翟	leeuk	8523
+密	mrik	8521
+乏	bap	8520
+贖	mlok	8518
+漆	cik	8518
+圭	kwee	8512
+屏	pengg	8512
+錫	sleek	8511
+匿	nyryk	8511
+裳	dang	8511
+彝	li	8508
+宇	wax	8508
+冬	tung	8507
+董	toongg	8504
+股	kaax	8503
+弔	tiiuk	8502
+頓	tuuns	8502
+豎	dox	8501
+椒	tseu	8500
+内	nyyp	8497
+境	krangg	8496
+侮	mox	8494
+囊	naang	8493
+偽	ngwais	8492
+軌	krux	8490
+豫	jas	8489
+敦	tuui	8488
+敦	tuun	8487
+敦	tuuns	8486
+敦	duux	8485
+敦	tyyts	8484
+割	ykaat	8484
+遲	lyryi	8484
+校	kreeus	8478
+校	greeus	8477
+茅	mruu	8477
+橫	gwraang	8476
+犧	hngai	8476
+胙	dzaaks	8476
+祁	tyi	8475
+祁	dyi	8474
+邊	peen	8474
+援	wrans	8473
+罃	vreeng	8473
+援	waans	8472
+杼	mlax	8472
+沙	sraais	8469
+閔	mrynd	8468
+禘	deeks	8467
+錯	caak	8466
+抑	ik	8465
+差	caai	8464
+差	craai	8463
+泣	khryp	8463
+稟	prymb	8462
+差	craais	8462
+句	go	8462
+鍼	kim	8462
+句	koo	8461
+詔	taus	8460
+奇	kai	8460
+蕃	bar	8460
+奏	tsoos	8458
+驟	dzroos	8458
+擅	dans	8456
+肥	byi	8452
+誣	ma	8451
+般	baan	8450
+滿	moond	8447
+乞	khyt	8445
+壞	kruuis	8444
+燮	siip	8442
+盾	luund	8441
+麇	krun	8441
+詣	ngiis	8439
+黶	emb	8439
+憾	gyyms	8436
+申	thin	8434
+輸	lhos	8434
+訊	sings	8434
+瞽	kwaax	8434
+屯	duun	8433
+答	tyyp	8433
+與	kjax	8433
+儆	krengg	8431
+拔	broot	8430
+選	sond	8427
+穿	shon	8423
+整	tengg	8422
+漆	ciik	8421
+鼠	lhax	8419
+愬	sngaaks	8418
+渠	ga	8418
+闕	gwat	8417
+刺	cek	8415
+陳	lrins	8413
+斤	kyn	8413
+鈞	kwin	8412
+赴	phoks	8411
+驅	khro	8410
+付	pos	8409
+葛	kaat	8408
+烏	aa	8405
+繩	mjyng	8402
+訪	phangs	8402
+肸	hymrut	8400
+姒	slyx	8400
+所以	srax lyx	8400
+柰何	nats gai	8400
+然則	nan tsyk	8400
+可以	khaix lyx	8400
+何以	gai lyx	8400
+而後	ny ghox	8400
+是故	dex kas	8400
+所謂	srax wyts	8400
+可謂	khaix wyts	8400
+何如	gai na	8400
+古者	kax teax	8400
+以來	lyx ryy	8400
+無乃	ma nyx	8400
+得無	tyk ma	8400
+善哉	dend tsy	8400
+何必	gai pik	8400
+若何	nak gai	8400
+當今	tang kum	8400
+當世	tang thats	8400
+莫非	mak pyi	8400
+一旦	it tans	8400
+胡為	ga wai	8400
+安在	an dzyx	8400
+何若	gai nak	8400
+固然	kas nan	8400
+非特	pyi dyk	8400
+不獨	py dok	8400
+何傷	gai thang	8400
+不敢當	py kamb tang	8400
+各自	kak dzits	8400
+無何	ma gai	8400
+將來	tsang ryy	8400
+於戲	a ha	8400
+何用	gai longs	8400
+奚若	ge nak	8400
+何居	gai ky	8400
+不圖	py da	8400
+何者	gai teax	8400
+毋乃	ma nyx	8400
+嗚呼哀哉	a ha yi tsy	8400
+忽而	hmyt ny	8400
+不遑	py wang	8400
+否則	pyx tsyk	8400
+奈何	nats gai	8400
+殿	tyyns	8399
+鉏	dzrax	8398
+糾	kiux	8395
+暇	graas	8394
+產	srand	8393
+臂	peks	8393
+晳	seek	8392
+狼	raang	8390
+逢	bong	8389
+韋	wyi	8388
+覺	kruuks	8387
+陶	luus	8384
+蕩	lhaang	8383
+奴	naa	8381
+尤	wy	8379
+巡	sjun	8377
+略	kyrak	8376
+諺	ngrans	8376
+熊	wam	8371
+誦	slongs	8371
+賣	mraais	8369
+早	nytsuux	8369
+夾	kreep	8368
+橫	gwraangs	8367
+羈	krai	8367
+紇	ghyyt	8366
+鮒	bos	8365
+賁	pars	8365
+裘	gwy	8362
+策	creek	8361
+旌	tseng	8361
+溝	khooks	8360
+畔	mbaans	8359
+彘	lyrats	8355
+妃	phyi	8353
+奇	nggai	8351
+每	myyx	8348
+愆	khran	8343
+耦	ngoox	8342
+突	luut	8341
+斤	kyns	8340
+荊	kreng	8340
+嗚	aa	8336
+廩	pyrymb	8336
+宵	seu	8334
+蠡	reex	8333
+陸	myruk	8332
+犂	ryyi	8331
+案	aans	8330
+牙	ngraa	8330
+郈	ghoox	8330
+括	kwaat	8328
+詹	tam	8326
+綽	thauk	8325
+衷	trungs	8324
+櫟	lauk	8323
+雩	was	8320
+挾	geep	8320
+雩	qhwa	8319
+扈	waax	8319
+杜	daax	8318
+路	raaks	8317
+鑄	tus	8317
+潔	keet	8315
+攜	wee	8312
+羅	raai	8309
+黥	grang	8308
+攝	hnep	8308
+彭	braang	8306
+焉	wran	8305
+券	khons	8301
+倦	grons	8297
+戲	hngai	8294
+行	graang	8293
+招	teu	8289
+淮	wrii	8288
+姻	ing	8285
+講	kroongg	8285
+竟	krangg	8284
+鄖	wyn	8284
+縊	qeks	8283
+宥	wys	8282
+轅	wan	8280
+縶	trip	8279
+訾	tse	8278
+墮	lhoi	8276
+聽	theeng	8275
+勳	qhun	8272
+陷	ghryyms	8271
+醫	y	8264
+咨	tsi	8262
+誨	hmyys	8259
+第	liis	8256
+慢	mraans	8254
+溺	neuk	8253
+濯	lyraauk	8250
+鬻	tiuk	8247
+耆	tix	8245
+宛	on	8243
+竈	tsuuks	8243
+物	mut	8242
+潘	phar	8241
+逸	lik	8239
+隊	luuts	8239
+逸	lyt	8238
+奸	kaan	8237
+毒	duuks	8236
+徇	swins	8235
+縠	gook	8234
+魴	bang	8233
+閭	kyra	8231
+萇	drang	8230
+馮	bryng	8228
+滑	gruut	8227
+釁	hymruns	8223
+析	seek	8222
+烝	tyngs	8222
+大	thats	8221
+顓	tor	8218
+囿	wyk	8216
+柏	praak	8212
+錡	gai	8212
+繹	lak	8211
+徼	keeus	8210
+冰	pryng	8210
+冕	mrand	8209
+艾	ngaats	8208
+殯	pins	8207
+悛	con	8207
+烈	rat	8206
+黜	thrut	8202
+鎮	trings	8201
+匠	dzangs	8200
+懲	mydryng	8198
+糴	leeuk	8194
+表	paux	8193
+暱	nyryk	8193
+藉	dzak	8189
+依	yi	8188
+鞭	pen	8186
+佗	lhaai	8182
+佗	lhaais	8181
+瀆	look	8180
+夭	au	8176
+偷	lhoo	8170
+屨	kros	8169
+幕	maak	8169
+昆	kuun	8168
+雄	wyng	8167
+殘	dzaan	8166
+佚	lik	8164
+屏	pengs	8163
+屏	beeng	8162
+推	thuui	8162
+楊	lang	8161
+諱	qhwyis	8160
+員	wyn	8160
+潁	wengg	8159
+郕	deng	8158
+郛	phu	8157
+郟	kreep	8156
+弭	mex	8155
+矜	kyring	8155
+細	sees	8154
+郯	laam	8151
+躒	reeuk	8150
+辠	dzuuix	8149
+朽	qhux	8148
+杼	lyrax	8147
+遲	lyryis	8147
+綏	lhoi	8144
+包	pruu	8138
+曠	khwaangs	8138
+般	praan	8137
+遁	luuns	8137
+蕃	par	8135
+繁	bar	8134
+雅	ngraax	8132
+仰	ngangg	8131
+麇	khrund	8128
+如	nas	8127
+黶	vreemb	8126
+羿	ngees	8126
+拘	ko	8121
+壞	gruuis	8119
+育	juk	8117
+嫁	skraas	8116
+媚	mryis	8114
+桐	loong	8113
+囂	hngau	8112
+蠱	kaax	8111
+覺	kruuk	8110
+旃	tar	8110
+驅	khros	8109
+桃	ylaau	8108
+遽	gas	8108
+距	gax	8105
+惡	a	8104
+棠	daang	8104
+潛	dzom	8103
+選	sons	8102
+頃	khwengg	8102
+貺	qhwangs	8100
+督	tuuk	8099
+罪	dzuix	8098
+殿	dyyns	8098
+巴	praa	8098
+湫	tseux	8097
+晦	hmyyks	8094
+冒	myyk	8092
+僚	reux	8090
+逢	boong	8088
+褚	trax	8088
+逢	broong	8087
+絶	dzot	8086
+飽	pruux	8085
+冑	lyrus	8083
+熊	wym	8082
+忽	hmyyt	8082
+頌	sjongs	8081
+黎	yrii	8079
+欺	khy	8077
+溝	kroo	8071
+寡	kwrax	8069
+念	niims	8068
+彘	lyrets	8066
+億	yk	8065
+貫	kwraans	8065
+妃	phyyis	8064
+賁	bun	8064
+賁	puun	8063
+領	rengg	8062
+亳	baak	8060
+篤	tuuk	8060
+妹	ymyyts	8059
+秩	lyrik	8057
+僭	tsiims	8056
+渾	guun	8054
+牙	ngraas	8053
+墓	ymaaks	8052
+鞏	kongg	8051
+詹	daams	8049
+櫟	lhauk	8046
+畔	baans	8046
+滯	drats	8046
+櫟	reek	8045
+濱	pin	8045
+櫟	reeuk	8044
+卞	brons	8043
+亢	kaang	8042
+肩	keen	8039
+梓	tsyx	8034
+殽	graau	8030
+戲	hngais	8029
+惰	looix	8029
+丑	thrux	8027
+戲	haa	8027
+缺	khwet	8025
+隰	slyp	8024
+攸	liu	8022
+阜	bux	8022
+獵	rap	8020
+醉	tsuts	8018
+菑	tsry	8017
+琴	ygym	8014
+訾	tsex	8013
+落	kyraak	8013
+裔	lats	8013
+旋	swen	8012
+爽	srang	8012
+墮	looix	8011
+吁	hma	8011
+逮	lyyps	8011
+狃	nyrux	8008
+世	thats	8005
+謝	sleaks	8005
+輯	dzyp	8004
+壘	rui	8003
+慼	cuuk	8001
+俾	pex	8001
+溺	neeus	8000
+溺	neeuk	7999
+濯	lyreeuks	7997
+濯	lyreeuk	7996
+汶	myns	7995
+鬻	luk	7994
+耆	gi	7992
+狎	graap	7992
+宛	ond	7990
+潘	phaar	7988
+隊	lyruts	7986
+導	luus	7986
+毒	duuk	7983
+傾	khweng	7983
+羹	kraang	7978
+裨	pe	7976
+髮	pot	7974
+濫	raam	7973
+支	ke	7970
+臾	jo	7969
+陪	byy	7967
+房	ybang	7967
+箴	kim	7966
+狩	stux	7964
+霄	seu	7963
+瓦	ngwraaix	7962
+匪	pyix	7960
+錡	gaix	7959
+錡	ngaix	7958
+奔	pun	7957
+遍	peens	7956
+令	ring	7955
+令	rings	7954
+莘	sring	7954
+露	kyraaks	7952
+疇	dru	7951
+郎	yraang	7950
+繕	dens	7949
+蟜	kaux	7949
+樂	ngrauks	7948
+媯	kwai	7948
+夭	aux	7947
+依	yix	7947
+陘	geeng	7947
+夭	aaux	7946
+甸	liings	7946
+絰	diik	7944
+絞	kreeux	7944
+穨	luui	7943
+紓	mlax	7942
+詰	khit	7941
+盂	wa	7940
+憖	ngryns	7939
+腆	thyynd	7938
+忿	phynd	7938
+壅	qong	7937
+偕	krii	7936
+佚	liik	7935
+邲	bik	7935
+嚭	phryx	7933
+貌	mreeus	7927
+毅	ngyts	7926
+羔	kuu	7925
+佩	byys	7924
+晨	dyn	7921
+倫	kyrun	7919
+配	phyyis	7918
+弊	pets	7917
+谿	khee	7917
+綏	nui	7915
+餼	qhyts	7915
+仰	ngangs	7914
+綏	snui	7914
+矜	kwriin	7914
+恪	khaak	7909
+遁	sjun	7908
+員	wren	7907
+駢	biing	7907
+曼	maan	7907
+繁	boon	7905
+糧	rang	7905
+閻	lam	7902
+醜	thux	7901
+粢	tsyi	7899
+閏	nuns	7899
+厎	tix	7898
+抽	tlu	7897
+瘠	dzek	7896
+囂	ngaau	7895
+頑	ngroon	7895
+咺	qhward	7894
+旃	tan	7893
+融	lung	7893
+拘	koo	7892
+桃	lheeu	7891
+讙	qhon	7891
+姊	tsix	7889
+劫	kap	7888
+寺	sdys	7886
+觀	koon	7885
+頃	khweng	7885
+款	khoond	7885
+卽	tsik	7884
+隗	nguuix	7883
+揮	qhwyn	7882
+枉	qwangg	7882
+昧	muuts	7881
+湫	tsiu	7880
+帑	naa	7880
+湫	ciu	7879
+翦	tsend	7878
+衍	jan	7878
+冒	muuks	7875
+汏	laats	7875
+闔	gaap	7874
+僚	reeu	7873
+婼	hynrak	7873
+邯	gaam	7872
+鄲	taar	7871
+諂	tlamb	7868
+奢	stea	7866
+儒	no	7863
+黎	ryyi	7862
+擾	nu	7858
+錦	kymb	7856
+妹	muuts	7854
+驩	hoon	7852
+僭	crym	7851
+顛	tiing	7850
+藝	ngets	7849
+貫	kjoon	7848
+貫	kjoons	7847
+卓	traauk	7847
+覿	luuk	7845
+餒	nuuix	7844
+慕	maaks	7844
+欣	qhyn	7840
+祗	tyi	7840
+郵	wy	7839
+葵	gwi	7838
+亢	gaang	7837
+氾	phams	7836
+肩	geen	7834
+奄	amb	7830
+攸	lu	7829
+髡	khuun	7828
+搏	paak	7827
+談	laam	7826
+弦	gheen	7825
+菑	tsrys	7824
+麥	mryyk	7824
+婦	byx	7822
+殪	iits	7822
+驂	cuum	7821
+螽	tung	7820
+矯	kaux	7819
+吁	qhwa	7818
+埸	lek	7818
+亹	mynd	7817
+妖	au	7815
+洮	lhaau	7813
+壘	ruix	7810
+惕	lheek	7810
+臼	ygwyx	7809
+彤	luung	7808
+茷	bats	7807
+糞	puns	7805
+汶	muun	7802
+朔	srak	7799
+裨	be	7795
+播	paars	7794
+拒	gax	7793
+亂	rons	7792
+濫	raamb	7792
+濫	raams	7791
+濫	graamb	7790
+簞	taar	7789
+貉	gaak	7785
+疚	kwys	7782
+瓦	ngwraais	7781
+壤	nangg	7781
+萃	dzuts	7781
+津	tsing	7780
+偕	kriix	7779
+匪	phyix	7779
+敗	prats	7777
+稅	lhots	7777
+牽	khiin	7774
+莘	sryn	7773
+鄒	tsroo	7773
+膏	kaau	7773
+戢	tsryp	7772
+壑	haak	7771
+蚤	tsuux	7771
+褐	ghaat	7770
+甸	liing	7765
+隘	vreeks	7764
+餽	gruts	7763
+豺	dzryy	7760
+瞍	soox	7759
+女	nras	7758
+述	mlut	7758
+汙	vvaa	7754
+麻	mraai	7753
+絞	greeu	7751
+弊	bets	7748
+啓	kheex	7741
+醜	shux	7732
+候	goos	7731
+讙	hoon	7722
+營	weng	7721
+壅	qongg	7720
+聰	coong	7707
+俎	tsrax	7705
+絲	sy	7704
+荅	tyyp	7703
+貸	lhyyks	7702
+膚	pra	7700
+杖	drangg	7700
+飯	band	7698
+身	thing	7693
+卓	thraauk	7690
+擾	nux	7689
+衍	jand	7685
+衍	jans	7684
+垣	war	7684
+稻	luux	7684
+鉤	koo	7680
+氾	bam	7678
+皙	seek	7678
+程	lyreng	7674
+熱	nat	7668
+醴	riix	7666
+畀	pits	7665
+亨	phraang	7664
+瑟	srik	7663
+肯	khyyx	7662
+舍	theax	7660
+亹	myyn	7660
+歷	reek	7658
+阿	aai	7658
+洮	laaux	7656
+浮	bu	7656
+奮	pyns	7649
+倚	kai	7648
+附	bos	7641
+貉	mraak	7640
+鹽	lam	7637
+卻	khak	7635
+鐵	lhiik	7634
+稅	lhoots	7632
+稅	lhoot	7631
+盤	baan	7631
+麗	raais	7631
+頭	ndoo	7629
+記	kys	7628
+難	nai	7626
+驚	kreng	7622
+汙	vvaas	7621
+汙	qwa	7620
+最	tsoots	7620
+根	kyyn	7620
+犀	slii	7619
+轉	trond	7617
+膏	kaaus	7616
+兒	nge	7616
+旂	ygyn	7615
+蚤	nytsuux	7614
+蚤	tsruux	7613
+燔	bar	7613
+字	dzys	7613
+徧	peens	7613
+栗	rik	7610
+斧	pax	7609
+沮	tsas	7608
+菽	stuk	7606
+淺	cend	7605
+珠	to	7601
+辜	kaa	7601
+機	kyi	7600
+嚮	qhangs	7598
+託	thaak	7598
+蓄	shuk	7597
+徑	keengs	7596
+暮	maaks	7593
+累	roix	7593
+穴	wiik	7593
+悲	pryi	7591
+脯	pax	7591
+逐	lruk	7589
+筋	kyn	7589
+畫	gwreeks	7586
+摩	maai	7585
+暑	stax	7584
+瘳	hriu	7584
+增	tsyyng	7584
+調	diiu	7582
+貸	lhyyk	7581
+蒼	caang	7580
+組	tsaax	7579
+冥	meeng	7579
+迷	mii	7578
+脈	mreek	7574
+棺	kwaan	7573
+洞	loongs	7572
+貝	paats	7572
+浴	jok	7572
+婢	bex	7571
+弁	brons	7570
+調	diius	7569
+醢	hyyx	7567
+妄	mangs	7566
+刀	taau	7565
+憲	qhar	7565
+茂	mux	7565
+瞻	tang	7564
+膳	dens	7564
+弩	ynaax	7562
+怪	kwryys	7562
+沐	mook	7562
+雪	sot	7560
+傲	ngaaus	7559
+殹	is	7558
+牒	leep	7558
+荅	thyyp	7558
+嶽	ngrook	7558
+荅	tyyps	7557
+累	rois	7556
+雉	lyrix	7556
+汁	kip	7554
+酌	teuk	7554
+秀	lus	7554
+鹽	lams	7552
+寄	kais	7552
+稼	kraas	7551
+巾	kryn	7548
+卷	gwren	7548
+緣	lon	7547
+卦	kwrees	7547
+鼻	bits	7546
+杖	drangs	7543
+矩	kax	7543
+棗	tsuux	7543
+煮	tax	7542
+飯	bons	7541
+炙	teaks	7541
+除	lra	7540
+隆	rung	7538
+百	prak	7537
+濁	drook	7536
+搖	lau	7535
+織	tyks	7535
+租	tsaa	7534
+符	bo	7532
+淺	tseen	7532
+臥	ngoois	7530
+悖	buuts	7529
+阼	dzaaks	7528
+繆	mriu	7528
+倚	qaix	7527
+裹	skooix	7526
+蘭	kyraan	7526
+畫	gwreek	7525
+刃	nyns	7525
+門	myn	7524
+苛	gaai	7524
+寵	rhongg	7521
+麋	mri	7520
+亨	hraang	7519
+亨	qhangg	7518
+枚	myyi	7518
+運	wyns	7516
+算	soons	7514
+孚	phu	7514
+蜀	dok	7513
+麗	rees	7510
+課	khoois	7507
+續	sloks	7507
+憎	tsyyng	7504
+脅	qhap	7502
+悉	sik	7501
+戟	krak	7499
+搖	laus	7498
+搖	leu	7497
+祱	lhots	7494
+返	pand	7493
+真	ting	7492
+簿	baax	7492
+芒	mang	7491
+寫	seax	7490
+纓	eng	7488
+沮	ca	7487
+緣	lons	7486
+沮	dzax	7486
+沮	tsrax	7485
+轉	trons	7484
+馬	mrax	7482
+杯	pyy	7482
+蓄	thruk	7476
+贏	leng	7476
+廄	kus	7475
+雁	ngraans	7474
+嗜	gis	7472
+豚	luun	7472
+腸	lyrang	7470
+漬	dzeks	7468
+臭	thus	7467
+憯	cyymb	7465
+膺	qyng	7465
+憯	cuumb	7464
+釐	ry	7463
+泄	lats	7463
+什	gip	7462
+豢	groons	7461
+澤	lraak	7460
+洛	raak	7460
+銜	graam	7459
+袒	daand	7458
+瞻	tam	7455
+栗	rit	7453
+醬	tsangs	7451
+撓	hngaau	7451
+圓	wren	7450
+抱	buux	7450
+感	kyymb	7448
+粲	caans	7447
+鞫	kuk	7446
+厲	rats	7444
+照	taus	7442
+償	dang	7441
+始	thyx	7440
+棺	kwaans	7440
+虧	khwai	7440
+苛	haai	7439
+頸	geng	7437
+扶	mba	7435
+淳	tun	7434
+松	sjong	7432
+淑	diuk	7430
+好	hux	7429
+霜	srang	7429
+木	mook	7428
+總	tsoongg	7428
+英	vrang	7427
+笥	lhys	7426
+織	tyk	7426
+劾	gyyk	7425
+過	kwai	7424
+譏	kyi	7424
+胄	lyrus	7424
+桂	kwees	7422
+甫	pax	7422
+隅	ngo	7419
+苑	ons	7419
+柄	prangs	7418
+部	boox	7417
+償	dangs	7416
+卵	kyroond	7416
+卷	krond	7415
+撓	neux	7414
+卷	khron	7414
+几	kryix	7414
+卷	gron	7413
+卷	krons	7412
+輪	run	7412
+媵	lyngs	7409
+衝	thong	7408
+踊	longg	7408
+繆	mrius	7407
+繆	mriuk	7406
+趣	co	7405
+轡	pruts	7405
+級	kyp	7404
+燭	tok	7403
+盥	koond	7402
+俞	lo	7400
+駒	ko	7400
+鴻	goong	7399
+喙	qhwots	7398
+枲	syx	7396
+炙	tak	7396
+芒	maang	7394
+鬱	qut	7394
+脊	tsek	7393
+趣	coox	7392
+爨	coons	7392
+趣	cok	7391
+誤	ngwaas	7391
+趣	cos	7390
+嗟	tsea	7389
+續	slok	7386
+凍	toong	7386
+敷	pha	7384
+楹	leng	7383
+銳	lots	7382
+餓	ngaais	7381
+稍	sreeus	7380
+脫	lhoots	7377
+徭	lau	7373
+練	gyreens	7371
+界	kreets	7369
+冊	creek	7368
+吝	myryns	7368
+旨	kix	7367
+牝	bix	7366
+紫	tsex	7366
+笞	tly	7365
+蹶	kwrats	7365
+購	kroos	7364
+焦	tseu	7363
+繡	sius	7362
+赫	hraak	7361
+埋	mryy	7361
+殊	do	7360
+亭	ndeeng	7359
+仞	nyns	7357
+涕	lhiix	7357
+孽	ngat	7355
+哲	tret	7355
+泄	slat	7354
+懸	gween	7351
+騰	lyyng	7350
+甫	prax	7349
+踵	tongg	7349
+蒞	ryps	7348
+含	guum	7348
+械	gryyks	7346
+薑	kang	7344
+逾	lo	7343
+鑿	tsaauk	7341
+汗	gaans	7340
+說	thots	7339
+頊	hngok	7338
+伻	phreeng	7337
+兔	lhaas	7336
+阻	tsrax	7336
+閱	lot	7336
+濕	lhyp	7333
+溢	jyt	7328
+魯	rax	7327
+淳	tund	7325
+淳	dun	7324
+裏	ryx	7321
+雕	tiiu	7321
+蹇	kard	7320
+肺	phoots	7319
+巨	gax	7319
+肺	phots	7318
+齊	dzyis	7317
+枯	khaa	7317
+鳳	byms	7315
+拂	phyt	7314
+弋	lyk	7313
+船	mjon	7311
+減	kryymb	7311
+壇	dand	7311
+柱	trox	7310
+熙	qhy	7309
+漁	nga	7308
+豭	kraa	7307
+綱	kaang	7307
+兌	loots	7305
+腫	tongg	7305
+鑿	dzaauk	7304
+脫	loot	7304
+多	tai	7303
+脫	lhoot	7303
+快	khwreets	7303
+圜	wren	7302
+虔	gran	7302
+圜	gwreen	7301
+幅	pyk	7300
+蒸	tyng	7299
+軒	qhan	7297
+宦	gwraans	7296
+胸	qhong	7294
+摯	tis	7292
+祟	suts	7290
+凍	toongs	7289
+趾	tyx	7287
+樸	pook	7286
+柱	drox	7285
+脂	ki	7285
+裕	jos	7285
+價	kraas	7284
+濕	lhyyp	7284
+巷	groongs	7284
+筵	lan	7281
+弛	lhaix	7279
+絜	geet	7279
+磨	maai	7276
+橐	thaak	7274
+樸	phrook	7273
+磬	kheengs	7272
+勁	kengs	7270
+孽	ngrat	7270
+治	dry	7267
+從	tsongs	7266
+含	guums	7263
+菜	cyys	7263
+乎	ha	7262
+癃	gyrung	7261
+馭	ngas	7258
+裂	rat	7258
+讀	ylook	7258
+蹶	kwat	7256
+胃	wyts	7256
+亞	vraaks	7256
+拂	byt	7253
+沅	ngon	7252
+拂	phut	7252
+逝	dats	7252
+拂	bryt	7251
+準	tund	7249
+園	gwan	7248
+勝	thyng	7247
+猷	ju	7247
+銅	loong	7247
+歡	hoon	7242
+旄	maau	7242
+牖	lux	7241
+幹	kaars	7240
+幅	pryk	7239
+灌	koons	7238
+條	liiu	7238
+蹇	kand	7235
+俯	pox	7233
+齋	tsryyi	7232
+央	ang	7231
+贛	kyymb	7229
+渴	khaat	7228
+值	dryks	7227
+筴	creek	7227
+樓	gyroo	7225
+陋	yroos	7225
+擇	lraak	7224
+酸	soon	7224
+沸	puts	7223
+墜	lyruts	7223
+同	long	7222
+埶	ngets	7222
+濡	ny	7222
+伸	lhin	7221
+繇	lu	7219
+袤	mus	7218
+磨	maais	7215
+筴	kheep	7214
+疵	dze	7214
+肇	lyraux	7213
+萌	mreeng	7212
+沸	put	7210
+籩	peen	7210
+豪	gaau	7209
+債	tsreeks	7206
+飭	tlyk	7205
+彰	tang	7200
+葆	puux	7200
+帷	wri	7199
+攘	nang	7197
+哉	tsy	7193
+詘	khut	7192
+台	ly	7192
+詘	gut	7191
+虜	yraax	7190
+漸	tsam	7190
+裁	dzyy	7189
+腰	eu	7187
+鑒	kraams	7187
+藪	soox	7187
+寐	mits	7186
+騎	gai	7184
+脣	sydun	7184
+觴	lhang	7184
+騎	gais	7183
+梧	ngaa	7183
+昊	guux	7183
+區	kho	7183
+玩	ngoons	7182
+篚	pyix	7181
+遭	tsuu	7181
+乂	ngats	7180
+河	gaai	7179
+恥	thryx	7179
+冗	nongg	7179
+壁	peek	7178
+壇	daan	7178
+漸	dzamb	7177
+漸	dzraam	7176
+何	gaix	7175
+萌	mryyng	7175
+艱	kryyn	7175
+紛	phyn	7175
+誕	laand	7174
+濡	no	7173
+魂	wyyn	7173
+洎	kryps	7171
+陟	tryk	7170
+誥	kuuks	7169
+贓	tsaang	7168
+枕	tumb	7165
+簠	pax	7164
+瓜	kwraa	7163
+域	wryk	7161
+緇	tsry	7161
+遏	aat	7161
+潦	raaux	7160
+鳧	bo	7159
+聃	naam	7159
+洎	gryps	7158
+契	kheets	7158
+殺	thyks	7157
+韍	put	7157
+珍	tryn	7155
+條	lhiiu	7153
+縛	bak	7153
+膝	sik	7151
+醯	hee	7150
+希	qhyi	7150
+悌	liis	7150
+粥	tiuk	7149
+脹	trangs	7148
+旄	maaus	7145
+迹	tsek	7145
+肝	skaan	7143
+措	caaks	7140
+闇	uums	7140
+兕	sjix	7140
+湛	dym	7138
+遵	tsun	7138
+俊	tsuns	7137
+漿	tsang	7135
+抵	tiix	7134
+恣	tsis	7133
+贛	koongs	7132
+祇	te	7132
+敘	slax	7132
+鬯	thrangs	7132
+台	hnyy	7131
+台	lhyy	7130
+雌	ce	7130
+遝	lyyp	7129
+裁	dzyys	7128
+撮	tsoot	7127
+撮	coot	7126
+粥	juk	7124
+供	krong	7122
+跪	goix	7121
+僻	phek	7119
+鵲	cak	7119
+兇	qhongg	7118
+贈	dzyyngs	7118
+孔	khongg	7117
+擯	pins	7117
+紛	phun	7114
+陂	pai	7113
+勒	yryyk	7112
+攘	nangg	7112
+刉	kyi	7111
+炊	thoi	7111
+陣	lyrins	7110
+妬	taaks	7109
+墾	khyynd	7109
+施	thai	7102
+蓬	boong	7102
+翰	gaar	7099
+頤	jy	7098
+繇	lyrus	7098
+銖	do	7097
+祇	kde	7095
+繇	lau	7095
+榭	sleaks	7094
+體	rhiix	7093
+瘥	tsea	7090
+詳	sjang	7090
+湛	tyym	7089
+悍	gaars	7088
+湛	dryymb	7088
+湛	drum	7087
+湛	druumb	7086
+睹	taax	7086
+銘	meeng	7086
+炭	hyngraans	7085
+羸	roi	7084
+齎	tsyi	7082
+籥	leuk	7082
+齎	tsyyi	7081
+矛	mu	7081
+粱	rang	7076
+瑤	lau	7075
+拙	tut	7074
+牂	tsaang	7072
+吹	thoi	7071
+吹	thois	7070
+起	khyx	7069
+雀	tseuk	7069
+植	ndryks	7069
+膠	kriiu	7068
+迫	ypraak	7068
+眚	srengg	7068
+酬	du	7068
+堵	teax	7066
+瘥	dzaai	7065
+莫	maks	7064
+瘥	craais	7064
+綦	gy	7064
+諛	jo	7064
+簪	tsrum	7062
+翰	gaars	7062
+技	grex	7062
+勺	teuk	7062
+寓	ngos	7062
+簪	tsuumb	7061
+跡	tsek	7061
+契	set	7061
+殤	lhang	7061
+契	kheet	7060
+縮	sruk	7057
+廥	kwaats	7055
+縞	kaaus	7054
+閑	graan	7051
+區	oo	7050
+駭	gryyx	7050
+鬲	kyreek	7049
+碩	dak	7047
+事	dzrys	7047
+苴	tsa	7045
+剝	prook	7045
+鉞	wat	7045
+枕	tums	7044
+觶	tais	7041
+莖	greeng	7035
+統	thuungs	7034
+灰	hwyy	7033
+苴	ca	7032
+苴	tsraax	7031
+膠	kriiux	7031
+苴	dzraa	7030
+膠	guu	7030
+盬	kaax	7029
+札	tsreet	7029
+耶	jea	7028
+柯	kaai	7028
+聃	hnaam	7026
+料	reeus	7025
+貣	lhyyk	7023
+笄	kee	7023
+迺	nyyx	7020
+植	ndyk	7020
+梅	myy	7018
+詳	jang	7017
+觸	thok	7016
+究	kus	7014
+供	krongs	7013
+陳	drins	7011
+讞	ngrat	7011
+按	aans	7010
+把	praax	7010
+聾	roong	7010
+喬	nggau	7009
+貪	sruum	7008
+波	paai	7007
+儥	luk	7005
+活	kwaat	7005
+囷	khrun	6999
+提	de	6999
+番	phar	6998
+癉	taans	6998
+爪	tsruux	6998
+番	paar	6997
+藍	gyraam	6997
+暨	gryps	6997
+番	phaar	6996
+菹	tsra	6996
+頒	praan	6996
+扁	peend	6992
+扁	beend	6991
+氐	tii	6990
+閑	green	6990
+悠	liu	6990
+副	phyks	6989
+勺	deuk	6989
+副	phryk	6988
+鬲	kreek	6988
+握	vrook	6988
+逋	paa	6987
+衢	gwa	6986
+把	praas	6985
+鉅	gax	6983
+只	te	6982
+悌	lyyix	6981
+釜	bax	6981
+陂	pais	6980
+狄	theek	6978
+地	lais	6976
+匕	pix	6976
+慧	weets	6976
+癉	taand	6973
+拾	dap	6973
+詭	koix	6972
+頒	byn	6971
+徂	dzaa	6971
+鸞	myroon	6970
+漏	rooks	6967
+鵠	kuuk	6966
+謙	kheem	6966
+悠	lu	6965
+穡	sryk	6965
+羨	slans	6961
+寤	ngaas	6961
+需	sno	6959
+藩	par	6958
+堵	taax	6957
+腊	sak	6957
+跖	tak	6957
+岐	ge	6957
+活	gwaat	6956
+妨	phang	6956
+騁	tlengg	6954
+鵠	guuk	6953
+懈	krees	6952
+錄	yrok	6951
+紹	daux	6951
+雎	ca	6950
+芳	phang	6949
+荼	lha	6949
+渝	lo	6949
+拾	gap	6948
+品	phrymb	6948
+拾	dyp	6947
+卣	lu	6947
+際	tsats	6945
+屑	slyyt	6943
+匜	laix	6940
+消	sau	6939
+提	dee	6938
+甗	ngar	6938
+忒	lhyyk	6934
+塵	dryn	6934
+蠶	dzyym	6933
+葦	wyix	6931
+烹	phraang	6931
+竽	wa	6928
+蔡	cats	6927
+鄩	slym	6927
+貍	pyry	6925
+借	tseaks	6921
+竅	kheeus	6920
+鯀	kuund	6920
+香	qhang	6917
+函	gyym	6916
+尼	nri	6915
+腐	box	6915
+綠	rok	6915
+測	cryk	6914
+外	ngwats	6910
+倒	taaus	6910
+頗	phaai	6910
+除	lras	6909
+項	groongg	6909
+耗	hmaaus	6908
+槐	gruui	6908
+魄	phraak	6908
+切	ciik	6906
+痹	pits	6904
+診	dryns	6903
+匜	le	6903
+欽	khym	6902
+紹	theu	6902
+癰	qong	6902
+欽	khum	6901
+紹	deux	6901
+挈	kheet	6901
+翔	sjang	6900
+缶	pux	6900
+墳	bynd	6900
+昬	hmuun	6899
+俛	mrand	6899
+泥	nii	6899
+蹠	tak	6898
+諭	los	6898
+聽	theng	6896
+穰	nang	6896
+綴	trots	6896
+蟄	drip	6896
+穫	waaks	6895
+聖	thengs	6894
+揆	gwix	6892
+荼	laa	6888
+曆	reek	6887
+巽	soons	6886
+嘗	dang	6884
+鹹	gryym	6884
+廚	dro	6884
+綴	trot	6883
+丸	waan	6882
+雒	raak	6882
+摶	doon	6879
+苞	pruu	6878
+替	hniis	6878
+浚	suns	6877
+俛	pox	6874
+笙	sreng	6874
+斥	thak	6873
+繒	dzyng	6873
+坎	khyymb	6872
+默	myyk	6871
+丸	ghoon	6869
+翠	cuts	6869
+祿	rook	6865
+珪	kwee	6865
+佑	wys	6864
+鼈	pet	6864
+僇	yriuk	6863
+衽	nyms	6863
+僇	yrius	6862
+吊	tiius	6861
+肢	ke	6861
+網	mangg	6861
+倪	ngee	6860
+穫	waak	6858
+鏤	ro	6858
+鰥	kwriin	6856
+聲	theng	6854
+炎	wram	6854
+遜	suuns	6853
+弇	amb	6853
+拱	kongg	6853
+詛	tsras	6853
+圂	guuns	6852
+墳	bun	6851
+覲	gryns	6851
+屠	daa	6850
+槁	khaaux	6849
+稾	kaaux	6847
+黼	pax	6847
+婚	hmuun	6846
+璋	tang	6845
+涂	laa	6844
+燒	hngeu	6843
+燒	hngeus	6842
+恬	leem	6840
+慍	uns	6840
+纍	rui	6839
+泥	nyyix	6838
+泥	niis	6837
+判	phaans	6837
+毆	kho	6836
+借	tsak	6836
+岐	gre	6836
+毆	oox	6835
+版	praand	6835
+甲	krap	6834
+燥	saaux	6833
+霍	hwaak	6833
+刖	ngroot	6832
+熒	weeng	6830
+首	thux	6829
+懌	lak	6829
+闌	gyraan	6828
+僂	rox	6828
+驗	ngams	6827
+警	krengg	6821
+葬	tsang	6817
+窺	khwe	6817
+傑	kat	6817
+步	baas	6816
+腥	seeng	6816
+躁	tsaaus	6815
+殄	dyynd	6813
+渭	wyts	6811
+岸	ngaans	6810
+綰	vvraand	6809
+鏤	roos	6809
+賈	kaax	6808
+函	ygryym	6807
+阪	pand	6806
+劉	ru	6805
+染	ynamb	6804
+飄	pheu	6803
+謚	mlyts	6802
+褭	niiux	6800
+箭	tsens	6800
+曹	dzu	6799
+砥	tix	6799
+勾	koo	6796
+羌	khjang	6795
+胻	gaang	6794
+朐	go	6793
+剽	peux	6791
+八	pret	6788
+毫	gaau	6788
+个	kaais	6788
+躍	leuk	6787
+奎	khwee	6786
+頡	giit	6785
+闢	bek	6784
+貶	premb	6783
+肘	trux	6782
+耨	nooks	6782
+驥	kryis	6780
+坤	khuun	6780
+湖	gaa	6779
+尻	khuu	6777
+弼	bryt	6777
+乳	nox	6774
+顙	saangg	6774
+髀	pex	6772
+聊	riiu	6772
+鰥	kwryyn	6771
+愁	dzriu	6771
+緒	slax	6769
+傑	grat	6768
+酢	caaks	6767
+源	ngon	6767
+輟	trot	6765
+筐	khwang	6763
+創	crang	6763
+懋	mus	6762
+迪	luuk	6761
+衾	khym	6760
+鯉	myryx	6760
+途	laa	6759
+卬	ngaang	6757
+愉	lo	6753
+喻	los	6753
+柴	dzes	6753
+肌	kri	6752
+恩	yyn	6752
+蔥	coong	6751
+凌	ryng	6749
+乳	nos	6749
+係	keeks	6749
+誹	pyi	6748
+勃	buut	6746
+恢	khwyy	6743
+酢	dzaak	6742
+剽	pheus	6742
+竇	looks	6742
+剽	beu	6741
+沛	paats	6740
+侑	wys	6739
+娛	ngwa	6738
+仍	nyng	6738
+菅	kwraan	6737
+豬	tra	6735
+官	kwan	6734
+障	tang	6734
+燎	rau	6734
+狹	greep	6732
+瑣	sooix	6732
+捐	wen	6728
+賽	syyks	6726
+煖	qhwan	6726
+熏	qhwyn	6725
+熏	qhun	6724
+榆	lo	6724
+鶉	dun	6724
+筭	soons	6723
+歟	ja	6723
+盨	srax	6722
+寔	dyk	6719
+犁	ryyi	6718
+舄	slak	6717
+掘	gut	6716
+冪	meek	6715
+創	crangs	6714
+屢	ros	6714
+彈	daar	6713
+編	peen	6712
+珥	nys	6710
+橋	kaus	6710
+擒	gum	6706
+痤	dzooi	6706
+耇	koox	6705
+揲	mlat	6700
+揲	lap	6699
+蠹	taaks	6698
+嫌	geem	6696
+嘻	qhy	6696
+莽	maax	6696
+蚩	thy	6695
+灸	kwys	6694
+韭	skux	6691
+隙	khrak	6691
+豠	dza	6689
+彈	daars	6688
+雙	srong	6688
+牀	dzrang	6687
+婉	ond	6687
+佯	jang	6686
+柞	tsaak	6686
+碧	prak	6685
+障	tangs	6685
+惠	wits	6684
+棲	syyi	6684
+虺	qhwuix	6683
+姚	lau	6683
+晚	mand	6682
+洒	syyrd	6682
+汾	byn	6681
+汲	kyp	6680
+柴	dzree	6680
+作	tsaks	6679
+柴	dzrees	6679
+疽	ca	6679
+亶	taand	6678
+拊	phox	6676
+洋	jang	6676
+檀	daan	6674
+梗	kraangg	6674
+柞	dzaak	6673
+橋	gau	6673
+柞	tsraak	6672
+桓	war	6668
+盆	byyn	6668
+紅	koong	6666
+庖	bruu	6666
+超	thrau	6666
+彄	khoo	6666
+田	ling	6665
+徹	lret	6664
+耜	sjyx	6664
+輅	raaks	6664
+祓	pots	6663
+枳	kex	6660
+卬	ngangg	6660
+鎛	paak	6660
+弟	lix	6659
+偶	ngoox	6659
+斲	trook	6659
+嗌	qek	6658
+家	kra	6657
+零	reeng	6657
+劓	ngrets	6657
+零	riing	6656
+鱗	yryn	6656
+蓼	riuk	6656
+餌	nyx	6655
+倨	kas	6655
+沛	phoots	6655
+蔿	waix	6655
+餌	nys	6654
+伯	praks	6652
+繭	keend	6652
+銀	ngryn	6651
+齧	ngeet	6651
+蠆	hraats	6651
+悶	myyns	6650
+悶	muun	6649
+燎	raus	6649
+潤	nuns	6648
+留	ru	6647
+顆	khooix	6643
+鎰	jyt	6642
+疫	wek	6641
+腳	kak	6639
+逐	lruks	6638
+黻	put	6635
+克	khyk	6633
+纔	dzyy	6631
+纔	sraam	6630
+紅	goong	6629
+洋	sjang	6627
+鹿	rook	6626
+樗	thra	6625
+蹙	tsuk	6625
+夬	kwreets	6624
+鞠	kuk	6624
+彫	tiiu	6624
+渚	tax	6622
+殛	kyk	6622
+聽	lheng	6620
+抗	gaang	6620
+璽	snex	6618
+瘕	kraax	6617
+題	dee	6617
+搢	tsings	6616
+棧	dzraand	6613
+棧	dzraans	6612
+享	qhang	6612
+棧	tsreend	6611
+夬	kweet	6611
+棧	dzreend	6610
+穢	qwats	6610
+輦	rand	6609
+遐	graa	6607
+禪	dars	6604
+吞	lhyyn	6602
+探	lhuum	6602
+妣	pix	6602
+龐	roong	6601
+紡	phangg	6601
+龐	broong	6600
+倡	thang	6599
+贅	tots	6598
+床	dzrang	6598
+鑾	myroon	6597
+場	lyrang	6597
+襦	no	6595
+駑	naa	6594
+淖	thauk	6594
+悟	ngaas	6593
+怯	khap	6593
+揜	amb	6592
+夸	khwraa	6591
+憐	ryyn	6587
+游	ru	6585
+鋚	liiu	6585
+弧	gwaa	6585
+鄣	tang	6584
+扞	gaans	6584
+絺	thri	6583
+恕	hnas	6583
+饌	dzrons	6581
+禺	ngo	6578
+喟	khwryts	6577
+隄	tee	6575
+莽	maangg	6575
+倡	thangs	6574
+琢	trook	6574
+禋	qin	6568
+堊	aak	6567
+輅	ngraaks	6567
+櫜	kuu	6567
+堊	aaks	6566
+輅	graak	6566
+巖	ngraam	6566
+能	nys	6565
+販	pans	6564
+荷	gaai	6563
+構	kroos	6560
+昳	liik	6559
+瑞	dors	6559
+廼	nyyx	6556
+臑	no	6555
+枹	bu	6555
+臑	nuuns	6554
+柩	gwys	6554
+安	an	6552
+陛	biix	6552
+蘧	ga	6552
+刈	ngats	6549
+汾	bun	6548
+三	sums	6547
+蓼	riiux	6547
+霆	leeng	6546
+蒿	haau	6546
+淖	draauk	6545
+袂	mets	6545
+堇	gryn	6545
+固	kas	6543
+懾	tep	6543
+褻	snget	6543
+祓	phut	6542
+乖	kwrii	6542
+填	dryn	6541
+挫	tsoois	6540
+漳	tang	6539
+丐	kaats	6538
+沫	maat	6537
+翳	eets	6536
+殳	do	6535
+癘	myrats	6535
+涇	keeng	6535
+市	dyx	6534
+喪	smang	6533
+系	geeks	6532
+型	gheeng	6530
+煎	tsen	6529
+眡	dix	6526
+唾	thoois	6526
+秬	grax	6526
+梏	kuuk	6526
+毖	priks	6525
+疐	triks	6524
+鴟	thi	6523
+南	nym	6521
+電	liins	6521
+觀	koons	6520
+所	hngax	6519
+滓	tsryx	6518
+纂	tsoond	6514
+袂	kweet	6508
+蹈	luus	6508
+東	tong	6507
+磔	traak	6507
+藜	ryyi	6507
+詈	yrais	6506
+芸	wyn	6506
+填	diing	6504
+艮	kyyns	6504
+縫	bong	6503
+熬	ngaau	6502
+剖	phoox	6502
+遙	lau	6500
+鄣	tangs	6499
+信	thin	6497
+纁	qhun	6497
+洪	goong	6497
+禰	niix	6494
+鶴	gaauk	6494
+耒	ruuis	6491
+荷	gaaix	6490
+罟	kaax	6490
+歐	khro	6489
+夔	grui	6489
+歐	oox	6488
+餔	paa	6488
+轂	kook	6486
+朕	lryngg	6483
+秫	mlut	6483
+脛	geengg	6483
+留	rus	6482
+指	kix	6482
+賴	raats	6482
+釣	teeus	6481
+庳	be	6481
+效	graaus	6480
+愧	kruis	6480
+板	praand	6478
+兆	lraux	6476
+槨	kwaak	6476
+殉	swins	6476
+嬪	bin	6475
+棟	toongs	6475
+蔓	mans	6474
+諒	kyrangs	6473
+枹	pruu	6470
+併	beengg	6469
+芸	wyns	6469
+莞	koon	6468
+銷	seu	6467
+縫	bongs	6466
+噬	dats	6466
+茨	dzi	6465
+泠	reeng	6463
+胾	tsrys	6462
+彗	swets	6462
+饒	ngeu	6459
+僅	gryns	6458
+披	pais	6458
+愨	khrook	6455
+莞	ghoon	6455
+狡	kraaux	6455
+莞	ghroond	6454
+浸	tsyms	6454
+饔	qong	6454
+柤	tsraa	6454
+響	qhangg	6453
+芋	was	6452
+餔	baas	6451
+浩	guux	6451
+羆	prai	6450
+掠	rangs	6449
+戮	riuk	6448
+皞	guux	6448
+駿	tsuns	6445
+捨	lheax	6444
+緦	sy	6443
+溥	phaax	6441
+斁	laaks	6440
+璜	gwaang	6440
+斁	lak	6439
+邁	mraats	6438
+藻	tsaaux	6438
+影	qrangg	6437
+蓐	nok	6437
+尨	mroong	6436
+錐	tui	6435
+製	tets	6434
+瘞	qrets	6432
+茹	na	6431
+浸	cym	6429
+瑚	gaa	6429
+矧	lhynd	6426
+鑠	lhauk	6424
+叢	dzoong	6423
+篡	croons	6422
+脾	be	6422
+詬	koox	6421
+椎	drui	6419
+蕪	ma	6417
+伍	ngaax	6416
+頰	keep	6416
+欬	khyyks	6414
+恙	jangs	6412
+樞	tho	6412
+絡	raak	6411
+蟻	ngaix	6409
+渙	hwaars	6407
+渙	hwaans	6406
+纖	sam	6405
+翩	phen	6405
+蛟	kraau	6403
+篋	kheep	6402
+曩	naangg	6402
+橈	neu	6401
+扑	phook	6401
+涸	gaak	6401
+樞	oo	6399
+披	phai	6397
+馘	kwryyk	6397
+礪	myrats	6396
+庳	mbex	6396
+㝅	kooks	6395
+茹	nax	6394
+縷	rox	6394
+茹	nas	6393
+鄂	ngaak	6393
+鞮	tee	6392
+虫	qhwuix	6389
+畯	tsuns	6388
+拳	khond	6388
+墉	long	6387
+桎	tik	6383
+緯	wyis	6383
+狸	pyry	6381
+行	gangs	6380
+俄	ngaai	6380
+歿	muut	6380
+行	ygrang	6379
+行	grangs	6379
+騶	tsroo	6378
+橈	nyreeus	6376
+詬	hoos	6372
+詬	khroos	6371
+邸	tiix	6369
+瑗	wrans	6369
+橘	kwit	6367
+頯	khrux	6367
+贍	dams	6367
+騏	gy	6365
+掠	rak	6364
+凝	ngryng	6363
+廡	max	6363
+霧	moks	6362
+陬	tsroo	6358
+狡	kreeux	6358
+黿	ngon	6356
+態	hnyys	6355
+詢	sxwin	6355
+踝	grooix	6354
+杏	graangg	6354
+眩	wiin	6354
+貿	mrus	6353
+崙	ruun	6351
+紳	lhin	6350
+惛	hmuun	6349
+閨	kwee	6348
+韶	dau	6348
+湘	sang	6346
+蹄	lee	6346
+椁	kwaak	6346
+竄	coots	6346
+湘	slang	6345
+篇	phen	6342
+聿	wit	6341
+盲	mraang	6340
+諜	leep	6340
+西	syr	6338
+謾	maan	6338
+斟	tym	6337
+籢	ram	6336
+蜃	dynd	6336
+椑	bee	6333
+椑	beek	6332
+跛	pais	6332
+擁	qongg	6331
+扃	kweeng	6331
+詗	qhwengs	6330
+詗	hweengg	6329
+隔	kreek	6328
+觚	kwaa	6327
+逐	druk	6324
+彩	cyyx	6324
+翌	jyk	6323
+爛	gyraans	6323
+嚌	dzyyis	6321
+瞀	mooks	6320
+慚	dzaam	6319
+獲	wraks	6318
+騂	sxweng	6317
+鄀	nak	6317
+底	tiix	6317
+郜	kuuks	6316
+犮	boot	6315
+揭	khats	6315
+祼	koors	6315
+糟	tsuu	6314
+櫛	tsrik	6313
+左	tsaix	6312
+昴	mruu	6312
+猗	qai	6312
+沖	drung	6311
+沖	drum	6310
+啐	cuuts	6308
+崑	kuun	6307
+跛	paaix	6307
+胠	khap	6307
+瞿	kwas	6306
+瞿	gwa	6305
+跂	khex	6305
+緜	men	6305
+假	kraax	6304
+螻	roo	6304
+聽	theengs	6302
+揭	kat	6302
+揭	mygat	6301
+通	thoong	6299
+猗	qaix	6299
+雚	goon	6299
+吠	bots	6299
+傷	thang	6298
+猗	aaix	6298
+猗	ai	6297
+肄	lyts	6296
+證	tyngs	6295
+縵	maans	6293
+惜	sak	6293
+跂	ge	6292
+卮	ke	6291
+甬	longg	6287
+壻	siits	6286
+眇	meux	6285
+騷	suu	6285
+梟	keeu	6284
+除	dra	6283
+氓	mraang	6283
+腎	gind	6282
+琅	raang	6280
+糗	khux	6280
+徠	myryy	6279
+淇	gy	6278
+芬	phyn	6277
+匈	qhong	6273
+遄	dor	6271
+遑	waang	6270
+寵	thongg	6268
+遯	luuns	6268
+拳	nggron	6267
+劇	grak	6266
+麤	caa	6265
+奧	uuks	6263
+麟	ryn	6263
+祐	wys	6262
+涼	kyrang	6262
+殫	taan	6261
+媒	myy	6261
+鶡	gaat	6260
+瓠	waas	6259
+翕	qhyp	6258
+螟	meeng	6258
+鱉	pet	6256
+騫	khran	6256
+怵	tlut	6254
+妙	meus	6253
+孫	suns	6252
+儐	pin	6252
+儐	pins	6251
+榦	kaars	6250
+淹	am	6248
+炮	bruu	6246
+鰌	cu	6246
+劑	dzyyis	6245
+赭	teax	6245
+沂	ngyn	6245
+菟	laa	6245
+藺	myryns	6244
+或	wyk	6243
+勸	khons	6241
+畎	kwiind	6241
+遬	sook	6240
+盎	aangs	6239
+誡	kryyks	6239
+奧	uk	6238
+鷹	qyng	6237
+待	dyx	6236
+糜	ymai	6236
+娣	liix	6235
+杻	nyrux	6234
+瓠	waak	6234
+氓	mryyng	6234
+槃	baan	6233
+臘	raap	6231
+洽	kyyp	6231
+蟲	lrung	6230
+蠲	kween	6229
+老	kyrux	6227
+北	pyk	6226
+患	grons	6226
+曳	lets	6225
+肄	lyps	6223
+媾	kroos	6222
+阨	vreeks	6220
+旆	boots	6220
+梯	lhyyi	6219
+鹵	raax	6219
+繞	ngeux	6219
+潞	kyraaks	6218
+澤	draak	6217
+迭	liik	6217
+嫡	teek	6217
+閼	qas	6217
+馳	lrai	6215
+酣	gaam	6215
+粺	brees	6214
+慾	joks	6214
+麾	hmai	6213
+涿	trook	6212
+茀	pyt	6211
+胎	lhyy	6210
+黽	mreengg	6209
+胤	lyns	6209
+詒	lys	6209
+蝕	mlyk	6208
+劌	kwrats	6208
+襚	sluts	6207
+洽	gryyp	6206
+怒	nax	6205
+姞	grit	6204
+閎	gwryyng	6202
+愷	khyyix	6200
+菲	phyi	6199
+犢	look	6198
+疲	brai	6197
+刑	gheng	6196
+爻	nggraau	6196
+宗	tsung	6193
+柘	teaks	6193
+垢	koox	6193
+墟	kha	6192
+隋	lhoi	6188
+叱	hnit	6188
+釀	nyrangs	6186
+鏡	krangs	6185
+藿	hwaak	6184
+黽	mend	6184
+黽	mind	6183
+郜	kuuk	6183
+諧	gryyi	6182
+蘩	bon	6180
+謳	oo	6179
+緡	mrun	6178
+綿	men	6176
+華	wra	6175
+菲	phyix	6174
+茀	phut	6174
+畋	liing	6173
+亓	gy	6171
+墨	myyk	6170
+痏	wryx	6170
+霤	rus	6170
+袍	buu	6169
+慆	lhuu	6167
+謫	treek	6165
+隋	lhooix	6163
+絮	snas	6162
+龔	krong	6161
+怡	ly	6161
+毛	maau	6160
+鋪	phaa	6160
+噫	y	6160
+虹	nggoong	6159
+袍	buus	6156
+愛	yts	6155
+綌	khrak	6155
+謠	lau	6155
+閽	hmyyn	6155
+灶	tsuuks	6152
+挺	leengg	6151
+聶	tap	6150
+繢	guuts	6149
+絮	hynras	6149
+歠	thot	6149
+醇	dun	6148
+翣	sraap	6148
+阨	vreek	6147
+唱	thangs	6144
+骸	gryy	6143
+鄰	ryn	6142
+奭	lhak	6142
+禳	nang	6141
+毇	hmaix	6139
+饜	em	6139
+扇	lhan	6138
+歆	qhym	6138
+扇	lhans	6137
+聶	nyrap	6137
+詒	lyyx	6136
+懦	no	6136
+詒	lhyys	6135
+觿	qhwe	6132
+觿	wee	6131
+餐	caan	6131
+櫝	look	6131
+呈	lyreng	6128
+迂	wa	6128
+匿	nryk	6127
+鉶	gheeng	6126
+菟	lhaas	6124
+瘧	ngauk	6124
+蓍	sxi	6123
+噫	vryyks	6123
+菟	lhaa	6123
+埽	suux	6123
+蓍	kri	6122
+祔	bos	6122
+葭	kraa	6121
+敺	khro	6121
+謬	mrius	6120
+閼	qan	6120
+軸	lyruk	6118
+鼉	daar	6117
+杵	thax	6117
+邱	khwy	6116
+汭	nyps	6116
+功	kong	6115
+澹	daams	6112
+戕	dzang	6112
+蜂	phong	6109
+遲	lryi	6108
+傭	long	6108
+傭	tlong	6107
+刳	khwaa	6107
+說	thot	6106
+隸	rees	6104
+羯	kat	6103
+裙	gun	6101
+菌	grund	6100
+糈	sax	6099
+賢	gin	6095
+雝	qong	6095
+畛	tyn	6094
+下	gras	6093
+堤	tee	6093
+泯	min	6092
+燧	sluts	6091
+舍	theas	6090
+駱	raak	6090
+坼	thraak	6089
+繚	reux	6089
+旆	buuts	6087
+土	thax	6086
+激	keeuk	6086
+箸	draks	6086
+嗛	graam	6086
+淡	lams	6085
+譟	saaus	6085
+淡	laams	6084
+普	phaax	6084
+孕	jyngs	6084
+貽	ly	6083
+耿	kreengg	6082
+庿	mraus	6081
+煬	langs	6080
+街	kree	6077
+窕	leeux	6077
+儋	taam	6077
+繚	reeu	6076
+繚	reeux	6075
+脰	dooks	6075
+臻	tsring	6075
+喉	goo	6074
+紃	sjun	6074
+堙	qin	6074
+鄄	kin	6074
+鬣	rap	6073
+貽	lys	6070
+蠃	yrooi	6068
+他	thaai	6067
+觀	ykon	6066
+痔	dryx	6066
+限	gryynd	6063
+漱	srooks	6058
+漱	srook	6057
+筥	krax	6055
+陳	lyring	6055
+庾	jo	6054
+疥	ykreets	6053
+怙	gaax	6053
+睆	ghroond	6052
+嘏	kraax	6052
+勝	thyngs	6051
+靳	kyns	6051
+溲	sru	6050
+膾	ykwaats	6050
+溲	srux	6049
+肸	hwrut	6048
+漫	maan	6046
+熨	uts	6045
+瓚	dzaand	6044
+饜	ems	6042
+岳	ngrook	6042
+高	kau	6039
+徒	da	6037
+嗛	kheemb	6037
+頹	luui	6035
+泗	slits	6035
+腋	jak	6034
+緝	cyp	6034
+裝	tsrang	6033
+漫	maans	6033
+虩	qhrak	6032
+湮	qin	6028
+定	tengs	6027
+覽	raamb	6027
+夏	gras	6026
+吐	thaax	6025
+鼷	gee	6025
+範	bamb	6025
+榹	sle	6024
+涓	kween	6021
+先	syns	6020
+擇	draak	6020
+塊	khuuis	6019
+蕙	wiits	6016
+彘	lrats	6015
+賻	baks	6014
+簟	liimb	6012
+畤	tyx	6012
+雹	bruuk	6012
+巫	ma	6011
+憙	qhys	6010
+浦	phaax	6010
+縢	lyyng	6008
+髦	muu	6008
+粉	pynd	6007
+祉	thryx	6005
+絀	stut	6003
+窒	trik	6003
+緘	kryym	6002
+綸	kyrun	6001
+騖	mroks	6000
+天下	lhiing graax	6000
+元年	ngon niing	6000
+左右	tsaaix wyx	6000
+百姓	praak sengs	6000
+即位	tsik wryps	6000
+上書	dangg sta	6000
+士卒	dzryx tsuut	6000
+中國	trung kwyyk	6000
+賓客	pin khraak	6000
+春秋	thun ciu	6000
+列傳	ret drons	6000
+社稷	deax tsyk	6000
+宗廟	tsuung mraus	6000
+車騎	ka gais	6000
+聖人	lhengs ning	6000
+子孫	tsyx suun	6000
+昆弟	kuun lyyix	6000
+父子	mbax tsyx	6000
+不肖	py saus	6000
+世家	lhats kraa	6000
+天地	lhiing laais	6000
+子弟	tsyx lyyix	6000
+功臣	koong gin	6000
+國家	kwyyk kraa	6000
+宗室	tsuung stik	6000
+和親	ghooi cing	6000
+仁義	ning ngais	6000
+壯士	tsrangs dzryx	6000
+婦人	mybyx ning	6000
+樓船	gyroo mjon	6000
+鬼神	kuix mlin	6000
+出入	thut nyp	6000
+文學	myn gruuk	6000
+忠臣	trung gin	6000
+宮室	kung stik	6000
+家室	kraa stik	6000
+蠻夷	mroon lyi	6000
+人民	ning min	6000
+父母	mbax myx	6000
+萬乘	mans mlyngs	6000
+食邑	mlyk qyp	6000
+飲食	qumb mlyk	6000
+兵法	prang pap	6000
+封禪	pong dars	6000
+日月	nik ngwat	6000
+美人	mryix ning	6000
+君臣	ykun gin	6000
+富貴	pyks kuts	6000
+少年	steus niing	6000
+往來	wangg myryy	6000
+父兄	mbax qhwrang	6000
+郡縣	guns gweens	6000
+千乘	ciing mlyngs	6000
+賢人	giin ning	6000
+骨肉	kuut nuks	6000
+親戚	cing cuuk	6000
+賞賜	stangg sleks	6000
+吏民	rys min	6000
+法令	pap myrings	6000
+禮樂	riix ngraauk	6000
+萬物	mans ymut	6000
+四海	slits hmyyx	6000
+山川	sran shun	6000
+昧死	muuts slix	6000
+盜賊	laaus kdzyyk	6000
+萬民	mans min	6000
+女弟	nyrax lyyix	6000
+喟然	khwryts nan	6000
+存亡	dzyyn mang	6000
+本紀	puund kyx	6000
+百家	praak kraa	6000
+忠信	trung snings	6000
+王道	wang kyluux	6000
+男女	nyym nyrax	6000
+禮義	riix ngais	6000
+良久	rang kwyx	6000
+方士	pang dzryx	6000
+王室	wang stik	6000
+禽獸	gum stus	6000
+之子	ty tsyx	6000
+而立	ny ryp	6000
+上下	dangs graax	6000
+賢者	giin teax	6000
+不若	py nak	6000
+國人	kwyyk ning	6000
+不義	py ngais	6000
+有道	wyx kyluux	6000
+無禮	ma riix	6000
+無為	ma wai	6000
+不仁	py ning	6000
+仁者	ning teax	6000
+從事	dzong dzryx	6000
+是非	dex pyi	6000
+大事	laats dzrys	6000
+學者	gruuk teax	6000
+為我	wais ngaaix	6000
+來者	myryy teax	6000
+賞罰	stangg bat	6000
+王命	wang mring	6000
+成功	deng koong	6000
+北面	pyyk mens	6000
+南面	nyym mens	6000
+出奔	thut puun	6000
+非禮	pyi riix	6000
+仁人	ning ning	6000
+東方	toong pang	6000
+文武	myn max	6000
+其餘	gy la	6000
+祭祀	tsets sjyx	6000
+三軍	suum kun	6000
+進退	tsings hnyyps	6000
+城郭	deng kwaak	6000
+所在	hyngrax dzyyx	6000
+山林	sran rym	6000
+人心	ning sym	6000
+善人	dend ning	6000
+四國	slits kwyyk	6000
+與國	jax kwyyk	6000
+甲兵	kraap prang	6000
+來朝	myryy trau	6000
+朝夕	trau sjak	6000
+海內	hmyyx nyyps	6000
+世俗	lhats sjok	6000
+天命	lhiing mring	6000
+王事	wang dzrys	6000
+車馬	shea mraax	6000
+無私	ma syi	6000
+先人	syyn ning	6000
+文章	myn tang	6000
+府庫	pox khaas	6000
+用事	longs dzrys	6000
+南方	nyym pang	6000
+不祥	py sjang	6000
+朋友	byyng wyx	6000
+亡人	mang ning	6000
+戰勝	tars lhyngs	6000
+夫婦	pa mybyx	6000
+比周	bis tiu	6000
+人欲	ning jok	6000
+好惡	huus aaks	6000
+士民	dzryx min	6000
+三年之喪	suum niing ty smaang	6000
+故國	kaas kwyyk	6000
+惡人	aak ning	6000
+中人	trung ning	6000
+人言	ning ngan	6000
+鳥獸	tiiux stus	6000
+三尺	suum thak	6000
+人情	ning dzeng	6000
+國中	kwyyk trung	6000
+法則	pap tsyyk	6000
+大小	laats seux	6000
+前後	dzeen ghoox	6000
+中軍	trung kun	6000
+思慮	sy ras	6000
+庶民	staks min	6000
+敵國	deek kwyyk	6000
+賢良	giin rang	6000
+金石	kym dak	6000
+西方	syyr pang	6000
+門人	myyn ning	6000
+得罪	tyyk dzuuix	6000
+貧賤	bryn dzans	6000
+頓首	tuuns lhux	6000
+鄰國	yryn kwyyk	6000
+神明	mlin mrang	6000
+公室	kjoong stik	6000
+珠玉	to ngok	6000
+寒暑	gaan stax	6000
+名實	meng dik	6000
+辭讓	sly nangs	6000
+不貳	py nis	6000
+度量	daaks rangs	6000
+厚葬	groox tsaang	6000
+三族	suum dzook	6000
+行事	graangs dzrys	6000
+養老	jangg kyruux	6000
+內外	nyyps ngwaats	6000
+敗績	braats tseek	6000
+好學	huus gruuk	6000
+許諾	hngax naak	6000
+先後	syyn ghoox	6000
+水火	stuix hmyyix	6000
+一時	it dy	6000
+假道	ykraax kyluux	6000
+衣冠	yi koon	6000
+往者	wangg teax	6000
+無極	ma gyk	6000
+不辜	py kaa	6000
+下吏	graas rys	6000
+中心	trung sym	6000
+從政	dzong tengs	6000
+立功	ryp koong	6000
+官職	kwaan tyk	6000
+終始	tung lhyx	6000
+盡力	dzind kyryk	6000
+大道	laats kyluux	6000
+吉凶	kit qhong	6000
+好色	huux sryk	6000
+政事	tengs dzrys	6000
+門下	myyn graax	6000
+威儀	ui ngai	6000
+面目	mens muk	6000
+軍旅	kun rax	6000
+恭敬	krong krengs	6000
+富人	pyks ning	6000
+同盟	loong mrang	6000
+至人	tiks ning	6000
+太息	thaats syk	6000
+犧牲	hngai sreng	6000
+家人	kraa ning	6000
+人道	ning kyluux	6000
+先知	syyn tre	6000
+五行	yngaax ygraang	6000
+無異	ma jyks	6000
+天時	lhiing dy	6000
+血氣	hmiik khyts	6000
+無厭	ma ems	6000
+金玉	kym ngok	6000
+百世	praak lhats	6000
+不虞	py ngwas	6000
+功名	koong meng	6000
+眾人	tung ning	6000
+明堂	mrang daang	6000
+年少	niing steus	6000
+明德	mrang tyyk	6000
+境內	krangg nyyps	6000
+知道	tre kyluux	6000
+行道	ygraang kyluux	6000
+言行	ngan graangs	6000
+財用	dzyy longs	6000
+田獵	liing rap	6000
+中道	trung kyluux	6000
+中央	trung ang	6000
+攻戰	koong tars	6000
+民力	min kyryk	6000
+干戈	kaan kooi	6000
+長短	drang toord	6000
+獨立	dook ryp	6000
+自得	dzits tyyk	6000
+鄉人	qhang ning	6000
+不敏	py mryx	6000
+相親	sang cing	6000
+聽命	lheeng mring	6000
+祭器	tsets khryts	6000
+聲色	lheng sryk	6000
+五味	yngaax myts	6000
+顏色	ngraan sryk	6000
+爪牙	tsruux ngraa	6000
+陳人	lyring ning	6000
+寢廟	cimb mraus	6000
+大德	laats tyyk	6000
+虎狼	haax raang	6000
+直言	dryk ngan	6000
+得意	tyyk yks	6000
+勇士	longg dzryx	6000
+勞苦	raau khaax	6000
+上天	dangs lhiing	6000
+聽政	lheengs tengs	6000
+相得	sang tyyk	6000
+日至	nik tiks	6000
+舟車	tu shea	6000
+曲直	khok dryk	6000
+憂色	u sryk	6000
+尊卑	tsuun pe	6000
+孤寡	kwaa kwraax	6000
+衣裳	yi dang	6000
+公門	kjoong myyn	6000
+酒食	tsux mlyk	6000
+廣大	kwaangg laats	6000
+情性	dzeng sengs	6000
+腹心	puk sym	6000
+五聲	yngaax lheng	6000
+乘馬	mlyngs mraax	6000
+成事	deng dzrys	6000
+流水	ru stuix	6000
+得道	tyyk kyluux	6000
+大廟	thaats mraus	6000
+賜爵	sleks tseuk	6000
+相若	sang nak	6000
+死士	slix dzryx	6000
+政令	tengs myrings	6000
+時雨	dy gwax	6000
+置酒	tryks tsux	6000
+夙夜	suk jeaks	6000
+二心	nis sym	6000
+下人	graax ning	6000
+大故	laats kaas	6000
+文繡	myn sius	6000
+大命	laats mring	6000
+周旋	tiu swen	6000
+迷惑	mii wyyk	6000
+讒人	dzryym ning	6000
+窮困	gung khuuns	6000
+子女	tsyx nyrax	6000
+倉廩	caang pyrymb	6000
+封侯	pong goo	6000
+酒酣	tsux gaam	6000
+制度	tets daaks	6000
+非常	pyi dang	6000
+盡忠	dzind trung	6000
+王師	wang sri	6000
+四境	slits krangg	6000
+萬國	mans kwyyk	6000
+失禮	lhik riix	6000
+丘陵	khwy ryng	6000
+不平	py breng	6000
+芻豢	cro groons	6000
+致命	triks mring	6000
+上世	dangs lhats	6000
+法術	pap mlut	6000
+后土	ghoox thaax	6000
+舉國	kjax kwyyk	6000
+得失	tyyk lhik	6000
+胡服	gaa byk	6000
+大體	laats hriix	6000
+略地	kyrak laais	6000
+四面	slits mens	6000
+大成	laats deng	6000
+革車	kryyk shea	6000
+獨行	dook ygraang	6000
+空虛	khoong qha	6000
+公田	kjoong liing	6000
+橫行	gwraang ygraang	6000
+行成	ygraang deng	6000
+來年	myryy niing	6000
+德音	tyyk qym	6000
+宣言	sxwar ngan	6000
+傾覆	khweng phuk	6000
+自剄	dzits keengg	6000
+豪傑	gaau grat	6000
+不才	py dzyy	6000
+刑名	gheeng meng	6000
+必然	pik nan	6000
+後嗣	ghoox slys	6000
+孝弟	hruus liis	6000
+幣帛	bets braak	6000
+同心	loong sym	6000
+公事	kjoong dzrys	6000
+一心	it sym	6000
+離散	rai saans	6000
+至德	tiks tyyk	6000
+聞見	mun keens	6000
+守備	stux bryks	6000
+兼愛	keem yyts	6000
+公家	kjoong kraa	6000
+姦邪	kraan sjea	6000
+出亡	thut mang	6000
+養生	jangg sreng	6000
+大過	laats kwaais	6000
+延年	lan niing	6000
+庸人	long ning	6000
+師徒	sri daa	6000
+未央	myts ang	6000
+朋黨	byyng taangg	6000
+齊民	dzyyi min	6000
+無形	ma gheeng	6000
+布帛	paas braak	6000
+哀樂	yyi raauk	6000
+出走	thut tsoox	6000
+不弔	py tiius	6000
+同類	loong ruts	6000
+被髮	phai pot	6000
+涕泣	lhiix khryp	6000
+下土	graax thaax	6000
+車裂	shea rat	6000
+神人	mlin ning	6000
+已甚	jyx dymb	6000
+尺寸	thak cuuns	6000
+作色	tsaak sryk	6000
+小斂	seux kyrams	6000
+後生	ghoox sreng	6000
+送死	soongs slix	6000
+無疆	ma kang	6000
+溝壑	kroo haak	6000
+桎梏	tik kuuk	6000
+妻妾	cyyi cap	6000
+國故	kwyyk kaas	6000
+刑政	gheeng tengs	6000
+侏儒	to no	6000
+中立	trung ryp	6000
+謝病	sleaks brangs	6000
+沐浴	mook jok	6000
+人倫	ning kyrun	6000
+飛鳥	ypyi tiiux	6000
+人和	ning ghooi	6000
+周流	tiu ru	6000
+治世	lyry lhats	6000
+精兵	tseng prang	6000
+知命	tre mring	6000
+並行	braangg ygraang	6000
+相人	sangs ning	6000
+尊貴	tsuun kuts	6000
+外事	ngwaats dzrys	6000
+聲聞	lheng muns	6000
+禮節	riix tsiik	6000
+南至	nyym tiks	6000
+令德	myrings tyyk	6000
+有身	wyx lhing	6000
+兵甲	prang kraap	6000
+小民	seux min	6000
+將命	tsang mring	6000
+天年	lhiing niing	6000
+齋戒	tsryyi kryyks	6000
+美惡	mryix aak	6000
+異國	jyks kwyyk	6000
+異人	jyks ning	6000
+玩好	ngoons huus	6000
+本末	puund maat	6000
+有服	wyx byk	6000
+拜受	pruuts dux	6000
+狗馬	ykoox mraax	6000
+政教	tengs kraaus	6000
+侵奪	cym yloot	6000
+相印	sangs ins	6000
+肌膚	kri pra	6000
+師旅	sri rax	6000
+太廟	thaats mraus	6000
+不諱	py qhwyis	6000
+不豫	py las	6000
+周行	tiu ygraang	6000
+坐法	dzoois pap	6000
+百穀	praak kook	6000
+王制	wang tets	6000
+待命	dyyx mring	6000
+文辭	myn sly	6000
+田野	liing leax	6000
+大名	laats meng	6000
+博學	paak gruuk	6000
+一匡天下	it khwang lhiing graax	6000
+兒子	nge tsyx	6000
+勞力	raau kyryk	6000
+輿馬	ja mraax	6000
+器械	khryts gryyks	6000
+巡狩	sjun stux	6000
+孤獨	kwaa dook	6000
+有名	wyx meng	6000
+抵罪	tiix dzuuix	6000
+大饗	laats qhang	6000
+道理	kyluux ryx	6000
+進取	tsings cox	6000
+血食	hmiik mlyk	6000
+虛言	qha ngan	6000
+至道	tiks kyluux	6000
+耕稼	kreeng kraas	6000
+後悔	ghoox hmyyx	6000
+名號	meng gaaus	6000
+知言	tre ngan	6000
+除喪	lyra smaang	6000
+鎮撫	trings phax	6000
+弦歌	gheen kaai	6000
+重器	drongg khryts	6000
+執一	tip it	6000
+郭門	kwaak myyn	6000
+至聖	tiks lhengs	6000
+深淵	lhum vviing	6000
+有方	wyx pang	6000
+晝夜	troos jeaks	6000
+憂患	u groons	6000
+吉日	kit nik	6000
+兩端	pyrangg toor	6000
+罔極	mangg gyk	6000
+私門	syi myyn	6000
+妄言	mangs ngan	6000
+福祿	pyk yrook	6000
+事業	dzrys ngap	6000
+枝葉	ke lap	6000
+蓄積	shuk tsek	6000
+私家	syi kraa	6000
+王宮	wang kung	6000
+令名	myrings meng	6000
+苗裔	mau lats	6000
+閨門	kwee myyn	6000
+遠人	wand ning	6000
+死事	slix dzrys	6000
+大風	laats pym	6000
+無邪	ma sjea	6000
+振動	tyn doongg	6000
+室家	stik kraa	6000
+大聖	laats lhengs	6000
+地利	laais rits	6000
+信人	snings ning	6000
+重任	drongg nyms	6000
+挑戰	leeux tars	6000
+六合	kyruk gyyp	6000
+兼人	keem ning	6000
+山陵	sran ryng	6000
+一體	it hriix	6000
+萬歲	mans sxwats	6000
+丘山	khwy sran	6000
+險阻	qhamb tsrax	6000
+符節	bo tsiik	6000
+玉帛	ngok braak	6000
+昏亂	hmuun roons	6000
+情欲	dzeng jok	6000
+委質	qoix trits	6000
+流言	ru ngan	6000
+遷徙	can saix	6000
+長大	drang laats	6000
+水土	stuix thaax	6000
+辭令	sly myrings	6000
+用心	longs sym	6000
+文采	myn cyyx	6000
+夙興夜寐	suk shyng jeaks mits	6000
+五兵	yngaax prang	6000
+設備	hnget bryks	6000
+稱疾	thyng dzik	6000
+姊妹	tsix ymyyts	6000
+不惑	py wyyk	6000
+著書	traks sta	6000
+義兵	ngais prang	6000
+更名	kraang meng	6000
+厚遇	groox ngros	6000
+避席	beks sdak	6000
+竹帛	truk braak	6000
+祖廟	tsaax mraus	6000
+皮弁	bai brons	6000
+當國	taang kwyyk	6000
+治兵	lyry prang	6000
+拾遺	dyp lui	6000
+太牢	thaats ruu	6000
+功勞	koong raau	6000
+兆民	lyraux min	6000
+佩玉	byys ngok	6000
+城守	deng stux	6000
+失職	lhik tyk	6000
+虛辭	qha sly	6000
+成禮	deng riix	6000
+小心	seux sym	6000
+大呂	laats kyrax	6000
+一方	it pang	6000
+內行	nyyps graangs	6000
+至治	tiks lyry	6000
+籩豆	peen doos	6000
+知己	tre kyx	6000
+王國	wang kwyyk	6000
+旨酒	kix tsux	6000
+靈臺	reeng dyy	6000
+上位	dangs wryps	6000
+誹謗	pyi paangs	6000
+顯榮	heend wreng	6000
+無方	ma pang	6000
+斬衰	tsramb cuui	6000
+河山	ygaai sran	6000
+家居	kraa ka	6000
+齊莊	tsryyi tsrang	6000
+黎民	ryyi min	6000
+選擇	sond lyraak	6000
+淑人君子	diuk ning ykun tsyx	6000
+淑人	diuk ning	6000
+惡言	aak ngan	6000
+高明	kaau mrang	6000
+聞人	muns ning	6000
+緇衣	tsry yi	6000
+粱肉	rang nuks	6000
+相知	sang tre	6000
+愚人	ngo ning	6000
+大理	laats ryx	6000
+同道	loong kyluux	6000
+同名	loong meng	6000
+旦日	taans nik	6000
+自反	dzits pand	6000
+施舍	lhai lheax	6000
+中庸	trung long	6000
+群生	gun sreng	6000
+故智	kaas tres	6000
+徼幸	keeu greengg	6000
+大本	laats puund	6000
+大同	laats loong	6000
+喪事	smaang dzrys	6000
+善政	dend tengs	6000
+休息	qhu syk	6000
+主使	tox sryx	6000
+不二	py nis	6000
+騎射	gai mleaks	6000
+白刃	braak nyns	6000
+當道	taang kyluux	6000
+雌雄	ce wyng	6000
+私行	syi ygraang	6000
+勞心	raau sym	6000
+黃鳥	gwaang tiiux	6000
+賓服	pin byk	6000
+稼穡	kraas sryk	6000
+狀貌	dzrangs mreeus	6000
+權勢	gron hngets	6000
+子姓	tsyx sengs	6000
+名譽	meng jas	6000
+出師	thut sri	6000
+于飛	wa ypyi	6000
+相信	sang snings	6000
+成章	deng tang	6000
+大明	laats mrang	6000
+飢渴	kryi khaat	6000
+飛龍	ypyi byrong	6000
+菽粟	stuk sok	6000
+清濁	ceng drook	6000
+正名	tengs meng	6000
+時事	dy dzrys	6000
+斧斤	pax kyn	6000
+國用	kwyyk longs	6000
+約從	qeuks tsong	6000
+游說	yru lhots	6000
+夏令	ghraax myrings	6000
+神靈	mlin reeng	6000
+樹藝	ndox ngets	6000
+鴟夷	thi lyi	6000
+物故	ymut kaas	6000
+服事	byk dzrys	6000
+昭明	tau mrang	6000
+族人	dzook ning	6000
+文武之道	myn max ty kyluux	6000
+征伐	teng mbat	6000
+市朝	ydyx drau	6000
+寢疾	cimb dzik	6000
+奉承	bongg dyng	6000
+多士	taai dzryx	6000
+墳墓	bun ymaaks	6000
+合符	gyyp bo	6000
+發喪	pat smaang	6000
+勃然	buut nan	6000
+蟄蟲	drip lyrung	6000
+粟米	sok miix	6000
+大逆	laats ngrak	6000
+細人	sees ning	6000
+章甫	tang pax	6000
+燕居	eens ka	6000
+厲兵	myrats prang	6000
+俯仰	pox ngangg	6000
+野戰	leax tars	6000
+遠近	wand gynd	6000
+被甲	phai kraap	6000
+自利	dzits rits	6000
+老人	kyruux ning	6000
+百物	praak ymut	6000
+死地	slix laais	6000
+彤弓	luung kwyng	6000
+大家	laats kraa	6000
+危亡	ngoi mang	6000
+棄市	khits ydyx	6000
+飾非	lhyk pyi	6000
+重利	drongg rits	6000
+聚斂	dzox kyrams	6000
+私欲	syi jok	6000
+火齊	hmyyix dzyyis	6000
+陰事	qum dzrys	6000
+軍門	kun myyn	6000
+律令	pyrut myrings	6000
+召見	draus keens	6000
+外人	ngwaats ning	6000
+邑人	qyp ning	6000
+大節	laats tsiik	6000
+近世	gynd lhats	6000
+賓主	pin tox	6000
+覆軍	phuk kun	6000
+瞋目	thing muk	6000
+烈士	rat dzryx	6000
+擅權	dans gron	6000
+異心	jyks sym	6000
+玄鳥	wiin tiiux	6000
+有聲	wyx lheng	6000
+斧鉞	pax wat	6000
+大任	laats nyms	6000
+國法	kwyyk pap	6000
+同行	loong ygraang	6000
+僻陋	phek yroos	6000
+下位	graax wryps	6000
+過期	kwaais gy	6000
+束縛	stok bak	6000
+智慮	tres ras	6000
+大宗	laats tsuung	6000
+多聞	taai mun	6000
+多方	taai pang	6000
+公正	kjoong tengs	6000
+使令	sryx myring	6000
+令聞	myrings muns	6000
+俎豆	tsrax doos	6000
+重寶	drongg puux	6000
+督責	tuuk tsreek	6000
+留意	myru yks	6000
+愛幸	yyts greengg	6000
+奔喪	puun smaang	6000
+遺風	lui pym	6000
+谿谷	khee kjook	6000
+變更	prons kraang	6000
+蒼天	caang lhiing	6000
+私怨	syi ons	6000
+報德	puus tyyk	6000
+兵刃	prang nyns	6000
+先驅	syyn khro	6000
+交友	kreeu wyx	6000
+調和	diiu ghooi	6000
+羽旄	wax maau	6000
+百乘之家	praak mlyngs ty kraa	6000
+年長	niing trangg	6000
+千秋	ciing ciu	6000
+務本	mos puund	6000
+輕車	kheng shea	6000
+載書	tsyyks sta	6000
+疏食	sra mlyk	6000
+朝見	drau keens	6000
+儒術	no mlut	6000
+謳歌	oo kaai	6000
+私事	syi dzrys	6000
+悖逆	buuts ngrak	6000
+列星	ret seeng	6000
+狂夫	gwang pa	6000
+東西南北	toong syyr nyym pyyk	6000
+內省	nyyps sengg	6000
+驕恣	kau tsis	6000
+讒慝	dzryym hnyyk	6000
+奔命	puuns mring	6000
+天官	lhiing kwaan	6000
+四塞	slits syyks	6000
+萬年	mans niing	6000
+鄉曲	qhang khok	6000
+豺狼	dzryy raang	6000
+至言	tiks ngan	6000
+筋骨	kyn kuut	6000
+白黑	braak hmyyk	6000
+疾走	dzik tsoox	6000
+有年	wyx niing	6000
+大武	laats max	6000
+博大	paak laats	6000
+雨露	gwax kyraaks	6000
+里人	ryx ning	6000
+行年	ygraang niing	6000
+習俗	slyp sjok	6000
+群居	gun ka	6000
+累世	roix lhats	6000
+簞食	taar mlyk	6000
+秋毫	ciu gaau	6000
+相率	sang sruts	6000
+循理	slun ryx	6000
+封建	pong kars	6000
+學習	gruuk slyp	6000
+子職	tsyx tyk	6000
+太平	thaats breng	6000
+不軌	py krux	6000
+天民	lhiing min	6000
+惡聲	aak lheng	6000
+會葬	gwaats tsaang	6000
+浮雲	bu wyn	6000
+獲罪	wraak dzuuix	6000
+犯禁	bamb kryms	6000
+燕飲	eens qumb	6000
+水草	stuix cuux	6000
+巖穴	ngraam wiik	6000
+入臣	nyp gin	6000
+腸胃	lyrang wyts	6000
+遺民	lui min	6000
+脩飾	sliu lhyk	6000
+白衣	braak yi	6000
+民事	min dzrys	6000
+廟堂	mraus daang	6000
+請益	cengg qek	6000
+自多	dzits taai	6000
+緩急	waand kryp	6000
+功用	koong longs	6000
+骸骨	gryy kuut	6000
+長樂	drang raauk	6000
+于歸	wa kwyi	6000
+祈福	ygyn pyk	6000
+案兵	aans prang	6000
+善士	dend dzryx	6000
+上國	dangs kwyyk	6000
+讓賢	nangs giin	6000
+讒言	dzryym ngan	6000
+變色	prons sryk	6000
+衡石	graang dak	6000
+相通	sang lhoong	6000
+無恥	ma hynryx	6000
+流行	ru ygraang	6000
+民生	min sreng	6000
+民望	min mang	6000
+壤地	nangg laais	6000
+什一	gip it	6000
+進賢	tsings giin	6000
+相助	sang dzras	6000
+故居	kaas ka	6000
+應對	qyngs tyyps	6000
+凡民	bam min	6000
+傷生	lhang sreng	6000
+疆埸	kang lek	6000
+刀筆	taau prut	6000
+軍功	kun koong	6000
+隱者	ynd teax	6000
+降福	kruungs pyk	6000
+辟地	beks laais	6000
+蹴然	tsuk nan	6000
+臨難	byrum naars	6000
+細民	sees min	6000
+知名	tre meng	6000
+武功	max koong	6000
+正道	tengs kyluux	6000
+有恆	wyx gyyng	6000
+戎車	nung shea	6000
+將事	tsang dzrys	6000
+客禮	khraak riix	6000
+大祥	laats sjang	6000
+壽考	ndux khjuux	6000
+困窮	khuuns gung	6000
+八風	preet pym	6000
+行止	ygraang tyx	6000
+便利	bens rits	6000
+高世	kaau lhats	6000
+驕奢	kau stea	6000
+雲氣	wyn khyts	6000
+雲梯	wyn lhyyi	6000
+遁逃	luuns laau	6000
+變法	prons pap	6000
+萬金	mans kym	6000
+禍亂	gwaaix roons	6000
+甘心	kaam sym	6000
+有形	wyx gheeng	6000
+應變	qyngs prons	6000
+建德	kars tyyk	6000
+寒氣	gaan khyts	6000
+守節	stux tsiik	6000
+好音	huux qym	6000
+唯命是聽	wi mring dex lheeng	6000
+生物	sreng ymut	6000
+北伐	pyyk mbat	6000
+貴幸	kuts greengg	6000
+舊好	gwyx huus	6000
+無妄	ma mangs	6000
+招致	tau triks	6000
+巡守	sjun stux	6000
+繼嗣	kees slys	6000
+經營	keeng weng	6000
+節文	tsiik myn	6000
+白露	braak kyraaks	6000
+愀然	ceux nan	6000
+前行	dzeen graangs	6000
+交臂	kreeu peks	6000
+事實	dzrys dik	6000
+良士	rang dzryx	6000
+方術	pang mlut	6000
+喜色	qhyx sryk	6000
+中正	trung tengs	6000
+閒行	kreens ygraang	6000
+力戰	kyryk tars	6000
+馳道	lyrai kyluux	6000
+刻深	khyyk lhum	6000
+邪氣	sjea khyts	6000
+邦家	proong kraa	6000
+通達	lhoong laat	6000
+貴貴	kuts kuts	6000
+貪戾	hyngruum ryyts	6000
+親近	cing gyns	6000
+致敬	triks krengs	6000
+自適	dzits stek	6000
+自棄	dzits khits	6000
+異道	jyks kyluux	6000
+濁世	drook lhats	6000
+殘賊	dzaan kdzyyk	6000
+歌舞	kaai kymax	6000
+朝聘	drau phengs	6000
+患害	groons gaats	6000
+引領	lind rengg	6000
+好事	huus dzrys	6000
+垂拱	doi kongg	6000
+圖籍	daa dzak	6000
+和合	ghooi gyyp	6000
+名山大川	meng sran laats shun	6000
+中情	trung dzeng	6000
+疾風	dzik pym	6000
+由中	lu trung	6000
+無謂	ma wyts	6000
+泣涕	khryp lhiix	6000
+比物	pix ymut	6000
+故常	kaas dang	6000
+安人	aan ning	6000
+威嚴	ui ngam	6000
+善終	dend tung	6000
+哲人	tret ning	6000
+口腹	khoox puk	6000
+下風	graax pym	6000
+上知	dangs tres	6000
+傳舍	trons lheas	6000
+私利	syi rits	6000
+爭奪	tsreeng yloot	6000
+游學	yru gruuk	6000
+治生	lyry sreng	6000
+明神	mrang mlin	6000
+明器	mrang khryts	6000
+拜謁	pruuts qat	6000
+悖亂	buuts roons	6000
+寒心	gaan sym	6000
+喪祭	smaang tsets	6000
+哀憐	yyi ryyn	6000
+任用	nym longs	6000
+不遜	py suuns	6000
+巧言	khruux ngan	6000
+羽翼	wax jyk	6000
+羽毛	wax ymaau	6000
+禾稼	ghooi kraas	6000
+外心	ngwaats sym	6000
+象箸	slangg draks	6000
+觀兵	ykoons prang	6000
+殊俗	do sjok	6000
+時變	dy prons	6000
+從約	tsong qeuks	6000
+尊師	tsuun sri	6000
+寇讎	khoos du	6000
+周章	tiu tang	6000
+刑賞	gheeng stangg	6000
+大倫	laats kyrun	6000
+反側	pand tsryk	6000
+碩人	dak ning	6000
+直諫	dryk kraans	6000
+甬道	longg kyluux	6000
+出塞	thut syyks	6000
+便宜	bens ngai	6000
+龜策	kwry creek	6000
+權利	gron rits	6000
+戎事	nung dzrys	6000
+崇德	dzrung tyyk	6000
+南面稱孤	nyym mens thyng kwaa	6000
+黨人	taangg ning	6000
+甘苦	kaam khaax	6000
+法式	pap lhyk	6000
+求索	gu sraak	6000
+如雲	na wyn	6000
+天府	lhiing pox	6000
+大經	laats keeng	6000
+几筵	kryix lan	6000
+光明	kwaang mrang	6000
+紀綱	kyx kaang	6000
+會同	gwaats loong	6000
+遲速	lyryi sook	6000
+道不拾遺	kyluux py dyp lui	6000
+相持	sang dry	6000
+猛獸	mraangg stus	6000
+景福	wrangg pyk	6000
+成服	deng byk	6000
+思慕	sy maaks	6000
+圍城	wyi deng	6000
+同居	loong ka	6000
+公車	kjoong shea	6000
+內事	nyyps dzrys	6000
+信用	snings longs	6000
+駿馬	tsuns mraax	6000
+饑饉	kyi gryns	6000
+青衣	ceeng yi	6000
+要塞	qeus syyks	6000
+萬方	mans pang	6000
+舊故	gwyx kaas	6000
+與聞	jas mun	6000
+至仁	tiks ning	6000
+終古	tung kaax	6000
+糟糠	tsuu khaang	6000
+精微	tseng myi	6000
+積怨	tsek ons	6000
+皮冠	bai koon	6000
+故鄉	kaas qhang	6000
+後事	ghoox dzrys	6000
+形相	gheeng sangs	6000
+力田	kyryk liing	6000
+侵削	cym seuk	6000
+仁愛	ning yyts	6000
+不庭	py leeng	6000
+下交	graas kreeu	6000
+一介	it kreets	6000
+玄酒	wiin tsux	6000
+江湖	kroong gaa	6000
+服色	byk sryk	6000
+拊循	phox slun	6000
+怠倦	lyyx grons	6000
+太初	thaats cra	6000
+不腆	py thyynd	6000
+七廟	cit mraus	6000
+交爭	kreeu tsreeng	6000
+變易	prons lek	6000
+要領	eu rengg	6000
+芻蕘	cro ngeu	6000
+知止	tre tyx	6000
+皮幣	bai bets	6000
+溝瀆	kroo look	6000
+林木	rym ymook	6000
+故舊	kaas gwyx	6000
+成德	deng tyyk	6000
+後進	ghoox tsings	6000
+四肢	slits ke	6000
+便辟	ben bek	6000
+發覺	pat kruuk	6000
+寶鼎	puux teengg	6000
+會朝	gwaats drau	6000
+交通	kreeu lhoong	6000
+三官	suum kwaan	6000
+釁鼓	hymruns kwaax	6000
+豪士	gaau dzryx	6000
+失守	lhik stux	6000
+大言	laats ngan	6000
+剛毅	kaang ngyts	6000
+六氣	kyruk khyts	6000
+自卑	dzits pe	6000
+經緯	keeng wyis	6000
+絕世	dzot lhats	6000
+澤梁	lyraak rang	6000
+憲令	qhar myrings	6000
+大略	laats kyrak	6000
+夏屋	ghraax ook	6000
+凡百	bam praak	6000
+重禮	drongg riix	6000
+過聽	kwaais lheeng	6000
+連橫	ran gwraang	6000
+辱命	nok mring	6000
+貧困	bryn khuuns	6000
+誅滅	tro met	6000
+稱制	thyng tets	6000
+白璧	braak pek	6000
+正朔	teng syngrak	6000
+望氣	mang khyts	6000
+昭穆	dau mriuk	6000
+恬淡	leem laams	6000
+史記	sryx kys	6000
+即世	tsik lhats	6000
+動心	doongg sym	6000
+几杖	kryix drangg	6000
+錢財	dzan dzyy	6000
+進言	tsings ngan	6000
+虛靜	qha dzengg	6000
+綱紀	kaang kyx	6000
+知交	tre kreeu	6000
+朝覲	drau gryns	6000
+暴風	baaus pym	6000
+智巧	tres khruux	6000
+敗軍	braats kun	6000
+平生	breng sreng	6000
+平治	breng lyry	6000
+小節	seux tsiik	6000
+佞人	niings ning	6000
+伐柯	mbat kaai	6000
+久遠	kwyx wand	6000
+終朝	tung trau	6000
+怵惕	tlut lheek	6000
+陰謀	qum my	6000
+連和	ran ghooi	6000
+物化	ymut hwraais	6000
+攝行	hnep ygraang	6000
+待罪	dyyx dzuuix	6000
+仁政	ning tengs	6000
+亡命	mang mring	6000
+辭行	sly ygraang	6000
+貪鄙	hyngruum pryx	6000
+行伍	gaang yngaax	6000
+葛藟	kaat rui	6000
+素衣	saas yi	6000
+私有	syi wyx	6000
+洪水	goong stuix	6000
+沒世	muut lhats	6000
+枯槁	khaa khaaux	6000
+朋黨比周	byyng taangg bis tiu	6000
+日新	nik sycing	6000
+勢不兩立	hngets py pyrangg ryp	6000
+分裂	pyn rat	6000
+凶器	qhong khryts	6000
+倚廬	qaix yra	6000
+佳麗	kree rees	6000
+佚樂	lik raauk	6000
+奮擊	pyns keek	6000
+鬚眉	so mri	6000
+褰裳	khran dang	6000
+自視	dzits dix	6000
+盛氣	dengs khyts	6000
+病人	brangs ning	6000
+無告	ma kuuks	6000
+果敢	kooix kaamb	6000
+木石	ymook dak	6000
+期日	gy nik	6000
+戎兵	nung prang	6000
+州里	tu ryx	6000
+合同	gyyp loong	6000
+危行	ngoi graangs	6000
+刑于	gheeng wa	6000
+德行	tyyk graangs	6000
+草木	cuux ymook	6000
+陰陽	qum lang	6000
+道德	kyluux tyyk	6000
+言語	ngan ngax	6000
+衣服	yi byk	6000
+刑罰	gheeng bat	6000
+法度	pap daaks	6000
+利害	rits gaats	6000
+勝負	lhyngs byx	6000
+生死	sreng slix	6000
+騎兵	gai prang	6000
+官府	kwaan pox	6000
+鄉射	qhang mleaks	6000
+按兵	aans prang	6000
+琴瑟	ygym srik	6000
+天下為公	lhiing graax wai kjoong	6000
+小康	seux khaang	6000
+知足	tre tsok	6000
+慈愛	dzy yyts	6000
+驅馳	khro lyrai	6000
+語言	ngax ngan	6000
+齊衰	tsyi cuui	6000
+庠序	sjang slax	6000
+九鼎	kux teengg	6000
+於菟	aa laa	6000
+饔飧	qong suun	6000
+日食	nik mlyk	6000
+陸	ruk	5999
+闚	khwe	5999
+牘	look	5998
+圄	ngax	5998
+灑	sreex	5998
+裼	theeks	5997
+袞	kjuund	5997
+唁	ngrans	5997
+隳	lhoi	5996
+概	kyyts	5996
+奪	loot	5995
+喘	thord	5995
+矰	tsyyng	5995
+祚	dzaaks	5995
+騮	ru	5994
+挑	lhaau	5994
+漕	dzuu	5992
+漕	dzuus	5991
+絀	thrut	5990
+竿	kaar	5989
+伉	khaangs	5989
+綸	kruun	5988
+首	thus	5986
+滔	lhuu	5985
+魁	khuui	5984
+酆	phung	5984
+疋	sra	5982
+疋	phik	5981
+甞	ydang	5979
+湎	mend	5979
+謨	maaks	5979
+癢	jangg	5978
+楯	mlund	5978
+羲	hngai	5977
+嬀	kwai	5976
+鄴	ngap	5973
+菁	tseng	5973
+學	gruk	5972
+裼	sleek	5972
+退	hnyps	5971
+撟	kaux	5971
+芥	kraats	5971
+茈	tsex	5970
+洵	sxwin	5970
+簫	siiu	5968
+見	gens	5967
+見	krens	5967
+殺	sat	5965
+莢	keep	5963
+畤	dyx	5963
+排	bryyi	5963
+銚	leu	5962
+擢	lyreeuk	5961
+飧	suun	5960
+慄	rik	5959
+嘔	oo	5959
+罹	rai	5957
+遹	wit	5956
+內	nyps	5955
+饉	gryns	5950
+宏	gwryyng	5949
+歜	thok	5948
+惇	tuun	5948
+眼	ngryynd	5947
+魁	khuuix	5947
+諷	pyms	5946
+嘔	oox	5946
+吸	qhyp	5945
+嘔	vroo	5945
+邛	gong	5941
+鄄	kwens	5941
+軾	lhyk	5941
+濯	lraauk	5940
+賵	phungs	5938
+邵	daus	5936
+挑	leeu	5933
+挑	leeux	5932
+洧	wryx	5932
+耤	dzak	5931
+挑	lheeu	5931
+糠	khaang	5930
+崖	ngre	5929
+混	kuun	5929
+廓	khwaak	5928
+來	ryks	5926
+來	ryk	5925
+蟬	dar	5925
+瞢	myyng	5925
+瓊	gweng	5925
+健	gars	5924
+菁	tseeng	5924
+愎	bruk	5923
+膽	taamb	5922
+咽	iin	5921
+庾	jox	5921
+釁	hwruns	5920
+煙	iin	5919
+耀	laus	5916
+觜	tse	5915
+賚	ryyks	5913
+瞑	meeng	5913
+棐	pyix	5913
+體	thiix	5911
+軛	vreek	5911
+蛾	ngaai	5911
+叟	soox	5911
+疕	phix	5910
+咽	iins	5908
+齍	tsyi	5908
+茵	in	5907
+竣	cun	5905
+害	gats	5904
+樛	kriu	5903
+懲	dryng	5902
+伺	lhys	5902
+疣	wy	5901
+錙	tsry	5899
+罋	oongs	5899
+暱	nryk	5898
+輻	pyk	5897
+旒	ru	5897
+鋸	kas	5896
+深	thum	5895
+腦	nuux	5895
+剋	khyyk	5894
+楯	tlun	5893
+闞	khaams	5893
+汎	phams	5891
+罍	ruui	5890
+互	ghaas	5888
+呴	qhos	5887
+乍	dzraaks	5887
+呴	koos	5886
+攣	byron	5883
+暢	tlangs	5883
+貜	kwak	5883
+宄	krux	5881
+混	guund	5880
+紵	drax	5880
+噲	khwreets	5880
+誶	suts	5876
+納	nyp	5875
+饙	pun	5874
+櫓	raax	5874
+禍	gwaix	5872
+蓺	ngets	5870
+施	thais	5869
+濾	ras	5867
+沓	lyyp	5866
+杼	lrax	5865
+遲	lryis	5865
+繻	sno	5865
+募	maaks	5864
+池	lrai	5863
+募	praak	5863
+兢	kyng	5863
+粗	caa	5862
+粗	dzaax	5861
+侏	to	5861
+歛	haam	5859
+秣	maat	5859
+軺	dau	5857
+坊	mbang	5856
+錮	kaaks	5856
+仗	drangg	5855
+噲	koot	5855
+仗	drangs	5854
+當	tang	5853
+沱	laai	5852
+袗	tynd	5850
+號	gaau	5849
+聯	ran	5848
+泆	liik	5847
+歛	kyramb	5846
+和	ghoi	5845
+揣	sythrord	5841
+杕	leets	5840
+棐	phyix	5840
+啜	dot	5840
+讂	hweens	5839
+罌	vreeng	5837
+譴	khens	5836
+玦	kweet	5836
+鑰	leuk	5834
+卹	sxwit	5833
+恨	ghyyns	5832
+筍	sxwind	5831
+筍	sxwins	5830
+茝	shyx	5829
+擬	ngyx	5828
+鮪	wryx	5826
+淩	ryng	5825
+核	gryyk	5824
+告	kuk	5823
+矢	thix	5821
+黹	tryix	5821
+褒	puu	5820
+冑	lrus	5819
+曶	hmyyt	5819
+韓	gar	5818
+嘆	hnaar	5817
+狄	thek	5815
+腠	coos	5815
+啜	trot	5815
+丰	phong	5814
+教	skrau	5812
+盉	ghooi	5812
+屍	lhi	5812
+翬	qhwyn	5812
+濟	tsix	5811
+祜	gaax	5810
+睢	qhwi	5810
+遊	ru	5809
+道	lus	5808
+耎	nond	5808
+彘	lrets	5807
+搜	sru	5807
+啼	lee	5807
+畸	kai	5806
+釋	thak	5805
+踦	kaix	5805
+韜	lhuu	5804
+蕤	nui	5802
+秩	lrik	5801
+粹	suts	5801
+葷	qhun	5799
+莠	lux	5798
+羖	kaax	5797
+剌	raat	5797
+闞	haamb	5796
+澗	kraans	5795
+笠	kyryp	5795
+它	thaai	5794
+攫	kwak	5794
+漠	maak	5792
+踦	khai	5792
+榛	tsring	5792
+踦	gaix	5791
+剡	lamb	5791
+古	kax	5790
+尸	thi	5790
+鳶	wen	5788
+庚	krang	5787
+鱣	tran	5786
+苕	deeu	5786
+纏	dran	5785
+但	daand	5783
+繅	tsaaux	5783
+後	ghos	5782
+豻	gaans	5781
+梨	ri	5781
+柟	nam	5779
+鞞	bee	5779
+柟	nyym	5778
+褊	pend	5778
+瀸	tsam	5777
+路	raks	5776
+瓶	beeng	5776
+儲	dra	5776
+僉	kam	5775
+欠	khams	5774
+午	ngax	5772
+灼	teuk	5772
+芍	dauk	5771
+芍	teeuk	5770
+繅	saau	5770
+鴞	wau	5769
+靷	lins	5769
+駁	praauk	5766
+鞞	peengg	5766
+狃	nrux	5765
+睢	ca	5761
+厄	vreek	5760
+睢	sxwi	5760
+楛	gaax	5759
+除	dras	5757
+濯	lreeuks	5757
+濯	lreeuk	5757
+昃	tsryk	5757
+萴	tsryk	5756
+譁	hwraa	5756
+鷙	tits	5755
+鷙	triks	5754
+會	gwats	5753
+穀	kok	5753
+鷙	thrik	5753
+隊	lruts	5749
+滌	liiuk	5746
+芑	khyx	5745
+埴	dyk	5744
+撻	thaat	5744
+孛	buuts	5744
+萴	dzryk	5743
+隤	luui	5743
+軀	kho	5742
+訖	kyt	5738
+涌	longg	5738
+麓	yrook	5737
+楫	tsyp	5736
+廞	qhym	5734
+牷	dzon	5734
+罝	tsea	5734
+戡	trymb	5733
+旟	ja	5733
+拜	pruts	5732
+湆	khryp	5732
+澮	kwaats	5731
+郳	ngee	5731
+枸	kox	5729
+壓	vreep	5729
+枸	koo	5728
+适	kwaat	5727
+絇	go	5726
+澨	dats	5726
+鍭	goo	5725
+塹	cams	5725
+遘	kroos	5724
+勞	rau	5723
+沼	keux	5722
+甕	oongs	5721
+祧	lheeu	5721
+佐	tsais	5720
+朴	phrook	5720
+岡	kaang	5720
+勠	yriu	5720
+掾	lons	5718
+骼	kraak	5718
+掾	lyron	5717
+飴	ly	5717
+圈	kond	5716
+圈	gond	5715
+洹	waar	5715
+堞	leep	5715
+木	ymok	5714
+圈	khron	5714
+菀	ond	5712
+護	waaks	5712
+僨	puns	5712
+懽	koons	5711
+桔	giik	5711
+懽	hoon	5710
+帚	tux	5709
+蘋	bin	5709
+諶	dum	5708
+亥	gyx	5707
+㿉	luui	5707
+隼	sxwind	5707
+駘	lyy	5707
+逡	cun	5706
+窘	grund	5705
+壙	khwaangs	5704
+卒	cut	5703
+礜	jas	5702
+庠	sjang	5701
+㻬	thaa	5700
+瘁	dzuts	5700
+報	pus	5697
+脤	dynd	5696
+枋	pang	5695
+枋	prangs	5694
+敞	thangg	5693
+郄	khrak	5692
+匍	baa	5692
+廬	ra	5691
+伎	gre	5690
+來	myry	5689
+咫	kex	5689
+來	myryks	5688
+來	myryk	5688
+綺	khaix	5687
+皿	mrangg	5685
+火	hmyix	5683
+捍	nggaans	5683
+躋	tsyyi	5682
+鞍	aan	5681
+薰	qhun	5680
+逍	sau	5679
+鎬	gaaux	5678
+悝	ryx	5678
+驁	ngaau	5677
+驁	ngaaus	5676
+飛	pyi	5675
+縈	qweng	5674
+桔	kiit	5674
+睽	khwii	5674
+祈	gyn	5673
+拇	myx	5673
+緶	ben	5672
+淄	tsry	5671
+婼	thrak	5668
+刁	teeu	5668
+曉	hngeeux	5667
+愍	mrynd	5667
+粒	pyryp	5665
+點	teemb	5664
+蜜	mit	5663
+滫	sliux	5661
+歇	qhat	5661
+捉	tsrook	5660
+寂	dziiuk	5659
+慤	khrook	5659
+衎	khaans	5657
+洫	hymrik	5657
+聵	ngruuts	5657
+孝	hrus	5656
+烖	tsyy	5655
+紿	lyyx	5654
+儼	ngamb	5654
+妻	cyi	5652
+苫	stem	5652
+笏	hmyyt	5651
+耽	tyym	5649
+耽	tuum	5648
+姣	kraaux	5648
+蔞	roo	5647
+合	gyp	5646
+壟	rongg	5646
+覩	taax	5646
+單	taar	5643
+捋	root	5643
+琈	bu	5642
+售	dus	5641
+托	thaak	5639
+加	khra	5637
+淪	run	5636
+臊	saau	5634
+族	dzok	5633
+埤	be	5631
+疢	thryns	5631
+楮	taax	5630
+圖	da	5629
+虖	ghaa	5629
+䨼	waaks	5628
+坦	thaand	5628
+睪	lyraak	5627
+絻	muns	5627
+栝	kwaat	5626
+降	krungs	5625
+竝	braangg	5622
+訛	ngwaai	5620
+忝	lhiims	5620
+顫	tans	5619
+鑽	tsoon	5618
+顫	stan	5617
+儼	ngumb	5617
+諼	qhwand	5615
+啻	steks	5615
+臀	dyyn	5615
+孱	dzran	5614
+嫂	suux	5613
+跗	po	5612
+姣	greeu	5611
+袁	wan	5611
+臧	tsang	5610
+睫	tsap	5610
+蜚	byis	5610
+塈	qhyts	5609
+狗	koox	5607
+蹻	kaux	5607
+蹻	kauk	5606
+蹻	gauk	5605
+榖	kook	5605
+愀	ceux	5603
+蠅	myryng	5601
+逼	pryk	5600
+麛	mee	5598
+謑	geex	5597
+丁	teng	5596
+涅	niik	5596
+棫	wryk	5596
+幭	meek	5595
+幭	meet	5594
+鈴	riing	5594
+現	geens	5593
+隴	rongg	5592
+卜	pok	5591
+沾	trem	5591
+沾	theem	5590
+熾	thyks	5589
+裸	rooix	5589
+深	thums	5585
+楣	mri	5585
+話	gwraats	5585
+蝨	srik	5583
+間	kren	5582
+狄	lhek	5582
+柎	po	5581
+嚳	khuuk	5581
+苓	riing	5578
+囹	riing	5577
+甄	kin	5576
+較	kraaus	5576
+濬	sxwins	5575
+塈	gryts	5572
+澶	dan	5570
+敕	tlyk	5569
+敕	hryk	5568
+湯	thang	5567
+勑	hryk	5567
+湯	thaang	5566
+湯	thaangs	5566
+轄	graat	5564
+緅	tsoo	5563
+笑	thaus	5561
+局	gok	5561
+蘄	ykyn	5560
+攻	kong	5559
+蘄	gyn	5559
+馨	heeng	5559
+蘄	ygyn	5558
+鄶	kwaats	5558
+珉	mryn	5557
+鑽	tsoons	5557
+李	ryx	5556
+柎	pox	5556
+柎	bos	5555
+袖	slus	5555
+吟	ngrym	5554
+汋	teuk	5554
+度	daks	5553
+徹	dret	5553
+窞	lyymb	5553
+麴	khuk	5552
+刊	khaan	5550
+邴	prangg	5547
+酅	wee	5546
+訝	ngraas	5545
+路	myraks	5544
+瘍	lang	5544
+齮	ngaix	5544
+后	ghox	5543
+欒	byron	5541
+澣	goond	5541
+侔	mru	5539
+隹	tui	5535
+蕡	bun	5534
+緄	kuund	5533
+檢	kamb	5533
+逐	druks	5532
+敔	ngax	5532
+槀	kaaux	5532
+荑	lii	5532
+梳	sra	5531
+宕	laangs	5528
+笿	raak	5527
+較	kraauk	5527
+蜮	wyyk	5527
+柀	paix	5526
+程	lreng	5525
+娩	mand	5524
+河	ygai	5523
+諫	krans	5523
+娩	mrand	5523
+佻	lheeu	5522
+舒	tha	5520
+遼	reeu	5519
+筆	prut	5519
+覯	kroos	5518
+汋	deuk	5517
+蹕	pit	5516
+觳	gook	5516
+割	kaat	5514
+眥	dzes	5514
+汜	sjyx	5514
+巂	wee	5513
+憑	bryng	5513
+惡	aks	5512
+鼏	meek	5512
+惡	ak	5511
+漂	pheu	5511
+漂	pheus	5510
+耘	wyn	5509
+譙	dzeu	5507
+齕	ghyyt	5507
+譙	dzeus	5506
+糶	lheeus	5505
+姤	kroos	5504
+嫉	dzik	5503
+千	cing	5501
+厚	grox	5501
+大父	laats pax	5500
+王母	wang myx	5500
+世父	lhats pax	5500
+叔父	stiuk pax	5500
+兄弟之子	qhwrang liix ty tsyx	5500
+外舅	ngwaats gux	5500
+外姑	ngwaats kaa	5500
+主人	tox ning	5500
+童子	doong tsyx	5500
+老者	kyruux teax	5500
+男子	nyym tsyx	5500
+女子	nyrax tsyx	5500
+塗之人	laa ty ning	5500
+昨日	dzaak nik	5500
+今日	kum nik	5500
+明日	mrang nik	5500
+不暇	py graas	5500
+無疾	ma dzik	5500
+幾何	kyi gaai	5500
+不足	py tsoks	5500
+當是時	taang dex dy	5500
+自今以往	dzits kum lyx wangg	5500
+鄉也	qhang laix	5500
+俄而	ngaai ny	5500
+未嘗	myts ydang	5500
+有時	wyx dy	5500
+終日	tung nik	5500
+終夜	tung jeaks	5500
+夜半	jeaks paans	5500
+日中	nik trung	5500
+昧旦	muuts taans	5500
+四方	slits pang	5500
+在水一方	dzyyx stuix it pang	5500
+就下	dzus graax	5500
+不安	py aan	5500
+不忍	py nynd	5500
+惻隱	cryk ynd	5500
+懷歸	gruui kwyi	5500
+自怨	dzits on	5500
+耳語	nyx ngax	5500
+謝罪	sleaks dzuuix	5500
+問疾	ymuns dzik	5500
+傳言	dron ngan	5500
+請問	cengg ymuns	5500
+節用	tsiik longs	5500
+庸錢	long tsand	5500
+析薪	se sing	5500
+剪刀	tsend taau	5500
+庖廚	bruu dro	5500
+衡門	graang myyn	5500
+城門	deng myyn	5500
+京師	krang sri	5500
+疾首	dzik lhux	5500
+病心	brangs sym	5500
+流血	ru hmiik	5500
+尸蹶	lhi kwrats	5500
+以為	lyx wai	5500
+嘗試	ydang lhyks	5500
+見其過	keens gy kwaai	5500
+不然	py nan	5500
+大麥	laats mryyk	5500
+五穀	yngaax kook	5500
+豐年	phung niing	5500
+反顧	pand kwaax	5500
+匍匐	baa byyk	5500
+長跪	trangg goix	5500
+砥厲	tix myrats	5500
+救火	skus hmyyix	5500
+張網	trang mangg	5500
+補綴	paax trots	5500
+為稻粉	wai luux pynd	5500
+小雨	seux gwax	5500
+大雨	laats gwax	5500
+大水	laats stuix	5500
+飄風	pheu pym	5500
+霜降	srang kruungs	5500
+地震	laais tyns	5500
+日有食	nik wyx slyks	5500
+月有食	ngwat wyx slyks	5500
+潮水	drau stuix	5500
+日出	nik thuts	5500
+日入	nik nyp	5500
+月光	ngwat kwaang	5500
+星隕	seeng wrynd	5500
+用心一	longs sym it	5500
+坦蕩蕩	thaand laangg laangg	5500
+農夫	nuung pa	5500
+商賈	stang ykaax	5500
+內史	nyyps sryx	5500
+漁者	nga teax	5500
+牧人	myk ning	5500
+使者	sryx teax	5500
+大夫	laats pa	5500
+敵人	deek ning	5500
+刑徒	gheeng daa	5500
+為政	wai tengs	5500
+罰金	bat kym	5500
+誣告	ma kuuks	5500
+聽訟	lheeng sjong	5500
+折獄	dee ngrok	5500
+興師	shyng sri	5500
+先祖	syyn tsaax	5500
+取妻	cox cyyi	5500
+請昏	cengg hmuun	5500
+許嫁	hmax skraas	5500
+請期	cengg ky	5500
+親迎	cing ngrang	5500
+合巹	gyyp kynd	5500
+居喪	ka smaang	5500
+孰與	duk jax	5500
+然後	nan ghoox	5500
+髑髏	dook roo	5500
+總角	tsoongg krook	5500
+食指	slyks mykix	5500
+五藏	yngaax dzaang	5500
+四體	slits hriix	5500
+手足	hnux tsoks	5500
+股肱	kaax kwyyng	5500
+高祖	kaau tsaax	5500
+曾孫	tsyyng suun	5500
+玄孫	wiin suun	5500
+長子	trangg tsyx	5500
+兄弟	qhwrang liix	5500
+諸父	ta pax	5500
+夫人	pa ning	5500
+婚姻	hmuun ing	5500
+宗族	tsuung dzook	5500
+九族	kux dzook	5500
+寡婦	kwraax mybyx	5500
+嬰兒	eng nge	5500
+小人	seux ning	5500
+夫子	pa tsyx	5500
+君子	ykun tsyx	5500
+妻子	cyyi tsyx	5500
+臧獲	tsaang wraaks	5500
+故人	kaas ning	5500
+弟子	liix tsyx	5500
+鄉黨	qhang taangg	5500
+布衣	paas yi	5500
+深衣	lhum yi	5500
+朝服	trau bryks	5500
+匕首	pix lhux	5500
+呼吸	haa qhyp	5500
+牡馬	mux mraax	5500
+牝馬	bix mraax	5500
+牝牛	bix ngwy	5500
+蟋蟀	srit srut	5500
+下車	graax shea	5500
+舟子	tu tsyx	5500
+客館	khraak kwaans	5500
+啟行	kheex gaang	5500
+問津	ymuns tsing	5500
+前驅	dzeen khro	5500
+輜重	tsry drong	5500
+黃金	gwaang kym	5500
+繩墨	mjyng ymyyk	5500
+權衡	gron graang	5500
+受業	dux ngap	5500
+考校	khjuux graaus	5500
+學宮	gruuk kung	5500
+韋編	wyi peen	5500
+篇目	phen muk	5500
+曆象	reek slangg	5500
+俯而視	pox ny dix	5500
+目眩	muk wiin	5500
+流涕	ru lhiix	5500
+啜其泣	dot gy khryp	5500
+汗出	gaans thuts	5500
+咀嚼	dzax dzeuk	5500
+遺矢	lui lhix	5500
+寒慄	gaan rik	5500
+不和	py ghooi	5500
+歸於好	kwyi a huux	5500
+諧和	gryyi ghooi	5500
+不禮	py riix	5500
+延上坐	lan dangg dzooix	5500
+罪己	dzuuix kyx	5500
+歸罪	kwyi dzuuix	5500
+食言	slyks ngan	5500
+受命	dux mring	5500
+為之請	wai ty cengg	5500
+忍恥	nynd hynryx	5500
+默然	myyk nan	5500
+孩提	gyy de	5500
+能言	nyy ngan	5500
+齒更	thyx kraang	5500
+五十	yngaax gip	5500
+七十	cit gip	5500
+年幾何矣	niing kyi gaai qyx	5500
+同年	loong niing	5500
+長乎	trangg ghaa	5500
+無室	ma stik	5500
+父母沒	pax myx muut	5500
+終身	tung lhing	5500
+後世	ghoox lhats	5500
+草莽	cuux maax	5500
+山穴	sran wiik	5500
+堤防	tee mbang	5500
+附庸	bos long	5500
+鄉里	qhang ryx	5500
+投壺	doo gwaa	5500
+馳逐	lyrai lyruk	5500
+逍遙	sau lau	5500
+觀魚	ykoon nga	5500
+好鶴	huux gaauk	5500
+卒爵	tsut tseuk	5500
+笑語	lhaus ngax	5500
+談笑	laam lhaus	5500
+息田夫	syk liing pa	5500
+輕重	kheng drong	5500
+約言	qeuk ngan	5500
+不可不	py khaaix py	5500
+相反	sang pand	5500
+既望	kyts mang	5500
+雞鳴	kee mreng	5500
+江漢	kroong hnaar	5500
+臣妾	gin cap	5500
+須臾	so jo	5500
+規矩	kwe kax	5500
+三光	suum kwaang	5500
+織女	tyks nyrax	5500
+牽牛	khiin ngwy	5500
+大火	laats hmyyix	5500
+流火	ru hmyyix	5500
+營室	weng stik	5500
+月出	ngwat thuts	5500
+閏月	nuns ngwat	5500
+孟春	mraangs thun	5500
+仲春	drungs thun	5500
+季春	kwits thun	5500
+孟夏	mraangs ghraax	5500
+仲夏	drungs ghraax	5500
+季夏	kwits ghraax	5500
+孟秋	mraangs ciu	5500
+仲秋	drungs ciu	5500
+季秋	kwits ciu	5500
+孟冬	mraangs tuung	5500
+仲冬	drungs tuung	5500
+季冬	kwits tuung	5500
+立春	ryp thun	5500
+立夏	ryp ghraax	5500
+立秋	ryp ciu	5500
+立冬	ryp tuung	5500
+日昃	nik tsryk	5500
+東風	toong pym	5500
+南風	nyym pym	5500
+西風	syyr pym	5500
+北風	pyyk pym	5500
+凱風	khyyix pym	5500
+谷風	kjook pym	5500
+甘雨	kaam gwax	5500
+東風解凍	toong pym kreex toong	5500
+蟄蟲始振	drip lyrung lhyx tyn	5500
+魚上冰	nga dangg pryng	5500
+獺祭魚	thaat tsets nga	5500
+平陸	breng myruk	5500
+上流	dangg ru	5500
+大路	laats myraaks	5500
+斥鹵	thak raax	5500
+荇菜	graangg cyys	5500
+種馬	ktongg mraax	5500
+戎馬	nong mraax	5500
+齊馬	dzyyi mraax	5500
+道馬	kyluux mraax	5500
+田馬	liing mraax	5500
+駑馬	naa mraax	5500
+豶豕	byn lhaix	5500
+田犬	liing khwiind	5500
+守犬	stux khwiind	5500
+鼫鼠	dak lhax	5500
+鴛鴦	on aang	5500
+雎鳩	ca ku	5500
+莎雞	sooi kee	5500
+螽斯	tung se	5500
+蕭蕭	siiu siiu	5500
+乘車	mlyng shea	5500
+田車	liing shea	5500
+兵車	prang shea	5500
+大車	laats shea	5500
+後車	ghoox shea	5500
+逆旅	ngrak rax	5500
+造舟為梁	tsuus tu wai rang	5500
+津人	tsing ning	5500
+徒兵	daa prang	5500
+甲士	kraap dzryx	5500
+田畯	liing tsuns	5500
+條桑	liiu saang	5500
+先王	syyn wang	5500
+粢盛	tsyi deng	5500
+諸侯	ta goo	5500
+三農	suum nuung	5500
+園圃	gwan paaks	5500
+閑民	graan min	5500
+不識	py styks	5500
+遺忘	lui mang	5500
+乘之	mlyng ty	5500
+除之	lyra ty	5500
+四時	slits dy	5500
+赤埴	shak dyk	5500
+斑白	praan braak	5500
+切脈	ciik mreek	5500
+大牢	laats ruu	5500
+少牢	steux ruu	5500
+如何	na gaai	5500
+何為	gaai wai	5500
+他日	lhaai nik	5500
+無恙	ma jangs	5500
+嗚呼	aa haa	5500
+兢兢	kyng kyng	5500
+遲遲	lyryi lyryi	5500
+從母	tsong myx	5500
+叔母	stiuk myx	5500
+世母	lhats myx	5500
+外王父	ngwaats wang pax	5500
+外王母	ngwaats wang myx	5500
+屋漏	ook rooks	5500
+應門	qyng myyn	5500
+蕪菁	ma tseng	5500
+襌衣	taar yi	5500
+蔽膝	pets sik	5500
+杯落	pyy kyraak	5500
+伯都	praak taa	5500
+結誥	kiit kuuks	5500
+幘巾	tsreek kryn	5500
+倒頓	taaus tuuns	5500
+蔽雲	pets wyn	5500
+朝陽	trau lang	5500
+夕陽	sjak lang	5500
+濫泉	raam dzar	5500
+沃泉	aauk dzar	5500
+氿泉	krux dzar	5500
+灌木	koons ymook	5500
+蚍蜉	bi bu	5500
+科斗	khooi toox	5500
+蝙蝠	peen pyk	5500
+忸怩	nruk nri	5500
+襤褸	gyraam rox	5500
+棣	lyyps	5499
+蔬	sra	5497
+秭	tsix	5496
+紐	nyrux	5496
+祊	praang	5496
+稺	lyryis	5495
+生	srengs	5495
+皁	dzuux	5494
+湣	mrynd	5493
+藟	rui	5493
+郚	ngaa	5493
+軵	nongg	5491
+觳	khrook	5491
+動	dongg	5490
+窳	jox	5490
+討	thux	5489
+蟀	srut	5488
+鋒	phong	5487
+宰	tsyx	5486
+浣	ghoond	5484
+柚	luks	5483
+前	dzen	5482
+柚	lyruk	5482
+抉	vveet	5482
+擣	tuux	5480
+樵	dzeu	5480
+皓	guux	5479
+樂	rauk	5476
+肫	tun	5476
+樂	ngrauk	5475
+肫	dun	5475
+澶	daans	5473
+沌	duun	5472
+沌	duund	5471
+忱	dum	5470
+甒	max	5469
+咀	dzax	5468
+百	mrak	5466
+黸	yraa	5466
+酤	kaa	5465
+酤	gaax	5464
+罅	hraas	5462
+仿	phangg	5461
+瘳	rhiu	5460
+仿	baang	5460
+像	slangg	5459
+橿	kang	5458
+頻	bin	5458
+臞	gwa	5457
+鼓	kwax	5456
+滂	phaang	5456
+閬	raangs	5455
+疸	taard	5452
+弒	lhyks	5452
+羶	stan	5451
+麀	u	5451
+徽	hmyi	5450
+輈	tru	5450
+旐	lyreux	5449
+郪	cyi	5449
+猨	wan	5448
+男	nym	5447
+糵	ngrat	5447
+凱	khyyix	5447
+匏	bruu	5447
+麃	pau	5446
+麃	braau	5445
+劭	daus	5444
+迅	sings	5444
+佼	kraaux	5443
+軹	kex	5442
+芰	gres	5442
+蟋	srit	5441
+雉	lrix	5440
+隻	tek	5440
+遒	tsu	5439
+絹	kwens	5438
+倗	byyng	5437
+醮	tseus	5436
+靈	reng	5435
+的	teeuk	5433
+畿	gyi	5433
+柶	slits	5431
+訢	qhyn	5431
+薺	dziix	5430
+慘	cyymb	5428
+赦	theaks	5427
+眴	sxwin	5427
+鱄	dond	5426
+鏐	riu	5425
+帝	teks	5424
+饎	shys	5424
+煏	bryk	5423
+腓	byi	5421
+鷇	khooks	5420
+蹴	tsuk	5416
+跨	khwraas	5416
+忻	qhyn	5415
+脆	cots	5415
+鬵	dzym	5414
+廛	dran	5414
+誑	kwangs	5413
+覃	lyym	5412
+仆	phoks	5411
+贄	tis	5411
+揄	lo	5410
+節	tsik	5409
+飾	thyk	5409
+揄	lu	5409
+嫗	qox	5408
+侃	khaand	5408
+嫗	qos	5407
+奐	hwaans	5407
+逗	doos	5406
+籠	rong	5404
+朕	dryngg	5403
+籠	roong	5403
+籠	roongg	5402
+遒	dzu	5402
+邴	prangs	5402
+肨	phroongs	5401
+錘	drois	5399
+幄	vrook	5399
+冤	on	5398
+兆	draux	5397
+掇	trot	5397
+掇	toot	5396
+鍛	toons	5395
+膂	rax	5393
+皇	wang	5392
+鼽	gu	5392
+潢	gwaang	5392
+胞	phruu	5388
+胞	phruus	5387
+輓	mand	5387
+鄗	haauk	5387
+虎	hax	5385
+餕	tsuns	5385
+狁	lund	5384
+敗	brats	5383
+术	mlut	5383
+惻	cryk	5383
+术	lyrut	5382
+保	pux	5381
+暈	wyns	5381
+箘	grund	5380
+尸	thyi	5379
+徯	geex	5379
+腸	lrang	5378
+纊	khwaangs	5378
+稗	brees	5378
+鋁	rax	5377
+訏	qhwax	5376
+訏	qhwa	5375
+紆	qwa	5374
+佴	nys	5374
+羋	mex	5374
+苟	kox	5373
+虡	grax	5373
+坫	teems	5373
+渡	daaks	5372
+墠	dand	5371
+訴	sngaaks	5371
+難	nar	5370
+郝	lhak	5370
+桷	krook	5370
+鬷	tsoong	5370
+難	nars	5369
+白	brak	5369
+郝	shak	5369
+酈	re	5369
+啟	khex	5367
+過	kwais	5365
+愴	crangg	5365
+旻	mryn	5365
+愴	crangs	5364
+跣	syynd	5364
+淅	seek	5362
+擔	dams	5361
+梃	leengg	5361
+瑱	thiings	5361
+勵	myrats	5360
+糲	myraats	5359
+猒	ems	5359
+閜	hraaix	5358
+敵	dek	5355
+猿	wan	5355
+翹	geu	5355
+楬	grat	5352
+楬	khraat	5351
+撥	paat	5350
+鄗	khraau	5350
+撥	baat	5349
+鄗	gaaux	5349
+軼	lik	5349
+擔	taam	5348
+譚	lyym	5348
+奔	puns	5347
+擔	taams	5347
+胄	lrus	5345
+酈	reek	5344
+澡	tsaaux	5343
+培	byy	5342
+哀	yi	5341
+騅	tui	5340
+管	kwand	5338
+毗	bi	5337
+廖	riiu	5337
+鼙	bee	5336
+遞	leex	5335
+逞	threng	5334
+蛤	kyyp	5332
+耄	maaus	5331
+㶕	kreend	5330
+縑	keem	5327
+郊	krau	5326
+窯	leu	5326
+地	les	5325
+蜩	deeu	5324
+軼	liik	5324
+詨	hreeus	5323
+鼃	vvree	5323
+好	hus	5322
+薇	myi	5322
+臍	dzii	5320
+培	boox	5317
+鱄	ton	5317
+捽	dzuut	5317
+婺	moks	5316
+翏	rius	5315
+溱	tsring	5315
+簡	krand	5313
+裡	ryx	5313
+馹	ngit	5313
+控	khoongs	5312
+埃	yy	5310
+儷	rees	5310
+姑	ka	5309
+楅	pyk	5309
+璣	kyi	5306
+吝	ryns	5304
+蠢	thund	5304
+殲	tsam	5304
+痛	thoongs	5303
+襟	krym	5303
+洲	tu	5302
+窌	rus	5301
+株	tro	5300
+湊	coos	5299
+控	khroong	5299
+掃	suux	5299
+犒	khaaus	5299
+椶	tsoong	5298
+軻	khaai	5297
+嚚	ngrin	5296
+寧	neng	5295
+慰	uts	5294
+奕	lak	5294
+毳	cots	5293
+笲	bon	5292
+鋝	rot	5289
+怍	dzaak	5289
+纘	tsoond	5288
+窌	kruus	5288
+曜	laus	5287
+黃	gwang	5286
+徹	thret	5286
+汰	laats	5285
+姪	diik	5284
+反	brand	5283
+各	kak	5283
+翱	nguu	5283
+詠	wrangs	5283
+纑	raa	5282
+莫	mak	5281
+祿	yrok	5281
+塾	duk	5281
+莪	ngaai	5281
+爭	tsreng	5278
+㢑	duui	5278
+碎	suuts	5277
+亮	kyrangs	5277
+本	pund	5276
+巿	put	5276
+刎	mund	5275
+侖	run	5273
+廊	raang	5273
+譆	qhy	5273
+式	thyk	5271
+晜	kuun	5271
+阤	lyraix	5271
+荐	dzyyns	5271
+速	sok	5270
+桃	laau	5270
+鈇	pa	5270
+膜	maa	5269
+奕	jak	5269
+稌	lhaax	5268
+閾	qhwryk	5267
+衞	wrats	5267
+姱	khwraa	5265
+泮	phaans	5263
+作	tsak	5262
+尊	tsun	5262
+閈	gaans	5262
+漾	jangs	5261
+奚	ge	5260
+韔	thrangs	5260
+汰	thaats	5260
+懷	grui	5258
+閹	amb	5258
+簧	gwaang	5257
+廁	cryks	5257
+郁	qwyk	5253
+叩	khoox	5253
+聽	thengs	5252
+黎	rii	5251
+闉	qin	5251
+橛	gwat	5250
+通	thong	5249
+邅	tran	5249
+弄	roongs	5249
+泛	pamb	5246
+叫	kiiuks	5246
+妘	wyn	5246
+泛	phams	5245
+那	naai	5245
+袪	khas	5242
+邦	prong	5240
+芼	maaus	5240
+鍚	lang	5239
+妹	myyts	5238
+廝	se	5238
+賈	ykax	5237
+薜	beeks	5237
+改	kjyx	5236
+弑	thyks	5236
+薜	preek	5236
+頎	gyi	5236
+盼	phriins	5235
+荔	rees	5234
+墓	maaks	5233
+稠	driu	5233
+机	kryi	5233
+麢	reeng	5232
+絃	gheen	5231
+窅	eeux	5230
+鐃	nyreeu	5229
+屎	qhi	5228
+屎	lhix	5227
+羝	tii	5226
+試	thyks	5225
+縣	gwen	5224
+甑	tsyngs	5224
+睿	wins	5222
+訽	hoos	5222
+卯	mrux	5221
+搆	kroos	5221
+祏	dak	5218
+賊	kdzyk	5215
+罘	by	5215
+詞	sly	5214
+萑	goon	5212
+箙	byk	5211
+頎	khyynd	5211
+鬚	so	5211
+脀	tyng	5210
+琴	gym	5209
+桴	bu	5209
+藐	mraauk	5208
+繄	ii	5208
+柝	thaak	5207
+餞	dzend	5207
+𥯤	wyix	5204
+黍	thax	5203
+峻	suns	5203
+霽	tsyyis	5202
+撞	droong	5202
+孳	tsy	5202
+渥	vrook	5201
+墜	lruts	5200
+扱	cryyp	5200
+晏	vrans	5199
+扱	qhyp	5199
+撰	dzrond	5199
+獨	dok	5198
+茱	do	5197
+萸	jo	5195
+笱	koox	5194
+肇	lraux	5193
+財	dzy	5192
+再	tsys	5192
+蟲	drung	5192
+皂	dzuux	5192
+獻	sngar	5189
+隈	uui	5189
+氛	phyn	5189
+斛	gook	5188
+萑	tui	5187
+蹊	gee	5187
+貊	mraak	5186
+餟	trots	5185
+糯	noons	5183
+褰	khran	5183
+澤	drak	5181
+鑪	yraa	5181
+厤	reek	5181
+騑	phyi	5181
+腕	oons	5180
+馳	drai	5179
+載	tsyx	5178
+房	bang	5178
+宙	lyrus	5178
+盜	laus	5176
+豕	thaix	5176
+瘙	suus	5176
+濩	waak	5176
+痿	qui	5175
+轍	lyret	5175
+凰	waang	5174
+棼	bun	5174
+馴	sjun	5172
+那	naar	5172
+憤	bynd	5172
+說	lhoot	5172
+膴	max	5171
+膴	ma	5170
+膴	maa	5169
+翥	tas	5168
+郎	raang	5167
+貢	kongs	5165
+絝	khwaas	5165
+濩	vvraak	5163
+瞫	lhymb	5163
+輸	tho	5161
+藐	meux	5159
+鴦	aang	5158
+陌	mraak	5157
+逃	lau	5156
+畦	gwee	5156
+登	tyng	5154
+攖	eng	5154
+拯	tyngg	5153
+達	lat	5152
+戒	kryks	5152
+羞	thu	5152
+骭	graans	5152
+頂	teengg	5152
+檻	graamb	5151
+珧	lau	5150
+綪	tsreeng	5149
+祲	tsym	5149
+孥	naa	5149
+蒺	dzik	5147
+弟	lyix	5146
+弟	lis	5146
+燕	en	5146
+茭	kraau	5146
+撤	lyret	5146
+寇	khos	5145
+茭	graaux	5145
+槥	wrets	5144
+緹	theex	5143
+霓	ngeet	5142
+寮	reeu	5141
+鉦	teng	5140
+蕉	tseu	5140
+猩	sreng	5138
+鳲	lhi	5138
+殞	wrynd	5138
+葉	thap	5137
+紘	gwryyng	5137
+工	kong	5136
+綪	ciings	5136
+溉	kyyts	5132
+沽	kaa	5132
+眄	meens	5129
+孳	dzys	5129
+截	dzeet	5128
+俠	geep	5126
+科	khooi	5126
+窈	eeux	5124
+朞	ky	5124
+很	gyynd	5124
+喪	smangs	5123
+鬐	gi	5122
+穗	swits	5121
+叛	bans	5120
+低	tii	5120
+桓	wan	5119
+客	khrak	5119
+陣	lrins	5119
+柢	tiis	5119
+左	tsais	5117
+太	thats	5116
+氛	phun	5116
+挹	qip	5115
+瑰	kuui	5115
+俶	thiuk	5114
+俶	thuk	5113
+蔟	cooks	5113
+滕	lyng	5111
+寶	pux	5110
+繇	lrus	5110
+芷	shyx	5110
+汔	hyt	5110
+內	nyp	5109
+稽	ki	5109
+迄	hyt	5109
+撲	phook	5108
+闡	thard	5107
+交	kreu	5106
+沬	myts	5105
+沬	hmyyts	5104
+沬	muuts	5103
+聳	songg	5103
+炭	sraans	5101
+傴	qox	5101
+儕	dzryyi	5101
+慨	khyyts	5100
+兜	too	5099
+燿	laus	5098
+布	pas	5096
+酳	lyns	5096
+存	dzyn	5093
+噴	phyyn	5092
+鶩	mook	5092
+拜	proots	5091
+遲	dryi	5090
+鞎	gyyn	5090
+踞	kas	5090
+蔟	cook	5088
+椷	gryym	5087
+當	tangs	5085
+代	lyks	5085
+窶	grox	5085
+芾	poots	5084
+錞	dun	5083
+瘻	roos	5081
+樽	tsuun	5081
+堯	ngeu	5080
+襡	dok	5080
+嘉	krai	5079
+襡	dook	5079
+莅	ryps	5079
+儛	kymax	5078
+膿	noong	5076
+幬	dru	5076
+臼	gwyx	5075
+禿	thook	5075
+跋	paat	5075
+啄	trook	5074
+捶	toix	5073
+暴	baus	5072
+倕	doi	5072
+挩	lhots	5071
+芾	puts	5071
+摧	dzuui	5071
+海	hmyx	5070
+挩	loot	5070
+滸	haax	5070
+斝	kraax	5069
+辟	beks	5069
+賢	gins	5068
+高	kaus	5067
+蓏	rooix	5067
+鏘	cang	5067
+辟	pheks	5067
+辟	phek	5066
+鴛	on	5065
+斿	lu	5064
+斿	ru	5063
+幬	duus	5063
+逑	gu	5062
+臚	ra	5061
+廣	kwangg	5060
+蔡	sat	5060
+蔡	cets	5060
+輸	thos	5060
+搔	suu	5059
+沽	kaax	5059
+康	khang	5058
+複	puk	5058
+錞	duuis	5058
+柷	thuk	5057
+奪	lots	5056
+他	thai	5056
+摽	peu	5056
+貂	teeu	5052
+鼠	thax	5051
+刌	cuund	5050
+睨	ngees	5049
+狙	ca	5047
+匐	byyk	5047
+踣	byyk	5046
+昵	niix	5044
+虘	dzaa	5043
+聽	lhengs	5041
+矇	moong	5041
+通	lhong	5039
+跋	baat	5038
+經	keng	5037
+歃	srap	5037
+液	jak	5036
+坐	dzoix	5035
+薌	qhang	5035
+䍸	paak	5034
+藹	aats	5033
+猾	gruut	5032
+還	wren	5031
+還	wrens	5031
+暖	qhwan	5031
+定	deng	5030
+定	dengs	5030
+軨	reeng	5030
+蕩	thaang	5029
+欄	gyraan	5028
+口	khox	5027
+玕	kaan	5027
+恂	sxwin	5027
+僈	mraans	5026
+干	kan	5025
+蘞	ramb	5025
+鑣	pau	5024
+繳	keuk	5023
+憍	kau	5022
+蚓	lind	5022
+蜺	ngee	5021
+蜺	ngeet	5020
+摽	beux	5019
+鸞	roon	5018
+佳	kree	5018
+摽	phreeu	5018
+霖	rym	5018
+擇	drak	5017
+睘	gweng	5017
+觀	ykons	5015
+都	ta	5015
+笫	tsrix	5015
+倖	greengg	5014
+彘	drats	5013
+璿	swen	5013
+研	ngeen	5012
+綢	driu	5008
+孤	kwa	5006
+祖	tsax	5005
+皎	keeux	5005
+迨	lyyx	5005
+檄	geeuk	5004
+獎	tsangg	5004
+骹	khreeu	5003
+骹	greeux	5002
+覈	greeuk	5001
+送	songs	5000
+和	ghois	4998
+噎	iik	4998
+稚	lyryis	4998
+淒	cyyi	4997
+闋	kwiit	4996
+闋	khwiit	4995
+儵	lhiuk	4994
+御	ngras	4993
+稔	nimb	4993
+狐	gwa	4992
+琱	tiiu	4992
+輜	tsry	4991
+岱	lyyks	4989
+憊	bryyks	4988
+庀	phix	4987
+怒	nas	4986
+賃	nyryms	4986
+肂	slyts	4985
+晞	qhyi	4984
+教	kraus	4983
+毓	juk	4982
+挐	nyra	4982
+害	gat	4980
+薤	gryyts	4980
+漷	khwaak	4980
+豶	byn	4979
+恫	loongs	4979
+擊	kek	4978
+𧣨	tais	4978
+紼	put	4978
+煇	qhwyn	4976
+箠	toix	4976
+草	cux	4975
+垠	ngryn	4975
+惴	tors	4975
+歌	kai	4974
+澤	lyrak	4973
+芩	gym	4972
+酋	dzu	4972
+形	gheng	4970
+藕	ngoox	4970
+曾	tsyng	4969
+憧	thong	4969
+桶	longg	4967
+恫	lhoong	4966
+察	cret	4965
+墮	thoi	4965
+鏃	tsook	4965
+騩	kruis	4965
+漉	rook	4962
+洿	vvaa	4962
+彪	priu	4962
+蔣	tsang	4961
+狷	kwens	4961
+螭	hrai	4960
+旦	tans	4959
+腨	dond	4959
+雋	dzond	4958
+縕	uun	4958
+走	tsox	4956
+冘	lu	4956
+頷	ghuumb	4956
+艘	suu	4955
+胡	ga	4954
+醪	yruu	4954
+抒	mlax	4954
+丁	treng	4953
+果	koix	4953
+勖	hmuk	4953
+盱	qhwa	4953
+傒	gee	4953
+朗	raangg	4952
+衙	nga	4952
+媿	kruis	4951
+背	pyks	4950
+濯	draauk	4950
+藏	dzang	4949
+旂	gyn	4949
+妥	hnuui	4949
+琥	haax	4948
+弈	jak	4948
+揗	mlund	4947
+半	pans	4946
+麕	krun	4946
+鳥	tiux	4945
+汩	kuut	4945
+挐	nyraa	4945
+汩	guut	4944
+芟	sraam	4944
+光	kwang	4943
+槍	cang	4943
+預	las	4940
+傍	baang	4940
+抶	tlik	4940
+鈹	phai	4940
+伍	yngax	4936
+蔣	tsangg	4936
+駔	dzaax	4935
+鄔	as	4935
+鵒	jok	4935
+㝬	gaa	4934
+孑	ket	4933
+邿	sty	4931
+濤	duu	4931
+巍	ngui	4931
+祭	tsrets	4930
+陴	be	4930
+麑	ngee	4928
+玃	kwak	4927
+傍	praang	4927
+禬	kwaats	4927
+汪	qwangg	4927
+郇	sxwin	4927
+體	thix	4926
+孀	srang	4926
+泓	vvryyng	4926
+閟	priks	4924
+泊	baak	4923
+懟	dryps	4923
+爾	nyrd	4922
+邗	kaan	4922
+螫	lhak	4921
+叡	wins	4921
+飫	os	4921
+犴	ngaans	4920
+貙	thro	4920
+鑊	waak	4919
+鄟	ton	4919
+解	krex	4918
+煌	waang	4918
+虻	mraang	4917
+暆	lai	4916
+弩	naax	4915
+瀨	yraats	4914
+慊	kheemb	4914
+虒	sle	4914
+蚡	bun	4914
+勞	raus	4913
+娥	ngaai	4913
+柙	graap	4912
+薄	bak	4911
+万	mans	4911
+匽	ans	4910
+佗	thaai	4909
+瘢	baan	4909
+邗	gaan	4909
+華	wras	4908
+華	hwra	4908
+佗	thaais	4908
+怛	taat	4908
+酖	dryms	4908
+獲	wrak	4907
+芟	sraams	4907
+魅	mryts	4907
+阱	dzengg	4906
+嫳	pheet	4906
+儇	qhwen	4905
+譎	kwiit	4905
+疝	sraans	4904
+學	gruks	4903
+琰	lamb	4903
+偷	thoo	4902
+葺	cyp	4902
+逵	gru	4902
+嗑	gaap	4901
+辦	breens	4901
+嗑	hraap	4900
+弢	lhuu	4900
+加	krai	4899
+鄅	wax	4899
+諄	tun	4898
+歂	don	4898
+瀹	leuk	4897
+孩	gyy	4897
+恚	qwes	4896
+剔	lheeks	4895
+跳	leeu	4895
+剔	lheek	4894
+瘛	geets	4892
+韠	pit	4892
+葢	kaats	4891
+妻	cyis	4890
+僮	doong	4890
+滎	weeng	4889
+慊	kheep	4889
+飪	nimb	4889
+鵝	ngaai	4889
+虢	kwrak	4888
+杼	drax	4888
+遲	dryis	4888
+瞞	moon	4888
+汧	kheen	4887
+禜	wrengs	4887
+綏	thoi	4886
+蒹	keem	4885
+襃	puu	4885
+邀	qeu	4881
+鸜	gwa	4881
+度	dak	4880
+僕	bok	4880
+趯	lheeuk	4880
+瞋	thing	4878
+闈	wyi	4878
+災	tsy	4875
+認	nyns	4874
+澆	keeu	4874
+豳	pryn	4873
+迋	kwangs	4872
+衿	krym	4871
+饁	wap	4871
+孜	tsy	4870
+蕘	ngeu	4870
+降	grung	4869
+斄	ry	4869
+斄	hryy	4868
+泝	sngaaks	4868
+貪	srum	4867
+鯉	ryx	4867
+衙	ngraa	4867
+犖	raauk	4867
+檟	kraax	4867
+羭	lo	4866
+痍	lyi	4865
+稀	qhyi	4864
+縣	gwens	4863
+偉	wyix	4863
+貨	hwais	4862
+鄔	aax	4862
+更	krang	4861
+悽	cyyi	4861
+餱	goo	4861
+費	byts	4861
+蚊	ymyn	4860
+櫬	crings	4860
+厚	gros	4859
+適	tek	4857
+禚	tauk	4857
+適	drek	4856
+適	dek	4856
+禫	lyymb	4855
+他	lhai	4854
+麈	tox	4854
+姝	tho	4853
+㨎	nos	4852
+介	krets	4850
+腴	jo	4850
+羇	krai	4850
+假	ykrax	4849
+冑	drus	4849
+瓿	boox	4849
+哭	khok	4848
+酖	tuum	4847
+鄟	dond	4846
+鷺	kyraaks	4843
+惎	gys	4843
+賂	raks	4842
+玁	hngamb	4842
+汪	vvaang	4842
+蠭	phong	4841
+浞	dzrook	4840
+彘	drets	4839
+讟	look	4839
+平	brengs	4839
+欑	dzoon	4837
+顧	kwax	4836
+屆	kriits	4836
+荏	nimb	4836
+秩	drik	4834
+喈	kryyi	4834
+鬩	hngeek	4833
+姦	kran	4832
+牼	khreeng	4832
+劬	go	4831
+儺	naaix	4831
+它	thai	4829
+赳	kiux	4829
+櫟	thauk	4827
+諏	tso	4827
+衹	te	4827
+觥	kwraang	4825
+礱	roong	4823
+檮	duu	4823
+罄	kheengs	4821
+踖	tsak	4821
+典	tynd	4820
+嘽	thaar	4819
+沚	tyx	4819
+嘽	thard	4818
+儺	naar	4818
+芣	by	4818
+擇	lyrak	4816
+恆	gyng	4814
+繼	kes	4814
+篳	pit	4814
+敖	ngau	4813
+謔	hngauk	4813
+論	run	4812
+荏	nymb	4811
+迋	wangs	4811
+諗	hnimb	4811
+斵	trook	4811
+空	khong	4810
+荏	numb	4810
+棬	khron	4810
+臺	dy	4809
+嘒	hwiits	4809
+幡	phar	4809
+眸	mu	4809
+鷖	ii	4808
+離	res	4807
+幸	grengg	4807
+杌	nguut	4807
+洩	slat	4804
+泱	ang	4803
+鄾	u	4803
+間	krens	4802
+萋	cyyi	4802
+悄	ceux	4801
+鴈	ngraans	4800
+蹌	cang	4799
+葑	pong	4799
+桮	pyy	4799
+劒	kams	4799
+蒲	ba	4798
+濯	dreeuks	4798
+燼	dzins	4798
+爇	not	4798
+喦	nyrap	4798
+考	khjux	4797
+濯	dreeuk	4797
+瓘	koons	4797
+幡	phan	4796
+江	krong	4794
+豹	preuks	4793
+耏	ny	4793
+隊	druts	4791
+蓋	kats	4790
+蠆	rhaats	4788
+芃	bym	4787
+蘀	lhaak	4787
+玷	teemb	4785
+庭	leng	4784
+踖	cak	4784
+坐	dzois	4783
+踖	dzak	4783
+焞	thuun	4781
+湑	sax	4780
+椓	trook	4779
+澆	ngeeus	4777
+罶	rux	4776
+計	kits	4775
+偲	sy	4775
+浼	maans	4774
+材	dzy	4773
+諾	nak	4772
+論	runs	4770
+騤	gwryi	4767
+鬬	tooks	4766
+寒	gan	4763
+忡	thrung	4760
+狄	leuk	4759
+喤	wraang	4759
+鼎	tengg	4757
+塞	syks	4757
+惑	wyk	4756
+爭	tsrengs	4755
+黑	hmyk	4755
+冠	kon	4752
+鴥	wik	4752
+蟊	moo	4750
+鑾	roon	4749
+場	lrang	4749
+翟	lek	4748
+孌	byrond	4747
+圖	das	4746
+墨	ymyk	4746
+噦	hwaats	4745
+厎	tyx	4745
+等	tyx	4744
+噦	qwat	4744
+忉	taau	4743
+絏	slat	4743
+濟	tsis	4742
+濟	tsyix	4742
+倬	traauk	4742
+駉	kweeng	4741
+褧	khweengg	4740
+毛	ymau	4738
+抽	thru	4738
+浼	myynd	4737
+洮	laau	4737
+洮	lheeu	4736
+陶	lau	4736
+廣	kwangs	4735
+步	bas	4734
+端	tor	4734
+崔	cui	4734
+桃	theeu	4734
+燕	ens	4732
+焞	thuui	4732
+慟	doongs	4730
+閒	gren	4729
+碏	cak	4729
+體	hrix	4728
+淠	phiits	4727
+廋	sru	4727
+駜	brik	4726
+偲	cyy	4726
+誾	ngryn	4726
+呦	iu	4725
+硜	khreeng	4725
+斷	tond	4724
+忝	lhiimb	4724
+摟	ro	4724
+倉	cang	4723
+斗	tox	4722
+唐	lang	4721
+諂	thramb	4720
+餚	graau	4719
+讀	look	4717
+苡	lyx	4717
+愿	ngons	4717
+溯	sngaaks	4716
+淵	vving	4715
+管	kond	4713
+个	kaars	4713
+郭	kwak	4711
+叟	sru	4709
+郿	mryi	4709
+癘	rats	4705
+哺	baas	4704
+茀	put	4703
+經	kengs	4701
+弔	tius	4701
+袪	kha	4701
+瓢	beu	4701
+稽	khix	4700
+紓	lha	4700
+算	soond	4699
+陋	roos	4696
+隸	yres	4695
+結	kit	4695
+顏	ngran	4695
+揣	tooix	4695
+斐	phyix	4695
+洵	swin	4694
+淡	lamb	4693
+朕	lyrynd	4693
+載	tsyks	4692
+載	dzyks	4691
+帶	tats	4690
+茇	baat	4689
+顯	hend	4688
+昏	hmun	4687
+洮	thaau	4687
+膴	hmaa	4687
+悔	hmyx	4686
+惕	theek	4686
+咎	ku	4685
+農	nung	4685
+疝	sreen	4685
+齊	tsryi	4685
+戶	wax	4684
+關	kron	4684
+氐	tiix	4682
+暴	bauk	4681
+顒	ngong	4681
+佽	cis	4680
+兼	kem	4679
+粻	trang	4678
+造	tsus	4677
+革	kryk	4677
+洸	kwaang	4677
+閼	aat	4677
+苹	breng	4676
+閼	qat	4676
+霸	praks	4675
+内	nyps	4675
+蓁	tsrin	4675
+燬	hmaix	4674
+虜	raax	4673
+憩	khrats	4673
+呼	ha	4672
+貪	hyngrum	4672
+解	kres	4671
+解	grex	4671
+寧	nengs	4671
+解	gres	4670
+走	tsos	4668
+星	seng	4668
+稅	thots	4666
+洒	sreex	4666
+洗	syyrd	4662
+藏	dzangs	4661
+更	krangs	4656
+珩	graang	4656
+蔑	met	4655
+達	that	4653
+化	hwrais	4652
+廷	lengs	4651
+耕	kreng	4651
+愒	khats	4648
+濛	moong	4645
+泳	wrangs	4644
+倩	ciings	4644
+涘	syryx	4643
+鶬	caang	4642
+困	khuns	4641
+晢	tet	4641
+瘉	lox	4641
+瑩	wreng	4640
+鞹	khwaak	4640
+蔚	uts	4639
+厖	mroong	4639
+湯	thangs	4638
+駓	phry	4638
+咷	laau	4637
+垤	diik	4637
+賈	krax	4636
+賈	kras	4636
+雞	ke	4636
+粃	pix	4636
+姨	lyi	4636
+它	lhai	4635
+瀼	nang	4634
+裯	driu	4633
+漣	ran	4632
+訩	qhong	4631
+霏	phyi	4630
+薦	tsyns	4629
+斨	cang	4628
+娠	tyns	4628
+玖	kwyx	4627
+鬭	toks	4626
+瘵	tsreets	4625
+怩	nyri	4625
+芹	gyn	4624
+蕨	kwat	4623
+勒	ryyk	4622
+憶	yk	4622
+貸	thyyks	4621
+祺	gy	4621
+咿	i	4620
+徉	jang	4619
+稂	raang	4619
+掎	kaix	4619
+堂	dang	4618
+汐	sjak	4618
+猖	thang	4617
+溫	un	4616
+酡	laai	4616
+醨	rai	4615
+角	krok	4614
+甯	nengs	4614
+墐	gryns	4614
+儦	pau	4613
+奪	ylot	4612
+苦	kax	4612
+曀	iits	4612
+瘖	qym	4611
+蓋	gap	4610
+倍	byx	4609
+嚶	vreeng	4608
+救	ko	4607
+衰	cui	4606
+衰	soi	4606
+簡	krend	4605
+礪	rats	4605
+瑲	cang	4605
+程	dreng	4604
+鹿	rok	4602
+伾	phry	4602
+俅	gu	4601
+僛	khy	4600
+殷	vryn	4599
+果	kroi	4599
+燠	uuks	4599
+邢	geng	4597
+鮑	brux	4597
+峨	ngaai	4597
+嬖	peks	4596
+幝	thard	4596
+絳	krungs	4595
+籬	rai	4595
+監	kram	4594
+崩	pyng	4594
+迫	praak	4594
+怭	bik	4594
+怲	prangs	4593
+絿	gu	4593
+考	khux	4592
+惔	laam	4592
+綯	luu	4592
+折	de	4591
+惙	trot	4591
+廷	leng	4590
+橈	nreeus	4590
+挃	trik	4590
+椅	qai	4588
+空	khongs	4587
+汕	sraans	4587
+濈	tsryp	4586
+參	cum	4585
+瀟	siiu	4585
+球	gu	4583
+瓞	liik	4582
+薀	uun	4582
+衡	grang	4581
+甘	kam	4581
+鐵	thiik	4580
+稅	thoots	4579
+粼	ryn	4579
+稅	thoot	4578
+茆	mruux	4576
+帛	brak	4575
+薿	ngyx	4575
+青	ceng	4574
+蘿	raai	4574
+假	kras	4573
+戈	koi	4573
+豝	praa	4573
+假	gras	4572
+假	krak	4572
+閣	kaak	4572
+悼	daus	4571
+闐	diing	4571
+闥	thaat	4570
+韘	lhap	4569
+駰	in	4568
+鼛	kuu	4567
+佇	drax	4566
+末	mat	4565
+佸	gwaat	4565
+僾	yyts	4564
+桑	sang	4563
+薨	hmyng	4563
+呱	kwaa	4563
+沒	mut	4562
+咢	ngaak	4562
+氂	ry	4562
+塒	dy	4561
+妯	tlu	4560
+屺	khyx	4559
+禱	tux	4558
+岵	gaax	4558
+寸	cuns	4557
+帨	lhots	4557
+彥	ngrans	4556
+骨	kut	4555
+駕	krais	4555
+才	dzy	4555
+懠	dzyyis	4555
+杭	gaang	4554
+到	taus	4553
+犬	khwind	4553
+桋	lyi	4553
+牢	ru	4552
+楨	treng	4552
+楰	jox	4551
+咸	grym	4550
+瘳	thiu	4550
+樅	cong	4550
+樕	sook	4549
+曾	dzyng	4548
+決	kwet	4548
+貸	thyyk	4548
+檖	sluts	4548
+玄	win	4546
+洳	nas	4546
+館	kwans	4545
+涵	gyym	4545
+步	mybas	4544
+米	mix	4544
+讒	dzrym	4544
+漙	doon	4544
+煒	wyix	4543
+珌	pik	4542
+血	hmik	4541
+閉	pits	4541
+甓	beek	4541
+盍	gap	4540
+痡	phaa	4540
+散	sand	4539
+砠	ca	4539
+斷	tons	4538
+禎	treng	4538
+斷	dond	4537
+斷	dons	4537
+巧	khrux	4537
+穧	dzyyis	4537
+瑕	gra	4536
+揭	gat	4536
+簀	tsreek	4536
+塞	syk	4535
+紽	laai	4535
+緎	wryk	4534
+博	pak	4533
+雉	drix	4533
+縭	rai	4533
+尪	vvaang	4533
+造	cus	4532
+造	dzux	4532
+罦	phu	4532
+罿	thong	4531
+椽	lyron	4531
+羜	drax	4530
+溷	guuns	4530
+堅	kin	4529
+耔	tsyx	4529
+萎	qwai	4528
+蘇	sa	4527
+績	tsek	4527
+萏	lyymb	4527
+邶	byyks	4527
+回	wyi	4526
+葍	pyk	4526
+鄋	sru	4526
+薁	uk	4525
+鎡	tsy	4525
+舉	kjas	4525
+藇	jax	4524
+蜴	lek	4523
+螗	laang	4522
+襋	kryk	4521
+徠	ryy	4520
+襭	giit	4520
+訌	goong	4519
+閒	kren	4518
+閒	krens	4518
+采	cyx	4518
+剛	kang	4518
+錄	rok	4518
+蹂	nu	4518
+蹐	tsek	4517
+躕	dro	4516
+軜	nyyp	4515
+軷	boot	4514
+酲	lyreng	4513
+背	byks	4512
+銶	gu	4512
+鋂	myy	4511
+僥	ngeeu	4510
+朋	byng	4509
+荒	hmang	4509
+鏞	long	4509
+僬	tseus	4509
+霂	mook	4508
+霾	mryy	4507
+嫠	ry	4507
+頏	gaang	4506
+寪	waix	4506
+階	kri	4505
+餤	laam	4505
+廕	qums	4505
+蠻	mron	4504
+饇	qos	4504
+彀	kooks	4504
+駾	lhoots	4503
+悴	dzuts	4503
+罕	hand	4502
+騢	graa	4502
+憔	dzeu	4502
+戚	cuk	4501
+賴	rats	4501
+鯊	sraai	4501
+效	graus	4500
+鱧	riix	4500
+榱	srui	4500
+楚楚	crax crax	4500
+洋洋	jang jang	4500
+皇皇	waang waang	4500
+從容	cong jong	4500
+委蛇	qwai lai	4500
+濟濟	tsiix tsiix	4500
+蕩蕩	laangg laangg	4500
+行行	gaangs gaangs	4500
+穆穆	mriuk mriuk	4500
+赫赫	hraak hraak	4500
+翼翼	jyk jyk	4500
+騏驥	gy kryis	4500
+悠悠	liu liu	4500
+燕燕	eens eens	4500
+明明	mrang mrang	4500
+時時	dy dy	4500
+容與	jong jax	4500
+猶豫	ju jas	4500
+肅肅	siuk siuk	4500
+翱翔	nguu sjang	4500
+狐疑	gwaa ngy	4500
+區區	kho kho	4500
+振振	tyn tyn	4500
+愷悌	khyyix lyyix	4500
+參差	crum crai	4500
+囂囂	hngau hngau	4500
+稍稍	sreeus sreeus	4500
+鏘鏘	cang cang	4500
+芒芒	mang mang	4500
+亹亹	mynd mynd	4500
+戚戚	cuuk cuuk	4500
+養養	jangg jangg	4500
+殷殷	yn yn	4500
+支離	ke rai	4500
+元元	ngon ngon	4500
+戰戰兢兢	tars tars kyng kyng	4500
+鴻蒙	goong moong	4500
+陸離	myruk rai	4500
+偃蹇	and kand	4500
+營營	weng weng	4500
+浩浩	guux guux	4500
+欣欣	qhyn qhyn	4500
+湯湯	lhang lhang	4500
+孳孳	tsy tsy	4500
+匈匈	qhong qhong	4500
+綢繆	driu mriu	4500
+紛紛	phun phun	4500
+慷慨	khaang khyyts	4500
+躊躇	dru dra	4500
+窈窕	eeux leeux	4500
+翩翩	phen phen	4500
+望洋	mang jang	4500
+儦儦	pau pau	4500
+狼藉	raang dzak	4500
+顧	kwas	4499
+號	ygau	4499
+短	tord	4499
+鷮	kau	4499
+蒢	lyra	4499
+謟	lhuu	4499
+䔆	ry	4498
+努	naax	4497
+熄	syk	4497
+祱	thots	4496
+唲	nge	4496
+藺	ryns	4495
+嗷	ngaau	4495
+癈	pats	4495
+寥	riiu	4494
+秕	pix	4494
+怠	lyx	4493
+殆	lyx	4493
+徊	wyyi	4493
+耰	u	4493
+泰	thats	4492
+蕩	langg	4492
+徨	waang	4492
+莩	phu	4492
+悵	thrangs	4491
+補	pax	4490
+賄	hwyx	4490
+戠	tyk	4490
+蔇	kyts	4490
+奈	nats	4489
+曙	das	4489
+杻	nrux	4488
+楓	pym	4488
+潭	lyym	4487
+谷	kjok	4486
+並	brangg	4486
+瀖	hwaak	4486
+蝝	lon	4486
+瀝	reek	4485
+訒	nyns	4485
+乾	kar	4484
+璐	raaks	4484
+縻	mai	4483
+浪	raangs	4483
+蹯	bar	4483
+腸	drang	4482
+纆	myyk	4482
+邘	wa	4482
+冠	kons	4481
+蜒	lan	4481
+郔	lan	4481
+追	tui	4480
+陀	laai	4480
+郠	kraangg	4480
+媮	lhoo	4480
+索	sak	4479
+宴	ens	4479
+霞	graa	4479
+鄘	long	4479
+餭	waang	4478
+鄬	waix	4478
+佷	gyynd	4476
+竊	cet	4475
+鞶	baan	4475
+班	pran	4474
+坰	kweeng	4474
+龢	ghoi	4473
+捄	gu	4472
+沃	auk	4469
+邂	grees	4468
+蠡	re	4467
+責	tsreks	4466
+瘼	maak	4466
+冓	kroos	4463
+呼	has	4462
+苦	khax	4461
+苦	gax	4461
+僇	riuk	4460
+僇	rius	4460
+弨	theu	4460
+決	hwet	4458
+塗	la	4458
+蘖	ngrat	4458
+晤	ngaas	4456
+刲	khwee	4456
+寬	khwan	4455
+笥	thys	4455
+剸	tond	4455
+辨	brens	4454
+胄	drus	4454
+洄	wyyi	4454
+勍	grang	4454
+釀	nrangs	4453
+湯	lhangs	4452
+素	sas	4451
+完	ghon	4451
+妲	taat	4451
+損	sxwynd	4449
+嫚	mraans	4449
+蓷	thuui	4446
+環	gwren	4445
+蔌	sook	4444
+廑	gryns	4443
+蜉	bu	4442
+投	do	4441
+憫	mrynd	4440
+掄	ruun	4439
+衡	gwrang	4437
+并	bengg	4436
+倍	byks	4435
+繫	keks	4435
+殣	gryns	4435
+浡	buut	4434
+涑	sook	4433
+鋈	aauk	4432
+嵎	ngo	4432
+滄	caang	4432
+鞉	laau	4431
+濘	neengs	4431
+散	sans	4430
+匄	kats	4429
+佌	cex	4429
+庬	mroong	4429
+曷	gat	4428
+操	cau	4428
+佶	grit	4428
+矔	koons	4428
+堪	khum	4427
+絮	thras	4427
+侜	tru	4427
+忖	cuund	4427
+矙	khaams	4427
+脫	thoots	4426
+砮	naa	4426
+詐	tsraks	4425
+磯	kyi	4425
+函	gryym	4424
+篨	lyra	4424
+嗸	ngaau	4423
+封	pongs	4423
+染	namb	4422
+嘅	khyyts	4422
+檜	kwaats	4422
+檿	emb	4421
+籧	ga	4421
+買	mraix	4420
+綖	lan	4420
+痛	thongs	4419
+慝	hnyk	4419
+笞	thry	4419
+縉	tsings	4419
+聶	nrap	4418
+嬛	gweng	4418
+鹿	myrok	4417
+膰	bar	4417
+童	dong	4416
+幠	hmaa	4416
+苻	bo	4416
+幪	moong	4415
+牣	nyns	4415
+皋	ku	4414
+涕	thiix	4414
+菆	tsroo	4414
+戾	ryts	4412
+呈	lreng	4412
+慱	doon	4411
+蟹	greex	4411
+丹	tan	4410
+裎	lyreng	4410
+襘	kwaats	4409
+監	krams	4408
+晣	tet	4408
+覦	lo	4408
+緩	wand	4407
+觫	sook	4407
+訕	sraans	4406
+鬥	toks	4405
+詖	pais	4405
+軸	lruk	4404
+贐	dzins	4404
+鮀	laai	4404
+旱	gard	4403
+盧	byra	4403
+罛	kwaa	4403
+踧	tsiuk	4403
+蹜	sruk	4402
+兔	thaas	4401
+濕	thyp	4399
+瘨	tiing	4399
+郰	tsroo	4399
+鄍	meeng	4398
+號	gaus	4397
+鄎	syk	4397
+鄏	nok	4396
+鄵	caaus	4395
+酁	dzryym	4394
+簸	paaix	4393
+鞁	bais	4393
+戴	tyks	4392
+籊	lheeuk	4392
+韙	wyix	4392
+餬	gaa	4391
+蒯	khruts	4390
+舊	gwys	4390
+鯁	kraangg	4388
+彭	pang	4387
+操	caus	4386
+荓	beeng	4385
+逷	lheek	4385
+鴳	vraans	4385
+蔦	tiiux	4383
+蕳	kreen	4382
+脫	thoot	4381
+索	srak	4377
+縱	tsongg	4377
+巢	dzrau	4377
+敖	ngaus	4375
+輾	trand	4371
+俑	longg	4371
+濕	thyyp	4370
+贊	tsans	4369
+歎	hnar	4369
+婁	rox	4368
+佞	nings	4368
+鸛	koons	4368
+弛	thaix	4367
+破	phais	4366
+閉	pit	4366
+蒙	mong	4366
+㢋	thaix	4366
+宅	drak	4365
+萊	ry	4365
+㱿	khrook	4365
+㵣	khaat	4364
+繫	geks	4363
+䍡	rook	4363
+䴠	aaux	4362
+驛	lak	4360
+佹	koix	4359
+陳	lring	4359
+鰋	and	4357
+侗	lhoong	4357
+采	cys	4356
+鱨	dang	4356
+屋	ok	4355
+味	mat	4354
+鶯	vreeng	4354
+偟	waang	4354
+校	graus	4353
+僎	dzrond	4353
+㜸	ngrat	4352
+哤	mroong	4350
+嘑	haa	4349
+圬	vvaa	4348
+晝	tros	4347
+塏	khyyix	4347
+仔	tsy	4346
+价	kreets	4345
+墦	bar	4345
+悔	hmys	4344
+姺	syynd	4344
+沙	srai	4343
+侐	hymrik	4343
+娵	tso	4343
+陶	lu	4342
+宸	dyn	4342
+單	ytar	4341
+屝	byis	4341
+倭	qwai	4340
+責	tsrek	4339
+開	khex	4338
+幃	wyi	4338
+厹	gu	4337
+幘	tsreek	4337
+咥	diik	4336
+庈	gum	4336
+商	tang	4336
+豆	dos	4335
+蕭	siu	4335
+弤	tiix	4334
+鄧	dyngs	4333
+墜	druts	4333
+忨	ngoons	4333
+效	greus	4332
+伸	thin	4332
+恔	keeux	4332
+濮	pok	4331
+塘	laang	4331
+悱	phyix	4331
+杇	vvaa	4331
+慁	guuns	4330
+扉	pyi	4329
+漢	hnar	4327
+肇	draux	4327
+扣	khoox	4327
+鱗	ryn	4326
+壺	gwa	4325
+峙	dryx	4325
+嶞	looix	4324
+挍	kreeus	4324
+飭	thryk	4323
+捥	oons	4323
+協	ghip	4322
+掬	kuk	4322
+賴	myrats	4321
+捕	bas	4320
+效	mygraus	4320
+猛	mrangg	4320
+庤	dryx	4320
+擘	preek	4320
+連	rans	4318
+格	krak	4318
+滑	kut	4318
+旝	kwaats	4318
+暬	nget	4317
+敦	don	4316
+杙	lyk	4315
+憚	dars	4314
+杠	kroong	4314
+狗	ykox	4313
+扎	tsreet	4313
+梩	ry	4313
+扤	nguut	4311
+觴	thang	4310
+拮	kit	4310
+樲	nis	4310
+潰	gwyts	4309
+殀	aux	4309
+雷	rui	4307
+賀	gais	4307
+揉	nu	4306
+油	lu	4306
+旁	bang	4304
+斑	praan	4304
+洙	do	4304
+特	dyk	4303
+開	khyi	4301
+溜	rus	4300
+澳	uk	4299
+楘	mook	4297
+濰	wi	4297
+槤	ran	4296
+弘	wyng	4295
+瀾	raans	4295
+焜	guund	4294
+蒲	bax	4293
+圃	paks	4293
+毚	dzryym	4293
+燄	lamb	4293
+蘇	snga	4292
+氿	krux	4292
+獒	ngaau	4292
+條	thiiu	4291
+擢	lreeuk	4291
+瑜	lo	4291
+泌	priks	4290
+瑾	gryns	4290
+離	re	4290
+環	wrens	4289
+璉	rand	4289
+合	kyyp	4289
+浥	qyp	4288
+璞	phrook	4288
+淢	hymrik	4287
+璠	bar	4287
+渰	amb	4286
+奠	dings	4285
+耐	nys	4285
+徼	keu	4285
+璵	ja	4285
+雜	dzyp	4284
+庫	khas	4284
+濆	bun	4283
+瘯	cook	4283
+刻	khyk	4282
+療	raus	4282
+錯	caks	4281
+瀏	ru	4281
+旁	prang	4280
+眊	maaus	4280
+睟	suts	4279
+台	thyy	4278
+瞭	reeux	4278
+矞	wit	4277
+謗	pangs	4276
+拔	bots	4275
+禖	myy	4275
+肱	kwyng	4271
+璲	sluts	4271
+穮	pau	4271
+穸	sjak	4270
+畬	la	4269
+窀	trun	4269
+笮	tsraak	4268
+耐	ny	4266
+段	dons	4266
+陣	drins	4266
+癙	lhax	4266
+紝	nym	4266
+佗	lai	4265
+綆	kraangg	4265
+緬	mend	4264
+禾	ghoi	4263
+鐸	lak	4263
+繪	gwaats	4263
+魋	dui	4262
+繰	tsaaux	4262
+洗	synd	4261
+翟	leuk	4261
+祅	au	4261
+禴	leuk	4259
+繇	drus	4258
+稃	phu	4258
+穎	wengg	4257
+圭	kwe	4256
+耹	gum	4256
+錫	slek	4255
+聒	kwaat	4255
+胹	ny	4254
+腶	toons	4253
+董	tongg	4252
+簦	tyyng	4252
+萩	ciu	4252
+弔	tiuk	4251
+股	kax	4251
+頓	tuns	4251
+蔉	kjuund	4251
+蔭	qums	4250
+内	nyp	4248
+虆	rui	4248
+蚋	nyps	4247
+囊	nang	4246
+纕	snang	4246
+蜹	nyps	4246
+纚	srex	4245
+蜽	rangg	4245
+敦	tui	4244
+罭	wryk	4244
+蝄	mangg	4244
+敦	tun	4243
+敦	tuns	4243
+罼	pit	4243
+痛	lhongs	4242
+敦	dux	4242
+敦	tyts	4242
+割	ykat	4242
+羵	bun	4242
+軏	nguut	4242
+攻	koongs	4242
+螬	dzuu	4241
+校	kreus	4239
+衉	khraak	4239
+校	greus	4238
+橫	gwrang	4238
+茅	mru	4238
+胙	dzaks	4238
+袛	tii	4238
+輗	ngee	4238
+邊	pen	4237
+袝	bos	4237
+援	wans	4236
+罃	vreng	4236
+殤	thang	4236
+裻	tuuk	4236
+褽	uts	4235
+沙	srais	4234
+藎	dzins	4234
+襏	paat	4234
+錯	cak	4233
+禘	deks	4233
+襫	lhak	4233
+差	cai	4232
+覛	mreek	4232
+差	crais	4231
+句	ko	4230
+奏	tsos	4229
+驟	dzros	4229
+詈	rais	4228
+蝤	dzu	4228
+躓	trits	4228
+螓	dzing	4227
+軔	nyns	4226
+般	ban	4225
+蠨	siiu	4225
+軥	go	4225
+滿	mond	4223
+壞	kruis	4222
+輹	puk	4222
+燮	sip	4221
+轑	raaux	4221
+盾	lund	4220
+郱	beeng	4220
+詣	ngis	4219
+鄇	goo	4219
+憾	gyms	4218
+鄸	myng	4218
+瞽	kwax	4217
+鄻	rand	4217
+屯	dun	4216
+答	typ	4216
+譓	wiits	4216
+酀	eens	4216
+拔	brot	4215
+蹟	tsek	4215
+釦	khoox	4215
+蹢	teek	4214
+鉥	mlut	4214
+貣	thyyk	4213
+銑	syynd	4212
+鋌	leengg	4211
+廧	dzang	4211
+鍥	kheet	4210
+旰	kaans	4210
+愬	sngaks	4209
+輊	triks	4209
+鑋	kheng	4209
+熸	tsam	4209
+鑢	ras	4208
+合	tyyp	4208
+霣	wrynd	4206
+揣	tshrord	4205
+靽	paans	4205
+葛	kat	4204
+韅	heend	4203
+烏	a	4202
+颺	lang	4202
+餫	wyns	4201
+天下	thiing grax	4200
+元年	ngon ning	4200
+左右	tsaix wyx	4200
+百姓	prak sengs	4200
+士卒	dzryx tsut	4200
+中國	trung kwyk	4200
+賓客	pin khrak	4200
+宗廟	tsung mraus	4200
+聖人	thengs ning	4200
+子孫	tsyx sun	4200
+昆弟	kun lyix	4200
+世家	thats kra	4200
+天地	thiing lais	4200
+子弟	tsyx lyix	4200
+功臣	kong gin	4200
+國家	kwyk kra	4200
+宗室	tsung stik	4200
+和親	ghoi cing	4200
+婦人	byx ning	4200
+樓船	gyro mjon	4200
+文學	myn gruk	4200
+家室	kra stik	4200
+蠻夷	mron lyi	4200
+君臣	kun gin	4200
+少年	steus ning	4200
+往來	wangg ryy	4200
+郡縣	guns gwens	4200
+千乘	cing mlyngs	4200
+賢人	gin ning	4200
+骨肉	kut nuks	4200
+親戚	cing cuk	4200
+法令	pap rings	4200
+禮樂	rix ngrauk	4200
+萬物	mans mut	4200
+四海	slits hmyx	4200
+昧死	muts slix	4200
+盜賊	laus kdzyk	4200
+女弟	nrax lyix	4200
+存亡	dzyn mang	4200
+本紀	pund kyx	4200
+百家	prak kra	4200
+王道	wang kylux	4200
+男女	nym nrax	4200
+禮義	rix ngais	4200
+上下	dangs grax	4200
+賢者	gin teax	4200
+國人	kwyk ning	4200
+有道	wyx kylux	4200
+無禮	ma rix	4200
+大事	lats dzrys	4200
+學者	gruk teax	4200
+為我	wais ngaix	4200
+來者	ryy teax	4200
+成功	deng kong	4200
+北面	pyk mens	4200
+南面	nym mens	4200
+出奔	thut pun	4200
+非禮	pyi rix	4200
+東方	tong pang	4200
+三軍	sum kun	4200
+進退	tsings hnyps	4200
+城郭	deng kwak	4200
+所在	srax dzyx	4200
+四國	slits kwyk	4200
+與國	jax kwyk	4200
+甲兵	krap prang	4200
+來朝	ryy trau	4200
+海內	hmyx nyps	4200
+世俗	thats sjok	4200
+天命	thiing mring	4200
+車馬	shea mrax	4200
+先人	syn ning	4200
+府庫	pox khas	4200
+南方	nym pang	4200
+朋友	byng wyx	4200
+戰勝	tars thyngs	4200
+夫婦	pa byx	4200
+好惡	hus aks	4200
+三年之喪	sum ning ty smang	4200
+故國	kas kwyk	4200
+惡人	ak ning	4200
+鳥獸	tiux stus	4200
+三尺	sum thak	4200
+國中	kwyk trung	4200
+法則	pap tsyk	4200
+大小	lats seux	4200
+前後	dzen ghox	4200
+敵國	dek kwyk	4200
+賢良	gin rang	4200
+西方	syr pang	4200
+門人	myn ning	4200
+得罪	tyk dzuix	4200
+頓首	tuns thux	4200
+鄰國	ryn kwyk	4200
+公室	kjong stik	4200
+寒暑	gan stax	4200
+度量	daks rangs	4200
+厚葬	grox tsang	4200
+三族	sum dzok	4200
+行事	grangs dzrys	4200
+養老	jangg kyrux	4200
+內外	nyps ngwats	4200
+敗績	brats tsek	4200
+好學	hus gruk	4200
+許諾	hngax nak	4200
+先後	syn ghox	4200
+水火	stuix hmyix	4200
+假道	ykrax kylux	4200
+衣冠	yi kon	4200
+不辜	py ka	4200
+下吏	gras rys	4200
+立功	ryp kong	4200
+官職	kwan tyk	4200
+終始	tung thyx	4200
+大道	lats kylux	4200
+好色	hux sryk	4200
+門下	myn grax	4200
+同盟	long mrang	4200
+太息	thats syk	4200
+家人	kra ning	4200
+人道	ning kylux	4200
+先知	syn tre	4200
+五行	yngax ygrang	4200
+天時	thiing dy	4200
+血氣	hmik khyts	4200
+百世	prak thats	4200
+功名	kong meng	4200
+明堂	mrang dang	4200
+年少	ning steus	4200
+明德	mrang tyk	4200
+境內	krangg nyps	4200
+知道	tre kylux	4200
+行道	ygrang kylux	4200
+言行	ngan grangs	4200
+財用	dzy longs	4200
+田獵	ling rap	4200
+中道	trung kylux	4200
+攻戰	kong tars	4200
+干戈	kan koi	4200
+長短	drang tord	4200
+獨立	dok ryp	4200
+自得	dzits tyk	4200
+聽命	theeng mring	4200
+聲色	theng sryk	4200
+五味	yngax myts	4200
+顏色	ngran sryk	4200
+爪牙	tsrux ngra	4200
+陳人	lring ning	4200
+大德	lats tyk	4200
+虎狼	hax rang	4200
+得意	tyk yks	4200
+勞苦	rau khax	4200
+上天	dangs thiing	4200
+聽政	theengs tengs	4200
+相得	sang tyk	4200
+尊卑	tsun pe	4200
+孤寡	kwa kwrax	4200
+公門	kjong myn	4200
+廣大	kwangg lats	4200
+五聲	yngax theng	4200
+乘馬	mlyngs mrax	4200
+得道	tyk kylux	4200
+大廟	thats mraus	4200
+政令	tengs rings	4200
+下人	grax ning	4200
+大故	lats kas	4200
+大命	lats mring	4200
+迷惑	mi wyk	4200
+讒人	dzrym ning	4200
+窮困	gung khuns	4200
+子女	tsyx nrax	4200
+倉廩	cang pyrymb	4200
+封侯	pong go	4200
+酒酣	tsux gam	4200
+制度	tets daks	4200
+萬國	mans kwyk	4200
+失禮	thik rix	4200
+芻豢	cro grons	4200
+上世	dangs thats	4200
+后土	ghox thax	4200
+舉國	kjax kwyk	4200
+得失	tyk thik	4200
+胡服	ga byk	4200
+大體	lats rhiix	4200
+略地	kyrak lais	4200
+大成	lats deng	4200
+革車	kryk shea	4200
+獨行	dok ygrang	4200
+空虛	khong qha	4200
+公田	kjong ling	4200
+橫行	gwrang ygrang	4200
+行成	ygrang deng	4200
+來年	ryy ning	4200
+德音	tyk qym	4200
+自剄	dzits kengg	4200
+豪傑	gau grat	4200
+不才	py dzy	4200
+刑名	gheng meng	4200
+後嗣	ghox slys	4200
+孝弟	hrus lis	4200
+幣帛	bets brak	4200
+同心	long sym	4200
+公事	kjong dzrys	4200
+離散	rai sans	4200
+至德	tiks tyk	4200
+聞見	mun kens	4200
+兼愛	kem yts	4200
+公家	kjong kra	4200
+姦邪	kran sjea	4200
+大過	lats kwais	4200
+延年	lan ning	4200
+師徒	sri da	4200
+朋黨	byng tangg	4200
+齊民	dzyi min	4200
+無形	ma gheng	4200
+布帛	pas brak	4200
+哀樂	yi rauk	4200
+出走	thut tsox	4200
+不弔	py tius	4200
+同類	long ruts	4200
+涕泣	thiix khryp	4200
+下土	grax thax	4200
+尺寸	thak cuns	4200
+作色	tsak sryk	4200
+後生	ghox sreng	4200
+送死	songs slix	4200
+溝壑	kro hak	4200
+桎梏	tik kuk	4200
+妻妾	cyi cap	4200
+國故	kwyk kas	4200
+刑政	gheng tengs	4200
+沐浴	mok jok	4200
+飛鳥	pyi tiux	4200
+人和	ning ghoi	4200
+治世	lry thats	4200
+並行	brangg ygrang	4200
+尊貴	tsun kuts	4200
+外事	ngwats dzrys	4200
+聲聞	theng muns	4200
+禮節	rix tsik	4200
+南至	nym tiks	4200
+令德	rings tyk	4200
+有身	wyx thing	4200
+兵甲	prang krap	4200
+天年	thiing ning	4200
+齋戒	tsryi kryks	4200
+美惡	mryix ak	4200
+異國	jyks kwyk	4200
+玩好	ngons hus	4200
+本末	pund mat	4200
+拜受	pruts dux	4200
+狗馬	ykox mrax	4200
+政教	tengs kraus	4200
+侵奪	cym ylot	4200
+太廟	thats mraus	4200
+周行	tiu ygrang	4200
+坐法	dzois pap	4200
+百穀	prak kok	4200
+待命	dyx mring	4200
+田野	ling leax	4200
+大名	lats meng	4200
+博學	pak gruk	4200
+一匡天下	it khwang thiing grax	4200
+勞力	rau kyryk	4200
+輿馬	ja mrax	4200
+器械	khryts gryks	4200
+孤獨	kwa dok	4200
+抵罪	tix dzuix	4200
+大饗	lats qhang	4200
+道理	kylux ryx	4200
+血食	hmik mlyk	4200
+至道	tiks kylux	4200
+耕稼	kreng kras	4200
+後悔	ghox hmyx	4200
+名號	meng gaus	4200
+除喪	lra smang	4200
+弦歌	ghen kai	4200
+郭門	kwak myn	4200
+至聖	tiks thengs	4200
+深淵	thum vving	4200
+晝夜	tros jeaks	4200
+憂患	u grons	4200
+兩端	pyrangg tor	4200
+私門	syi myn	4200
+福祿	pyk yrok	4200
+私家	syi kra	4200
+令名	rings meng	4200
+閨門	kwe myn	4200
+大風	lats pym	4200
+振動	tyn dongg	4200
+室家	stik kra	4200
+大聖	lats thengs	4200
+地利	lais rits	4200
+挑戰	leux tars	4200
+六合	kyruk gyp	4200
+兼人	kem ning	4200
+一體	it rhiix	4200
+符節	bo tsik	4200
+玉帛	ngok brak	4200
+昏亂	hmun rons	4200
+長大	drang lats	4200
+水土	stuix thax	4200
+辭令	sly rings	4200
+文采	myn cyx	4200
+五兵	yngax prang	4200
+姊妹	tsix ymyts	4200
+不惑	py wyk	4200
+更名	krang meng	4200
+厚遇	grox ngros	4200
+竹帛	truk brak	4200
+祖廟	tsax mraus	4200
+當國	tang kwyk	4200
+治兵	lry prang	4200
+太牢	thats ru	4200
+功勞	kong rau	4200
+兆民	lraux min	4200
+佩玉	bys ngok	4200
+失職	thik tyk	4200
+成禮	deng rix	4200
+大呂	lats kyrax	4200
+內行	nyps grangs	4200
+至治	tiks lry	4200
+籩豆	pen dos	4200
+王國	wang kwyk	4200
+靈臺	reng dy	4200
+誹謗	pyi pangs	4200
+顯榮	hend wreng	4200
+斬衰	tsramb cui	4200
+河山	ygai sran	4200
+家居	kra ka	4200
+齊莊	tsryi tsrang	4200
+黎民	ryi min	4200
+選擇	sond lraak	4200
+淑人君子	diuk ning kun tsyx	4200
+惡言	ak ngan	4200
+高明	kau mrang	4200
+大理	lats ryx	4200
+同道	long kylux	4200
+同名	long meng	4200
+旦日	tans nik	4200
+施舍	thai theax	4200
+故智	kas tres	4200
+徼幸	keu grengg	4200
+大本	lats pund	4200
+大同	lats long	4200
+喪事	smang dzrys	4200
+白刃	brak nyns	4200
+當道	tang kylux	4200
+私行	syi ygrang	4200
+勞心	rau sym	4200
+黃鳥	gwang tiux	4200
+稼穡	kras sryk	4200
+狀貌	dzrangs mreus	4200
+于飛	wa pyi	4200
+大明	lats mrang	4200
+飢渴	kryi khat	4200
+飛龍	pyi byrong	4200
+清濁	ceng drok	4200
+國用	kwyk longs	4200
+游說	ru thots	4200
+夏令	ghrax rings	4200
+神靈	mlin reng	4200
+物故	mut kas	4200
+族人	dzok ning	4200
+文武之道	myn max ty kylux	4200
+市朝	dyx drau	4200
+多士	tai dzryx	4200
+墳墓	bun ymaks	4200
+合符	gyp bo	4200
+發喪	pat smang	4200
+勃然	but nan	4200
+蟄蟲	drip lrung	4200
+粟米	sok mix	4200
+大逆	lats ngrak	4200
+細人	ses ning	4200
+燕居	ens ka	4200
+厲兵	rats prang	4200
+被甲	phai krap	4200
+老人	kyrux ning	4200
+百物	prak mut	4200
+死地	slix lais	4200
+彤弓	lung kwyng	4200
+大家	lats kra	4200
+棄市	khits dyx	4200
+飾非	thyk pyi	4200
+火齊	hmyix dzyis	4200
+軍門	kun myn	4200
+律令	pyrut rings	4200
+召見	draus kens	4200
+外人	ngwats ning	4200
+大節	lats tsik	4200
+近世	gynd thats	4200
+玄鳥	win tiux	4200
+有聲	wyx theng	4200
+大任	lats nyms	4200
+國法	kwyk pap	4200
+同行	long ygrang	4200
+僻陋	phek yros	4200
+下位	grax wryps	4200
+過期	kwais gy	4200
+大宗	lats tsung	4200
+多聞	tai mun	4200
+多方	tai pang	4200
+公正	kjong tengs	4200
+使令	sryx ring	4200
+令聞	rings muns	4200
+俎豆	tsrax dos	4200
+重寶	drongg pux	4200
+督責	tuk tsrek	4200
+留意	ru yks	4200
+愛幸	yts grengg	4200
+奔喪	pun smang	4200
+谿谷	khe kjok	4200
+變更	prons krang	4200
+蒼天	cang thiing	4200
+報德	pus tyk	4200
+先驅	syn khro	4200
+交友	kreu wyx	4200
+調和	diu ghoi	4200
+羽旄	wax mau	4200
+百乘之家	prak mlyngs ty kra	4200
+年長	ning trangg	4200
+千秋	cing ciu	4200
+務本	mos pund	4200
+載書	tsyks sta	4200
+朝見	drau kens	4200
+謳歌	o kai	4200
+悖逆	buts ngrak	4200
+列星	ret seng	4200
+東西南北	tong syr nym pyk	4200
+內省	nyps sengg	4200
+讒慝	dzrym hnyk	4200
+奔命	puns mring	4200
+天官	thiing kwan	4200
+四塞	slits syks	4200
+萬年	mans ning	4200
+豺狼	dzry rang	4200
+筋骨	kyn kut	4200
+白黑	brak hmyk	4200
+疾走	dzik tsox	4200
+有年	wyx ning	4200
+大武	lats max	4200
+博大	pak lats	4200
+雨露	gwax kyraks	4200
+行年	ygrang ning	4200
+累世	roix thats	4200
+簞食	tar mlyk	4200
+秋毫	ciu gau	4200
+學習	gruk slyp	4200
+太平	thats breng	4200
+天民	thiing min	4200
+惡聲	ak theng	4200
+會葬	gwats tsang	4200
+獲罪	wrak dzuix	4200
+燕飲	ens qumb	4200
+水草	stuix cux	4200
+巖穴	ngram wik	4200
+腸胃	lrang wyts	4200
+脩飾	sliu thyk	4200
+白衣	brak yi	4200
+廟堂	mraus dang	4200
+自多	dzits tai	4200
+緩急	wand kryp	4200
+功用	kong longs	4200
+骸骨	gry kut	4200
+長樂	drang rauk	4200
+祈福	gyn pyk	4200
+案兵	ans prang	4200
+上國	dangs kwyk	4200
+讓賢	nangs gin	4200
+讒言	dzrym ngan	4200
+衡石	grang dak	4200
+相通	sang thoong	4200
+無恥	ma thryx	4200
+流行	ru ygrang	4200
+壤地	nangg lais	4200
+進賢	tsings gin	4200
+故居	kas ka	4200
+應對	qyngs typs	4200
+傷生	thang sreng	4200
+刀筆	tau prut	4200
+軍功	kun kong	4200
+降福	krungs pyk	4200
+辟地	beks lais	4200
+臨難	byrum nars	4200
+細民	ses min	4200
+武功	max kong	4200
+正道	tengs kylux	4200
+有恆	wyx gyng	4200
+客禮	khrak rix	4200
+大祥	lats sjang	4200
+壽考	ndux khjux	4200
+困窮	khuns gung	4200
+八風	pret pym	4200
+行止	ygrang tyx	4200
+高世	kau thats	4200
+雲梯	wyn thyyi	4200
+遁逃	luns lau	4200
+禍亂	gwaix rons	4200
+甘心	kam sym	4200
+有形	wyx gheng	4200
+建德	kars tyk	4200
+寒氣	gan khyts	4200
+守節	stux tsik	4200
+好音	hux qym	4200
+唯命是聽	wi mring dex theeng	4200
+生物	sreng mut	4200
+北伐	pyk mbat	4200
+貴幸	kuts grengg	4200
+舊好	gwyx hus	4200
+繼嗣	kes slys	4200
+經營	keng weng	4200
+節文	tsik myn	4200
+白露	brak kyraks	4200
+前行	dzen grangs	4200
+交臂	kreu peks	4200
+閒行	krens ygrang	4200
+馳道	lrai kylux	4200
+刻深	khyk thum	4200
+邦家	prong kra	4200
+通達	thoong lat	4200
+貪戾	sruum ryts	4200
+異道	jyks kylux	4200
+濁世	drok thats	4200
+殘賊	dzan kdzyk	4200
+歌舞	kai kymax	4200
+患害	grons gats	4200
+好事	hus dzrys	4200
+圖籍	da dzak	4200
+和合	ghoi gyp	4200
+名山大川	meng sran lats shun	4200
+泣涕	khryp thiix	4200
+比物	pix mut	4200
+故常	kas dang	4200
+安人	an ning	4200
+口腹	khox puk	4200
+下風	grax pym	4200
+傳舍	trons theas	4200
+爭奪	tsreng ylot	4200
+游學	ru gruk	4200
+治生	lry sreng	4200
+拜謁	pruts qat	4200
+悖亂	buts rons	4200
+寒心	gan sym	4200
+喪祭	smang tsets	4200
+哀憐	yi ryn	4200
+不遜	py suns	4200
+巧言	khrux ngan	4200
+羽毛	wax ymau	4200
+禾稼	ghoi kras	4200
+外心	ngwats sym	4200
+觀兵	ykons prang	4200
+尊師	tsun sri	4200
+寇讎	khos du	4200
+刑賞	gheng stangg	4200
+大倫	lats kyrun	4200
+直諫	dryk krans	4200
+甬道	longg kylux	4200
+出塞	thut syks	4200
+龜策	kwry crek	4200
+崇德	dzrung tyk	4200
+南面稱孤	nym mens thyng kwa	4200
+黨人	tangg ning	4200
+甘苦	kam khax	4200
+法式	pap thyk	4200
+求索	gu srak	4200
+天府	thiing pox	4200
+大經	lats keng	4200
+光明	kwang mrang	4200
+紀綱	kyx kang	4200
+會同	gwats long	4200
+遲速	lryi sok	4200
+道不拾遺	kylux py dyp lui	4200
+猛獸	mrangg stus	4200
+思慕	sy maks	4200
+同居	long ka	4200
+公車	kjong shea	4200
+內事	nyps dzrys	4200
+駿馬	tsuns mrax	4200
+青衣	ceng yi	4200
+要塞	qeus syks	4200
+舊故	gwyx kas	4200
+終古	tung kax	4200
+糟糠	tsu khang	4200
+皮冠	bai kon	4200
+故鄉	kas qhang	4200
+後事	ghox dzrys	4200
+形相	gheng sangs	4200
+力田	kyryk ling	4200
+仁愛	ning yts	4200
+不庭	py leng	4200
+下交	gras kreu	4200
+一介	it krets	4200
+玄酒	win tsux	4200
+江湖	krong ga	4200
+怠倦	lyx grons	4200
+太初	thats cra	4200
+不腆	py thynd	4200
+交爭	kreu tsreng	4200
+溝瀆	kro lok	4200
+林木	rym ymok	4200
+故舊	kas gwyx	4200
+成德	deng tyk	4200
+後進	ghox tsings	4200
+發覺	pat kruk	4200
+寶鼎	pux tengg	4200
+會朝	gwats drau	4200
+交通	kreu thoong	4200
+三官	sum kwan	4200
+釁鼓	hwruns kwax	4200
+豪士	gau dzryx	4200
+失守	thik stux	4200
+大言	lats ngan	4200
+剛毅	kang ngyts	4200
+經緯	keng wyis	4200
+絕世	dzot thats	4200
+澤梁	lraak rang	4200
+憲令	qhar rings	4200
+大略	lats kyrak	4200
+夏屋	ghrax ok	4200
+凡百	bam prak	4200
+重禮	drongg rix	4200
+過聽	kwais theeng	4200
+連橫	ran gwrang	4200
+貧困	bryn khuns	4200
+白璧	brak pek	4200
+正朔	teng srak	4200
+恬淡	lem lams	4200
+即世	tsik thats	4200
+動心	dongg sym	4200
+錢財	dzan dzy	4200
+綱紀	kang kyx	4200
+知交	tre kreu	4200
+暴風	baus pym	4200
+智巧	tres khrux	4200
+敗軍	brats kun	4200
+平治	breng lry	4200
+小節	seux tsik	4200
+佞人	nings ning	4200
+伐柯	mbat kai	4200
+怵惕	thrut theek	4200
+連和	ran ghoi	4200
+物化	mut hwrais	4200
+攝行	hnep ygrang	4200
+待罪	dyx dzuix	4200
+辭行	sly ygrang	4200
+貪鄙	sruum pryx	4200
+行伍	gang yngax	4200
+葛藟	kat rui	4200
+素衣	sas yi	4200
+洪水	gong stuix	4200
+沒世	mut thats	4200
+枯槁	kha khaux	4200
+朋黨比周	byng tangg bis tiu	4200
+倚廬	qaix ra	4200
+佳麗	kre res	4200
+佚樂	lik rauk	4200
+奮擊	pyns kek	4200
+無告	ma kuks	4200
+果敢	koix kamb	4200
+木石	ymok dak	4200
+合同	gyp long	4200
+危行	ngoi grangs	4200
+刑于	gheng wa	4200
+德行	tyk grangs	4200
+草木	cux ymok	4200
+道德	kylux tyk	4200
+刑罰	gheng bat	4200
+法度	pap daks	4200
+利害	rits gats	4200
+勝負	thyngs byx	4200
+官府	kwan pox	4200
+按兵	ans prang	4200
+琴瑟	gym srik	4200
+天下為公	thiing grax wai kjong	4200
+小康	seux khang	4200
+慈愛	dzy yts	4200
+驅馳	khro lrai	4200
+齊衰	tsyi cui	4200
+九鼎	kux tengg	4200
+於菟	a la	4200
+饔飧	qong sun	4200
+殿	tyns	4199
+駹	mroong	4199
+銍	trik	4198
+暇	gras	4197
+鬢	pins	4197
+韡	wyix	4197
+晳	sek	4196
+鬨	groongs	4196
+狼	rang	4195
+鮫	kreeu	4194
+覺	kruks	4193
+鯢	ngee	4193
+嬙	dzang	4193
+陶	lus	4192
+霡	mreek	4192
+鯤	kuun	4192
+蕩	thang	4191
+鯨	grang	4191
+檐	lam	4191
+奴	na	4190
+鴡	ca	4190
+鞃	wyyng	4189
+煢	gweng	4189
+鷸	wit	4188
+鸑	ngrook	4187
+麒	gy	4186
+饛	moong	4185
+鼆	mreengg	4185
+賣	mrais	4184
+早	nytsux	4184
+夾	krep	4184
+鼗	laau	4184
+橫	gwrangs	4183
+紇	ghyt	4183
+驈	wit	4183
+齹	dzaai	4183
+衣	tsut	4181
+策	crek	4180
+溝	khoks	4180
+魃	boot	4180
+畔	mbans	4179
+每	myx	4174
+鶖	ciu	4174
+騁	threngg	4172
+耦	ngox	4171
+突	lut	4170
+荼	tha	4169
+玈	raa	4169
+嗚	a	4168
+勤	gryns	4167
+蠡	rex	4166
+鱮	slax	4166
+案	ans	4165
+牙	ngra	4165
+犂	ryi	4165
+郈	ghox	4165
+褎	slus	4165
+括	kwat	4164
+匊	kuk	4164
+穋	ryk	4163
+篪	lyre	4162
+豵	tsoong	4161
+挾	gep	4160
+忒	thyyk	4160
+娭	qhy	4160
+扈	wax	4159
+杜	dax	4159
+鴇	puux	4159
+濔	niix	4158
+縋	drois	4158
+萬	myrats	4158
+潔	ket	4157
+藘	ra	4157
+畚	pyynd	4157
+攜	we	4156
+陾	nyng	4156
+懰	rux	4155
+羅	rai	4154
+紕	bits	4154
+彭	brang	4153
+鏜	thaang	4153
+鼒	tsy	4152
+喭	ngaans	4151
+嗾	soox	4150
+嘷	guu	4149
+塓	meek	4148
+惸	gweng	4147
+奡	ngaaus	4147
+瀰	mex	4145
+獺	thaat	4145
+淮	wri	4144
+睅	groond	4144
+憮	max	4144
+縗	cuui	4144
+鵻	tui	4143
+磷	ryns	4143
+无	ma	4143
+講	krongg	4142
+杲	kaaux	4142
+縲	rui	4142
+沔	mend	4141
+菒	kaaux	4141
+湜	dyk	4140
+醒	seengg	4139
+畟	cryk	4138
+髧	lyymb	4137
+鏗	khreeng	4137
+陷	ghryms	4135
+奰	bryks	4131
+誨	hmys	4129
+第	lis	4128
+慢	mrans	4127
+鍼	gam	4127
+磋	caai	4126
+腯	luut	4126
+誄	ruix	4126
+濯	drauk	4125
+貓	mruu	4125
+訥	nuut	4125
+踟	lyre	4124
+蓧	liius	4124
+逄	bruung	4123
+竈	tsuks	4121
+韐	kreep	4121
+坻	dryi	4121
+擐	wraans	4121
+鼐	nyys	4120
+隊	luts	4119
+𧱓	tooks	4119
+憮	hmaa	4119
+奸	kan	4118
+毒	duks	4118
+栩	qhwax	4118
+縠	gok	4117
+朅	khrat	4117
+掾	lron	4116
+翽	hwaats	4116
+嵬	nguui	4115
+蝥	moo	4114
+滑	grut	4113
+揥	threks	4112
+析	sek	4111
+栲	khuux	4111
+琚	ka	4110
+儳	dzryym	4110
+哂	hnyrd	4110
+痒	jang	4109
+鑑	kraams	4109
+痗	myys	4108
+鞬	kar	4108
+瘏	daa	4107
+柏	prak	4106
+箱	sang	4106
+徼	keus	4105
+翿	duu	4105
+絓	gwrees	4105
+翿	duus	4104
+闊	khwaat	4103
+燀	thard	4103
+卼	nguut	4102
+佾	lyt	4102
+觺	ngy	4101
+赩	qhyk	4100
+棖	draang	4098
+糴	leuk	4097
+眕	tynd	4097
+蟜	gau	4096
+荇	graangg	4093
+湄	mryi	4092
+暫	dzaams	4092
+盪	laangg	4092
+曼	mans	4092
+業	ngyp	4092
+佗	thai	4091
+窋	trut	4091
+佗	thais	4090
+瀆	lok	4090
+垝	koix	4090
+紞	tyymb	4090
+葚	dymb	4089
+轏	dzraans	4089
+黝	iux	4089
+宴	eend	4089
+觱	pit	4088
+揠	vreet	4088
+鶪	kweek	4087
+葽	eu	4086
+絢	hwiins	4086
+偷	tho	4085
+豜	keen	4085
+鄹	tsroo	4085
+昆	kun	4084
+幕	mak	4084
+莎	sooi	4084
+皦	keeux	4084
+殘	dzan	4083
+穹	khwyng	4083
+梲	tot	4082
+屏	beng	4081
+推	thui	4081
+酉	tsux	4080
+襁	kangg	4079
+麗	re	4079
+郟	krep	4078
+筲	sreeu	4078
+細	ses	4077
+郯	lam	4075
+躒	reuk	4075
+辠	dzuix	4074
+洫	hwrik	4073
+回	wyyix	4073
+漯	lhyyp	4071
+煥	hwaans	4070
+包	pru	4069
+曠	khwangs	4069
+般	pran	4068
+遁	luns	4068
+雅	ngrax	4066
+沃	vvak	4066
+黶	vremb	4063
+羿	nges	4063
+毛	ymaaus	4061
+壞	gruis	4059
+嫁	skras	4058
+桐	long	4056
+罵	mraas	4056
+覺	kruk	4055
+蠱	kax	4055
+韤	mot	4055
+桃	ylau	4054
+糜	mai	4053
+棠	dang	4052
+奭	qhyk	4052
+防	mbangs	4052
+睪	lraak	4051
+殿	dyns	4049
+督	tuk	4049
+巴	pra	4049
+榮	weng	4048
+晦	hmyks	4047
+冒	myk	4046
+餅	pengg	4044
+逢	brong	4043
+靧	hmyyts	4043
+飽	prux	4042
+昨	dzaak	4042
+忽	hmyt	4041
+黎	yri	4039
+嚏	tiits	4039
+巔	tiing	4038
+妒	taaks	4037
+袴	khwaas	4036
+溝	kro	4035
+剪	tsend	4035
+念	nims	4034
+襪	mot	4034
+隹	wi	4033
+妃	phyis	4032
+貫	kwrans	4032
+蠅	ryng	4032
+賁	pun	4031
+苢	lyx	4031
+亳	bak	4030
+篤	tuk	4030
+懮	ux	4030
+妹	ymyts	4029
+蝃	teets	4029
+僭	tsims	4028
+蝀	toongg	4028
+渾	gun	4027
+蛸	sraau	4027
+牙	ngras	4026
+墓	ymaks	4026
+婆	baai	4026
+娑	saai	4025
+詹	dams	4024
+蝣	yru	4024
+町	theend	4024
+蕩	lhang	4023
+畔	bans	4023
+芄	waan	4023
+櫟	rek	4022
+櫟	reuk	4022
+逅	groos	4022
+亢	kang	4021
+据	ka	4021
+熠	lyp	4020
+鈍	duuns	4020
+苦	khaas	4020
+肩	ken	4019
+顑	khyymb	4019
+侘	thraas	4018
+傺	thrats	4017
+繽	phin	4016
+棋	gy	4016
+殽	grau	4015
+嬋	dan	4015
+惰	loix	4014
+媛	wan	4014
+戲	ha	4013
+彷	baang	4013
+菡	gyymb	4012
+蛉	reeng	4011
+蜾	kooix	4010
+給	gyp	4010
+嗅	qhus	4009
+敕	rhyk	4008
+勑	rhyk	4008
+畽	thoond	4008
+躊	dru	4007
+落	kyrak	4006
+躇	dra	4006
+墮	loix	4005
+逮	lyps	4005
+歰	hyngryp	4004
+跽	gyx	4003
+訟	sjongs	4003
+霰	seens	4002
+潮	drau	4001
+蠃	yrooix	4001
+溺	neus	4000
+慼	cuk	4000
+擧	kjax	4000
+巹	kynd	3999
+折	tets	3999
+濯	dreuks	3998
+濯	dreuk	3998
+巧	khruus	3998
+歧	ge	3997
+狎	grap	3996
+楔	hngeet	3996
+籌	dru	3995
+愬	sreek	3995
+導	lus	3993
+捫	myyn	3993
+瞚	lhuns	3992
+毒	duk	3991
+鼾	gaans	3991
+蠆	thaats	3990
+嚼	dzeuk	3990
+夾	keep	3990
+羹	krang	3989
+礫	reeuk	3989
+島	tuux	3988
+吁	was	3988
+嬉	qhy	3987
+醫	ees	3987
+濫	ram	3986
+舡	mjon	3985
+蜡	dzraaks	3984
+陪	by	3983
+髓	sloix	3983
+髑	dook	3982
+瓦	ngwraix	3981
+髏	roo	3981
+泭	pho	3981
+綬	dux	3980
+帳	trangs	3979
+遍	pens	3978
+頟	ngraak	3978
+播	paard	3978
+髯	nam	3977
+露	kyraks	3976
+淚	ruts	3976
+繹	sjak	3976
+郎	yrang	3975
+看	khaars	3975
+陘	geng	3973
+甸	lings	3973
+盌	oond	3973
+絰	dik	3972
+絞	kreux	3972
+駣	laau	3972
+穨	lui	3971
+獾	hoon	3971
+獥	geeuk	3970
+腆	thynd	3969
+嬔	phans	3969
+偕	kri	3968
+婏	phans	3968
+湫	dziux	3968
+蛬	kongg	3967
+櫼	tsem	3965
+槌	drui	3964
+貌	mreus	3963
+鎌	rem	3963
+羔	ku	3962
+佩	bys	3962
+錟	laam	3962
+吞	thyyn	3961
+探	thuum	3961
+瞂	bot	3961
+濯	lyrauk	3960
+鎧	khyyis	3960
+攸	lux	3960
+配	phyis	3959
+鍪	mu	3959
+谿	khe	3958
+場	drang	3958
+謄	lyyng	3958
+矜	kwrin	3957
+紐	nrux	3957
+迻	lai	3957
+稺	lryis	3956
+衺	sjea	3956
+褓	puux	3955
+錞	tuun	3955
+恪	khak	3954
+齔	crind	3954
+駢	bing	3953
+曼	man	3953
+厓	ngree	3953
+繁	bon	3952
+棊	gy	3952
+恆	kyyngs	3952
+醻	du	3951
+倚	gaix	3951
+釂	tseuks	3950
+漆	ciks	3949
+囂	ngau	3947
+頑	ngron	3947
+柚	lruk	3947
+膠	kriius	3947
+字	tsy	3947
+卷	khond	3946
+桃	theu	3945
+藪	coos	3945
+蠃	rooi	3944
+款	khond	3942
+隗	nguix	3941
+昧	muts	3940
+帑	na	3940
+札	dzeet	3938
+冒	muks	3937
+汏	lats	3937
+闔	gap	3937
+粉	pyns	3937
+僚	reu	3936
+邯	gam	3936
+鄲	tar	3935
+疥	kreets	3934
+巾	kyns	3934
+膾	kwaats	3932
+黎	ryi	3931
+佗	lhai	3927
+妹	muts	3927
+佗	lhais	3926
+驩	hon	3926
+蔓	maans	3926
+顛	ting	3925
+溢	dik	3925
+貫	kjon	3924
+貫	kjons	3923
+卓	trauk	3923
+旐	lreux	3923
+弧	aa	3923
+覿	luk	3922
+餒	nuix	3922
+慕	maks	3922
+握	ooks	3922
+偷	lho	3921
+荼	la	3921
+蟄	thip	3919
+亢	gang	3918
+肩	gen	3917
+喬	kau	3917
+鯈	liu	3916
+髡	khun	3914
+搏	pak	3913
+談	lam	3913
+麥	mryk	3912
+弦	ghen	3912
+殪	its	3911
+驂	cum	3910
+脾	bree	3910
+饐	qriks	3909
+餲	qrats	3908
+洮	thau	3906
+惕	thek	3905
+彤	lung	3904
+臑	naaus	3903
+麾	hmais	3903
+汶	mun	3901
+貿	mu	3900
+劑	tsoi	3898
+播	pars	3897
+濫	ramb	3896
+睆	ghroon	3896
+濫	rams	3895
+濫	gramb	3895
+餲	vraats	3895
+簞	tar	3894
+蓰	saix	3894
+漚	vroos	3893
+貉	gak	3892
+迤	laix	3891
+瓦	ngwrais	3890
+迤	lai	3890
+偕	krix	3889
+秸	kriit	3889
+皤	baar	3889
+稙	tryk	3888
+牽	khin	3887
+苧	drax	3887
+鄒	tsro	3886
+膏	kau	3886
+甞	dang	3886
+茜	cyyrs	3886
+壑	hak	3885
+褐	ghat	3885
+蚤	tsux	3885
+楠	nyym	3885
+犉	nun	3884
+鼫	dak	3883
+甸	ling	3882
+隘	vreks	3882
+螣	lyyk	3882
+螣	lyyng	3881
+豺	dzry	3880
+嗥	guu	3880
+瞍	sox	3879
+倮	rooix	3879
+昷	und	3878
+汙	vva	3877
+袺	kiit	3877
+韞	und	3877
+麻	mrai	3876
+袺	kriit	3876
+匵	look	3876
+絞	greu	3875
+术	lrut	3875
+赬	threng	3875
+涎	slan	3873
+躄	pek	3872
+蔓	maan	3872
+針	kim	3871
+啓	khex	3870
+捨	theax	3866
+候	gos	3865
+鷕	wix	3865
+讙	hon	3861
+紛	bun	3861
+砉	hweek	3860
+勵	rats	3859
+騞	hwreek	3859
+糲	raats	3858
+硎	gheeng	3858
+濠	gaau	3857
+採	cyyx	3857
+矧	thynd	3855
+鐻	kas	3855
+鑠	thauk	3854
+鐻	ga	3854
+聰	cong	3853
+僴	graand	3853
+琇	lux	3852
+貸	thyks	3851
+荅	typ	3851
+琇	lus	3851
+層	dzyyng	3850
+傚	mygraaus	3850
+蝀	toong	3848
+咽	iik	3847
+卓	thrauk	3845
+淢	wryk	3843
+稻	lux	3842
+蓮	reen	3841
+糅	nyrux	3841
+鉤	ko	3840
+迢	deeu	3840
+皙	sek	3839
+湧	longg	3839
+濯	lyreuks	3838
+濯	lyreuk	3838
+碣	grats	3838
+竦	songg	3837
+涯	ngre	3836
+恌	lheeu	3834
+醴	rix	3833
+躐	rap	3833
+亨	phrang	3832
+匝	tsyyp	3832
+肯	khyx	3831
+慷	khaang	3831
+亹	myn	3830
+沉	drum	3830
+歷	rek	3829
+阿	ai	3829
+讌	eens	3829
+洮	laux	3828
+阡	ciing	3828
+淨	dzengs	3827
+啾	tsiu	3825
+憺	daamb	3824
+杳	eeux	3823
+睇	lyyis	3822
+磊	ruuix	3821
+貉	mrak	3820
+篁	waang	3820
+颯	syyp	3819
+嘯	siius	3818
+鐵	thik	3817
+模	maa	3817
+迴	wyyi	3816
+稅	thot	3815
+盤	ban	3815
+麗	rais	3815
+魦	sraai	3815
+頭	ndo	3814
+鰡	myru	3814
+嫋	neeux	3813
+嶷	ngy	3812
+嶷	ngyk	3811
+汙	vvas	3810
+最	tsots	3810
+根	kyn	3810
+紳	thin	3810
+搴	kand	3810
+犀	sli	3809
+擗	pheek	3809
+膏	kaus	3808
+橑	raaux	3808
+蚤	nytsux	3807
+櫋	men	3807
+崔	dzuui	3807
+蚤	tsrux	3806
+徧	pens	3806
+汀	theeng	3806
+湲	wran	3805
+潺	dzran	3804
+澧	riix	3803
+罾	tsyyng	3802
+蓀	suun	3801
+辜	ka	3800
+薠	ban	3800
+託	thak	3799
+褋	leep	3799
+徑	kengs	3798
+婿	siits	3798
+帩	ceus	3797
+暮	maks	3796
+穴	wik	3796
+帽	muuks	3796
+阤	lraix	3795
+緗	sang	3795
+鋤	dzra	3794
+畫	gwreks	3793
+髭	tse	3793
+摩	mai	3792
+增	tsyng	3792
+髻	kiits	3792
+調	diu	3791
+鬑	reem	3791
+蒼	cang	3790
+貸	thyk	3790
+唪	poongg	3790
+組	tsax	3789
+冥	meng	3789
+迷	mi	3789
+嫄	ngon	3789
+拖	laaix	3789
+秠	phryx	3788
+桃	lheu	3787
+脈	mrek	3787
+穈	myyn	3787
+洞	longs	3786
+貝	pats	3786
+棺	kwan	3786
+穟	sluts	3786
+邰	lhyy	3785
+調	dius	3784
+姥	maax	3784
+醢	hyx	3783
+徘	byyi	3783
+刀	tau	3782
+徬	baang	3782
+弩	ynax	3781
+怪	kwrys	3781
+沐	mok	3781
+箜	khoong	3781
+篌	goo	3780
+牒	lep	3779
+荅	thyp	3779
+嶽	ngrok	3779
+傲	ngaus	3779
+紉	nyryn	3779
+荅	typs	3778
+紉	nyns	3778
+駐	tros	3777
+哳	traat	3776
+稼	kras	3775
+啁	triiu	3775
+怳	qhwangg	3774
+卦	kwres	3773
+悢	raangg	3773
+惆	thriu	3772
+棗	tsux	3771
+憭	reeux	3771
+懭	khwaangg	3770
+欷	qhyis	3769
+濁	drok	3768
+泬	hwiik	3768
+租	tsa	3767
+漻	riiu	3767
+淺	tsen	3766
+鵾	kuun	3766
+汨	meek	3766
+臥	ngois	3765
+偭	mens	3765
+阼	dzaks	3764
+悖	buts	3764
+鐃	nreeu	3764
+攬	raamb	3764
+裹	skoix	3763
+蘭	kyran	3763
+諑	trook	3763
+畫	gwrek	3762
+苛	gai	3762
+謇	krand	3762
+阰	bi	3761
+鞿	kyi	3760
+亨	hrang	3759
+枚	myi	3759
+虯	giu	3758
+算	sons	3757
+貔	bi	3757
+阹	kha	3756
+麗	res	3755
+嘶	see	3755
+菴	aam	3754
+課	khois	3753
+掛	kwrees	3753
+憎	tsyng	3752
+怵	thrut	3752
+旖	qai	3752
+旎	nyraix	3751
+洮	lhau	3750
+狺	ngryn	3750
+漧	kaar	3749
+惕	lhek	3748
+陞	styng	3748
+臝	rooix	3748
+蜷	gron	3747
+簿	bax	3746
+瀺	dzryymb	3746
+灂	dzraauk	3745
+砰	phreeng	3744
+磅	phraang	3743
+訇	hwreeng	3742
+杯	py	3741
+磕	khaats	3741
+潏	kwiit	3740
+淈	kuut	3739
+塚	trongg	3739
+湁	thryp	3738
+雁	ngrans	3737
+潗	tsyp	3737
+豚	lun	3736
+㴔	qhyp	3735
+灝	guux	3734
+溔	leux	3733
+憯	cymb	3732
+憯	cumb	3732
+翯	graauk	3732
+梯	thyyi	3731
+滈	gaaux	3731
+洛	rak	3730
+豢	grons	3730
+貆	waan	3730
+銜	gram	3729
+袒	dand	3729
+麓	rook	3729
+漘	dun	3729
+宙	lrus	3728
+倏	lhiuk	3728
+恍	qhwangg	3727
+污	vvaa	3727
+胎	thyy	3726
+轍	lret	3726
+菊	kuk	3726
+酎	drus	3726
+撓	hngau	3725
+抱	bux	3725
+棹	draauks	3725
+感	kymb	3724
+粲	cans	3723
+芙	ba	3723
+蓉	jong	3722
+櫪	reek	3721
+棺	kwans	3720
+蜎	vveen	3720
+苛	hai	3719
+蠋	dok	3719
+勠	riu	3718
+楸	ciu	3717
+淼	meux	3716
+翅	kes	3716
+些	sees	3715
+總	tsongg	3714
+菎	kuun	3714
+揳	kreet	3713
+劾	gyk	3712
+隋	thoi	3712
+燈	tyyng	3712
+桂	kwes	3711
+菉	rok	3710
+瀛	leng	3709
+部	box	3708
+卵	kyrond	3708
+鵩	byk	3708
+斡	vvaat	3707
+嬗	dans	3706
+撤	lret	3705
+沕	mut	3705
+爐	yraa	3704
+蒂	teets	3703
+鋏	keep	3702
+盥	kond	3701
+欸	yy	3701
+慆	thuu	3700
+舲	riing	3700
+鴻	gong	3699
+榜	praangs	3699
+漵	slax	3698
+隋	thooix	3697
+儃	daan	3697
+貸	lhyks	3696
+趣	cox	3696
+爨	cons	3696
+佪	wyyi	3696
+誤	ngwas	3695
+狖	lus	3695
+蟣	kyix	3694
+凍	tong	3693
+惚	hmyyt	3693
+癡	hyngry	3692
+茸	nong	3692
+輩	pyyis	3691
+稍	sreus	3690
+餓	ngais	3690
+歔	qha	3690
+戀	rons	3689
+脫	thots	3688
+臆	ik	3688
+窗	crong	3687
+練	gyrens	3685
+奭	thak	3685
+淋	rym	3685
+識	tyks	3685
+冊	crek	3684
+界	krets	3684
+溰	ngyyi	3684
+輝	qhwyn	3684
+椐	ka	3683
+購	kros	3682
+扇	than	3682
+扇	thans	3682
+軋	vriit	3682
+詒	thyys	3681
+渤	buut	3681
+赫	hrak	3680
+埋	mry	3680
+怫	but	3680
+亭	ndeng	3679
+涊	nyynd	3679
+涕	thix	3678
+闒	laap	3678
+溪	khee	3677
+呈	dreng	3676
+鉛	jon	3676
+騰	lyng	3675
+懸	gwen	3675
+銛	slem	3675
+攀	phraan	3675
+含	gum	3674
+菟	thaas	3674
+嚜	myyk	3674
+械	gryks	3673
+菟	thaa	3673
+驢	ra	3673
+爚	lauk	3672
+蛭	tik	3671
+汗	gans	3670
+鑿	tsauk	3670
+軸	druk	3670
+螾	lind	3670
+伻	phreng	3668
+兔	thas	3668
+翮	greek	3668
+岑	dzrym	3668
+虛	kha	3667
+鱏	slym	3666
+巃	roong	3665
+鐵	lhik	3664
+傭	throng	3664
+嵸	tsoong	3664
+嵯	dzaai	3663
+稅	lhot	3662
+嶄	dzraam	3661
+雕	tiu	3660
+蟪	wiits	3659
+枯	kha	3658
+蛄	kaa	3658
+坱	aangg	3657
+岪	byt	3656
+減	krymb	3655
+慌	qhwangg	3655
+嶔	khym	3654
+豭	kra	3653
+綱	kang	3653
+兌	lots	3652
+鑿	dzauk	3652
+脫	lot	3652
+碕	khaix	3652
+脫	thot	3651
+快	khwrets	3651
+礒	ngaix	3651
+圜	gwren	3650
+碅	khrun	3650
+磳	dzryng	3649
+宦	gwrans	3648
+磈	uix	3648
+硊	ngoix	3647
+骫	qoix	3646
+雛	dzro	3646
+靃	sloix	3645
+凍	tongs	3644
+麏	krun	3644
+樸	pok	3643
+麚	kraa	3643
+價	kras	3642
+巷	grongs	3642
+崟	ngrym	3642
+漇	saix	3641
+獼	me	3640
+絜	get	3639
+猴	goo	3639
+貸	lhyk	3638
+磨	mai	3638
+咆	bruu	3638
+橐	thak	3637
+侶	rax	3637
+樸	phrok	3636
+磬	khengs	3636
+崎	khre	3636
+嶇	khro	3635
+岷	mrun	3634
+陳	dring	3633
+眷	krons	3633
+豔	lams	3633
+巇	hngai	3632
+含	gums	3631
+菜	cys	3631
+壎	qhwyn	3630
+讀	ylok	3629
+想	sangg	3629
+亞	vraks	3628
+逶	qwai	3628
+迥	gweengg	3627
+渫	slat	3626
+闃	khweek	3625
+勗	hmuk	3624
+銅	long	3623
+芽	ngraa	3623
+啖	laamb	3622
+歡	hon	3621
+旄	mau	3621
+譊	nyreeu	3621
+幹	kars	3620
+玳	dyys	3620
+灌	kons	3619
+條	liu	3619
+瑁	muuk	3619
+拉	ryyp	3618
+豨	qhyi	3617
+鞌	aan	3617
+齋	tsryi	3616
+颸	cry	3616
+弌	it	3615
+渴	khat	3614
+贛	kymb	3614
+蘄	kyn	3614
+燦	caans	3614
+筴	crek	3613
+嗤	thy	3613
+酸	son	3612
+樓	gyro	3612
+陋	yros	3612
+仙	san	3612
+慅	cuux	3611
+鶊	kraang	3610
+憒	kuuts	3609
+髣	phangg	3608
+筴	khep	3607
+磨	mais	3607
+髴	phyts	3607
+萌	mreng	3606
+颻	leu	3606
+籩	pen	3605
+蕖	ga	3605
+豪	gau	3604
+姿	tsi	3604
+債	tsreks	3603
+綃	sau	3602
+裾	ka	3601
+葆	pux	3600
+暾	thuun	3600
+軿	beeng	3599
+稚	lryis	3598
+絙	kyyngs	3598
+隳	thoi	3597
+翾	qhwen	3597
+挑	thaau	3596
+淥	rok	3596
+虜	yrax	3595
+穠	nong	3595
+裁	dzy	3594
+娟	vven	3594
+鑒	krams	3593
+藪	sox	3593
+睞	ryys	3593
+靨	ep	3592
+梧	nga	3591
+昊	gux	3591
+玩	ngons	3591
+滔	thuu	3591
+璀	cuuix	3591
+遭	tsu	3590
+灞	praaks	3590
+壁	pek	3589
+壇	dan	3589
+賃	nryms	3589
+滻	syngrand	3589
+批	biit	3589
+漸	dzram	3588
+淤	as	3588
+郲	ryy	3588
+萌	mryng	3587
+誕	land	3587
+艱	kryn	3587
+挐	nra	3587
+漭	maangg	3587
+魂	wyn	3586
+堆	tuui	3586
+獳	noo	3586
+埼	gyi	3585
+轘	wreens	3585
+贓	tsang	3584
+誥	kuks	3584
+洶	qhongg	3584
+猜	cyy	3584
+澎	braang	3583
+豷	qhwryts	3583
+湃	phruuts	3582
+湨	kweek	3582
+瓜	kwra	3581
+滭	pit	3581
+忸	nyruk	3581
+圻	gyi	3581
+潦	raux	3580
+遏	at	3580
+宓	mrik	3580
+郹	kweek	3580
+契	khets	3579
+聃	nam	3579
+瀄	tsrik	3579
+檇	tsuts	3579
+潎	phet	3578
+冽	rat	3577
+瑴	kook	3577
+條	thiu	3576
+擢	dreeuk	3576
+濞	phrits	3576
+醯	he	3575
+悌	lis	3575
+沆	gaangg	3575
+礚	khaats	3573
+彬	pryn	3573
+旄	maus	3572
+濦	qhyp	3572
+悾	khoong	3572
+肝	skan	3571
+螭	rhai	3571
+簣	gruts	3571
+措	caks	3570
+闇	ums	3570
+躩	khwak	3570
+墊	teems	3570
+拭	lhyk	3569
+佛	bryt	3569
+賡	kraang	3568
+栖	syyi	3568
+抵	tix	3567
+摭	tak	3567
+贛	kongs	3566
+捃	kuns	3566
+台	hny	3565
+台	thy	3565
+幢	droong	3565
+遝	lyp	3564
+裁	dzys	3564
+軾	thyk	3564
+襌	taar	3564
+撮	tsot	3563
+撮	cot	3563
+筏	mbat	3563
+鄑	tse	3563
+曬	sres	3562
+訐	kat	3562
+餳	sleng	3561
+柣	ceet	3561
+挐	nraa	3560
+崧	sung	3560
+栽	dzyys	3560
+贈	dzyngs	3559
+薏	yk	3559
+蕢	gruts	3559
+蕕	ju	3559
+挑	theeu	3558
+蚍	bi	3558
+翫	ngoons	3558
+蹼	pook	3557
+惏	ryym	3557
+勒	yryk	3556
+蝙	peen	3556
+沿	lon	3556
+蝠	pyk	3555
+妬	taks	3554
+墾	khynd	3554
+鴷	ret	3554
+咮	troks	3554
+夥	gwaaix	3553
+瘈	kets	3553
+黸	raa	3552
+恧	nyruk	3552
+葸	syx	3552
+枵	hngau	3552
+蓬	bong	3551
+忮	kes	3551
+槬	wraas	3551
+黯	vryymb	3551
+箑	sreep	3550
+襜	tham	3550
+蚠	bynd	3550
+翰	gar	3549
+璺	myns	3549
+紺	kyyms	3549
+襤	gyraam	3548
+窬	lo	3548
+褸	rox	3547
+杪	meux	3546
+騧	kwraa	3546
+芡	gamb	3545
+片	pheens	3545
+悍	gars	3544
+湛	tym	3544
+湛	drymb	3544
+鸇	tan	3544
+湛	drumb	3543
+睹	tax	3543
+銘	meng	3543
+炭	srans	3542
+伺	thys	3541
+脫	lhots	3540
+牂	tsang	3536
+楯	thrun	3535
+膠	kriu	3534
+迫	yprak	3534
+趡	cuix	3534
+濼	phook	3533
+瘥	dzai	3532
+瘥	crais	3532
+鷁	ngeek	3532
+涕	lhix	3531
+翰	gars	3531
+饘	tand	3531
+簪	tsumb	3530
+契	khet	3530
+郫	be	3530
+暢	thrangs	3529
+饕	thaau	3528
+廥	kwats	3527
+縞	kaus	3527
+餮	thyyt	3527
+剄	keengg	3527
+勦	tseux	3526
+區	o	3525
+閑	gran	3525
+駭	gryx	3525
+軘	duun	3525
+鬲	kyrek	3524
+髽	tsrooi	3524
+塴	pyyngs	3523
+剝	prok	3522
+痁	stem	3522
+兔	lhas	3521
+莖	greng	3517
+統	thungs	3517
+邳	bry	3517
+灰	hwy	3516
+苴	tsrax	3515
+苴	dzra	3515
+膠	kriux	3515
+膠	gu	3515
+盬	kax	3514
+札	tsret	3514
+柯	kai	3514
+聃	hnam	3513
+料	reus	3512
+貣	thyk	3511
+笄	ke	3511
+迺	nyx	3510
+梅	my	3509
+脫	lhot	3505
+按	ans	3505
+把	prax	3505
+聾	rong	3505
+斄	rhyy	3504
+波	pai	3503
+伋	kyp	3503
+活	kwat	3502
+太子	thaats tsyx	3500
+將軍	tsang kun	3500
+天子	lhiing tsyx	3500
+公子	kjoong tsyx	3500
+丞相	dyng sangs	3500
+太后	thaats ghoox	3500
+漢王	hnaar wang	3500
+趙王	dreux wang	3500
+陛下	biix graax	3500
+大王	laats wang	3500
+秦王	dzing wang	3500
+齊王	dzyyi wang	3500
+沛公	phoots kjoong	3500
+單于	dar wa	3500
+吳王	ngwaa wang	3500
+項王	groongg wang	3500
+寡人	kwraax ning	3500
+楚王	crax wang	3500
+大臣	laats gin	3500
+皇帝	waang teeks	3500
+先生	syyn sreng	3500
+御史	ngas sryx	3500
+大將軍	laats tsang kun	3500
+太史公	thaats sryx kjoong	3500
+燕王	een wang	3500
+相國	sangs kwyyk	3500
+平原君	breng ngwar ykun	3500
+司馬	lhy mraax	3500
+魏王	nguis wang	3500
+孟嘗君	mraangs ydang ykun	3500
+足下	tsok graax	3500
+列侯	ret goo	3500
+太尉	thaats uts	3500
+梁王	rang wang	3500
+淮南王	wrii nyym wang	3500
+代王	lyyks wang	3500
+都尉	taa uts	3500
+太守	thaats stus	3500
+中尉	trung uts	3500
+舍人	lheas ning	3500
+廷尉	leengs uts	3500
+長者	trangg teax	3500
+驃騎	beus gais	3500
+王后	wang ghoox	3500
+絳侯	kruungs goo	3500
+有司	wyx lhy	3500
+陳王	lyring wang	3500
+越王	wat wang	3500
+公卿	kjoong khrang	3500
+博士	paak dzryx	3500
+貴人	kuts ning	3500
+君王	ykun wang	3500
+春申君	thun lhin ykun	3500
+人主	ning tox	3500
+人臣	ning gin	3500
+中大夫	trung laats pa	3500
+應侯	qyng goo	3500
+校尉	kreeus uts	3500
+韓王	gaar wang	3500
+太公	thaats kjoong	3500
+西伯	syyr praak	3500
+皇后	waang ghoox	3500
+武安君	max aan ykun	3500
+庶人	staks ning	3500
+郎中令	yraang trung myrings	3500
+留侯	myru goo	3500
+先帝	syyn teeks	3500
+將相	tsangs sangs	3500
+主父	tox pax	3500
+太僕	thaats book	3500
+太史	thaats sryx	3500
+長史	trangg sryx	3500
+郎中	yraang trung	3500
+六卿	kyruk khrang	3500
+朱虛侯	to qha goo	3500
+令尹	myrings wind	3500
+太傅	thaats paks	3500
+晉侯	tsings goo	3500
+條侯	liiu goo	3500
+九卿	kux khrang	3500
+淮陰侯	wrii qum goo	3500
+諸侯王	ta goo wang	3500
+濟北王	tsiix pyyk wang	3500
+謁者	qat teax	3500
+三公	suum kjoong	3500
+武安侯	max aan goo	3500
+諸生	ta sreng	3500
+軍吏	kun rys	3500
+先君	syyn ykun	3500
+太常	thaats dang	3500
+今上	kum dangs	3500
+右丞相	wyx dyng sangs	3500
+太宰	thaats tsyyx	3500
+衡山王	graang sran wang	3500
+右賢王	wyx giin wang	3500
+大司馬	laats lhy mraax	3500
+左將軍	tsaaix tsang kun	3500
+衛尉	wrats uts	3500
+上將軍	dangs tsang kun	3500
+左丞相	tsaaix dyng sangs	3500
+父老	pax kyruux	3500
+王孫	wang suun	3500
+大人	laats ning	3500
+常山王	dang sran wang	3500
+文信侯	myn snings goo	3500
+申公	lhin kjoong	3500
+諸君	ta ykun	3500
+北軍	pyyk kun	3500
+士大夫	dzryx laats pa	3500
+百官	praak kwaan	3500
+膠東王	kriiu toong wang	3500
+霸王	praaks wang	3500
+孺子	nos tsyx	3500
+庶長	staks trangg	3500
+臨江王	byrum kroong wang	3500
+王者	wang teax	3500
+寡君	kwraax ykun	3500
+吾子	ngaa tsyx	3500
+孝子	hruus tsyx	3500
+從者	dzongs teax	3500
+國君	kwyyk ykun	3500
+明主	mrang tox	3500
+人子	ning tsyx	3500
+匹夫	phik pa	3500
+人君	ning ykun	3500
+使臣	srys gin	3500
+世子	lhats tsyx	3500
+小子	seux tsyx	3500
+丈夫	drangg pa	3500
+執事	tip dzrys	3500
+二三子	nis suum tsyx	3500
+上卿	dangs khrang	3500
+百工	praak koong	3500
+王公大人	wang kjoong laats ning	3500
+帝王	teeks wang	3500
+仲父	drungs mbax	3500
+鄙人	pryx ning	3500
+二千石	nis ciing dak	3500
+卿大夫	khrang laats pa	3500
+相者	sangs teax	3500
+母弟	myx lyyix	3500
+下士	graax dzryx	3500
+左師	tsaaix sri	3500
+少子	steus tsyx	3500
+所生	hyngrax sreng	3500
+小臣	seux gin	3500
+君長	ykun trangg	3500
+丈人	drangg ning	3500
+庶子	staks tsyx	3500
+封人	pong ning	3500
+虞人	ngwa ning	3500
+尊者	tsuun teax	3500
+五官	yngaax kwaan	3500
+卿士	khrang dzryx	3500
+下國	graax kwyyk	3500
+五大	yngaax laats	3500
+不穀	py kook	3500
+五大夫	yngaax laats pa	3500
+臣子	gin tsyx	3500
+不佞	py niings	3500
+商人	stang ning	3500
+下臣	graax gin	3500
+嗣君	slys ykun	3500
+上客	dangs khraak	3500
+霸者	praaks teax	3500
+驃騎將軍	beus gais tsang kun	3500
+謀臣	my gin	3500
+胥靡	sa maix	3500
+下大夫	graax laats pa	3500
+匠人	dzangs ning	3500
+上士	dangs dzryx	3500
+三老	suum kyruux	3500
+執政	tip tengs	3500
+長老	trangg kyruux	3500
+宗人	tsuung ning	3500
+從子	dzongs tsyx	3500
+少師	steus sri	3500
+三命	suum mring	3500
+良醫	rang y	3500
+伯父	praak mbax	3500
+主上	tox dangs	3500
+柱國	drox kwyyk	3500
+日者	nik teax	3500
+故主	kaas tox	3500
+良人	rang ning	3500
+大官	laats kwaan	3500
+適人	deek ning	3500
+近習	gynd slyp	3500
+幸臣	greengg gin	3500
+豎子	dox tsyx	3500
+萬石	mans dak	3500
+冠者	koons teax	3500
+舅姑	gux kaa	3500
+寺人	sdys ning	3500
+驂乘	cuum mlyngs	3500
+祖考	tsaax khjuux	3500
+鄉長	qhang trangg	3500
+工師	koong sri	3500
+信臣	snings gin	3500
+一夫	it pa	3500
+王父	wang mbax	3500
+陪臣	byy gin	3500
+三行	suum gaang	3500
+君侯	ykun goo	3500
+漁父	nga pax	3500
+太卜	thaats pook	3500
+處士	thax dzryx	3500
+客卿	khraak khrang	3500
+卿子	khrang tsyx	3500
+中子	trung tsyx	3500
+長君	trangg ykun	3500
+家臣	kraa gin	3500
+賢相	giin sangs	3500
+太師	thaats sri	3500
+中士	trung dzryx	3500
+裨將	be tsangs	3500
+世婦	lhats mybyx	3500
+玉人	ngok ning	3500
+一命	it mring	3500
+人師	ning sri	3500
+太中大夫	thaats trung laats pa	3500
+主婦	tox mybyx	3500
+宰夫	tsyyx pa	3500
+近臣	gynd gin	3500
+暴君	baaus ykun	3500
+列士	ret dzryx	3500
+武夫	max pa	3500
+學士	gruuk dzryx	3500
+小童	seux doong	3500
+皇祖	waang tsaax	3500
+刑人	gheeng ning	3500
+予小子	lax seux tsyx	3500
+良造	rang dzuux	3500
+老婦	kyruux mybyx	3500
+嬖人	peeks ning	3500
+卜人	pook ning	3500
+內寵	nyyps hrongg	3500
+側室	tsryk stik	3500
+獄吏	ngrok rys	3500
+爵位	tseuk wryps	3500
+武人	max ning	3500
+君父	ykun mbax	3500
+伯氏	praak kdex	3500
+三卿	suum khrang	3500
+子婦	tsyx mybyx	3500
+東宮	toong kung	3500
+名士	meng dzryx	3500
+先民	syyn min	3500
+侍人	dys ning	3500
+亭長	ndeeng trangg	3500
+內臣	nyyps gin	3500
+內子	nyyps tsyx	3500
+國老	kwyyk kyruux	3500
+老父	kyruux pax	3500
+祝史	tuk sryx	3500
+太上皇	thaats dangs waang	3500
+亞父	vraaks pax	3500
+嗇夫	sryk pa	3500
+后王	ghoox wang	3500
+天使	lhiing srys	3500
+冠軍	koons kun	3500
+元士	ngon dzryx	3500
+神君	mlin ykun	3500
+王官	wang kwaan	3500
+從官	dzongs kwaan	3500
+麾下	hmai graax	3500
+祠官	sly kwaan	3500
+掌故	tangg kaas	3500
+寵姬	hrongg kjy	3500
+宿衛	suk wrats	3500
+嘉賓	kraai pin	3500
+武士	max dzryx	3500
+輿人	ja ning	3500
+工正	koong tengs	3500
+官屬	kwaan ndok	3500
+主母	tox myx	3500
+老夫	kyruux pa	3500
+材官	dzyy kwaan	3500
+中涓	trung kween	3500
+食客	mlyk khraak	3500
+女主	nyrax tox	3500
+說士	lhots dzryx	3500
+左史	tsaaix sryx	3500
+先臣	syyn gin	3500
+玉女	ngok nyrax	3500
+名將	meng tsangs	3500
+大匠	laats dzangs	3500
+朝廷	drau leengs	3500
+司徒	lhy daa	3500
+司空	lhy khoong	3500
+樓船將軍	gyroo mjon tsang kun	3500
+師傅	sri paks	3500
+太保	thaats puux	3500
+太史令	thaats sryx myrings	3500
+癉	tans	3499
+爪	tsrux	3499
+番	par	3498
+頒	pran	3498
+藍	gyram	3498
+扁	pend	3496
+扁	bend	3495
+氐	ti	3495
+閑	gren	3495
+鬲	krek	3494
+握	vrok	3494
+逋	pa	3493
+把	pras	3492
+遮	ta	3492
+悌	lyix	3490
+驃	beus	3490
+肣	ygym	3489
+慧	wets	3488
+碭	laangs	3488
+屍	thi	3487
+癉	tand	3486
+翁	oong	3486
+鸞	ron	3485
+徂	dza	3485
+毐	yyx	3485
+赧	nyraand	3485
+閩	mryn	3484
+掖	jak	3484
+鵠	kuk	3483
+漏	roks	3483
+謙	khem	3483
+鼂	drau	3483
+韜	thuu	3482
+郅	tik	3481
+寤	ngas	3480
+甌	oo	3480
+滇	tiing	3479
+活	gwat	3478
+堵	tax	3478
+臏	bind	3478
+鵠	guk	3476
+懈	kres	3476
+嫣	qan	3476
+嫪	raaus	3475
+緱	kroo	3474
+酷	khuuk	3472
+誼	ngais	3472
+屑	slyt	3471
+垓	kyy	3471
+媼	uux	3470
+筑	truk	3469
+筰	dzaak	3468
+忒	thyk	3467
+薊	kiits	3467
+蠶	dzym	3466
+緤	slat	3466
+姁	qhwax	3466
+烹	phrang	3465
+陝	lhamb	3465
+躡	nyrap	3464
+斜	jea	3463
+僰	byyk	3462
+幟	styks	3461
+貰	lhats	3461
+竅	kheus	3460
+鯀	kund	3460
+饟	hnangs	3460
+詆	tiix	3459
+澠	mind	3459
+函	gym	3458
+芝	ty	3458
+杓	deuk	3456
+倒	taus	3455
+頗	phai	3455
+怏	angg	3455
+耗	hmaus	3454
+項	grongg	3454
+槐	grui	3454
+魄	phrak	3454
+喦	nrap	3454
+切	cik	3453
+坑	khraang	3453
+柰	naats	3453
+儻	thaangg	3452
+挈	khet	3450
+鏑	teek	3450
+昬	hmun	3449
+泥	ni	3449
+鄜	phu	3449
+蝗	gwaang	3448
+穫	waks	3447
+酺	baa	3447
+嶺	rengg	3446
+浿	phoots	3445
+鴆	dryms	3444
+曆	rek	3443
+巽	sons	3443
+杅	wa	3443
+鹹	grym	3442
+鉗	gram	3442
+丸	wan	3441
+雒	rak	3441
+羑	jux	3441
+摶	don	3439
+苞	pru	3439
+替	hnis	3439
+搤	vreek	3439
+鋗	hween	3438
+該	kyy	3438
+禨	kyi	3437
+坎	khymb	3436
+涒	thuun	3436
+霑	trem	3436
+默	myk	3435
+灘	thaar	3435
+丸	ghon	3434
+哆	theax	3434
+條	lhiu	3433
+烽	phong	3433
+珪	kwe	3432
+祧	theeu	3432
+鄱	baar	3432
+岌	ngyp	3431
+吊	tius	3430
+倪	nge	3430
+掾	dron	3430
+惶	waang	3430
+穫	wak	3429
+轀	uun	3429
+鰥	kwrin	3428
+纛	luuks	3428
+酇	tsaans	3427
+遜	suns	3426
+圂	guns	3426
+悁	vven	3426
+屠	da	3425
+怊	thrau	3425
+槁	khaux	3424
+溶	jong	3424
+稾	kaux	3423
+婚	hmun	3423
+綝	thrym	3423
+台	lhy	3422
+涂	la	3422
+溘	khyyp	3422
+恬	lem	3420
+曖	yyts	3420
+湍	thoor	3420
+泥	nyix	3419
+雰	phyn	3419
+泥	nis	3418
+判	phans	3418
+忳	duun	3418
+毆	ox	3417
+版	prand	3417
+枘	nyps	3417
+燥	saux	3416
+刖	ngrot	3416
+霍	hwak	3416
+晻	oomb	3416
+熒	weng	3415
+悒	qyp	3415
+闌	gyran	3414
+縹	pheux	3414
+逴	thraauk	3413
+怦	phreeng	3412
+荃	con	3411
+閶	thang	3410
+矱	qwak	3409
+腥	seng	3408
+躁	tsaus	3407
+邈	mraauk	3407
+殄	dynd	3406
+葯	vreeuk	3406
+犇	puun	3406
+岸	ngans	3405
+綰	vvrand	3404
+鏤	ros	3404
+惝	thangg	3404
+函	ygrym	3403
+悃	khuund	3403
+阬	khraang	3403
+秏	hmaaus	3403
+睩	rook	3402
+炭	hyngrans	3400
+褭	niux	3400
+婞	geengg	3400
+勾	ko	3398
+枻	lats	3398
+胻	gang	3397
+蘺	rai	3397
+蘅	graang	3396
+孼	ngrat	3396
+萍	beeng	3395
+戹	vreek	3395
+毫	gau	3394
+个	kais	3394
+齌	tsyyi	3394
+奎	khwe	3393
+頡	git	3392
+敶	lyrin	3392
+耨	noks	3391
+坤	khun	3390
+椉	mlyng	3390
+湖	ga	3389
+擥	raamb	3389
+尻	khu	3388
+顙	sangg	3387
+焭	gweng	3387
+紲	slat	3387
+聊	riu	3386
+僊	san	3386
+鰥	kwryn	3385
+溼	lhyp	3385
+虬	giu	3384
+酢	caks	3383
+𣏌	khyx	3383
+祕	priks	3382
+迪	luk	3380
+途	la	3379
+挂	kwrees	3379
+卬	ngang	3378
+朕	lrynd	3378
+靁	ruui	3378
+座	dzoois	3377
+恩	yn	3376
+睪	draak	3376
+昂	ngaang	3376
+蔥	cong	3375
+穅	khaang	3375
+係	keks	3374
+晼	ond	3374
+勃	but	3373
+忝	thiims	3372
+貣	lhyk	3371
+酢	dzak	3371
+恢	khwy	3371
+竇	loks	3371
+嶢	ngeeu	3371
+沛	pats	3370
+諤	ngaak	3370
+缻	pux	3369
+菅	kwran	3368
+䫇	nam	3368
+鑪	raa	3367
+蚴	iux	3367
+狹	grep	3366
+瑣	soix	3366
+僵	kang	3366
+蝮	phuk	3365
+輬	kyrang	3364
+賽	syks	3363
+惪	tyyk	3363
+啞	vraaks	3362
+筭	sons	3361
+旍	tseng	3361
+瑇	dyys	3360
+犁	ryi	3359
+珮	byys	3359
+琬	ond	3358
+冪	mek	3357
+誇	khwraa	3357
+編	pen	3356
+彈	dar	3356
+睠	krons	3356
+譯	lak	3355
+迵	loongs	3354
+痤	dzoi	3353
+俳	bryyi	3353
+耇	kox	3352
+鷦	tseu	3352
+㯉	thra	3351
+凄	cyyi	3350
+蠹	taks	3349
+僄	pheus	3349
+泜	dryi	3349
+餉	hnangs	3349
+嫌	gem	3348
+莽	max	3348
+吃	kyt	3348
+喔	vrook	3347
+噰	qong	3346
+鸞	myron	3345
+喁	ngong	3345
+彈	dars	3344
+嘿	myyk	3344
+柞	tsak	3343
+墬	laais	3343
+竢	syryx	3343
+棲	syi	3342
+埒	rot	3342
+洒	syrd	3341
+敕	thryk	3341
+嫫	maa	3341
+柴	dzre	3340
+敕	thyk	3340
+勑	thyk	3340
+婕	tsap	3340
+柴	dzres	3339
+亶	tand	3339
+寞	maak	3339
+峉	ngraak	3338
+檀	dan	3337
+梗	krangg	3337
+廱	qong	3337
+柞	dzak	3336
+柞	tsrak	3336
+愕	ngaak	3336
+悐	lheek	3335
+盆	byn	3334
+紅	kong	3333
+庖	bru	3333
+彄	kho	3333
+惘	mangg	3333
+輅	raks	3332
+浙	tet	3332
+戃	thaangg	3331
+鎛	pak	3330
+怩	nri	3330
+昇	styng	3330
+偶	ngox	3329
+斲	trok	3329
+櫂	draauks	3329
+忒	lhyk	3328
+零	reng	3328
+零	ring	3328
+胱	kwaang	3328
+沛	phots	3327
+腑	pox	3327
+繭	kend	3326
+膀	baang	3326
+悶	myns	3325
+齧	nget	3325
+蠆	thats	3325
+訣	kweet	3325
+悶	mun	3324
+詿	gwrees	3324
+濿	myrats	3323
+讇	tlamb	3322
+顆	khoix	3321
+邽	kwee	3321
+牉	phaans	3320
+騠	dee	3318
+眽	mreek	3317
+驍	keeu	3316
+纔	dzy	3315
+纔	sram	3315
+瞥	pheet	3315
+紅	gong	3314
+凋	tiiu	3314
+佻	theeu	3313
+夬	kwrets	3312
+彫	tiu	3312
+嶓	paar	3312
+涔	dzrym	3311
+抗	gang	3310
+琳	rym	3310
+茫	maang	3309
+瘕	krax	3308
+題	de	3308
+篝	kroo	3308
+蔎	hnget	3307
+棧	dzrand	3306
+棧	dzrans	3306
+薆	yyts	3306
+棧	tsrend	3305
+棧	dzrend	3305
+夬	kwet	3305
+謷	ngaau	3305
+踥	cap	3304
+遐	gra	3303
+糶	theeus	3303
+偩	byx	3303
+蹀	leep	3302
+吞	thyn	3301
+探	thum	3301
+躣	gwa	3301
+龐	rong	3300
+龐	brong	3300
+遨	ngaau	3300
+顥	guux	3299
+鑾	ron	3298
+鬋	tsend	3298
+駑	na	3297
+稺	dryis	3297
+黀	tsroo	3297
+悟	ngas	3296
+嵕	tsoong	3296
+夸	khwra	3295
+嶧	lak	3295
+𡐨	leax	3294
+憐	ryn	3293
+扛	kroong	3293
+鋚	liu	3292
+弧	gwa	3292
+扞	gans	3292
+噓	qha	3292
+揃	tsend	3291
+柚	druk	3289
+隄	te	3287
+莽	mangg	3287
+琢	trok	3287
+堊	ak	3283
+堊	aks	3283
+輅	ngraks	3283
+輅	grak	3283
+巖	ngram	3283
+櫜	ku	3283
+荷	gai	3281
+構	kros	3280
+昳	lik	3279
+廼	nyx	3278
+臑	nuns	3277
+陛	bix	3276
+霆	leng	3273
+蓼	riux	3273
+蒿	hau	3273
+淖	drauk	3272
+乖	kwri	3271
+弒	thyks	3271
+挫	tsois	3270
+丐	kats	3269
+旐	dreux	3269
+沫	mat	3268
+翳	ets	3268
+涇	keng	3267
+系	geks	3266
+型	gheng	3265
+唾	thois	3263
+梏	kuk	3263
+椽	lron	3262
+電	lins	3260
+纂	tsond	3257
+袂	kwet	3254
+蹈	lus	3254
+磔	trak	3253
+藜	ryi	3253
+填	ding	3252
+艮	kyns	3252
+熬	ngau	3251
+剖	phox	3251
+酲	lreng	3249
+洪	gong	3248
+禰	nix	3247
+鶴	gauk	3247
+荷	gaix	3245
+耒	ruis	3245
+罟	kax	3245
+歐	ox	3244
+餔	pa	3244
+轂	kok	3243
+脛	gengg	3241
+釣	teus	3240
+板	prand	3239
+蒢	lra	3239
+槨	kwak	3238
+棟	tongs	3237
+枹	pru	3235
+併	bengg	3234
+莞	kon	3234
+泠	reng	3231
+术	drut	3229
+愨	khrok	3227
+莞	ghon	3227
+莞	ghrond	3227
+狡	kraux	3227
+柤	tsra	3227
+餔	bas	3225
+浩	gux	3225
+皞	gux	3224
+郝	thak	3222
+溥	phax	3220
+斁	laks	3220
+璜	gwang	3220
+醪	ruu	3220
+邁	mrats	3219
+藻	tsaux	3219
+尨	mrong	3218
+瑚	ga	3214
+叢	dzong	3211
+篡	crons	3211
+詬	kox	3210
+頰	kep	3208
+欬	khyks	3207
+絡	rak	3205
+渙	hwars	3203
+渙	hwans	3203
+蛟	krau	3201
+篋	khep	3201
+曩	nangg	3201
+扑	phok	3200
+涸	gak	3200
+樞	o	3199
+馘	kwryk	3198
+㝅	koks	3197
+鄂	ngak	3196
+鞮	te	3196
+瀨	raats	3194
+蠆	hrats	3192
+俄	ngai	3190
+歿	mut	3190
+騶	tsro	3189
+橈	nreus	3188
+詬	hos	3186
+詬	khros	3185
+篨	lra	3185
+邸	tix	3184
+陬	tsro	3179
+狡	kreux	3179
+踝	groix	3177
+態	hnys	3177
+杏	grangg	3177
+眩	win	3177
+崙	run	3175
+裎	lreng	3175
+惛	hmun	3174
+閨	kwe	3174
+蹄	le	3173
+椁	kwak	3173
+竄	cots	3173
+盲	mrang	3170
+諜	lep	3170
+謾	man	3169
+吞	lhyn	3168
+探	lhum	3168
+鑾	myron	3166
+椑	be	3166
+椑	bek	3166
+扃	kweng	3165
+詗	hwengg	3164
+隔	krek	3164
+觚	kwa	3163
+彩	cyx	3162
+阤	draix	3162
+爛	gyrans	3161
+嚌	dzyis	3160
+瞀	moks	3160
+稌	thaax	3160
+慚	dzam	3159
+蚊	myn	3159
+底	tix	3158
+郜	kuks	3158
+犮	bot	3157
+糟	tsu	3157
+祼	kors	3157
+昴	mru	3156
+啐	cuts	3154
+崑	kun	3153
+跛	paix	3153
+螻	ro	3152
+皇皇	wang wang	3150
+濟濟	tsix tsix	3150
+蕩蕩	langg langg	3150
+行行	gangs gangs	3150
+赫赫	hrak hrak	3150
+燕燕	ens ens	3150
+翱翔	ngu sjang	3150
+狐疑	gwa ngy	3150
+愷悌	khyix lyix	3150
+稍稍	sreus sreus	3150
+戚戚	cuk cuk	3150
+鴻蒙	gong mong	3150
+陸離	ruk rai	3150
+浩浩	gux gux	3150
+湯湯	thang thang	3150
+慷慨	khang khyts	3150
+窈窕	eux leux	3150
+狼藉	rang dzak	3150
+猗	aix	3149
+雚	gon	3149
+縵	mans	3146
+壻	sits	3143
+梟	keu	3142
+騷	su	3142
+氓	mrang	3141
+琅	rang	3140
+徠	ry	3139
+屎	thix	3136
+遑	wang	3135
+遯	luns	3134
+麤	ca	3132
+奧	uks	3131
+殫	tan	3130
+鶡	gat	3130
+媒	my	3130
+瓠	was	3129
+螟	meng	3129
+侐	hwrik	3126
+榦	kars	3125
+炮	bru	3123
+劑	dzyis	3122
+菟	la	3122
+遬	sok	3120
+畎	kwind	3120
+盎	angs	3119
+誡	kryks	3119
+瓠	wak	3117
+氓	mryng	3117
+娣	lix	3117
+槃	ban	3116
+臘	rap	3115
+洽	kyp	3115
+蠲	kwen	3114
+媾	kros	3111
+阨	vreks	3110
+旆	bots	3110
+梯	thyi	3109
+鹵	rax	3109
+潞	kyraks	3109
+迭	lik	3108
+嫡	tek	3108
+酣	gam	3107
+粺	bres	3107
+涿	trok	3106
+宙	drus	3106
+胎	thy	3105
+轍	dret	3105
+黽	mrengg	3104
+洽	gryp	3103
+說	thoot	3103
+閎	gwryng	3101
+愷	khyix	3100
+犢	lok	3099
+爻	nggrau	3098
+瞫	thymb	3097
+垢	kox	3096
+藿	hwak	3092
+諧	gryi	3091
+郜	kuk	3091
+謳	o	3089
+撤	dret	3087
+畋	ling	3086
+淢	hwrik	3086
+袍	bu	3084
+慆	thu	3083
+謫	trek	3082
+鳲	thi	3082
+隋	thoix	3081
+鋪	pha	3080
+虹	nggong	3079
+袍	bus	3078
+閽	hmyn	3077
+灶	tsuks	3076
+挺	lengg	3075
+繢	guts	3074
+翣	srap	3074
+阨	vrek	3073
+骸	gry	3071
+詒	lyx	3068
+詒	thys	3067
+觿	we	3065
+餐	can	3065
+櫝	lok	3065
+鉶	gheng	3063
+菟	thas	3062
+噫	vryks	3061
+菟	tha	3061
+埽	sux	3061
+橈	nyreus	3060
+葭	kra	3060
+鼉	dar	3058
+澹	dams	3056
+刳	khwa	3053
+堤	te	3046
+駱	rak	3045
+坼	thrak	3044
+激	keuk	3043
+旆	buts	3043
+嗛	gram	3043
+普	phax	3042
+譟	saus	3042
+挩	thots	3042
+耿	krengg	3041
+街	kre	3038
+繚	reu	3038
+窕	leux	3038
+儋	tam	3038
+脰	doks	3037
+喉	go	3037
+蠃	yroi	3034
+限	grynd	3031
+漱	sroks	3029
+漱	srok	3028
+睆	ghrond	3026
+嘏	krax	3026
+疥	ykrets	3026
+怙	gax	3026
+膾	ykwats	3025
+漫	man	3023
+瓚	dzand	3022
+岳	ngrok	3021
+嗛	khemb	3018
+頹	lui	3017
+漫	mans	3016
+徠	myry	3013
+覽	ramb	3013
+吐	thax	3012
+鼷	ge	3012
+涓	kwen	3010
+塊	khuis	3009
+蕙	wits	3008
+簟	limb	3006
+雹	bruk	3006
+浦	phax	3005
+縢	lyng	3004
+髦	mu	3004
+緘	krym	3001
+匈奴	qhong naa	3000
+孔子	khoongg tsyx	3000
+項羽	groongg wax	3000
+武王	max wang	3000
+桓公	waar kjoong	3000
+張儀	trang ngai	3000
+高帝	kaau teeks	3000
+周公	tiu kjoong	3000
+邯鄲	gaam taar	3000
+二世	nis lhats	3000
+文公	myn kjoong	3000
+重耳	drong nyx	3000
+成王	deng wang	3000
+韓信	gaar snings	3000
+長安	drang aan	3000
+景帝	krangg teeks	3000
+公孫	kjoong suun	3000
+昭王	tau wang	3000
+滎陽	weeng lang	3000
+惠王	wiits wang	3000
+始皇	lhyx waang	3000
+張耳	trang nyx	3000
+景公	krangg kjoong	3000
+咸陽	gryym lang	3000
+呂后	kyrax ghoox	3000
+莊公	tsrang kjoong	3000
+昭公	tau kjoong	3000
+襄王	snang wang	3000
+襄公	snang kjoong	3000
+靈公	reeng kjoong	3000
+項梁	groongg rang	3000
+句踐	koo dzend	3000
+章邯	tang gaam	3000
+廉頗	rem phaai	3000
+懷王	gruui wang	3000
+繆公	mriuk kjoong	3000
+陳餘	lyring la	3000
+彭越	braang wat	3000
+蘇秦	saa dzing	3000
+關中	kroon trung	3000
+獻公	hngars kjoong	3000
+淮南	wrii nyym	3000
+陳平	lyring breng	3000
+高后	kaau ghoox	3000
+厲公	myrats kjoong	3000
+黃帝	gwaang teeks	3000
+孝景	hruus krangg	3000
+孝文	hruus myn	3000
+惠公	wiits kjoong	3000
+袁盎	wan aangs	3000
+齊桓公	dzyyi waar kjoong	3000
+文帝	myn teeks	3000
+孝文帝	hruus myn teeks	3000
+悼公	daaus kjoong	3000
+彭城	braang deng	3000
+文王	myn wang	3000
+武公	max kjoong	3000
+趙高	dreux kaau	3000
+武帝	max teeks	3000
+秦昭王	dzing tau wang	3000
+項籍	groongg dzak	3000
+成公	deng kjoong	3000
+平王	breng wang	3000
+管仲	koond drungs	3000
+孝公	hruus kjoong	3000
+宣公	sxwar kjoong	3000
+中山	trung sran	3000
+中行	trung gaang	3000
+范睢	bamb ca	3000
+子路	tsyx myraaks	3000
+孝惠	hruus wiits	3000
+漢中	hnaar trung	3000
+子貢	tsyx koongs	3000
+曲沃	khok aauk	3000
+會稽	kwaats kii	3000
+子胥	tsyx sa	3000
+雒陽	raak lang	3000
+南陽	nyym lang	3000
+河南	ygaai nyym	3000
+荊軻	kreng khaai	3000
+山東	sran toong	3000
+扁鵲	peend cak	3000
+李斯	yryx se	3000
+甘茂	kaam mux	3000
+白起	braak ykhyx	3000
+大梁	laats rang	3000
+幽王	iu wang	3000
+樂毅	ngraauk ngyts	3000
+三晉	suum tsings	3000
+上黨	dangs taangg	3000
+成皋	deng kuu	3000
+泰山	thaats sran	3000
+河內	ygaai nyyps	3000
+田常	liing dang	3000
+厲王	myrats wang	3000
+晉文公	tsings myn kjoong	3000
+蒙恬	moong leem	3000
+哀公	yyi kjoong	3000
+灌夫	koons pa	3000
+召公	daus kjoong	3000
+南越	nyym wat	3000
+吳起	ngwaa ykhyx	3000
+王翦	wang tsend	3000
+簡子	kreend tsyx	3000
+大夏	laats ghraax	3000
+平陽	breng lang	3000
+張良	trang rang	3000
+悼惠王	daaus wiits wang	3000
+六國	kyruk kwyyk	3000
+樊噲	ban khwreets	3000
+臨菑	byrum tsry	3000
+靈王	reeng wang	3000
+黥布	grang paas	3000
+上郡	dangs guns	3000
+周室	tiu stik	3000
+胡亥	gaa gyyx	3000
+成侯	deng goo	3000
+文子	myn tsyx	3000
+陳豨	lyring qhyi	3000
+雲中	wyn trung	3000
+太原	thaats ngwar	3000
+崔杼	cuui lyrax	3000
+陳涉	lyring dap	3000
+李牧	yryx myk	3000
+虞卿	ngwa khrang	3000
+三川	suum shun	3000
+宣王	sxwar wang	3000
+平公	breng kjoong	3000
+武安	max aan	3000
+盧綰	byraa vvraand	3000
+趙盾	dreux luund	3000
+陳勝	lyring lhyngs	3000
+呂祿	kyrax yrook	3000
+城陽	deng lang	3000
+夷吾	lyi ngaa	3000
+甘泉	kaam dzar	3000
+老子	kyruux tsyx	3000
+蕭何	siiu gaai	3000
+仲尼	drungs nyri	3000
+伍子胥	yngaax tsyx sa	3000
+子產	tsyx syngrand	3000
+楚莊王	crax tsrang wang	3000
+無忌	ma gys	3000
+穆公	mriuk kjoong	3000
+竇太后	looks thaats ghoox	3000
+蘇代	saa lyyks	3000
+貳師	nis sri	3000
+闔廬	gaap yra	3000
+馬邑	mraax qyp	3000
+五帝	yngaax teeks	3000
+呂不韋	kyrax py wyi	3000
+季氏	kwits kdex	3000
+宜陽	ngai lang	3000
+常山	dang sran	3000
+桓子	waar tsyx	3000
+武關	max kroon	3000
+湣王	mrynd wang	3000
+華陽	wraa lang	3000
+龍且	byrong tsa	3000
+三代	suum lyyks	3000
+共公	krong kjoong	3000
+秦惠王	dzing wiits wang	3000
+菑川	tsry shun	3000
+襄子	snang tsyx	3000
+西河	syyr ygaai	3000
+鼂錯	drau caak	3000
+伯夷	praak lyi	3000
+公仲	kjoong drungs	3000
+巴蜀	praa dok	3000
+晉陽	tsings lang	3000
+濟南	tsiix nyym	3000
+箕子	ky tsyx	3000
+長城	drang deng	3000
+季子	kwits tsyx	3000
+霸上	praaks dangs	3000
+三秦	suum dzing	3000
+周昌	tiu thang	3000
+大宛	laats on	3000
+朔方	syngrak pang	3000
+朝鮮	drau san	3000
+楚懷王	crax gruui wang	3000
+泰一	thaats it	3000
+烏孫	aa suun	3000
+義帝	ngais teeks	3000
+隴西	rongg syyr	3000
+齊國	dzyyi kwyyk	3000
+即墨	tsik ymyyk	3000
+叔孫通	stiuk suun lhoong	3000
+子嬰	tsyx eng	3000
+子楚	tsyx crax	3000
+季布	kwits paas	3000
+梁孝王	rang hruus wang	3000
+河東	ygaai toong	3000
+田單	liing ytaar	3000
+田忌	liing gys	3000
+趙衰	dreux croi	3000
+遼東	reeu toong	3000
+陽虎	lang haax	3000
+驪姬	re kjy	3000
+樗里子	thra ryx tsyx	3000
+灌嬰	koons eng	3000
+祭仲	tsreets drungs	3000
+秦繆公	dzing mriuk kjoong	3000
+長平	drang breng	3000
+陳軫	lyring tynd	3000
+上帝	dangs teeks	3000
+太子丹	thaats tsyx taan	3000
+孝惠帝	hruus wiits teeks	3000
+孝景帝	hruus krangg teeks	3000
+孫子	suun tsyx	3000
+田乞	liing khyt	3000
+莊襄王	tsrang snang wang	3000
+長沙	drang sraai	3000
+閩越	mryn wat	3000
+隱公	ynd kjoong	3000
+侯生	goo sreng	3000
+智伯	tres praak	3000
+犀首	slii lhux	3000
+申生	lhin sreng	3000
+范蠡	bamb reex	3000
+蔡澤	caats lyraak	3000
+里克	ryx khyyk	3000
+鉅鹿	gax myrook	3000
+微子	myi tsyx	3000
+慶父	khrang pax	3000
+晏子	vraans tsyx	3000
+魏齊	nguis dzyyi	3000
+鴈門	ngraans myyn	3000
+黔首	gym lhux	3000
+仲子	drungs tsyx	3000
+伊尹	i wind	3000
+公叔	kjoong stiuk	3000
+公孫弘	kjoong suun wyyng	3000
+后稷	ghoox tsyk	3000
+向壽	hnangs ndux	3000
+外黃	ngwaats gwaang	3000
+安平	aan breng	3000
+定陶	deengs luu	3000
+平原	breng ngwar	3000
+櫟陽	lauk lang	3000
+江南	kroong nyym	3000
+淮陽	wrii lang	3000
+穰苴	nang tsa	3000
+膠東	kriiu toong	3000
+陳留	lyring myru	3000
+韓王信	gaar wang snings	3000
+九江	kux kroong	3000
+周武王	tiu max wang	3000
+哀侯	yyi goo	3000
+定襄	deengs snang	3000
+康公	khaang kjoong	3000
+昭子	tau tsyx	3000
+東越	toong wat	3000
+樓煩	gyroo bon	3000
+湯武	lhaang max	3000
+潁川	wengg shun	3000
+琅邪	raang jea	3000
+齊湣王	dzyyi mrynd wang	3000
+呂產	kyrax syngrand	3000
+夜郎	jeaks yraang	3000
+李廣	yryx kwaangg	3000
+東海	toong hmyyx	3000
+河西	ygaai syyr	3000
+犬戎	khwiind nung	3000
+義渠	ngais ga	3000
+臨晉	byrum tsings	3000
+魏文侯	nguis myn goo	3000
+周苛	tiu gaai	3000
+安邑	aan qyp	3000
+專諸	ton ta	3000
+張湯	trang lhaang	3000
+比干	pix kaan	3000
+淳于髡	dun wa khuun	3000
+田嬰	liing eng	3000
+華元	wraas ngon	3000
+韓厥	gaar kwat	3000
+齊人	dzyyi ning	3000
+堯舜	ngeeu stuns	3000
+桀紂	grat drux	3000
+非子	pyi tsyx	3000
+周道	tiu kyluux	3000
+盜跖	laaus tak	3000
+北海	pyyk hmyyx	3000
+夏后氏	ghraax ghoox kdex	3000
+共工	krong koong	3000
+西戎	syyr nung	3000
+三桓	suum waar	3000
+有夏	wyx ghraax	3000
+三家	suum kraa	3000
+河伯	ygaai praak	3000
+諸夏	ta ghraax	3000
+賁育	puun juk	3000
+軒轅	qhan wan	3000
+洞庭	loongs leeng	3000
+南國	nyym kwyyk	3000
+瞽叟	kwaax soox	3000
+上皇	dangs waang	3000
+后帝	ghoox teeks	3000
+小雅	seux ngraax	3000
+北鄙	pyyk pryx	3000
+五湖	yngaax gaa	3000
+山君	sran ykun	3000
+無射	ma lak	3000
+西施	syyr lhai	3000
+雍門	qong myyn	3000
+黃老	gwaang kyruux	3000
+陶唐	luu laang	3000
+西海	syyr hmyyx	3000
+子都	tsyx taa	3000
+中原	trung ngwar	3000
+唐虞	laang ngwa	3000
+祝融	tuk lung	3000
+鄒魯	tsroo raax	3000
+棘門	kryk myyn	3000
+太一	thaats it	3000
+青陽	ceeng lang	3000
+蓐收	nok sxiu	3000
+咸池	gryym ylrai	3000
+蒼龍	caang byrong	3000
+三五	suum yngaax	3000
+帝堯	teeks ngeeu	3000
+荒服	hmaang byk	3000
+飛廉	ypyi rem	3000
+漢家	hnaar kraa	3000
+三河	suum ygaai	3000
+冀州	kryis tu	3000
+九州	kux tu	3000
+造父	dzuux pax	3000
+藺相如	myryns sangs na	3000
+張騫	trang khran	3000
+子思	tsyx sy	3000
+范雎	bamb ca	3000
+司馬遷	lhy mraax can	3000
+齊桓	dzyyi waar	3000
+牘	lok	2999
+灑	srex	2999
+裼	theks	2998
+袞	kjund	2998
+概	kyts	2998
+稚	dryis	2998
+矰	tsyng	2997
+挑	thau	2997
+祚	dzaks	2997
+漕	dzu	2996
+儵	thiuk	2996
+篪	lre	2996
+漕	dzus	2995
+綸	krun	2994
+竿	kar	2994
+伉	khangs	2994
+萬	rats	2993
+滔	thu	2992
+魁	khui	2992
+謨	maks	2989
+裼	slek	2986
+梯	lhyi	2985
+芥	krats	2985
+簫	siu	2984
+莢	kep	2981
+排	bryi	2981
+胎	lhy	2980
+擢	dreuk	2980
+飧	sun	2980
+嘔	o	2979
+恫	thoong	2979
+螭	thai	2976
+宏	gwryng	2974
+惇	tun	2974
+眼	ngrynd	2973
+嘔	ox	2973
+魁	khuix	2973
+嘔	vro	2972
+踟	lre	2969
+挑	leu	2966
+挑	leux	2966
+糠	khang	2965
+挑	theu	2965
+廓	khwak	2964
+混	kun	2964
+抶	thrik	2964
+瞢	myng	2962
+膽	tamb	2961
+慆	lhu	2960
+咽	in	2960
+煙	in	2959
+隋	lhoix	2958
+賚	ryks	2956
+瞑	meng	2956
+軛	vrek	2955
+蛾	ngai	2955
+叟	sox	2955
+咽	ins	2954
+螫	thak	2952
+罋	ongs	2949
+剋	khyk	2947
+腦	nux	2947
+闞	khams	2946
+罍	rui	2945
+詒	lhys	2944
+互	ghas	2944
+呴	kos	2943
+乍	dzraks	2943
+混	gund	2940
+噲	khwrets	2940
+弢	thuu	2940
+菟	lhas	2939
+菟	lha	2939
+櫓	rax	2937
+剔	theeks	2937
+剔	theek	2936
+沓	lyp	2933
+募	maks	2932
+募	prak	2931
+粗	ca	2931
+粗	dzax	2930
+歛	ham	2929
+秣	mat	2929
+錮	kaks	2928
+趯	theeuk	2928
+噲	kot	2927
+沱	lai	2926
+泆	lik	2923
+杕	lets	2920
+斄	thyy	2920
+讂	hwens	2919
+罌	vreng	2918
+玦	kwet	2918
+恨	ghyns	2916
+核	gryk	2912
+褒	pu	2910
+曶	hmyt	2909
+嘆	hnar	2908
+腠	cos	2907
+盉	ghoi	2906
+祜	gax	2905
+啼	le	2903
+韜	thu	2902
+羖	kax	2898
+剌	rat	2898
+闞	hamb	2898
+澗	krans	2897
+漠	mak	2896
+苕	deu	2893
+但	dand	2891
+繅	tsaux	2891
+豻	gans	2890
+柟	nym	2889
+鞞	be	2889
+瓶	beng	2888
+芍	teuk	2885
+繅	sau	2885
+駁	prauk	2883
+鞞	pengg	2883
+歰	sryp	2882
+厄	vrek	2880
+楛	gax	2879
+譁	hwra	2878
+挑	lhau	2877
+滌	liuk	2873
+滔	lhu	2872
+撻	that	2872
+孛	buts	2872
+蘀	thaak	2872
+隤	lui	2871
+麓	yrok	2868
+澮	kwats	2865
+郳	nge	2865
+枸	ko	2864
+壓	vrep	2864
+适	kwat	2863
+鍭	go	2862
+遘	kros	2862
+擢	lyreuk	2861
+甕	ongs	2860
+朴	phrok	2860
+岡	kang	2860
+祧	theu	2860
+骼	krak	2859
+洹	war	2857
+堞	lep	2857
+護	waks	2856
+懽	kons	2855
+懽	hon	2855
+桔	gik	2855
+㿉	lui	2853
+駘	ly	2853
+壙	khwangs	2852
+㻬	tha	2850
+挑	lheu	2846
+匍	ba	2846
+捍	nggans	2841
+躋	tsyi	2841
+洮	theeu	2841
+鞍	an	2840
+鎬	gaux	2839
+驁	ngau	2838
+驁	ngaus	2838
+桔	kit	2837
+睽	khwi	2837
+刁	teu	2834
+忝	thiimb	2834
+曉	hngeux	2833
+點	temb	2832
+捉	tsrok	2830
+寂	dziuk	2829
+慤	khrok	2829
+衎	khans	2828
+聵	ngruts	2828
+烖	tsy	2827
+紿	lyx	2827
+笏	hmyt	2825
+耽	tym	2824
+耽	tum	2824
+姣	kraux	2824
+蔞	ro	2823
+覩	tax	2823
+捋	rot	2821
+紓	tha	2820
+托	thak	2819
+臊	sau	2817
+楮	tax	2815
+朕	drynd	2815
+虖	gha	2814
+䨼	waks	2814
+坦	thand	2814
+睪	drak	2813
+栝	kwat	2813
+竝	brangg	2811
+訛	ngwai	2810
+忝	thims	2810
+鑽	tson	2809
+臀	dyn	2807
+嫂	sux	2806
+姣	greu	2805
+榖	kok	2802
+麛	me	2799
+謑	gex	2798
+涅	nik	2798
+幭	mek	2797
+幭	met	2797
+鈴	ring	2797
+現	gens	2796
+沾	them	2795
+裸	roix	2794
+話	gwrats	2792
+嚳	khuk	2790
+苓	ring	2789
+囹	ring	2788
+較	kraus	2788
+韜	lhu	2785
+轄	grat	2782
+緅	tso	2781
+鄶	kwats	2779
+馨	heng	2779
+鑽	tsons	2778
+窞	lymb	2776
+刊	khan	2775
+酅	we	2773
+訝	ngras	2772
+傚	graaus	2772
+澣	gond	2770
+緄	kund	2766
+槀	kaux	2766
+荑	li	2766
+糅	nrux	2765
+宕	langs	2764
+笿	rak	2763
+較	krauk	2763
+蜮	wyk	2763
+佻	theu	2761
+遼	reu	2759
+覯	kros	2759
+觳	gok	2758
+巂	we	2756
+鼏	mek	2756
+齕	ghyt	2753
+糶	theus	2752
+姤	kros	2752
+棣	lyps	2749
+祊	prang	2748
+皁	dzux	2747
+祧	lheu	2746
+郚	nga	2746
+鰡	ru	2746
+觳	khrok	2745
+浣	ghond	2742
+抉	vvet	2741
+韘	thap	2741
+擣	tux	2740
+皓	gux	2739
+沌	dun	2736
+澶	dans	2736
+妯	thru	2736
+沌	dund	2735
+帨	thots	2734
+黸	yra	2733
+酤	ka	2732
+酤	gax	2732
+罅	hras	2731
+仿	bang	2730
+滂	phang	2728
+閬	rangs	2727
+疸	tard	2726
+凱	khyix	2723
+匏	bru	2723
+麃	brau	2722
+佼	kraux	2721
+紉	nryn	2720
+倗	byng	2718
+椽	dron	2718
+的	teuk	2716
+薺	dzix	2715
+慘	cymb	2714
+鷇	khoks	2710
+跨	khwras	2708
+酲	dreng	2707
+覃	lym	2706
+侃	khand	2704
+逗	dos	2703
+奐	hwans	2703
+籠	rongg	2701
+駾	thoots	2701
+睪	lyrak	2700
+肨	phrongs	2700
+旎	nraix	2700
+幄	vrok	2699
+蒢	dra	2699
+謟	thuu	2699
+掇	tot	2698
+忝	lhims	2697
+鍛	tons	2697
+潢	gwang	2696
+胞	phru	2694
+胞	phrus	2693
+鄗	hauk	2693
+纊	khwangs	2689
+徯	gex	2689
+稗	bres	2689
+媮	thoo	2688
+渡	daks	2686
+坫	tems	2686
+桷	krok	2685
+訴	sngaks	2685
+鬷	tsong	2685
+跣	synd	2682
+淅	sek	2681
+梃	lengg	2680
+瑱	things	2680
+糲	rats	2679
+閜	hraix	2679
+楬	khrat	2675
+撥	pat	2675
+鄗	khrau	2675
+撥	bat	2674
+擔	tam	2674
+鄗	gaux	2674
+譚	lym	2674
+擔	tams	2673
+酈	rek	2672
+澡	tsaux	2671
+培	by	2671
+鼙	be	2668
+廖	riu	2668
+遞	lex	2667
+蛤	kyp	2666
+㶕	krend	2665
+耄	maus	2665
+縑	kem	2663
+蜩	deu	2662
+詨	hreus	2661
+鼃	vvre	2661
+臍	dzi	2660
+培	box	2658
+捽	dzut	2658
+癡	sry	2658
+控	khongs	2656
+埃	y	2655
+儷	res	2655
+篨	dra	2654
+佻	lheu	2650
+湊	cos	2649
+椶	tsong	2649
+控	khrong	2649
+掃	sux	2649
+犒	khaus	2649
+軻	khai	2648
+裎	dreng	2646
+纘	tsond	2644
+窌	krus	2644
+怍	dzak	2644
+糶	lheus	2642
+汰	lats	2642
+姪	dik	2642
+翱	ngu	2641
+纑	ra	2641
+莪	ngai	2640
+㢑	dui	2639
+毛	maaus	2639
+碎	suts	2638
+廊	rang	2636
+晜	kun	2635
+荐	dzyns	2635
+籊	theeuk	2635
+膜	ma	2634
+稌	thax	2634
+姱	khwra	2632
+泮	phans	2631
+閈	gans	2631
+逷	theek	2631
+汰	thats	2630
+簧	gwang	2628
+叩	khox	2626
+弄	rongs	2624
+叫	kiuks	2623
+那	nai	2622
+芼	maus	2620
+薜	beks	2618
+薜	prek	2618
+荔	res	2617
+盼	phrins	2617
+麢	reng	2616
+絃	ghen	2615
+窅	eux	2615
+蝣	ru	2615
+鐃	nreu	2614
+侗	thoong	2614
+羝	ti	2613
+訽	hos	2611
+搆	kros	2610
+譊	nreeu	2607
+萑	gon	2606
+頎	khynd	2605
+藐	mrauk	2604
+繄	i	2604
+柝	thak	2603
+霽	tsyis	2601
+撞	drong	2601
+扱	cryp	2600
+渥	vrok	2600
+蠃	rooix	2600
+笱	kox	2597
+皂	dzux	2596
+斛	gok	2594
+隈	ui	2594
+貊	mrak	2593
+蹊	ge	2593
+糯	nons	2591
+腕	ons	2590
+鑪	yra	2590
+厤	rek	2590
+瘙	sus	2588
+濩	wak	2588
+凰	wang	2587
+那	nar	2586
+滻	srand	2584
+絝	khwas	2582
+濩	vvrak	2581
+鴦	ang	2579
+陌	mrak	2578
+畦	gwe	2578
+忸	nruk	2578
+骭	grans	2576
+頂	tengg	2576
+檻	gramb	2575
+綪	tsreng	2574
+孥	na	2574
+茭	krau	2573
+糲	myrats	2572
+茭	graux	2572
+緹	thex	2571
+霓	nget	2571
+寮	reu	2570
+綪	cings	2568
+紘	gwryng	2568
+溉	kyts	2566
+沽	ka	2566
+眄	mens	2564
+截	dzet	2564
+俠	gep	2563
+科	khoi	2563
+窈	eux	2562
+很	gynd	2562
+低	ti	2560
+柢	tis	2559
+癙	thax	2559
+瑰	kui	2557
+恧	nruk	2557
+蔟	coks	2556
+撲	phok	2554
+沬	hmyts	2552
+沬	muts	2551
+慨	khyts	2550
+儕	dzryi	2550
+兜	to	2549
+噴	phyn	2546
+鶩	mok	2546
+鞎	gyn	2545
+拜	prots	2545
+蔟	cok	2544
+椷	grym	2543
+芾	pots	2542
+瘻	ros	2540
+樽	tsun	2540
+襫	thak	2539
+膿	nong	2538
+禿	thok	2537
+啄	trok	2537
+跋	pat	2537
+挩	lot	2535
+摧	dzui	2535
+滸	hax	2535
+斝	krax	2534
+蓏	roix	2533
+幬	dus	2531
+搔	su	2529
+錞	duis	2529
+沽	kax	2529
+稌	lhax	2528
+貂	teu	2526
+刌	cund	2525
+睨	nges	2524
+匐	byk	2523
+踣	byk	2523
+昵	nix	2522
+虘	dza	2521
+矇	mong	2520
+跋	bat	2519
+䍸	pak	2517
+藹	ats	2516
+猾	grut	2516
+軨	reng	2515
+欄	gyran	2514
+玕	kan	2513
+僈	mrans	2513
+蜺	nge	2510
+蜺	nget	2510
+鐃	nyreu	2509
+佳	kre	2509
+摽	phreu	2509
+赧	nraand	2509
+倖	grengg	2507
+研	ngen	2506
+皎	keux	2502
+檄	geuk	2502
+迨	lyx	2502
+骹	khreu	2501
+骹	greux	2501
+覈	greuk	2500
+噎	ik	2499
+闋	kwit	2498
+淒	cyi	2498
+闋	khwit	2497
+篪	dre	2497
+琱	tiu	2496
+岱	lyks	2494
+憊	bryks	2494
+躡	nrap	2494
+薤	gryts	2490
+漷	khwak	2490
+恫	longs	2489
+藕	ngox	2485
+恫	thong	2483
+鏃	tsok	2482
+漉	rok	2481
+洿	vva	2481
+縕	un	2479
+頷	ghumb	2478
+艘	su	2477
+醪	yru	2477
+朗	rangg	2476
+傒	ge	2476
+妥	hnui	2474
+琥	hax	2474
+踟	dre	2474
+汩	kut	2472
+汩	gut	2472
+芟	sram	2472
+傍	bang	2470
+駔	dzax	2467
+㝬	ga	2467
+濤	du	2465
+麑	nge	2464
+傍	prang	2463
+禬	kwats	2463
+泓	vvryng	2463
+泊	bak	2461
+邗	kan	2461
+犴	ngans	2460
+鑊	wak	2459
+煌	wang	2459
+虻	mrang	2458
+瀨	yrats	2457
+慊	khemb	2457
+娥	ngai	2456
+柙	grap	2456
+瘢	ban	2454
+怛	tat	2454
+邗	gan	2454
+芟	srams	2453
+嫳	phet	2453
+疝	srans	2452
+譎	kwit	2452
+嗑	gap	2450
+嗑	hrap	2450
+辦	brens	2450
+弢	thu	2450
+太子	thats tsyx	2450
+天子	thiing tsyx	2450
+公子	kjong tsyx	2450
+太后	thats ghox	2450
+漢王	hnar wang	2450
+陛下	bix grax	2450
+大王	lats wang	2450
+齊王	dzyi wang	2450
+沛公	phots kjong	2450
+吳王	ngwa wang	2450
+項王	grongg wang	2450
+寡人	kwrax ning	2450
+大臣	lats gin	2450
+皇帝	wang teks	2450
+先生	syn sreng	2450
+大將軍	lats tsang kun	2450
+太史公	thats sryx kjong	2450
+燕王	en wang	2450
+相國	sangs kwyk	2450
+平原君	breng ngwar kun	2450
+司馬	thy mrax	2450
+孟嘗君	mrangs dang kun	2450
+足下	tsok grax	2450
+列侯	ret go	2450
+太尉	thats uts	2450
+淮南王	wri nym wang	2450
+代王	lyks wang	2450
+都尉	ta uts	2450
+太守	thats stus	2450
+舍人	theas ning	2450
+廷尉	lengs uts	2450
+王后	wang ghox	2450
+絳侯	krungs go	2450
+有司	wyx thy	2450
+陳王	lring wang	2450
+公卿	kjong khrang	2450
+博士	pak dzryx	2450
+君王	kun wang	2450
+春申君	thun thin kun	2450
+中大夫	trung lats pa	2450
+應侯	qyng go	2450
+校尉	kreus uts	2450
+韓王	gar wang	2450
+太公	thats kjong	2450
+西伯	syr prak	2450
+皇后	wang ghox	2450
+武安君	max an kun	2450
+郎中令	yrang trung rings	2450
+留侯	ru go	2450
+先帝	syn teks	2450
+太僕	thats bok	2450
+太史	thats sryx	2450
+郎中	yrang trung	2450
+朱虛侯	to qha go	2450
+令尹	rings wind	2450
+太傅	thats paks	2450
+晉侯	tsings go	2450
+條侯	liu go	2450
+淮陰侯	wri qum go	2450
+諸侯王	ta go wang	2450
+濟北王	tsix pyk wang	2450
+三公	sum kjong	2450
+武安侯	max an go	2450
+先君	syn kun	2450
+太常	thats dang	2450
+太宰	thats tsyx	2450
+衡山王	grang sran wang	2450
+右賢王	wyx gin wang	2450
+大司馬	lats thy mrax	2450
+左將軍	tsaix tsang kun	2450
+左丞相	tsaix dyng sangs	2450
+父老	pax kyrux	2450
+王孫	wang sun	2450
+大人	lats ning	2450
+文信侯	myn snings go	2450
+申公	thin kjong	2450
+諸君	ta kun	2450
+北軍	pyk kun	2450
+士大夫	dzryx lats pa	2450
+百官	prak kwan	2450
+膠東王	kriu tong wang	2450
+霸王	praks wang	2450
+臨江王	byrum krong wang	2450
+寡君	kwrax kun	2450
+吾子	nga tsyx	2450
+孝子	hrus tsyx	2450
+國君	kwyk kun	2450
+人君	ning kun	2450
+世子	thats tsyx	2450
+二三子	nis sum tsyx	2450
+百工	prak kong	2450
+王公大人	wang kjong lats ning	2450
+帝王	teks wang	2450
+二千石	nis cing dak	2450
+卿大夫	khrang lats pa	2450
+母弟	myx lyix	2450
+下士	grax dzryx	2450
+左師	tsaix sri	2450
+所生	srax sreng	2450
+君長	kun trangg	2450
+尊者	tsun teax	2450
+五官	yngax kwan	2450
+下國	grax kwyk	2450
+五大	yngax lats	2450
+不穀	py kok	2450
+五大夫	yngax lats pa	2450
+不佞	py nings	2450
+下臣	grax gin	2450
+嗣君	slys kun	2450
+上客	dangs khrak	2450
+霸者	praks teax	2450
+下大夫	grax lats pa	2450
+三老	sum kyrux	2450
+長老	trangg kyrux	2450
+宗人	tsung ning	2450
+三命	sum mring	2450
+伯父	prak mbax	2450
+柱國	drox kwyk	2450
+故主	kas tox	2450
+大官	lats kwan	2450
+適人	dek ning	2450
+幸臣	grengg gin	2450
+冠者	kons teax	2450
+舅姑	gux ka	2450
+驂乘	cum mlyngs	2450
+祖考	tsax khjux	2450
+工師	kong sri	2450
+陪臣	by gin	2450
+三行	sum gang	2450
+君侯	kun go	2450
+太卜	thats pok	2450
+客卿	khrak khrang	2450
+長君	trangg kun	2450
+家臣	kra gin	2450
+賢相	gin sangs	2450
+太師	thats sri	2450
+世婦	thats byx	2450
+太中大夫	thats trung lats pa	2450
+主婦	tox byx	2450
+宰夫	tsyx pa	2450
+暴君	baus kun	2450
+學士	gruk dzryx	2450
+小童	seux dong	2450
+皇祖	wang tsax	2450
+刑人	gheng ning	2450
+良造	rang dzux	2450
+老婦	kyrux byx	2450
+嬖人	peks ning	2450
+卜人	pok ning	2450
+內寵	nyps rhongg	2450
+君父	kun mbax	2450
+伯氏	prak kdex	2450
+三卿	sum khrang	2450
+子婦	tsyx byx	2450
+東宮	tong kung	2450
+先民	syn min	2450
+亭長	ndeng trangg	2450
+內臣	nyps gin	2450
+內子	nyps tsyx	2450
+國老	kwyk kyrux	2450
+老父	kyrux pax	2450
+太上皇	thats dangs wang	2450
+亞父	vraks pax	2450
+后王	ghox wang	2450
+天使	thiing srys	2450
+冠軍	kons kun	2450
+神君	mlin kun	2450
+王官	wang kwan	2450
+從官	dzongs kwan	2450
+麾下	hmai grax	2450
+祠官	sly kwan	2450
+掌故	tangg kas	2450
+寵姬	rhongg kjy	2450
+嘉賓	krai pin	2450
+工正	kong tengs	2450
+官屬	kwan ndok	2450
+老夫	kyrux pa	2450
+材官	dzy kwan	2450
+中涓	trung kwen	2450
+食客	mlyk khrak	2450
+女主	nrax tox	2450
+說士	thots dzryx	2450
+左史	tsaix sryx	2450
+先臣	syn gin	2450
+玉女	ngok nrax	2450
+大匠	lats dzangs	2450
+朝廷	drau lengs	2450
+司徒	thy da	2450
+司空	thy khong	2450
+樓船將軍	gyro mjon tsang kun	2450
+太保	thats pux	2450
+太史令	thats sryx rings	2450
+孩	gy	2448
+剔	theks	2447
+剔	thek	2447
+跳	leu	2447
+瘛	gets	2446
+僮	dong	2445
+葢	kats	2445
+滎	weng	2444
+慊	khep	2444
+鵝	ngai	2444
+瞞	mon	2444
+汧	khen	2443
+蒹	kem	2442
+襃	pu	2442
+漯	thyyp	2442
+敶	lrin	2442
+趯	theuk	2440
+澆	keu	2437
+斄	thy	2434
+泝	sngaks	2434
+衙	ngra	2433
+犖	rauk	2433
+檟	krax	2433
+鄔	ax	2431
+悽	cyi	2430
+餱	go	2430
+禫	lymb	2427
+瓿	box	2424
+酖	tum	2423
+鷺	kyraks	2421
+汪	vvang	2421
+浞	dzrok	2420
+讟	lok	2419
+屆	krits	2418
+欑	dzon	2418
+喈	kryi	2417
+鬩	hngek	2416
+牼	khreng	2416
+儺	naix	2415
+觥	kwrang	2412
+礱	rong	2411
+檮	du	2411
+罄	khengs	2410
+嘽	thar	2409
+儺	nar	2409
+爐	raa	2407
+斵	trok	2405
+嘒	hwits	2404
+鷖	i	2404
+杌	ngut	2403
+萋	cyi	2401
+鴈	ngrans	2400
+桮	py	2399
+瓘	kons	2398
+瞚	thuns	2395
+蘀	thak	2393
+玷	temb	2392
+濿	rats	2392
+焞	thun	2390
+椓	trok	2389
+澆	ngeus	2388
+浼	mans	2387
+恫	lhong	2383
+鬬	toks	2383
+喤	wrang	2379
+蟊	mo	2375
+噦	hwats	2372
+忉	tau	2371
+倬	trauk	2371
+駉	kweng	2370
+褧	khwengg	2370
+浼	mynd	2368
+洮	lau	2368
+洮	theu	2368
+焞	thui	2366
+慟	dongs	2365
+淠	phits	2363
+偲	cy	2363
+忝	thimb	2362
+硜	khreng	2362
+餚	grau	2359
+溯	sngaks	2358
+个	kars	2356
+弢	lhu	2352
+哺	bas	2352
+剔	lheks	2349
+剔	lhek	2349
+算	sond	2349
+揣	toix	2347
+茇	bat	2344
+膴	hma	2343
+趯	lheuk	2342
+疝	sren	2342
+氐	tix	2341
+洸	kwang	2338
+閼	at	2338
+斄	hry	2336
+洒	srex	2333
+洗	syrd	2331
+珩	grang	2328
+濛	mong	2322
+倩	cings	2322
+鶬	cang	2321
+鞹	khwak	2320
+厖	mrong	2319
+咷	lau	2318
+垤	dik	2318
+瘵	tsrets	2312
+稂	rang	2309
+酡	lai	2308
+曀	its	2306
+嚶	vreng	2304
+恌	theeu	2300
+燠	uks	2299
+峨	ngai	2298
+蘀	lhak	2297
+惔	lam	2296
+綯	lu	2296
+汕	srans	2293
+瀟	siu	2292
+瓞	lik	2291
+薀	un	2291
+茆	mrux	2288
+蘿	rai	2287
+豝	pra	2286
+閣	kak	2286
+闐	ding	2285
+闥	that	2285
+鼛	ku	2283
+佸	gwat	2282
+僾	yts	2282
+呱	kwa	2281
+咢	ngak	2281
+岵	gax	2279
+懠	dzyis	2277
+杭	gang	2277
+樕	sok	2274
+洮	lheu	2273
+涵	gym	2272
+漙	don	2272
+邰	thyy	2271
+甓	bek	2270
+痡	pha	2270
+穧	dzyis	2268
+簀	tsrek	2268
+忝	lhimb	2267
+紽	lai	2267
+肣	gym	2267
+尪	vvang	2266
+溷	guns	2265
+萏	lymb	2263
+邶	byks	2263
+螗	lang	2261
+襭	git	2260
+訌	gong	2259
+軜	nyp	2257
+軷	bot	2257
+鋂	my	2255
+僥	ngeu	2255
+霂	mok	2254
+霾	mry	2253
+頏	gang	2253
+餤	lam	2252
+彀	koks	2252
+駾	thots	2251
+騢	gra	2251
+鯊	srai	2250
+鱧	rix	2250
+謟	thu	2249
+努	nax	2248
+嗷	ngau	2247
+寥	riu	2247
+徊	wyi	2246
+徨	wang	2246
+潭	lym	2243
+瀖	hwak	2243
+瀝	rek	2242
+璐	raks	2242
+纆	myk	2241
+浪	rangs	2241
+陀	lai	2240
+郠	krangg	2240
+媮	tho	2240
+霞	gra	2239
+餭	wang	2239
+佷	gynd	2238
+坰	kweng	2237
+鞶	ban	2237
+倏	thiuk	2236
+邂	gres	2234
+瘼	mak	2233
+冓	kros	2231
+晤	ngas	2228
+刲	khwe	2228
+洄	wyi	2227
+妲	tat	2225
+嫚	mrans	2224
+蓷	thui	2223
+蔌	sok	2222
+掄	run	2219
+浡	but	2217
+鋈	auk	2216
+涑	sok	2216
+滄	cang	2216
+鞉	lau	2215
+濘	nengs	2215
+庬	mrong	2214
+矔	kons	2214
+忖	cund	2213
+矙	khams	2213
+砮	na	2213
+嗸	ngau	2211
+嘅	khyts	2211
+檜	kwats	2211
+幠	hma	2208
+幪	mong	2207
+菆	tsro	2207
+慱	don	2205
+蟹	grex	2205
+襘	kwats	2204
+觫	sok	2203
+訕	srans	2203
+鮀	lai	2202
+罛	kwa	2201
+瘨	ting	2199
+郰	tsro	2199
+鄍	meng	2199
+鄵	caus	2197
+酁	dzrym	2197
+簸	paix	2196
+籊	theuk	2196
+餬	ga	2195
+鯁	krangg	2194
+荓	beng	2192
+逷	thek	2192
+鴳	vrans	2192
+蔦	tiux	2191
+蕳	kren	2191
+鸛	kons	2184
+㱿	khrok	2182
+㵣	khat	2182
+䍡	rok	2181
+䴠	aux	2181
+侗	thong	2178
+鶯	vreng	2177
+偟	wang	2177
+哤	mrong	2175
+嘑	ha	2174
+圬	vva	2174
+塏	khyix	2173
+价	krets	2172
+姺	synd	2172
+咥	dik	2168
+幘	tsrek	2168
+弤	tix	2167
+忨	ngons	2166
+恔	keux	2166
+塘	lang	2165
+慁	guns	2165
+杇	vva	2165
+扣	khox	2163
+嶞	loix	2162
+挍	kreus	2162
+駾	lhots	2161
+捥	ons	2161
+擘	prek	2160
+謟	lhu	2159
+旝	kwats	2159
+杠	krong	2157
+扎	tsret	2156
+扤	ngut	2155
+斑	pran	2152
+媮	lho	2150
+楘	mok	2148
+瀾	rans	2147
+焜	gund	2147
+毚	dzrym	2146
+獒	ngau	2146
+璞	phrok	2144
+合	kyp	2144
+瘯	cok	2141
+拭	thyk	2141
+眊	maus	2140
+瞭	reux	2139
+禖	my	2137
+笮	tsrak	2134
+綆	krangg	2132
+繪	gwats	2131
+繰	tsaux	2131
+聒	kwat	2127
+簦	tyng	2126
+腶	tons	2126
+蔉	kjund	2125
+軏	ngut	2121
+攻	kongs	2121
+螬	dzu	2120
+衉	khrak	2119
+袛	ti	2119
+輗	nge	2119
+裻	tuk	2118
+襏	pat	2117
+覛	mrek	2116
+蠨	siu	2112
+轑	raux	2110
+郱	beng	2110
+鄇	go	2109
+籊	lheuk	2108
+譓	wits	2108
+酀	ens	2108
+蹢	tek	2107
+釦	khox	2107
+銑	synd	2106
+鋌	lengg	2105
+鍥	khet	2105
+旰	kans	2105
+逷	lhek	2104
+合	typ	2104
+靽	pans	2102
+韅	hend	2101
+匈奴	qhong na	2100
+孔子	khongg tsyx	2100
+項羽	grongg wax	2100
+桓公	war kjong	2100
+高帝	kau teks	2100
+周公	tiu kjong	2100
+邯鄲	gam tar	2100
+二世	nis thats	2100
+文公	myn kjong	2100
+韓信	gar snings	2100
+長安	drang an	2100
+景帝	krangg teks	2100
+公孫	kjong sun	2100
+滎陽	weng lang	2100
+惠王	wits wang	2100
+始皇	thyx wang	2100
+景公	krangg kjong	2100
+咸陽	grym lang	2100
+呂后	kyrax ghox	2100
+莊公	tsrang kjong	2100
+昭公	tau kjong	2100
+襄公	snang kjong	2100
+靈公	reng kjong	2100
+項梁	grongg rang	2100
+句踐	ko dzend	2100
+章邯	tang gam	2100
+廉頗	rem phai	2100
+懷王	grui wang	2100
+繆公	mriuk kjong	2100
+陳餘	lring la	2100
+彭越	brang wat	2100
+蘇秦	sa dzing	2100
+關中	kron trung	2100
+獻公	hngars kjong	2100
+淮南	wri nym	2100
+陳平	lring breng	2100
+高后	kau ghox	2100
+厲公	rats kjong	2100
+黃帝	gwang teks	2100
+孝景	hrus krangg	2100
+孝文	hrus myn	2100
+惠公	wits kjong	2100
+袁盎	wan angs	2100
+齊桓公	dzyi war kjong	2100
+文帝	myn teks	2100
+孝文帝	hrus myn teks	2100
+悼公	daus kjong	2100
+彭城	brang deng	2100
+武公	max kjong	2100
+趙高	dreux kau	2100
+武帝	max teks	2100
+項籍	grongg dzak	2100
+成公	deng kjong	2100
+管仲	kond drungs	2100
+孝公	hrus kjong	2100
+宣公	sxwar kjong	2100
+中行	trung gang	2100
+子路	tsyx raaks	2100
+孝惠	hrus wits	2100
+漢中	hnar trung	2100
+子貢	tsyx kongs	2100
+曲沃	khok auk	2100
+會稽	kwats ki	2100
+雒陽	rak lang	2100
+南陽	nym lang	2100
+河南	ygai nym	2100
+荊軻	kreng khai	2100
+山東	sran tong	2100
+扁鵲	pend cak	2100
+李斯	ryx se	2100
+甘茂	kam mux	2100
+白起	brak khyx	2100
+大梁	lats rang	2100
+樂毅	ngrauk ngyts	2100
+三晉	sum tsings	2100
+上黨	dangs tangg	2100
+成皋	deng ku	2100
+泰山	thats sran	2100
+河內	ygai nyps	2100
+田常	ling dang	2100
+厲王	rats wang	2100
+晉文公	tsings myn kjong	2100
+蒙恬	mong lem	2100
+哀公	yi kjong	2100
+灌夫	kons pa	2100
+召公	daus kjong	2100
+南越	nym wat	2100
+吳起	ngwa khyx	2100
+簡子	krend tsyx	2100
+大夏	lats ghrax	2100
+悼惠王	daus wits wang	2100
+六國	kyruk kwyk	2100
+樊噲	ban khwrets	2100
+靈王	reng wang	2100
+黥布	grang pas	2100
+胡亥	ga gyx	2100
+成侯	deng go	2100
+陳豨	lring qhyi	2100
+太原	thats ngwar	2100
+崔杼	cui lrax	2100
+陳涉	lring dap	2100
+李牧	ryx myk	2100
+三川	sum shun	2100
+平公	breng kjong	2100
+武安	max an	2100
+盧綰	byra vvrand	2100
+趙盾	dreux lund	2100
+陳勝	lring thyngs	2100
+呂祿	kyrax yrok	2100
+夷吾	lyi nga	2100
+甘泉	kam dzar	2100
+老子	kyrux tsyx	2100
+蕭何	siu gai	2100
+仲尼	drungs nri	2100
+伍子胥	yngax tsyx sa	2100
+子產	tsyx srand	2100
+穆公	mriuk kjong	2100
+竇太后	loks thats ghox	2100
+蘇代	sa lyks	2100
+闔廬	gap ra	2100
+馬邑	mrax qyp	2100
+五帝	yngax teks	2100
+桓子	war tsyx	2100
+武關	max kron	2100
+華陽	wra lang	2100
+三代	sum lyks	2100
+共公	krong kjong	2100
+秦惠王	dzing wits wang	2100
+西河	syr ygai	2100
+鼂錯	drau cak	2100
+伯夷	prak lyi	2100
+公仲	kjong drungs	2100
+巴蜀	pra dok	2100
+濟南	tsix nym	2100
+霸上	praks dangs	2100
+三秦	sum dzing	2100
+大宛	lats on	2100
+朔方	srak pang	2100
+楚懷王	crax grui wang	2100
+泰一	thats it	2100
+烏孫	a sun	2100
+義帝	ngais teks	2100
+隴西	rongg syr	2100
+齊國	dzyi kwyk	2100
+即墨	tsik ymyk	2100
+叔孫通	stiuk sun thoong	2100
+季布	kwits pas	2100
+梁孝王	rang hrus wang	2100
+河東	ygai tong	2100
+田單	ling ytar	2100
+田忌	ling gys	2100
+遼東	reu tong	2100
+陽虎	lang hax	2100
+灌嬰	kons eng	2100
+祭仲	tsrets drungs	2100
+秦繆公	dzing mriuk kjong	2100
+陳軫	lring tynd	2100
+上帝	dangs teks	2100
+太子丹	thats tsyx tan	2100
+孝惠帝	hrus wits teks	2100
+孝景帝	hrus krangg teks	2100
+孫子	sun tsyx	2100
+田乞	ling khyt	2100
+長沙	drang srai	2100
+隱公	ynd kjong	2100
+侯生	go sreng	2100
+智伯	tres prak	2100
+犀首	sli thux	2100
+申生	thin sreng	2100
+范蠡	bamb rex	2100
+蔡澤	cats lraak	2100
+里克	ryx khyk	2100
+鉅鹿	gax rook	2100
+晏子	vrans tsyx	2100
+魏齊	nguis dzyi	2100
+鴈門	ngrans myn	2100
+黔首	gym thux	2100
+公叔	kjong stiuk	2100
+公孫弘	kjong sun wyng	2100
+后稷	ghox tsyk	2100
+外黃	ngwats gwang	2100
+安平	an breng	2100
+定陶	dengs lu	2100
+江南	krong nym	2100
+淮陽	wri lang	2100
+膠東	kriu tong	2100
+陳留	lring ru	2100
+韓王信	gar wang snings	2100
+九江	kux krong	2100
+哀侯	yi go	2100
+定襄	dengs snang	2100
+康公	khang kjong	2100
+東越	tong wat	2100
+樓煩	gyro bon	2100
+湯武	thaang max	2100
+琅邪	rang jea	2100
+齊湣王	dzyi mrynd wang	2100
+呂產	kyrax srand	2100
+夜郎	jeaks yrang	2100
+李廣	ryx kwangg	2100
+東海	tong hmyx	2100
+河西	ygai syr	2100
+犬戎	khwind nung	2100
+魏文侯	nguis myn go	2100
+周苛	tiu gai	2100
+安邑	an qyp	2100
+張湯	trang thaang	2100
+比干	pix kan	2100
+淳于髡	dun wa khun	2100
+田嬰	ling eng	2100
+華元	wras ngon	2100
+韓厥	gar kwat	2100
+齊人	dzyi ning	2100
+堯舜	ngeu stuns	2100
+周道	tiu kylux	2100
+盜跖	laus tak	2100
+北海	pyk hmyx	2100
+夏后氏	ghrax ghox kdex	2100
+共工	krong kong	2100
+西戎	syr nung	2100
+三桓	sum war	2100
+有夏	wyx ghrax	2100
+三家	sum kra	2100
+河伯	ygai prak	2100
+諸夏	ta ghrax	2100
+賁育	pun juk	2100
+洞庭	longs leng	2100
+南國	nym kwyk	2100
+瞽叟	kwax sox	2100
+上皇	dangs wang	2100
+后帝	ghox teks	2100
+小雅	seux ngrax	2100
+北鄙	pyk pryx	2100
+五湖	yngax ga	2100
+山君	sran kun	2100
+西施	syr thai	2100
+雍門	qong myn	2100
+黃老	gwang kyrux	2100
+陶唐	lu lang	2100
+西海	syr hmyx	2100
+子都	tsyx ta	2100
+唐虞	lang ngwa	2100
+鄒魯	tsro rax	2100
+棘門	kryk myn	2100
+太一	thats it	2100
+青陽	ceng lang	2100
+咸池	grym lrai	2100
+蒼龍	cang byrong	2100
+三五	sum yngax	2100
+帝堯	teks ngeu	2100
+荒服	hmang byk	2100
+飛廉	pyi rem	2100
+漢家	hnar kra	2100
+三河	sum ygai	2100
+造父	dzux pax	2100
+藺相如	ryns sangs na	2100
+司馬遷	thy mrax can	2100
+齊桓	dzyi war	2100
+駹	mrong	2099
+鬨	grongs	2098
+鮫	kreu	2097
+霡	mrek	2096
+鯢	nge	2096
+鯤	kun	2096
+鞃	wyng	2094
+鸑	ngrok	2093
+饛	mong	2092
+鼆	mrengg	2092
+鼗	lau	2092
+侗	lhong	2091
+齹	dzai	2091
+魃	bot	2090
+玈	ra	2084
+豵	tsong	2080
+鴇	pux	2079
+濔	nix	2079
+陝	thamb	2079
+畚	pynd	2078
+鏜	thang	2076
+貰	thats	2076
+喭	ngans	2075
+嗾	sox	2075
+嘷	gu	2074
+塓	mek	2074
+奡	ngaus	2073
+獺	that	2072
+睅	grond	2072
+縗	cui	2072
+杲	kaux	2071
+菒	kaux	2070
+醒	sengg	2069
+髧	lymb	2068
+鏗	khreng	2068
+磋	cai	2063
+腯	lut	2063
+貓	mru	2062
+訥	nut	2062
+蓧	lius	2062
+逄	brung	2061
+韐	krep	2060
+鼐	nys	2060
+擐	wrans	2060
+𧱓	toks	2059
+憮	hma	2059
+翽	hwats	2058
+嵬	ngui	2057
+蝥	mo	2057
+栲	khux	2055
+儳	dzrym	2055
+痗	mys	2054
+鑑	krams	2054
+瘏	da	2053
+翿	du	2052
+翿	dus	2052
+絓	gwres	2052
+闊	khwat	2051
+卼	ngut	2051
+棖	drang	2049
+荇	grangg	2046
+暫	dzams	2046
+盪	langg	2046
+紞	tymb	2045
+轏	dzrans	2044
+揠	vret	2044
+宴	end	2044
+鶪	kwek	2043
+絢	hwins	2043
+豜	ken	2042
+莎	soi	2042
+鄹	tsro	2042
+皦	keux	2042
+筲	sreu	2039
+回	wyix	2036
+漯	thyp	2035
+煥	hwans	2035
+敶	drin	2035
+溼	thyp	2031
+毛	ymaus	2030
+罵	mras	2028
+靧	hmyts	2021
+昨	dzak	2021
+嚏	tits	2019
+巔	ting	2019
+妒	taks	2018
+袴	khwas	2018
+蝃	tets	2014
+蝀	tongg	2014
+蛸	srau	2013
+婆	bai	2013
+娑	sai	2012
+町	thend	2012
+芄	wan	2011
+逅	gros	2011
+鈍	duns	2010
+苦	khas	2010
+顑	khymb	2009
+侘	thras	2009
+彷	bang	2006
+菡	gymb	2006
+蛉	reng	2005
+蜾	koix	2005
+畽	thond	2004
+霰	sens	2001
+悐	theek	2001
+蠃	yroix	2000
+巧	khrus	1999
+楔	hnget	1998
+愬	srek	1997
+捫	myn	1996
+鼾	gans	1995
+夾	kep	1995
+礫	reuk	1994
+島	tux	1994
+醫	es	1993
+讇	thramb	1993
+蜡	dzraks	1992
+髑	dok	1991
+髏	ro	1990
+頟	ngrak	1989
+播	pard	1989
+看	khars	1987
+盌	ond	1986
+駣	lau	1986
+獾	hon	1985
+獥	geuk	1985
+錟	lam	1981
+鎧	khyis	1980
+謄	lyng	1979
+褓	pux	1977
+錞	tun	1977
+厓	ngre	1976
+恆	kyngs	1976
+膠	krius	1973
+藪	cos	1972
+札	dzet	1969
+握	oks	1961
+弧	a	1961
+脾	bre	1955
+漯	lhyp	1954
+臑	naus	1951
+睆	ghron	1948
+餲	vrats	1947
+漚	vros	1946
+秸	krit	1944
+皤	bar	1944
+茜	cyrs	1943
+楠	nym	1942
+螣	lyk	1941
+螣	lyng	1940
+嗥	gu	1940
+倮	roix	1939
+袺	kit	1938
+袺	krit	1938
+匵	lok	1938
+蔓	man	1936
+砉	hwek	1930
+騞	hwrek	1929
+硎	gheng	1929
+濠	gau	1928
+採	cyx	1928
+僴	grand	1926
+層	dzyng	1925
+傚	graus	1925
+蝀	tong	1924
+咽	ik	1923
+蓮	ren	1920
+迢	deu	1920
+恌	theu	1917
+匝	tsyp	1916
+慷	khang	1915
+讌	ens	1914
+阡	cing	1914
+憺	damb	1912
+杳	eux	1911
+睇	lyis	1911
+磊	ruix	1910
+篁	wang	1910
+颯	syp	1909
+嘯	sius	1909
+模	ma	1908
+迴	wyi	1908
+魦	srai	1907
+嫋	neux	1906
+擗	phek	1904
+橑	raux	1904
+汀	theng	1903
+崔	dzui	1903
+澧	rix	1901
+罾	tsyng	1901
+蓀	sun	1900
+褋	lep	1899
+婿	sits	1899
+帽	muks	1898
+髻	kits	1896
+鬑	rem	1895
+唪	pongg	1895
+拖	laix	1894
+穈	myn	1893
+邰	thy	1892
+姥	max	1892
+徘	byi	1891
+徬	bang	1891
+箜	khong	1890
+篌	go	1890
+哳	trat	1888
+啁	triu	1887
+悢	rangg	1886
+憭	reux	1885
+懭	khwangg	1885
+泬	hwik	1884
+漻	riu	1883
+鵾	kun	1883
+汨	mek	1883
+攬	ramb	1882
+諑	trok	1881
+嘶	se	1877
+菴	am	1877
+掛	kwres	1876
+漧	kar	1874
+臝	roix	1874
+瀺	dzrymb	1873
+灂	dzrauk	1872
+砰	phreng	1872
+磅	phrang	1871
+訇	hwreng	1871
+磕	khats	1870
+潏	kwit	1870
+淈	kut	1869
+灝	gux	1867
+翯	grauk	1866
+滈	gaux	1865
+貆	wan	1865
+污	vva	1863
+棹	drauks	1862
+櫪	rek	1860
+蜎	vven	1860
+些	ses	1857
+菎	kun	1857
+揳	kret	1856
+燈	tyng	1856
+斡	vvat	1853
+爐	yra	1852
+蒂	tets	1851
+鋏	kep	1851
+欸	y	1850
+舲	ring	1850
+榜	prangs	1849
+傚	mygraus	1848
+儃	dan	1848
+佪	wyi	1848
+惚	hmyt	1846
+輩	pyis	1845
+溰	ngyi	1842
+軋	vrit	1841
+恌	lheu	1840
+渤	but	1840
+涊	nynd	1839
+闒	lap	1839
+溪	khe	1838
+嚜	myk	1837
+攀	phran	1837
+翮	grek	1834
+巃	rong	1832
+嵸	tsong	1832
+嵯	dzai	1831
+嶄	dzram	1830
+蟪	wits	1829
+蛄	ka	1829
+坱	angg	1828
+麚	kra	1821
+猴	go	1819
+咆	bru	1819
+邰	lhy	1816
+迥	gwengg	1813
+闃	khwek	1812
+芽	ngra	1811
+啖	lamb	1811
+譊	nreu	1810
+玳	dys	1810
+瑁	muk	1809
+拉	ryp	1809
+鞌	an	1808
+燦	cans	1807
+慅	cux	1805
+鶊	krang	1805
+憒	kuts	1804
+暾	thun	1800
+軿	beng	1799
+絙	kyngs	1799
+睞	rys	1796
+璀	cuix	1795
+灞	praks	1795
+批	bit	1794
+郲	ry	1794
+漭	mangg	1793
+堆	tui	1793
+獳	no	1793
+轘	wrens	1792
+猜	cy	1792
+澎	brang	1791
+湃	phruts	1791
+湨	kwek	1791
+郹	kwek	1790
+瑴	kok	1788
+沆	gangg	1787
+礚	khats	1786
+悾	khong	1786
+墊	tems	1785
+賡	krang	1784
+栖	syi	1784
+幢	drong	1782
+襌	tar	1782
+柣	cet	1780
+栽	dzys	1780
+翫	ngons	1779
+蹼	pok	1778
+蝙	pen	1778
+惏	rym	1778
+夥	gwaix	1776
+箑	srep	1775
+槬	wras	1775
+黯	vrymb	1775
+襤	gyram	1774
+紺	kyms	1774
+騧	kwra	1773
+片	phens	1772
+濼	phok	1766
+鷁	ngek	1766
+饕	thau	1764
+餮	thyt	1763
+剄	kengg	1763
+軘	dun	1762
+髽	tsroi	1762
+塴	pyngs	1761
+碭	langs	1744
+翁	ong	1743
+毐	yx	1742
+赧	nrand	1742
+甌	o	1740
+滇	ting	1739
+譊	nyreu	1738
+嫪	raus	1737
+緱	kro	1737
+酷	khuk	1736
+垓	ky	1735
+媼	ux	1735
+筰	dzak	1734
+薊	kits	1733
+僰	byk	1731
+詆	tix	1729
+坑	khrang	1726
+儻	thangg	1726
+柰	nats	1726
+鏑	tek	1725
+蝗	gwang	1724
+酺	ba	1723
+浿	phots	1722
+搤	vrek	1719
+鋗	hwen	1719
+該	ky	1719
+涒	thun	1718
+灘	thar	1717
+鄱	bar	1716
+惶	wang	1715
+轀	un	1714
+纛	luks	1714
+酇	tsans	1713
+溘	khyp	1711
+曖	yts	1710
+湍	thor	1710
+忳	dun	1709
+晻	omb	1708
+逴	thrauk	1706
+怦	phreng	1706
+邈	mrauk	1703
+葯	vreuk	1703
+犇	pun	1703
+悃	khund	1701
+睩	rok	1701
+阬	khrang	1701
+秏	hmaus	1701
+婞	gengg	1700
+蘅	grang	1698
+萍	beng	1697
+齌	tsyi	1697
+戹	vrek	1697
+擥	ramb	1694
+挂	kwres	1689
+靁	rui	1689
+座	dzois	1688
+昂	ngang	1688
+穅	khang	1687
+嶢	ngeu	1685
+諤	ngak	1685
+惪	tyk	1681
+啞	vraks	1681
+瑇	dys	1680
+珮	bys	1679
+誇	khwra	1678
+迵	longs	1677
+俳	bryi	1676
+凄	cyi	1675
+喔	vrok	1673
+赧	nyrand	1672
+嘿	myk	1672
+墬	lais	1671
+嫫	ma	1670
+寞	mak	1669
+峉	ngrak	1669
+愕	ngak	1668
+悐	thek	1667
+戃	thangg	1665
+櫂	drauks	1664
+胱	kwang	1664
+膀	bang	1663
+訣	kwet	1662
+詿	gwres	1662
+邽	kwe	1660
+牉	phans	1660
+騠	de	1659
+眽	mrek	1658
+驍	keu	1658
+瞥	phet	1657
+凋	tiu	1657
+嶓	par	1656
+茫	mang	1654
+篝	kro	1654
+薆	yts	1653
+謷	ngau	1652
+蹀	lep	1651
+遨	ngau	1650
+顥	gux	1649
+黀	tsro	1648
+嵕	tsong	1648
+扛	krong	1646
+悐	lhek	1600

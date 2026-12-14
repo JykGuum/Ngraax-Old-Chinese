@@ -1,0 +1,81 @@
+# Rime schema
+# encoding: utf-8
+schema:
+  schema_id: yayan
+  name: 雅言
+  version: "2026.12.11"
+  author:
+    - Tim
+  description: |
+    雅言（Ngraax，上古漢語口語）三軌全收輸入法・修訂版 7（2026-12-11）。
+    收錄 5,426 字／6,709 正式讀項與先秦兩漢多字連打詞庫；前置成分的點不用打（y.kun 打 ykun）。
+    相容第一階段（西周主標）、第二階段（融合）與第三階段（後期塞化／短元音簡打），全面保留口腔上聲韻尾（-x / -mb / -nd / -ngg / -rd）。
+    按 ` 鍵後可用小鶴雙拼（普通話）反查任意字之最新雅言拼寫與簡義。
+  dependencies:
+    - yayan_flypy
+    - yayan_note
+
+switches:
+  - name: ascii_mode
+    reset: 0
+    states: [ 中文, 西文 ]
+  - name: full_shape
+    states: [ 半角, 全角 ]
+  - name: ascii_punct
+    states: [ 。，, ．， ]
+
+engine:
+  processors:
+    - ascii_composer
+    - recognizer
+    - key_binder
+    - speller
+    - punctuator
+    - selector
+    - navigator
+    - express_editor
+  segmentors:
+    - ascii_segmentor
+    - matcher
+    - abc_segmentor
+    - punct_segmentor
+    - fallback_segmentor
+  translators:
+    - punct_translator
+    - reverse_lookup_translator
+    - script_translator
+  filters:
+    - uniquifier
+
+speller:
+  alphabet: zyxwvutsrqponmlkjihgfedcba
+  delimiter: " '"
+
+translator:
+  dictionary: yayan
+  prism: yayan
+  spelling_hints: 8
+  enable_user_dict: true
+  enable_completion: true
+
+reverse_lookup:
+  dictionary: luna_pinyin
+  prism: yayan_flypy
+  prefix: "`"
+  suffix: "'"
+  tips: 〔小鶴雙拼反查〕
+  target: yayan_note
+
+yayan_note:
+  dictionary: yayan_note
+
+punctuator:
+  import_preset: default
+
+key_binder:
+  import_preset: default
+
+recognizer:
+  import_preset: default
+  patterns:
+    reverse_lookup: "`[a-z]*'?$"

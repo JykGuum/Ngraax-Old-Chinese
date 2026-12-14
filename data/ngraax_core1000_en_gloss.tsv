@@ -1,0 +1,1001 @@
+seq	char	ipa	pin	en_short	en_gloss	zh_short_clean	pos_tag	flag_note
+1	之	tə	ty	of; him or it; go to	Links a modifier to a noun, nominalizes a clause or marks a fronted object. Also a third-person object pronoun, a demonstrative, or a verb meaning to go to, reach, use or take.	的、他、它；主謂名詞化、賓語前置；往、至、用、取	part/pron/v	
+2	以	ləx	lyx	with; because of; and	Marks means or cause, links actions, or means to lead, carry, present or transmit. In 以為, 所以 and 可以 it helps express judgment, means or reason, and possibility.	用、憑、因；而；率領、攜帶、致送	prep/conj/v	
+3	以	jəx	jyx	stop; desist	Written for 已 in the sense of ceasing or coming to a stop.	通「已」，停止	v	
+4	不	pə	py	not; not yet; lack	Negates an action, state, existence or identity. Also indicates falling short of a point or an action yet to happen.	不、未；沒有；不是	adv/v	
+5	不	pəx	pyx	no; not so	Written for 否 in a negative reply or denial of a proposition.	通「否」，不然	interj/adv	
+6	不	pʰrə	phry	great; mighty	Written for 丕 as an epithet of greatness, especially in formulas of praise.	通「丕」，盛大	adj	
+7	其	gə	gy	his or its; that; perhaps	A third-person possessive or a distal demonstrative. Also marks conjecture, rhetorical questioning or exhortation. A surname.	他的、它的；那；表推測、反詰、勸令；姓	pron/det/adv/pn	
+8	其	kə	ky	final particle; name element	Closes a clause, as in a question about the hour of night. Also occurs in personal names and in the place name 不其.	句末語氣詞；人名、邑名用字	part/pn	
+9	也	laiç	laix	marks assertion or pause	Closes a judgment or explanation, or marks a pause after a topic.	表判斷、解釋或停頓	part	raw_gloss_truncated
+10	曰	wat	wat	say; call; thereupon	Introduces speech, gives a designation or states an identity. Also introduces a circumstance or cause, or serves as a particle at the start or within a clause.	說、稱作；於是、由於；語助詞	v/prep/part	
+11	子	tsəx	tsyx	child; master; noble rank	A child, especially a son. Respectful address for a man or teacher, also used for 'you'. A rank conventionally rendered viscount, the first Earthly Branch and a surname.	子女；先生、您；爵名；地支第一；姓	n/pron/pn	
+12	子	tsəs	tsys	treat as one's child	To regard someone as one's child and care for them with parental affection, as a ruler might care for the people.	視為子女，像愛子女般撫愛	v	
+13	而	nə	ny	and; yet; if	Links clauses in addition, contrast, consequence or condition. Also cheek hair or whiskers, to resemble, and a second- or third-person pronoun.	而且、然而、因而、若；頰鬚；如同；你、他	conj/n/v/pron	
+14	人	niŋ	ning	person; people; human	A human being, a person of talent, or the populace. Also personal character or conduct, and what is brought about by human agency.	人、人才、百姓；品行；人為的	n/adj	
+15	有	wəx	wyx	have; exist; acquire	To possess, obtain or exist. Of a year, to yield a good harvest. Also a prefix before names of polities or groups, and a surname.	有、存在、取得；豐收；詞頭；姓	v/pref/pn	
+16	有	wəs	wys	and; plus	Written for 又 between a round number and a remainder, as in 十有五, 'ten and five'.	通「又」，連接整數與零數	conj	
+17	者	teax	teax	one who; that which	Refers back to a person or thing characterized by the preceding phrase. Can mark a topic pause or close a question or tentative inference.	指前述之人或物；表停頓、疑問或推度	pron/part	raw_gloss_truncated
+18	爲	wai	wai	do; become; be	To do, make, become, be, govern or regard as. Also marks the passive or closes a rhetorical question.	做、成為、是；治理、認為；表被動或反問	v/prep/part	
+19	爲	wais	wais	for; on behalf of; because	Introduces a beneficiary, addressee, purpose or reason. As a verb, to assist or support someone.	為了、替、給、對、因為；幫助	prep/v	
+20	公	kjoːŋ	kjoong	duke; lord; public	A noble title or designation of a ruler. Also impartial, held in common, the court or state and its business, or a respectful term for a family elder.	公爵、諸侯；公平、公有；朝廷、公務；長輩	n/adj	
+21	大	lˤaːts	laats	large; great; enlarge	Of great size, extent, number, force or degree. To enlarge or exaggerate. Also a measure of girth.	大、廣、深；擴大、誇大；周長	adj/v/n	raw_gloss_truncated
+22	大	tʰˤaːts	thaats	grand; supreme; Tai	Written for 太 in titles such as grand master and heir apparent, and in the names of King Tai of Zhou and Mount Taishi.	同「太」，尊號、官名及山名用字	adj/pn	
+23	月	ŋwat	ngwat	moon; month	The moon as a celestial body, or a month reckoned by its cycle.	月亮；曆月	n	
+24	於	ʔa	a	at; to or from; than	Marks location, goal, source, reference, comparison or the agent in a passive clause. Also to dwell, and a surname.	在、到、從、向、比、被；居住；姓	prep/v/pn	
+25	於	ʔˤaː	aa	oh; alas; tiger compound	Opens an exclamation in 於乎 or 於戲. Also the first syllable of 於菟, the Chu word for a tiger.	歎詞；「於菟」為楚語的虎	interj/n	
+26	一	ʔit	it	one; once; unite	The numeral one, a single share or the entire amount. As an adverb, once or as soon as. Also to align or bring together as one.	一、一份；一旦；全部；統一、聯合	num/adv/adj/v	raw_gloss_truncated
+27	無	ma	ma	lack; there is no; do not	Denies possession, existence or identity. Also functions as a connective or a negative adverb, including in prohibitions.	沒有、並非；勿、不要；亦作連詞	v/adv/conj	
+28	十	gip	gip	ten	The cardinal number ten, one more than nine.	數目十	num	
+29	王	waŋ	wang	king; sovereign; grand	The sovereign or Son of Heaven, also a regional lord bearing the royal title. An honorific element in kinship terms and a surname.	君王、天子；尊稱中的「大」；姓	n/adj/pn	
+30	王	waŋs	wangs	reign; make king; flourish	To assume kingship or rule the realm, to install someone as king, or to prosper.	稱王、統治天下；立為王；興盛	v	
+31	三	sˤuːm	suum	three; third; thrice	The number three, the third in a sequence, or exactly three occurrences.	三、第三、三次	num/adv	
+32	三	sˤuːms	suums	repeatedly; many times	To do something over and over, with no fixed count implied.	再三、反覆多次	adv	
+33	二	nis	nis	two; secondary; waver	The number two. Also subordinate or deputy, and to be of two minds, doubtful or undecided.	二；副貳；懷疑、猶豫	num/adj/v	
+34	則	tsˤəːk	tsyyk	then; standard; emulate	Introduces a consequence. A rule, norm or model. To take as a model, divide into grades or be of equal standing.	就、那麼；法則、榜樣；效法、分等、均等	conj/n/v	
+35	君	ə.kun	y.kun	lord; ruler; sir	A landed lord of the rank of grand officer or higher. A respectful 'you', a posthumous designation or a title conferred by grant.	君主、封君；尊稱、您；諡號、封號	n/pron	raw_gloss_truncated
+36	下	gˤraːx	graax	below; inferior; descend	The lower part or a subordinate, including subjects and commoners. Low in rank, later or next in order. To fall or descend of itself.	下面、低下；臣民；後、次；落下	n/adj/v	
+37	下	gˤraːs	graas	lower; humble oneself; step down	To bring down, put oneself below another out of respect, or make a deliberate downward movement, as in alighting or bowing.	使下降；謙居人下；下車、下拜	v	
+38	所	hə.ŋrax	hy.ngrax	place; that which; about	A place. Before a verb, denotes its object or a circumstance of the action. Also introduces an oath or marks an approximate number.	處所；置於動詞前指涉人事物；誓詞；約數	n/part/adv	
+39	所	hŋˤaːx	hngaax	sound of chopping wood	Reduplicated as 所所 to imitate the blows heard in felling trees.	「所所」，伐木聲	onom	
+40	故	kˤaːs	kaas	therefore; cause; precedent	Introduces a consequence. Also a reason, affair, principle, precedent, major ritual or meeting, unexpected event, or friend of long standing.	所以；緣故、事理；成例、大事、變故；故交	conj/n	raw_gloss_truncated
+41	夫	pa	pa	man; husband; laborer	An adult man or husband, a laborer liable for service, or the land allotted to one man. Also part of the official title 大夫.	成年男子、丈夫；夫役；一夫之田；大夫	n	
+42	夫	ba	ba	now; that; indeed	Opens a discourse or closes an exclamation. Also a distal demonstrative, a generalizing expression, or an element in names such as 夫差 and 夫鍾.	發語、感歎；那、凡；人名、地名用字	part/det/adv/pn	
+43	是	deç	dex	this; right; affirm	Refers to something near or just mentioned. Used in judgments and to mark a fronted object. Also straight, correct, to follow as a rule or to affirm.	這、這個；判斷、賓語前置；正確、遵從、肯定	pron/part/adj/v	
+44	于	wa	wa	at; toward; go to	Marks location, goal or the party concerned. Also to go, to take, or the lip around the mouth of a bell.	在、到、對、向；前往、取；鐘口邊沿	prep/v/n	
+45	年	nˤiːŋ	niing	harvest; year	The ripening of grain or its yield. A year as a unit of time, also reckoned by counting new moons.	穀熟、收成；年歲；朔數	n	
+46	可	kʰˤaːiç	khaaix	may; can; approve	To agree, grant permission or deem right. Also to fit, be suitable, be able or be under an obligation.	同意、許可；合適；可以、能夠、應當	v/adj/aux	
+47	天	ɬˤiːŋ	lhiing	sky; Heaven; destiny	The sky or Heaven as a power, its will, fate or inborn nature. Also the crown of the head and a form of penal tattooing.	天空、上天；天命、天性；頭頂、墨刑	n	
+48	上	daŋg	dangg	ascend; present; esteem	To rise or climb, offer something to a superior, stand above others or hold in high regard.	上升、登上；進獻；凌駕、崇尚	v	
+49	上	daŋs	dangs	above; superior; earlier	The upper part, a high place, a ruler or an elder. Earlier in time or high in rank.	上面、高處；君上、尊長；在先、上等	n/adj	
+50	行	gˤaːŋ	gaang	row; rank; loose texture	A line or formation of people, or a position in the ranks. In 行濫, lacking firmness of texture.	行列、隊伍、位次；質地不堅	n/adj	Source places the road sense at 52, unlike the style example.
+51	行	gˤaːŋs	gaangs	order of seniority; resolute	Order by generation or seniority. Reduplicated, describes a forceful, unyielding manner.	行輩、次第；「行行」指剛強貌	n/adj	
+52	行	ə.gˤraːŋ	y.graang	walk; road; put into effect	To walk, go somewhere, move along a course, carry out a policy or conduct a campaign. Also a road or path.	行走、前往；道路；運行、施行、用兵	v/n	
+53	行	gˤraːŋs	graangs	conduct; deeds; inspect	What a person does, especially moral conduct or virtuous deeds. Also to make a tour of inspection.	行為、品德、所作之事；巡視	n/v	
+54	與	jax	jax	give; and; with	To give or approve of. Links coordinated terms or introduces a companion or beneficiary. Also an ally, and part of 與其 in expressing a preference.	給予、贊同；和、跟、替；盟友；與其	v/conj/prep/n	
+55	與	jas	jas	participate; intervene	To take part in an affair, have a say in it or be privy to it.	參與、干預、與聞	v	
+56	與	ja	ja	final question or exclamation	Written for 歟 at the end of a question or exclamation.	通「歟」，句末表疑問或感歎	part	
+57	如	na	na	if; resemble; go to	Introduces a condition or, in 如 and 何 together, asks how to deal with something. Also a descriptive suffix. To follow, resemble, equal, withstand or go to.	如果、如何處置；形容詞尾；依照、像、匹敵、抵擋、前往	conj/suf/v	
+58	事	tsrəs	tsrys	insert; plant upright	Written for 剚 or 倳, to thrust something in or set it upright.	通「剚」「倳」，插入、立置	v	
+59	事	dzrəx	dzryx	affair; office; serve	A matter requiring attention, an official duty or post. To serve someone or engage in an undertaking.	事情、職事、官職；侍奉、從事	n/v	
+60	四	slits	slits	four	The cardinal number four.	數目四	num	
+61	五	ə.ŋˤaːx	y.ngaax	five; repeatedly; Five Phases	The number five, five times or by extension many times. Also the Five Phases.	五、五次、多次；五行	num/adv/n	
+62	日	nik	nik	sun; daylight; day	The sun, the hours of daylight, or a full day and night as a unit of time.	太陽；白晝；一晝夜	n	
+63	言	ŋan	ngan	speech; speak; command	Words, a statement or an official command. To speak, discuss, express a thought or tell someone.	言語、言論、政令；說、談論、表達、告知	n/v	
+64	矣	qəx	qyx	marks change or completion	Signals a situation already realized or about to arise. Also marks a judgment, a pause or a restriction equivalent to 'only'.	表已然、將然、判斷、停頓或限定	part	raw_gloss_truncated
+65	何	gˤaːi	gaai	what; who; how	An interrogative asking what, who or which, or asking about manner or place. In combination with 如, asks how to deal with a matter.	什麼、誰、哪個、怎麼、哪裡	pron/adv	raw_gloss_truncated | The shoulder sense overlaps with 66 and is retained there.
+66	何	gˤaːiç	gaaix	bear on the shoulder	Written for 荷, to carry something on the shoulder or bear a burden.	通「荷」，肩負、擔荷	v	
+67	得	tˤəːk	tyyk	obtain; succeed; can	To acquire or capture, attain a goal or bring something to completion. Also to have the ability or opportunity to act.	取得、捕獲；成功、完成；能夠、可以	v/aux	
+68	國	kwˤəːk	kwyyk	state; capital; domain	A polity, tribal community, or territory held by a king or lord. Also the capital or to establish a capital.	邦國、部族、封地；國都、建都	n/v	
+69	中	truŋ	trung	middle; inside; balanced	The center, interior or inner thoughts. Intermediate in degree, impartial or well suited to the circumstances.	中間、內部、內心；中等、中正、適中	n/adj	
+70	中	truŋs	trungs	hit; accord with; suffer	To hit a mark, conform to a norm or be affected by something harmful.	擊中；符合；遭受	v	
+71	此	tsʰeç	cex	this; then	A near demonstrative referring to this person or thing. Also marks what follows as a consequence.	這、這個；則、就	pron/det/conj	
+72	出	tʰuts	thuts	bring out; release	To cause something to come out, take it out or let it go.	使出、取出、放出	v	
+73	出	tʰut	thut	go out; emerge; depart	To move outward, appear or arise, set out on a journey, enter public service or leave.	出去、出現、產生；出行、出仕、離去	v	
+74	謂	wəts	wyts	say; refer to; call	To speak or comment, refer to someone or something, give it a designation or consider it to be so.	說、評論；指稱、叫作；認為	v	
+75	自	dzits	dzits	from; oneself; naturally	Marks a starting point. Also oneself, an origin or cause, to begin, or an adverb indicating spontaneity or certainty.	從；自己；由來、開始；自然、當然	prep/pron/n/v/adv	
+76	使	srəx	sryx	send; cause; if	To dispatch, command, make or allow someone to act, or employ their labor. Also introduces a hypothetical condition.	派遣、命令、使令、役使；假如	v/conj	
+77	使	srəs	srys	envoy; mission; serve as envoy	A diplomatic envoy or the charge entrusted to one. To go abroad on a ruler's commission.	使者、使命；奉命出使	n/v	
+78	令	rˤiːŋ	riing	jingle of a dog's collar	Reduplicated in 令令 for the jingling of rings on a dog's collar.	「令令」，犬頸環聲	onom	
+79	令	mə.riŋ	my.ring	cause; command; dispatch	To make or allow someone to act, send them on an errand or issue an order. Also used as a conjunction.	使、讓、命令、差遣；亦作連詞	v/conj	
+80	令	mə.riŋs	my.rings	fine; decree; season	Good or admirable in appearance, virtue or reputation. Also a decree, a season or an official title, as in 令尹.	美善；政令、時令；官名	adj/n	
+81	令	rˤiːŋ	riing	place and surname element	Occurs in the name 令支 of a Shanrong polity and in 令狐, a place in Jin and a compound surname.	令支，國名；令狐，晉地名及複姓	pn	
+82	侯	gˤoː	goo	target; scout; enfeoff	An archery target or a lookout. To go out to receive someone or confer the rank of marquis.	箭靶、斥候；迎候、封侯	n/v	
+83	齊	dzˤəːi	dzyyi	even; united; Qi	Orderly, equal, of one mind, well proportioned, quick or discerning. Also the state of Qi and a surname.	整齊、同心、適中、敏捷、聰明；齊國、姓	adj/pn	
+84	齊	tsəi	tsyi	hem; hemmed mourning dress	The lower edge of a garment, especially in 齊衰, mourning dress with a sewn hem.	衣襬；「齊衰」指緝邊喪服	n	
+85	齊	dzˤəːis	dzyyis	blend; dosage; degree of heat	To compound or adjust ingredients. Also a measured dose or the proper intensity of heat in a process.	調和、調劑；劑量、火候	v/n	
+86	用	loŋs	longs	use; employ; therefore	To put to use, employ people, exercise ability, administer, adopt or implement a measure, or cause an action. Also introduces a consequence.	使用、役使、施展、治理、施行；使；因此	v/conj	
+87	必	pik	pik	certainly; must; ensure	Marks necessity or certainty. Also a conditional connective, or to insist on something or make certain of it.	必定、必須；堅持、確保；亦作連詞	adv/aux/v/conj	
+88	及	grəp	gryp	reach; catch up; and	To overtake, reach or equal. Also links parties or introduces the time by which something happens.	趕上、到達、比得上；和、等到	v/conj	
+89	乎	ʁaː	ghaa	at; in; final particle	Introduces a location or object of reference like 於. Also marks the mood of a clause, as in a question.	同「於」，在、對；語氣詞	prep/part	
+90	乎	χaː	haa	oh; alas	The second syllable of 於乎, an exclamation equivalent to 嗚呼.	「於乎」，感歎聲	interj	
+91	民	min	min	people; commoners; subjects	Human beings collectively, especially ordinary people under a ruler. May also denote subjects holding office.	人、百姓、臣民；在位之臣	n	
+92	知	tre	tre	know; inform; discern	To know or understand, make known, recognize, distinguish or learn by hearing.	知道、了解、告知、認識、辨別、聽聞	v	
+93	知	tres	tres	wisdom; Zhi lineage	Written for 智 in the sense of wisdom. Also the lineage name Zhi.	通「智」，智慧；知氏	n/pn	
+94	能	nˤəː	nyy	ability; be able; harmonious	Capacity or talent, to be capable of an action, be in accord or at peace, or reach a point.	才能、能夠；和睦、安順；到達	n/aux/adj/v	
+95	能	nˤəːs	nyys	skill; proficiency	A specific skill or proficiency in performing a task.	技能、技藝	n	Check the departing-tone reading and the reference to 91. Compare 94.
+96	能	nˤəːs	nyys	endure; withstand	Written for 耐, to bear a hardship or stand up to a strain.	通「耐」，禁得起、受得住	v	
+97	至	tiks	tiks	arrive; reach; come	To arrive at a place, attain a point, come or go. Also the designation of a type of divinatory statement.	到達、達到、來、去；卜辭的一種	v/n	
+98	若	nak	nak	you; if; resemble	Second-person address, a conditional connective, or part of a question about what to do. Also to resemble, equal, agree, comply or be kindly.	你、如果、如何處置；如同、匹敵、相合、順從、和善	pron/conj/v/adj	
+99	道	kə.lˤuːx	ky.luux	road; way; speak	A road, principle, method or teaching. To put into words or travel by a particular route.	道路、道理、方法、學說；言說、取道	n/v	
+100	道	lˤuːs	luus	guide; instruct; govern	Written for 導, to lead someone, impart guidance or administer a polity.	通「導」，引導、教導、治理	v	
+101	百	pˤraːk	praak	hundred; many; all	One hundred, or an indefinite multitude taken collectively.	一百；眾多、一切	num/det	
+102	百	mˤraːk	mraak	exert oneself	Read as 勱 in 距躍三百, denoting vigorous exertion.	通「勱」，奮力	v	
+103	六	kə.ruk	ky.ruk	six; ancient state name	The number six. Also the state of 六, whose ruling house bore the surname 偃.	數目六；偃姓國名	num/pn	
+104	今	kum	kum	now; present; soon	The present time, what is current, or what is just about to happen.	如今、當前；即將	n/det/adv	
+105	焉	ʔan	an	where; therein; final particle	An interrogative or anaphoric pronoun, often equivalent to 'in it' or 'there'. Also closes a clause.	哪裡；於此、於是；句末語氣詞	pron/part	
+106	在	dzˤəːx	dzyyx	exist; be at; hold office	To exist, preserve, occupy a place or position, hold office or come to an end.	存在、保存；居於、擔任；終結	v/prep	
+107	皆	kˤriː	krii	all; together; commend	All, each and every one, generally or together. Also to commend as good.	都、全、一同；嘉許	adv/v	
+108	未	məts	myts	not yet; never; wrong	Denies prior occurrence, negates a predicate or indicates that something is incorrect.	尚未、未曾；不、非、不對	adv/adj	
+109	臣	gin	gin	subject; servant; I	A subject's self-designation before a ruler. Also a bondservant, captive, member of the populace or official.	臣下自稱；奴僕、戰俘、民眾、官吏	pron/n	
+110	將	tsaŋ	tsang	about to; support; lead	Marks imminence or approximation. To support, provide for, escort or lead. Repeated, links two actions or states attributed to the same subject.	將要、將近；扶養、護送、帶領；且	adv/v/conj	
+111	將	tsaŋs	tsangs	general; command troops	A military commander, or to exercise command over a force.	將帥；統率軍隊	n/v	
+112	將	tsʰaŋ	cang	please; I beg	Introduces an entreaty or expresses a wish addressed to someone.	請、願，表請求	adv/v	
+113	將	tsʰaŋ	cang	ringing jade; splendid	Reduplicated as 將將 for the ringing of jade pendants or a splendid appearance.	「將將」，玉聲或盛大貌	onom/adj	
+114	成	deŋ	deng	become; succeed; reach completion	To come into being, succeed, ripen or reach a settlement. Also one complete performance of a piece of music.	成為、成功、完成、成熟、和解；樂曲一終	v/n	
+115	成	mə.deŋ	my.deng	bring to completion; further	To bring something to fruition or help another accomplish a worthy aim.	使完成、成全	v	
+116	乃	nˤəːx	nyyx	then; only then; your	Then, only at that point, or unexpectedly. Also marks identity and serves as a second-person pronoun or a possessive of the second or third person.	於是、才、竟；表判斷；你、你的、他的	adv/part/pron	raw_gloss_truncated
+117	入	nəp	nyp	enter; be at home; join	To go in through an entrance, be within the household, join a group or participate.	進入、入門、在家；加入、參與	v	
+118	非	pəi	pyi	is not; contravene; wrong	Denies identity. Also to violate or differ from, an error, or morally wrong.	不是；違背、不同；錯誤、邪惡	adv/v/n/adj	
+119	見	kˤeːns	keens	see; meet; be subjected to	To see, meet or have an audience with someone. Also an opinion or a marker of passive voice.	看見、會見、拜見；見解；表被動	v/n/aux	
+120	見	gˤeːns	geens	appear; introduce; on hand	To become visible, bring someone into another's presence, or be currently available.	顯現、出現；引見；現有	v/adj	
+121	見	kˤreːns	kreens	coffin covering	A cloth draped over the coffin in a funeral procession or rite.	覆棺的棺衣	n	
+122	死	sliç	slix	die; death; the dead	To lose consciousness, die, perish, give one's life for a cause or regard someone as dead. Also death, a dead person, the death penalty or a capital offense.	昏死、死亡、殉身；死者、死刑、死罪；以為已死	v/n	raw_gloss_truncated
+123	後	ʁoːx	ghoox	later; behind; descendants	Later in time, the rear or what lies behind, or subsequent generations.	時間在後；後面；後代	adj/n	
+124	後	ʁoːs	ghoos	lag behind; put last	To follow at the rear or assign something a lower priority.	落後、走在後面；置於後	v	
+125	生	sreŋ	sreng	be born; grow; life	To arise, be born, grow, rear or live. Also life itself, a livelihood or an occupation.	產生、出生、生長、養育、生存；生命、生業	v/n	
+126	生	seŋs	sengs	inborn nature	Written for 性, the natural disposition with which one is born.	通「性」，本性	n	
+127	然	nan	nan	so; right; burn	A pronoun or adverb meaning 'so', or a connective meaning 'however'. Also clear, reasonable or correct, to deem right, or to catch fire.	如此、然而；明白、合理、正確、認可；燃燒	pron/adv/conj/adj/v	
+128	小	seux	seux	small; belittle; reduce	Small in size, number or strength. To regard as minor, look down on or make smaller.	細小、微弱；視為小、輕視、縮小	adj/v	raw_gloss_truncated
+129	諸	ta	ta	all; each; fused pronoun	Combines 之 with 於 or interrogative 乎, as in 求諸己 or 有諸. Also all, each, whoever, or a nominal marker like 者.	「之於」「之乎」的合音；眾、各、凡；同「者」	pron/det/part	
+130	正	teŋ	teng	first month; target center; levy	The opening month or calendrical beginning of the year, the center of a target, or, as 征, to campaign or levy taxes.	正月、正朔；靶心；通「征」，征討、徵稅	n/v	
+131	正	teŋs	tengs	upright; correct; chief	Straight or upright, a norm or proper course. To rectify or govern. Also precisely, at the very time, or the head of an office.	端正、正直；準則；匡正、治理；恰好；官長	adj/n/v/adv	
+132	食	sləks	slyks	feed; entertain at a meal	To give food, feed or receive a guest at a formal meal. Also provisions prepared for service.	餵養、設食款待；備供的膳食	v/n	
+133	食	mlək	mlyk	eat; food; eclipse	To eat or draw a stipend. Food, grain or emoluments. Also an eclipse of the sun or moon.	吃；食物、糧食、俸祿；日蝕、月蝕	v/n	
+134	士	dzrəx	dzryx	gentleman; officer; warrior	A man of the lowest aristocratic rank or one educated for office. Also a judicial officer, adult male, commander, warrior or soldier.	下級貴族、讀書仕進者；獄官、成年男子、將士	n	
+135	相	saŋ	sang	each other; jointly	Marks a reciprocal action or one performed in common.	互相、共同	adv	
+136	相	saŋs	sangs	assist; minister; inspect	To assist or examine. A chief minister, an attendant directing ritual proceedings, or a person's appearance.	輔佐、察看；宰相、儐相；相貌	v/n	
+137	從	tsoŋ	tsong	vertical; north to south	Written for 縱, the upright or north–south axis as opposed to the transverse axis.	通「縱」，直豎、南北向	adj/n	
+138	從	tsʰoŋ	cong	calm and unhurried	In 從容, describes an easy, unforced manner in movement or conduct.	「從容」，舒緩自如	adj	
+139	從	dzoŋ	dzong	follow; obey; engage in	To accompany or follow, heed advice or take up an activity such as public service.	跟隨、聽從、從事	v	
+140	從	dzoŋs	dzongs	retainer; collateral kin	A person in an entourage. In kinship terms, marks a collateral line of descent.	隨從；堂房親屬	n/pref	
+141	來	rˤəː	ryy	sentence-final particle	Closes an utterance, as in 盍歸乎來, a question urging a return.	句末語助詞	part	
+142	來	mə.rˤəː	my.ryy	come; future; attract	To arrive, to be yet to come, or to draw someone or something toward oneself.	來到；將來；招致、招來	v/n	
+143	來	mə.rˤəːks	my.ryyks	console; encourage allegiance	To comfort and encourage others so that they come over of their own accord.	慰勞、勸勉，使人歸附	v	
+144	來	mə.rˤəːk	my.ryyk	wheat grain	Wheat, as in the grain name 來牟.	小麥，見「來牟」	n	
+145	九	kux	kux	nine	The cardinal number nine.	數目九	num	
+146	師	sri	sri	teacher; army; multitude	A teacher, master musician, army, crowd of followers or large city. As a verb, to advance with an army.	師長、樂師；軍隊、進軍；民眾、大城	n/v	
+147	欲	jok	jok	desire; wish; need	A desire or wish. To want, require or have a liking for something.	欲望、希望；需要、喜愛	n/v	
+148	命	mriŋ	mring	command; mandate; life	An order or decree, the mandate of Heaven, fate, life or lifespan. Also to give a name.	命令、政令、天命、命運、性命、壽命；命名	n/v	The raw gloss proposes a level tone. Both Middle Chinese fields list a departing tone.
+149	先	sˤəːn	syyn	before; ancestors; foremost	Prior in time, the forebears of a family, or first in importance.	在先、從前；祖先；首要	adv/n/adj	
+150	先	sˤəːns	syyns	precede; guide; put first	To go ahead of others, lead the way or give something priority.	先於、引導、以為先	v	
+151	七	tsʰit	cit	seven	The cardinal number seven.	數目七	num	
+152	主	tox	tox	host; preside over; ruler	A host or sovereign. To take charge or lodge with someone. Also a respectful designation for a high officer or a term for his wife.	主人、君主；主持、寄居；尊稱卿大夫；大夫妻	n/v	
+153	敢	kˤaːmb	kaamb	dare; venture; offend	To have the courage to act, encroach or give offense. Also a deferential way of introducing one's own action.	敢於、侵犯、冒犯；自謙之詞	v/adv	
+154	亦	jak	jak	also; likewise	An additive adverb indicating that the same applies in another case.	也、同樣	adv	
+155	明	mraŋ	mrang	bright; dawn; next	Bright or clear, to understand thoroughly, dawn or daylight. Before a time unit, the next one.	光明、明白、通曉；黎明、白晝；下一個	adj/v/n/det	
+156	已	jəx	jyx	cease; merely; excessively	To cease or finish. Restricts a statement in 而已, or intensifies a degree.	停止、完畢；罷了；太、甚	v/part/adv	
+157	已	jəs	jys	already; afterward; final particle	Marks prior completion or a subsequent time. Also a clause-final particle.	已經、過後；句末語氣詞	adv/part	
+158	已	kəs	kys	medial particle	A particle like 其 within a phrase, as in 彼已之子.	同「其」，句中語助詞	part	
+159	八	pˤreːt	preet	eight	The cardinal number eight.	數目八	num	
+160	晉	tsiŋs	tsings	Jin; advance; restrain	The state of Jin. Also to advance, the inside of something, or to hold in check.	晉國；進；內部；抑制、按捺	pn/v/n	
+161	又	wəs	wys	again; once more	Marks the recurrence of an event or the repetition of an action.	又、再次	adv	
+162	我	ŋˤaːiç	ngaaix	I; we; self	First-person singular or plural, sometimes expressing intimacy. Also self-assertion or attachment to one's own views.	我、我們；表親近；自是、私見	pron/n	
+163	夏	ʁraːx	ghraax	Xia; central states; great	The Xia dynasty, the cultural community of Huaxia or its constituent states. Also great in size or standing.	夏朝、華夏、諸夏；大	pn/adj	
+164	夏	gˤraːs	graas	summer season	Summer, the season between spring and autumn.	夏季、夏天	n	
+165	伐	mbat	mbat	boast; cut down; attack	To boast of merit, fell trees, beat, strike, kill or undertake a punitive campaign.	自誇；砍伐、敲擊、擊刺、殺、征討	v	
+166	吾	ŋa	nga	place or surname; aloof	In 吾丘, a place name or compound surname. Reduplicated, describes a distant manner.	吾丘，地名、複姓；「吾吾」指疏遠貌	pn/adj	
+167	吾	ŋˤaː	ngaa	I; ward off	A first-person pronoun. Also to resist or ward off, as in the title 執金吾.	我；抵禦	pron/v	
+168	聞	mun	mun	hear; learn; report	To perceive by ear, learn of a matter or make it known, especially to a superior.	聽見、聽說、得知；使知、上報	v	
+169	聞	muns	muns	reputation; renown	The name one has among others, especially a good reputation or public distinction.	名聲、聲譽、顯達	n/adj	
+170	長	traŋg	trangg	elder; head; grow	Senior in age, the eldest in a family, an elder or official in charge. Also to grow or mature.	年長、長者、排行居首；首領、官長；生長	adj/n/v	
+171	長	draŋ	drang	long; often; excel at	Long in space or time, frequently, or to be especially good at something.	長、久遠；經常；擅長	adj/adv/v	
+172	長	draŋs	drangs	surplus; length	What remains beyond one's needs, or the measured length of something.	多餘、剩餘；長度	adj/n	
+173	地	lˤaːis	laais	earth; territory; position	The earth or ground, a territorial domain, or a person's standing or circumstances.	大地、土地、領土；地位、處境	n	The alternate is 174, not 175.
+174	地	lˤeːs	lees	ground; domain; circumstances	An alternate reading for the ground, a territorial domain, a person's position or circumstances.	大地、土地、領土；地位、處境（又讀）	n	The primary entry is 173. The source refers to itself.
+175	取	tsʰox	cox	take; capture; overcome	To request or take, catch prey, capture a person or overcome an opponent with ease. Also to take the left ear as proof of capture.	索取、捕捉、輕易取勝；取左耳為憑	v	raw_gloss_truncated | The Shuowen gloss confirms the reference to the left ear.
+176	取	tsʰos	cos	take a wife	To marry a woman, later distinguished in writing as 娶.	娶妻，後寫作「娶」	v	
+177	父	pax	pax	honored man; elder; name element	An honorific for a man, an old man, or an element in names of places and states such as 武父 and 封父.	男子美稱、老人；地名、國名用字	n/pn	
+178	父	mbax	mbax	father; paternal elder	One's father or a man of his generation. Also used in kinship titles for regional lords of the same surname.	父親、父輩；同姓諸侯的親屬稱謂	n	
+179	心	səm	sym	heart; mind; feelings	The heart as an organ and as the seat of thought, intention and emotion.	心臟；心思、意念、情感	n	raw_gloss_truncated
+180	時	də	dy	time; season; in due course	A season, calendar, period or unit of time. To act in season, watch for an opportunity or follow in order. Also 'this' or 'good'.	時節、曆法、時間；按時、伺機、順承；此、善	n/adv/v/pron/adj	
+181	問	ə.muns	y.muns	ask; inquire after; investigate	To ask, debate, investigate or call to account. Also to convey greetings or sympathy, including by diplomatic visit.	詢問、論難、探究、追究；問候、聘問、慰問	v	
+182	作	tsˤaːks	tsaaks	sprout; develop; flare up	To begin growing or sprout. Of a bodily condition or illness, to manifest itself or recur.	生長、萌發；病症顯現、發作	v	
+183	作	tsˤaːk	tsaak	rise; do; create	To get up, arise, act, originate a work, break forth, rouse oneself or spring up.	起身、興起、做、創作、發作、振作、萌生	v	
+184	亡	maŋ	mang	flee; lose; perish	To escape, lose something, be away from home, die or fall into ruin. Also written for 忘, to forget.	逃亡、丟失、外出、死亡、滅亡；通「忘」	v	
+185	亡	ma	ma	lack; be absent	Written for 無 to deny possession or existence.	通「無」，沒有	v	
+186	孫	sˤuːn	suun	grandchild; descendants	A grandchild or later generations of one's line.	孫輩、子孫後代	n	
+187	孫	sˤuːns	suuns	go into exile; deferential	Written for 遜, to flee one's state or be modest and compliant.	通「遜」，出奔、謙順	v/adj	
+188	善	dend	dend	good; approve; excel at	Good or kind, a good deed, ability or a person of talent. To approve, excel at, understand well, suit or succeed. Also easy to do.	善良、善事；贊同、擅長、通曉、適宜、易於；才幹、成功	adj/n/v	
+189	德	tˤəːk	tyyk	virtue; favor; feel gratitude	A disposition, conduct or moral excellence. Also to possess virtue, confer a benefit or feel grateful for one.	性質、操守、品德；有德、恩惠、感激	n/v	
+190	卒	tsut	tsut	finish; finally; die	To end or be exhausted, eventually, or to die, especially of a grand officer.	終盡、完畢、終於；去世	v/adv	
+191	卒	tsˤuːt	tsuut	foot soldier; unit of a hundred	A foot soldier, a unit of one hundred soldiers or a subordinate serving in a menial capacity.	步卒、百人軍伍、隸役	n	
+192	卒	tsʰˤuːt	cuut	suddenly; abruptly	Written for 猝, with little or no warning.	通「猝」，突然、急遽	adv/adj	
+193	多	tˤaːi	taai	many; exceed; esteem	Numerous or abundant. To surpass, praise or value highly. Also an adverb with the restrictive force of 'only'.	多、眾；超出、稱讚、重視；只、適	adj/v/adv	
+194	方	paŋ	pang	direction; square; just now	A direction, region, square, method or kind. Also currently or just now, and to compare or place side by side.	方向、地方、方形、方法、種類；正在、剛；比、並列	n/adv/v	
+195	方	baŋ	bang	county name element; surname	Occurs in 方與, the name of a county. Also used as a surname.	方與，縣名；姓氏	pn	
+196	利	rits	rits	sharp; swift; profit	Keen-edged, quick or impetuous. Also an advantage or material gain, or to turn a profit.	鋒利、迅猛；利益、獲利	adj/n/v	
+197	治	lə.rə	ly.ry	govern; put in order; treat	To administer, set in order, treat an illness or pursue a field of study.	治理、管理、整治、醫治、研習	v	
+198	治	lə.rə	ly.ry	good order; administrative seat	A state of peace and order, the seat of government or the results of an administration.	太平、安定；治所、政績	adj/n	
+199	伯	pˤraːk	praak	eldest brother; honored elder; great	The eldest brother, a respectful title for a senior man or a wife's term for her husband. Also great.	長兄、男性長者尊稱、丈夫；大	n/adj	
+200	伯	pˤraːks	praaks	hegemon; hegemony	Written for 霸, a lord holding supremacy among other rulers or the dominance he achieved.	通「霸」，霸主、霸業	n	
+201	文	mən	myn	pattern; writing; culture	A visible pattern, script or literary expression. Also ritual and musical institutions, civil virtue and the posthumous epithet Wen.	紋理、文字、文辭；禮樂、文德；諡號	n/pn	
+202	文	məns	myns	embellish; gloss over	To adorn or put a fair appearance on something, especially to conceal a fault.	文飾、掩飾過失	v	
+203	楚	tsʰrax	crax	Chu; shrub; clear	The state of Chu, a woody plant or a rod used for punishment or discipline. Also orderly, distinct or vivid.	楚國；木名、刑杖；整齊、清晰、鮮明	pn/n/adj	
+204	內	nˤəːps	nyyps	inside; inner quarters; women	The interior, the principal room of a house or the inner palace. Also to direct inward, and by association women of the household or feminine beauty.	內部、正室、宮內；使向內；婦女、女色	n/v	raw_gloss_truncated | The claim that the admission reading is absent conflicts with 205.
+205	內	nˤəːp	nyyp	bring in; admit	Written for 納, to cause to enter or receive into a place or group.	通「納」，使入、接納	v	
+206	毋	ma	ma	do not; prohibitive negative	Prohibits an action or negates a statement. Also part of 毋追, the name of a ceremonial cap.	不要、不；「毋追」為冠名	adv/n	
+207	陽	laŋ	lang	sun; sunshine; sunny side	The sun, its light, midday or the side exposed to sunlight.	太陽、陽光、中午、向陽面	n	
+208	立	rəp	ryp	stand; establish; enthrone	To stand upright, erect, establish, enact or accomplish. Also to ascend the throne or install a ruler.	站立、豎立、建立、訂立、成就；即位、立君	v	raw_gloss_truncated
+209	立	wrəps	wryps	position; rank	An early spelling of 位 for a place in an ordered arrangement.	同「位」，位次	n	
+210	東	tˤoːŋ	toong	east; eastward	The eastern direction, also the east–west orientation or a place name.	東方、向東；東西向；地名	n/adv/pn	
+211	弗	pət	pyt	not; do not	Negates a verb, often a transitive one without an overt object. Also occurs in 弗靡, 'extravagant'.	不，多用於未明說賓語的及物動詞前；弗靡，奢侈	adv/adj	
+212	弗	put	put	blowing fiercely	Reduplicated in 弗弗 to describe a strong, gusting wind.	「弗弗」，風疾貌	adj	
+213	當	tˤaːŋ	taang	face; undertake; ought to	To face, withstand, assume a charge or match. Also to be obliged to act or to coincide with a time.	面對、抵擋、擔當、匹配；應當、正值	v/aux/prep	
+214	當	tˤaːŋs	taangs	appropriate; oversee; pawn	Fitting to the circumstances. To be in charge, stand against or pledge as security.	恰當、適宜；主管、抵當、典當	adj/v	
+215	水	stuiç	stuix	water; liquid; flood	Water or liquid generally, a flood, or the use of water in warfare.	水、汁液；水災、水攻	n	
+216	春	tʰun	thun	spring; amorous desire	The season of spring, also sexual longing or the stirrings of love. Occurs in the place name 陽春.	春季、春情、情欲；陽春為地名	n/pn	
+217	守	stux	stux	guard; observe; integrity	To guard, maintain a position or abide by a rule. Also moral steadfastness.	守衛、看守、堅持、遵守；操守	v/n	
+218	守	stus	stus	official duty; administrator	A charge attached to an office, or the official entrusted with a jurisdiction.	職守、守臣、地方長官	n	
+219	告	kˤuːks	kuuks	address the spirits; report upward	To announce or pray to deities or ancestors in ritual, or report to a superior.	祭告、禱告神祖；上告	v	
+220	告	kˤuːk	kuuk	tell; proclaim; accuse	To inform, warn, make clear, announce publicly or bring an accusation.	告知、告誡、表明、宣告、控告	v	
+221	山	sran	sran	mountain; hill	A natural elevation of rock or earth. Also occurs in the place name 山陽.	山岳、山丘；山陽為地名	n/pn	
+222	官	kwˤaːn	kwaan	government office; post; official	A building or government establishment, an official position or title, or the person holding it.	房舍、官府、官職、官銜、官吏	n	
+223	身	ɬiŋ	lhing	body; self; personally	The body or main part of something, pregnancy, or one's own person. Also in person or by direct experience.	身體、主幹、身孕；自己、親自、親歷	n/pron/adv/v	
+224	受	dux	dux	receive; undergo; contain	To receive, suffer, accept, inherit or have room for something.	承受、遭受、接納、繼承、容納	v	
+225	禮	rˤiːç	riix	rites; propriety; gift	Standards of conduct and ritual observances. Also a ceremonial gift, or to honor a guest or revere the gods.	禮制、行為規範、禮節；禮遇、敬神；禮物	n/v	
+226	馬	mˤraːx	mraax	horse; military affairs; counter	A horse, by association military affairs, or a token used in keeping score.	馬匹、武事、籌碼	n	
+227	歸	kwəi	kwyi	return; marry out; belong	To return or restore, go as a bride to a husband's house, present a gift, announce a death, turn to, submit or belong to someone.	返回、歸還、出嫁、饋贈、告喪、歸附、歸屬	v	
+228	名	meŋ	meng	name; reputation; describe	A personal name, designation, recognized status or reputation. Also to express in words or describe.	名字、名稱、名分、名聲；說出、形容	n/v	
+229	名	meŋs	mengs	name; confer a posthumous title	To assign a name, including a posthumous title. A further proposed sense is to claim something in one's own name.	命名、取名、授予諡號	v	Possession in one's own name is explicitly conjectural.
+230	外	ŋwˤaːts	ngwaats	outside; transcend; exclude	The exterior. To go beyond, free oneself from, distance oneself from or reject.	外面；超越、超脫、疏遠、排斥	n/v	
+231	凡	bam	bam	all; whenever; in total	Includes every member of a class or introduces the sum of a count.	所有、凡是、皆、總共	det/adv	
+232	甲	kˤraːp	kraap	first stem; armor; nail	The first Heavenly Stem. Also armor, a soldier, particularly one wearing armor, or a fingernail or toenail.	天干第一；鎧甲、甲士、士兵；指甲、趾甲	n	
+233	居	ka	ka	quiet; Juchao	In 居居, calm or still. Also the first element of the place name 居巢.	「居居」，安靜貌；居巢，地名	adj/pn	Both uses recur under the identical sound at 234.
+234	居	ka	ka	dwell; residence; store up	To live or be situated somewhere, stay at leisure, or store goods. A dwelling. 居居 can also describe aloofness.	居住、處於、閒居、住所、積存；「居居」亦指疏遠	v/n/adj	Quietness and the place name are shared with 233.
+235	居	kas	kas	squat; sit with legs apart	Written for 踞, to squat or sit in a sprawling posture.	通「踞」，蹲踞、踞坐	v	
+236	居	kə	ky	final interrogative particle	A clause-final particle in questions such as 何居 and 誰居.	問句末的語助詞	part	
+237	里	rəx	ryx	li; neighborhood; home village	A unit of distance, a rural dwelling or courtyard, a local administrative unit or one's native village.	里程單位；宅院、鄉里、故鄉	n	
+238	足	tsoks	tsoks	supplement; excessive	To supply what is lacking. Also excessive, as of deference in 足恭.	補足、添足；過度	v/adj	
+239	足	tsok	tsok	foot; sufficient; worth	The foot. To suffice, satisfy a need or be worthy of an action or mention.	腳；足夠、滿足、值得	n/adj/v	
+240	殺	srats	srats	reduce; diminish; downgrade	To curtail, decline in strength or lower the grade of a ceremony.	削減、衰微、降低等次	v	
+241	殺	srat	srat	kill; capital punishment; defeat	To put to death, slaughter or overcome an opponent. Also the death penalty.	殺死、殺戮、戰勝；死刑	v/n	
+242	殺	sˤaːt	saat	scattered; dispersed	Describes things lying scattered about or loosely distributed.	散落、散漫貌	adj	
+243	殺	ɬəks	lhyks	slay one's ruler or father	Written for 弒, to kill one's sovereign as a subject or one's father as a son.	通「弒」，臣殺君、子殺父	v	
+244	萬	mans	mans	ten thousand; myriad; dance	Ten thousand or a very large number. Also the name of a ritual dance.	一萬、極多；萬舞	num/adj/n	
+245	秋	tsʰiu	ciu	autumn; harvest; three-month season	The harvest or the gathering of crops, a three-month season, especially autumn.	收成、收穫；一季、秋季	n	
+246	書	sta	sta	write; document; Book of Documents	To write or make a record. A written character, writing, a book or document. Also the classic known as the Book of Documents.	書寫、記錄、文字、書籍、文書；《書》	v/n/pn	raw_gloss_truncated
+247	周	tiu	tiu	Zhou; thorough; give relief	The Zhou state or dynasty. Also meticulous, loyal or trustworthy, or to aid someone in need.	周國、周朝；周密、忠信；周濟	pn/adj/v	
+248	周	tu	tu	surround; all around	The surrounding area, to encircle or extend throughout, or on every side.	周圍、環繞、遍及、周匝	n/v/adv	
+249	義	ŋai	ngai	fitting; good	Appropriate or commendable, in a use also written 儀.	合宜、美善，可通「儀」	adj	
+250	義	ŋais	ngais	righteousness; justice; sense	Moral rightness or justice, what is fitting, the sense of an expression or its underlying principle.	道義、正義、合宜、意義、義理	n/adj	
+251	同	lˤoːŋ	loong	same; share; unite	Alike or shared, to unify, gather or meet. Also an allied state, a person of equal standing or peaceful accord.	相同、共同、統一、會合；盟國、同位者、和睦	adj/v/n	raw_gloss_truncated
+252	請	tsʰeŋg	cengg	request; may I; seek audience	Politely asks leave to act. Also to request, ask a question, seek an audience, report or ask for instructions.	請允許我、請求、請問、謁見、稟告、請示	v/adv	
+253	請	mə.dzeŋ	my.dzeng	inquire; offer greetings	To make an inquiry or ask after someone's welfare.	詢問、問候	v	
+254	鄭	dreŋs	drengs	Zheng state or place	Name of a polity, its people or a locality.	鄭國、族名、地名	pn	
+255	復	mbuks	mbuks	again; repeatedly; back and forth	Marks repetition or a recurring movement in opposite directions.	又、再、重複、往來反覆	adv/v	
+256	復	buk	buk	return; restore; reply	To come back, restore, retaliate, answer, report on a mission or exempt from taxes and labor service.	返回、恢復、報復、答覆、復命、免除賦役	v	
+257	宋	sˤuːŋs	suungs	state of Song	A regional state of the Zhou period whose ruling house bore the surname Zi.	周代子姓諸侯國	pn	
+258	南	nˤəːm	nyym	south; go south; namely	The southern direction or to travel southward. Also used in the sense of 即, 'just' or 'namely'.	南方、向南行；即	n/v/adv	
+259	物	ə.mut	y.mut	things; external objects; variegated	Mixed in color. Also the myriad things or objects distinguished from the self.	雜色；萬物、外物	adj/n	
+260	冬	tˤuːŋ	tuung	winter season	The last of the four seasons, beginning in the tenth month of the traditional lunar calendar.	冬季，四季之末，自農曆十月起	n	raw_gloss_truncated
+261	司	ɬə	lhy	office; officer; oversee	An official charge or duty, its holder or a departmental head. To be responsible for a function.	職守、職責、官吏、主管者；掌管	n/v	
+262	北	pˤəːk	pyyk	north; go north; flee	The north, northward or to head north. Also to be defeated or flee in defeat.	北方、向北、北行；戰敗、敗逃	n/adv/v	
+263	對	tˤəːps	tyyps	reply; express thanks; face	To answer, acknowledge a favor, stand opposite or face toward something.	應答、答謝、相對、朝向	v/prep	
+264	去	kʰax	khax	remove; expel; discard	To take something away, drive someone out or relinquish a possession.	除去、驅逐、捨棄	v	
+265	去	kʰas	khas	leave; depart; be distant	To leave a place or be separated from it by a given distance.	離開、離去；相距、距離	v/n	
+266	會	kwˤaːts	kwaats	reckon; Kuaiji; cap seam	To total accounts. Also the name of Mount Kuaiji and its locality, or a seam in a ceremonial cap.	會計、總計；會稽山及地名；冠縫	v/pn/n	
+267	會	gwˤaːts	gwaats	meet; assembly; understand	To come together, happen upon or grasp an idea. A gathering or meeting to conclude a covenant.	會合、聚會、盟會、適逢、領會	v/n	
+268	罪	dzˤuːiç	dzuuix	offense; punish; fishing net	A bamboo fishing net. Also a breach of law, fault or penalty, or to convict and punish.	竹製漁網；罪愆、過失、懲罰、治罪	n/v	
+269	服	brəks	bryks	harness; ride	To harness a draft animal or ride in a conveyance.	駕車、乘車	v	
+270	服	bək	byk	clothing; submit; engage in	Clothes, including mourning dress. To obey, undertake work or take a substance. Also written for 箙, a quiver.	衣服、喪服；順服、從事、服用；通「箙」，箭袋	n/v	
+271	惡	ʔˤaː	aa	where; how; oh	Introduces a question about place or manner, or an exclamation of surprise or objection.	何、安；驚歎聲	pron/interj	
+272	惡	ʔˤaːks	aaks	dislike; envy; fear	To detest or hate, feel jealousy toward or be afraid of someone or something.	厭惡、憎恨、嫉妒、畏懼	v	
+273	惡	ʔˤaːk	aak	bad; evil; ugly	Poor in quality, morally evil or ugly in appearance. Also wrongdoing itself.	惡劣、罪惡、醜陋	adj/n	
+274	既	kəts	kyts	finish; already; lose	To exhaust, come to an end, stop or lose. As an adverb, marks prior completion.	窮盡、停止、失去；已經	v/adv	
+275	且	tsa	tsa	final particle; abundant	A particle closing a verse or clause. Also describes abundance, including in 且且.	句末語助詞；眾多貌	part/adj	
+276	且	tsʰeax	ceax	moreover; for now; about to	Adds a point, marks concession or condition, or indicates an imminent event or a provisional course of action.	而且、尚且、如果；將要、姑且	conj/adv	
+277	己	kəx	kyx	oneself; sixth stem	One's own person, or the sixth Heavenly Stem. Also used in place of 紀.	自身、自己；天干第六；通「紀」	pron/n	
+278	西	sˤəːr	syyr	west; go west	The west, to travel westward, or states lying to the west.	西方、西行、西方諸國	n/v	
+279	女	nə.rax	ny.rax	woman; daughter; delicate	A female person or a daughter. Also soft or weak.	女子、女兒；柔弱	n/adj	
+280	女	nə.ras	ny.ras	give a daughter in marriage	To give one's daughter to someone as a wife.	把女兒嫁給人	v	
+281	女	nax	nax	you; your	Written for 汝 as a second-person pronoun.	通「汝」，你	pron	
+282	氏	kdeç	kdex	lineage name; family; honorific	A designation of aristocratic lineage, the kin group or household itself, or a respectful suffix to a person's name.	氏族稱號、家族；姓名後的敬稱	n/suf	raw_gloss_truncated
+283	樂	ŋˤraːuks	ngraauks	be fond of; delight in	To have a liking for a particular object or activity, as in 樂水.	喜好、愛好	v	
+284	樂	rˤaːuk	raauk	joyful; rejoice; at ease	Glad or contented, to rejoice or find happiness in something.	快樂、喜悅、以為樂、安樂	adj/v	
+285	樂	ŋˤraːuk	ngraauk	music; perform music; musical office	Music, a musical instrument or an officer responsible for music. Also to perform music.	音樂、樂器、樂官；奏樂	n/v	
+286	史	srəx	sryx	scribe; annals; history	An official charged with records, historical writings or the past they recount. Also overly ornate or exaggerated.	史官、史冊、歷史；虛飾、浮誇	n/adj	
+287	數	srox	srox	several; count; enumerate faults	An unspecified small number. To count items or reproach someone by listing offenses.	若干、幾；計數、列舉罪狀、責備	det/v	
+288	數	sros	sros	number; reckoning; fate	A number or quantity, the art of calculation among the Six Arts, or one's allotted destiny.	數目、數量、算術、氣數、命運	n	
+289	數	tsʰok	cok	fine-meshed; dense	Closely spaced, especially of the meshes of a net. Also a fine-meshed net.	細密、網眼密；密網	adj/n	
+290	數	srok	srok	frequently; intimate	Repeatedly or at short intervals. Also close in personal relations, sometimes to the point of importunity.	屢次、頻繁；親密	adv/adj	
+291	雖	sxʷi	sxwi	although; even if	Introduces a concession or hypothetical case, sometimes with the adverbial force of 'even'.	雖然、即使；縱然	conj/adv	
+292	法	pap	pap	law; standard; conform	Penal law, a standard, model or regular practice. To observe the law or conform to a rule.	刑法、標準、模式、常規；守法、合規	n/v	
+293	衛	wrats	wrats	Wei; protect; guard	The state of Wei. To defend, safeguard or avert harm by ritual. Also a guard or attendant.	衛國；防守、保護、禳除；衛士	pn/v/n	
+294	少	steux	steux	few; slightly; slight	Few in number or small in amount, to a small degree, or to hold in low esteem.	少量、不多；稍微；輕視	adj/adv/v	
+295	少	steus	steus	young; youth; deputy	Young in age, the time of one's youth, or junior in an official title.	年少、少年時；副職	adj/n	
+296	亂	rˤoːns	roons	disorder; govern; musical finale	The closing movement of a piece of music. To govern, disturb or confuse. Also civil disorder, mental confusion, unruly violence or indiscriminate mixing.	樂曲末章；治理；動亂、擾亂、昏亂、橫暴、混淆	n/v/adj	
+297	過	kwˤaːi	kwaai	pass by; visit; cross	To go past a place, call on someone or cross over.	經過、拜訪、渡過	v	
+298	過	kwˤaːis	kwaais	fault; exceed; reproach	An error or transgression. To surpass a limit, go too far or blame someone.	過錯、過失；超過、過分、責備	n/v/adv	
+299	田	lˤiːŋ	liing	field; farm; hunt	Cultivated land, open country or an estate bestowed by a ruler. To till the land or hunt game.	耕地、田野、賜田；耕種、打獵	n/v	
+300	安	ʔˤaːn	aan	where; how; peaceful	Asks about place or manner. Also calm, settled or secure, to live in a place or feel at ease there.	哪裡、怎麼；安定、穩固、安居、安適	pron/adv/adj/v	raw_gloss_truncated
+301	重	droŋ	drong	repeat; again; layer	To overlap or recur, once more, or a layer. Also written for 穜, a cereal sown early but ripening late.	重疊、重複、再、層；早種晚熟的穀物	v/adv/mw/n	
+302	重	droŋg	drongg	heavy; important; value	Heavy or weighty in importance. To value or respect. Also careful or dignified.	沉重、重要、重視、尊重、慎重、莊重	adj/v	
+303	重	droŋs	drongs	weight; baggage; intensify	Weight or baggage carried on campaign. To increase a burden, or to an even greater degree.	重量、輜重；加重、更加	n/v/adv	
+304	功	kˤoːŋ	koong	merit; achievement; effect	Meritorious service, success or its results. Also finely made, sound and handsome.	功勞、功績、成功、成效；精善、堅美	n/adj	
+305	眾	tuŋ	tung	bondservants; multitude; many	Enslaved people, or a crowd of people collectively. Also numerous.	奴隸、眾人；眾多	n/adj	
+306	眾	tuŋs	tungs	the many; numerous	Alternate reading for people collectively or for a large number.	眾人、眾多（又讀）	n/adj	
+307	反	pand	pand	turn over; return; oppose	To reverse, return, examine oneself, infer by analogy, go against or rebel.	翻轉、返回、反省、類推、違背、反叛	v	
+308	反	pʰan	phan	redress a wrongful judgment	In 平反, to overturn an unjust verdict and clear the accused.	平反，昭雪冤案	v	
+309	反	bˤraːnd	braand	circumspect and kindly	Reduplicated as 反反 for a prudent, gentle demeanor.	「反反」，慎重和善貌	adj	
+310	兵	praŋ	prang	weapon; soldier; warfare	A weapon, a soldier, troops or warfare. As a verb, to kill by force of arms.	兵器、士卒、軍隊、戰事；用兵器殺人	n/v	
+311	乘	mləŋ	mlyng	ride; mount; take advantage of	To ride in or drive a carriage, climb, take advantage of an opportunity, rely on something or bully another.	乘坐、駕駛、登上、趁勢、憑藉、欺凌	v	
+312	乘	mləŋs	mlyngs	chariot team; four; Jin annals	A chariot with four horses, a set of four, or the title of the annals of Jin.	一車四馬、四件一組；晉國史書名	n/num/pn	
+313	朝	trau	trau	morning; day; name element	The morning or a single day. Also in the name 朝鮮, as a surname and in personal names.	早晨、一天；朝鮮國名用字、姓及人名用字	n/pn	
+314	朝	drau	drau	attend court; royal court	To pay court or homage, hold an audience or conduct government at court. Also the court or audience hall.	朝見、朝拜、上朝、聽政；朝廷、朝堂	v/n	
+315	失	ɬik	lhik	lose; miss; error	To lose, let slip, fail to control or violate. Also a fault or mistake.	失去、放過、失控、違背；過失	v/n	
+316	城	deŋ	deng	city wall; walled city	A wall enclosing a settlement, the city itself or by extension a state.	城牆、城邑、邦國	n	
+317	聽	ɬˤeːŋ	lheeng	listen; heed	To hear with the ears or accept and follow what one hears.	聆聽、聽從、接受	v	
+318	聽	ɬˤeːŋs	lheengs	administer; adjudicate; allow	To attend to government, decide a lawsuit, leave something to discretion or wait.	聽政、斷訟、聽任、等待	v	
+319	唯	wi	wi	only; may; introductory particle	Restricts the focus, opens a statement or introduces a wish.	只、僅；句首語助；表希望	adv/part	
+320	唯	wiç	wix	yes; I assent	An immediate, respectful response acknowledging what was said.	恭敬應答聲，表示「是」	interj	
+321	唯	luiç	luix	following one another	Reduplicated in 唯唯 for movement in succession, as of fish swimming together.	「唯唯」，相隨而行貌	adj	
+322	門	mˤəːn	myyn	gate; opening; disciples	An entrance to a building, enclosure, carriage or boat, the area before it, a bodily opening, or a master's disciples.	門戶、出入口、門前、孔竅；門人、弟子	n	raw_gloss_truncated | Unclosed parenthesis in the example of an entrance.
+323	陳	lə.rin	ly.rin	arrange; state; old	To lay out or set forth in words. Also old or long stored, the state of Chen and a surname.	陳列、陳述；陳舊；陳國、姓	v/adj/pn	
+324	陳	lə.rins	ly.rins	formation; draw up in ranks	Written for 陣, an ordered line or battle formation, or to arrange in ranks.	通「陣」，軍陣、行列、布陣	n/v	
+325	求	gu	gu	seek; request; demand	To search or inquire, ask for, beg, covet or exact something from another.	尋找、探求、請求、乞求、貪求、責求	v	
+326	遂	sluts	sluts	then; accomplished; advance	Thereupon, already carried out, or to proceed, flee, put forward or recommend someone.	於是；已成的；前進、逃亡、推舉	adv/adj/v	
+327	莫	mˤaːks	maaks	dusk; late	Written for 暮, evening or the late part of a period.	通「暮」，傍晚、遲晚	n/adj	
+328	莫	mˤaːk	maak	no one; nothing; do not	A negative indefinite pronoun or a negator, including in prohibitions. Reduplicated, can mean vast.	無人、無物；不、不要；「莫莫」指廣大	pron/adv/adj	
+329	吉	kit	kit	good; auspicious; new moon	Firm, good or fine. Also the first day of a lunar month.	堅固、善美、吉祥；朔日	adj/n	
+330	家	kˤraː	kraa	home; family; establish a household	A dwelling or its interior, a family or lineage, or to set up a household.	住所、屋內、家庭、家族；成家	n/v	
+331	親	tsʰiŋ	cing	personally; love; close	In person, to love or draw near, close or harmonious, or someone dear to one.	親自、親愛、親近、親密、和睦；親近之人	adv/v/adj/n	
+332	世	ɬats	lhats	generation; lifetime; dynasty	One succession from father to son, a person's lifetime or a ruling dynasty.	一代、一生、朝代	n	
+333	說	ɬots	lhots	persuade; lobby	To argue a case before someone, especially a ruler, to win support.	遊說、勸說	v	
+334	說	lot	lot	be glad; please	Written for 悅, to feel joy or give pleasure to another.	通「悅」，喜悅、取悅	v/adj	
+335	說	ɬot	lhot	speak; explain; doctrine	To speak or expound. Also a statement, explanation, doctrine or school of thought.	說話、解說；言論、學說	v/n	
+336	右	wəx	wyx	right side; west; superior	The attendant on the right of a chariot, the right side or west. Also the position of higher honor.	車右、右邊、西方；尊位、上等	n/adj	
+337	右	wəs	wys	aid; bless; favor	To assist or protect, as 佑 or 祐, or to be partial to someone close.	輔助、保佑、親近、偏袒	v	
+338	申	ɬin	lhin	declare; repeat; reach	To set out a case, make one's views known, reiterate or reach a point.	申述、表白、重複、到達	v	
+339	盡	tsind	tsind	to the utmost; freely	As far as possible, or without imposing a restriction on someone.	儘量、任由	adv/v	
+340	盡	dzind	dzind	exhaust; entirely; end	To use up completely, come to an end or die. Also all or in full.	竭盡、用完、終止、死亡；全部、都	v/adv	
+341	秦	dziŋ	dzing	Qin lineage and state	The Ying-surnamed people and state of Qin. Also a place within the state of Lu.	嬴姓族名、秦國；魯地名	pn	
+342	實	dik	dik	fruit; substance; indeed	Fruit, wealth, material resources or tangible benefit. Solid, real or ample, to fill or contain, or an adverb of affirmation. In the Changes, an unbroken yang line.	果實、物資、實利；充實、容納、堅實、寬廣；確實；陽爻	n/adj/v/adv	
+343	武	max	max	military affairs; martial; fierce	Military matters or martial power. Also valiant or fierce in action.	武事、兵威；勇猛、猛烈	n/adj	
+344	室	stik	stik	house; household; wife	A dwelling, family or family property. Also a wife, or to take a wife.	房舍、家庭、家產、妻子；娶妻	n/v	
+345	叔	stiuk	stiuk	third brother; younger uncle	Third in the traditional order of brothers, a father's younger brother or a husband's younger brother.	兄弟排行第三；叔父、丈夫之弟	n	
+346	叔	stuk	stuk	pick up; gather	To pick something up or gather a crop, as in 叔苴.	拾取、採收	v	
+347	辭	slə	sly	words; decline; take leave	Wording, a literary expression, plea or testimony. To decline, say farewell, leave office or dismiss someone.	言辭、文辭、訟辭、供詞；推辭、告別、辭退	n/v	
+348	金	kəm	kym	metal; bronze ware; metal instruments	Metal, figuratively firmness, or objects and musical instruments made of bronze or other metal.	金屬、銅器、金屬樂器；比喻堅固	n/adj	
+349	平	breŋ	breng	level; fair; make peace	To reconcile, pacify or restore order. Also flat, equitable, peaceful or even-tempered.	講和、平定、治理；平坦、公平、安寧、平和	v/adj	
+350	平	ben	ben	distinguish and order	To sort out and arrange properly, as in 平章 and 平秩. Reduplicated, well ordered.	辨別、治理；「平平」指井然有序	v/adj	
+351	高	kˤaːu	kaau	high; noble; esteem	Tall or lofty, a high place, noble in character or advanced in age. Also to honor, and a surname.	高大、高處、高尚、年高；尊崇；姓	adj/n/v/pn	
+352	高	kˤaːus	kaaus	height; elevation	The vertical extent or measured height of something.	高度、高低之量	n	
+353	舉	kjax	kjax	raise; recommend; action	To lift, pick up, rise, fly up, nominate or select, or ask a question. Also conduct in word and deed, and a name element in 唐舉.	抬舉、拾起、升起、飛起、推選、發問；言行；人名用字	v/n/pn	
+354	哉	tsˤəː	tsyy	final exclamation or question	Closes an exclamation, a genuine question or a rhetorical one.	句末表感歎、疑問或反詰	part	
+355	信	sniŋs	snings	trust; faithful; token	To trust, obey, allow, know, anticipate or make clear. Also honest, reliable, regular, certainly or at will. A messenger, a token of good faith or a stay of two nights.	信從、聽任、料知；誠實、有常、確實；信使、憑證、再宿	v/adj/adv/n	
+356	信	ɬin	lhin	extend; straighten	Written for 伸, to extend what was bent or drawn in.	通「伸」，伸展、伸直	v	
+357	分	pən	pyn	divide; distribute; distinguish	To separate, allot shares or tell apart. Also either equinox.	分開、分給、辨別；春分、秋分	v/n	
+358	分	pəns	pyns	apportion; share a burden	To assign a portion or bear a share of another's hardship, as in 分災.	分給、分擔災患	v	
+359	分	bəns	byns	status; duty; proper limit	One's allotted station, the duties of that station or a boundary one should observe.	名分、職分、本分、分際、限度	n	
+360	即	tsik	tsik	approach; conform; at once	To draw near, accommodate oneself to, conform or accept. Also then or at once.	接近、迎合、符合、接受；就、立即	v/adv	
+361	左	tsˤaːiç	tsaaix	left side; east; lower	The left or east, the occupant of a chariot's left side, or a low or unorthodox position.	左邊、東方、車左；卑下、不正	n/adj	
+362	左	tsˤaːis	tsaais	assist; support	Written for 佐, to give assistance to another.	通「佐」，輔助	v	
+363	執	tip	tip	hold; arrest; preside	To take and hold, seize a person, preside over or control an affair.	拿、持、拘捕、主持、掌控	v	
+364	政	teŋs	tengs	government; policy; authority	The conduct of public affairs, governmental orders and policies, or the power to govern.	政事、政令、政策、權柄	n	
+365	政	teŋ	teng	taxes; labor service	Written for 征, dues exacted as tax or compulsory service.	通「征」，賦稅、徭役	n	
+366	車	çea	shea	vehicle; chariot; jaw	A wheeled conveyance, especially a war chariot, or a chariot warrior. In 輔車, the jaw or gum.	車輛、戰車、車士；「輔車」的牙床	n	
+367	車	ka	ka	wheeled vehicle	An alternate reading for a vehicle, attested also in 戎車. A distinct early sense remains uncertain.	車輛，亦見「戎車」（又讀）	n	No separate early sense established for this reading.
+368	歲	sxʷats	sxwats	year; harvest; annually	A year's yield, a year as a unit of time, time passing, or every year.	年成、收成、年歲、光陰；每年	n/adv	
+369	聖	ɬeŋs	lhengs	sage; discerning; sage ruler	A person of exceptional understanding, one who grasps the workings of things and invents, or a sovereign of antiquity.	聖人、通達事理而能創制者、古代聖王	n/adj	raw_gloss_truncated
+370	陵	rəŋ	ryng	bully; hill; ascend	To overbear someone or climb up. Also a large earthen hill or burial ground.	欺凌、登上；大土山、墓地	v/n	
+371	木	ə.mˤoːk	y.mook	tree; timber; raft	A tree or woody plant, wood for building, or a boat or raft.	樹木、木材、舟筏	n	
+372	首	ɬux	lhux	head; leader; first	The head, a chief, a beginning or first place. Also a counting unit for poems.	頭、首領、開端、第一；詩篇量詞	n/adj/mw	
+373	首	ɬus	lhus	face toward; confess	To turn toward something or come forward and admit an offense.	朝向、面向、自首、坦白	v	
+374	止	təx	tyx	stop; dwell; foot	To halt, stay, settle or perch, as a bird does. Also the foot.	停止、居住、棲息；腳足	v/n	
+375	賢	gˤiːn	giin	worthy; honor; surpass	Virtuous and capable, a person of worth, to honor such a person or surpass another.	德才兼備、賢人；尊崇、勝過	adj/n/v	
+376	賢	gˤiːns	giins	large hub opening	The larger opening at one end of a wheel hub.	車轂一端的大孔	n	
+377	辰	dən	dyn	Earthly Branch; heavenly bodies; time	The fifth Earthly Branch, the celestial pole, a conjunction of sun and moon, or the sun, moon and stars collectively. Also a day or time.	地支第五、北辰、日月交會處、日月星辰；日子、時光	n	
+378	石	dak	dak	stone; stone chime; mineral remedy	Rock or stone, a resonant stone used as a chime, or a medicinal mineral.	岩石、石頭、石磬、礦物藥	n	
+379	疾	dzik	dzik	illness; swift; detest	Pain or illness, a disability, a disabled person or an epidemic. To be ill, suffer an epidemic or detest. Also fast or urgent.	疾病、殘疾、殘疾者、疫癘；患病、憎恨；迅速、急切	n/v/adj	
+380	吏	rəs	rys	clerk; official	A government clerk or subordinate functionary, or an official generally.	胥吏、差役、官員	n	
+381	遠	wand	wand	distant; lasting; profound	Far away in space, long in duration, far-reaching in implication or distant in relations.	遙遠、長久、深遠、關係疏遠	adj	
+382	遠	wans	wans	keep at a distance; avoid	To withdraw from someone or keep a person or thing at a distance.	遠離、疏遠、避開	v	
+383	猶	ju	ju	resemble; still; hesitate	To be like or seem, still or even, or to hesitate before acting.	如同、好像；仍然、尚且；猶豫	v/adv	
+384	猶	ju	ju	principle; plan; strategy	Written for 猷, a guiding rule, course of action or plan.	通「猷」，道、法則、謀略、計策	n	
+385	前	dzˤeːn	dzeen	front; earlier; advance	The front or what comes before in time. To move forward or go to a place.	前面、在先、從前；前進、前往	n/adj/v	
+386	寡	kwˤraːx	kwraax	few; widow; ruler's self-reference	Few or sparsely populated, to reduce, or a widow. In 寡人, a ruler's modest reference to himself.	少、人少、使減少；寡婦；寡人為諸侯自稱	adj/v/n/pron	
+387	難	nˤaːi	naai	lush; luxuriant	Describes abundant foliage, as in 其葉有難.	枝葉茂盛貌	adj	
+388	難	nˤaːr	naar	difficult; shrink from difficulty	Hard to do or accomplish, or to be daunted by difficulty.	困難、難以、畏難	adj/aux/v	
+389	難	nˤaːrs	naars	calamity; challenge; enmity	Misfortune, upheaval or a grievance. Also to reproach or question critically.	災難、患難、變亂、仇怨；責難、詰問	n/v	
+390	處	tʰax	thax	dwell; handle; live in retirement	To live or be situated somewhere, deal with a matter or remain out of office. Of a woman, unmarried.	居住、處在、處置、隱居不仕；未嫁	v/adj	
+391	處	tʰas	thas	place; location	A locality or spot where someone or something is situated.	處所、地方	n	
+392	位	wrəps	wryps	position; rank; spirit tablet	A place, seat or position in a hierarchy, or a tablet set up for a spirit at a sacrifice.	位置、地位、座位、位次、祭祀牌位	n	
+393	千	tsʰˤiːŋ	ciing	one thousand	The cardinal number one thousand.	一千	num	
+394	各	kˤaːk	kaak	each; individually; all	Every member of a group considered separately, each in turn or all alike.	各個、各自、皆	det/adv	
+395	視	diç	dix	look; regard; administer	To look at, inspect, regard, compare with or take as a model. Also to attend to official business.	看、察看、看待、比照、效法、處理政務	v	
+396	視	dis	dis	look at; inspect	Alternate reading for directing one's gaze at something or examining it.	看視、察看（又讀）	v	
+397	視	sdis	sdis	show; let see	Written for 示, to bring something to another's attention by showing it.	通「示」，給人看	v	
+398	易	leks	leks	easy; slight; put in order	Easy, simple or approachable. Also to treat lightly or put in good order, as with fields.	容易、簡易、平易；輕視、整治	adj/v	
+399	易	lek	lek	exchange; change; Book of Changes	To exchange, alter or substitute. Also the title of the Zhou Changes.	交換、改變、替換；《周易》	v/pn	
+400	徒	dˤaː	daa	followers; merely; on foot	A member of the same group, a disciple, an infantryman, an armed force or a government attendant. Also to travel on foot, or an adverb meaning only or in vain.	同類、門徒、步兵、軍隊、役人；步行；只、徒然	n/v/adv	
+401	亥	gˤəːx	gyyx	twelfth Earthly Branch	The last sign in the cycle of twelve Earthly Branches.	地支第十二	n	
+402	貴	kuts	kuts	costly; noble; esteem	High in price or rank, precious, or to value or respect highly.	價高、貴重、顯貴；重視、尊敬	adj/v	
+403	戰	tars	tars	battle; fight; tremble	To engage in battle, warfare itself, or to fear and shake.	作戰、戰爭；恐懼、發抖	v/n	
+404	因	ʔin	in	thereupon; follow; rely on	To draw near, seek out, adapt to, follow precedent or rely on. Also thereupon or taking the opportunity.	於是、趁機；親近、趨赴、順應、沿襲、憑藉	adv/v/prep	
+405	發	pats	pats	shoot; one discharge	Alternate reading for shooting and for counting individual shots.	發射；計算發射次數的量詞（又讀）	v/mw	
+406	發	pat	pat	shoot; set out; initiate	To shoot, set out, arise, set in motion, dispatch, enlighten or open. Also counts individual shots.	發射、出發、興起、發動、派遣、啟發、開；發射次數	v/mw	
+407	好	χuːx	huux	good; fine	Of good quality, pleasing or morally good.	美好、良好、善	adj	
+408	好	χuːs	huus	like; befriend; jade aperture	To be fond of, be on friendly terms or form a friendship. Also the central opening of a jade disc.	喜愛、友好、結交；玉璧中孔	v/adj/n	
+409	仲	druŋs	drungs	second in order; middle	Second among siblings, central in position, or the name of a musical instrument.	排行第二、居中；樂器名	n/adj	
+410	辛	siŋ	sing	pungent; eighth stem	A pungent taste, one of the five flavors, or the eighth Heavenly Stem.	辛辣之味；天干第八	adj/n	
+411	勝	ɬəŋ	lhyng	bear; exhaust	To withstand a burden or use something to the point of exhaustion.	承受、禁得起、窮盡	v	
+412	勝	ɬəŋs	lhyngs	win; surpass; scenic	To prevail over or exceed, a victory, or especially beautiful, as of a place.	戰勝、勝利、超過；景色優美	v/n/adj	
+413	丁	tˤeːŋ	teeng	fourth stem; adult male; encounter	The fourth Heavenly Stem, a grown man or a surname. Also to encounter an event such as bereavement.	天干第四、成年男子、姓；遭逢	n/pn/v	
+414	丁	tˤreːŋ	treeng	sound of felling trees	Reduplicated in 丁丁 for the repeated sound of chopping wood.	「丁丁」，伐木聲	onom	
+415	敬	kreŋs	krengs	respect; reverently; vigilant	To honor or esteem, to act cautiously or stay alert. Also a polite expression of deference.	敬重、慎重、警惕；謙敬之詞	v/adj/adv	
+416	白	bˤraːk	braak	white; bright; manifest	White or clean, bright with light, clearly visible or distinguished.	白色、潔淨、光明、顯明、顯赫	n/adj	
+417	合	gˤəːp	gyyp	join; gather; accord	To close together, meet, combine or conform. Also gentle, harmonious or identical.	合攏、會合、聚合、符合；和睦、柔和、相同	v/adj	
+418	神	mlin	mlin	deity; spirit; numinous	A god, immortal, animating spirit or soul of the dead. Also wondrous or manifestly efficacious.	神靈、神仙、精神、魂魄、亡靈；神奇、靈驗	n/adj	
+419	始	ɬəx	lhyx	begin; at first; only then	To start, plan or give rise to something. Also the outset, formerly or only just beginning.	開始、開端、謀劃、滋生；當初、才	v/n/adv	
+420	衣	ʔəi	yi	clothes; upper garment	Clothing in general or specifically the garment worn on the upper body.	衣物、上衣	n	
+421	衣	ʔəis	yis	wear; clothe; cover	To put on clothing, dress someone or cover an object with a material.	穿衣、給人穿衣、覆蓋	v	
+422	力	kə.rək	ky.ryk	strength; merit; labor	Strength, ability, power or influence. Also credit for effective government or service, compulsory labor or a servant.	力量、能力、權勢、功勞、勞役、僕役	n	
+423	乙	qrit	qrit	second stem; gill bone	A fish's gill bone, the second Heavenly Stem or a designation for the second of two people.	魚鰓骨、天干第二、並列的第二人	n	
+424	固	kˤaːs	kaas	firm; stubborn; inherently	Solid, secure, obstinate, narrow-minded or single-minded. Also originally, resolutely or naturally.	堅固、穩定、頑固、鄙陋、專一；本來、堅決、當然	adj/adv	
+425	和	ʁoːi	ghooi	harmonious; reconcile; mild	In harmony, on good terms or mild. To blend or reconcile. Also a surname.	和諧、和睦、溫和；調和、和解；姓	adj/v/pn	
+426	和	ʁoːis	ghoois	sing in response; echo	To answer a song with another, respond in verse or echo an opinion.	應和、唱和、附和	v	
+427	攻	kˤoːŋ	koong	study; attack; treat	To work on or study closely, assail, criticize or treat an illness.	研治、鑽研、進攻、指責、治療	v	
+428	朔	sə.ŋrak	sy.ngrak	new moon; monthly observance	The new moon, the proclamation of the monthly calendar or an inspection at the beginning of a month.	新月、朔政；月初省視	n/v	
+429	終	tuŋ	tung	end; finally; throughout	The conclusion or whole span of a life, to end or exhaust, finally or throughout. Also one section of music or dance.	結局、終身、終盡；終於、始終；樂舞一章	n/v/adv/mw	
+430	敗	pˤraːts	praats	defeat; ruin	To cause another to lose, destroy something or bring it into disrepute.	打敗對方、毀壞、敗壞	v	
+431	敗	bˤraːts	braats	lose; decay; disaster	To suffer defeat, break ranks or decay. Also a calamity.	失敗、潰敗、腐敗；災禍	v/n	
+432	黃	gwˤaːŋ	gwaang	yellow; rich and fine	Yellow, one of the five colors. Also abundant and beautiful, or a designation for a horse.	黃色、豐美；馬名	n/adj	
+433	往	waŋg	wangg	go; past; hereafter	To go away, flee or turn in allegiance. Also a time gone by or the time to come.	前往、逃亡、歸向；過去、以後	v/n	
+434	勿	mut	mut	do not; not	Negates a predicate or forbids an action. Also a particle without independent lexical force.	不、不要；語助詞	adv/part	
+435	午	ŋˤaːx	ngaax	seventh branch; intersect	The seventh Earthly Branch, or to intersect crosswise.	地支第七；縱橫相交	n/v	
+436	定	tˤeːŋs	teengs	star name; forehead	The star name in 定之方中, or the forehead in 麟之定.	星名；額頭	pn/n	
+437	定	dˤeːŋ	deeng	settled; stable	A reading in the Odes describing a state of stability or calm.	安定、穩定（詩讀）	adj	
+438	定	dˤeːŋs	deengs	settle; determine; agree on	To settle down, pacify, establish with certainty, decide or agree upon.	安定、平定、確定、決定、約定	v/adj	
+439	母	məx	myx	mother; nurture; female	A mother, to suckle or bring up young, or female as opposed to male.	母親；哺育、撫養；雌性	n/v/adj	
+440	巳	sjəx	sjyx	sixth Earthly Branch	The sixth sign of the twelve-branch cycle.	地支第六	n	
+441	帝	tˤeːks	teeks	high god; deceased sovereign	The supreme deity, a divine ruler of one quarter, or a departed sovereign.	上帝、一方天神、已故君主	n	
+442	刑	ʁeːŋ	gheeng	penal law; model; punish	Law or a written penal code, a model to follow, or to punish, conduct a punitive expedition, kill or cut.	法律、刑書、典範；懲罰、征討、殺、割	n/v	
+443	志	təs	tys	intention; aspire; record	Will, feeling, mental state, moral conduct or aim. To remember, set down in writing or set one's heart on something.	心志、感情、神志、德行、目標；記住、記載、立志	n/v	
+444	酉	jux	jux	tenth branch; river name	The tenth Earthly Branch, also the name of a river.	地支第十；水名	n/pn	
+445	宮	kuŋ	kung	dwelling; chamber; ancestral temple	A house or room, a noblewoman's private chamber or an ancestral temple.	房屋、居室、貴族女子臥室、宗廟	n	
+446	教	skˤraːu	skraau	make; let; cause	A causative verb directing or allowing someone to do something.	使、令、讓	v	
+447	教	kˤraːus	kraaus	teach; moral instruction; decree	To educate or guide. Instruction that shapes conduct, or a governmental order or law.	教育、教導、教化；政令、法令	v/n	
+448	兩	pə.raŋg	py.rangg	two; pair; weight unit	Two items, to form a pair, or a traditional unit of weight.	兩個、成雙；重量單位	num/v/mw	
+449	兩	pə.raŋs	py.rangs	one carriage	Written for 輛 as a unit for counting vehicles, as in 百兩.	通「輛」，計車的量詞	mw	
+450	庚	kˤraːŋ	kraang	seventh stem; repay; road	The seventh Heavenly Stem, to compensate or repay, or a road.	天干第七；賠償、償還；道路	n/v	
+451	尊	tsˤuːn	tsuun	honor; noble; wine vessel	Of high status, to respect, revere or value, or a ritual wine vessel for offerings or feasts.	尊貴、尊奉、重視；祭祀宴享用酒器	adj/v/n	
+452	縣	gwˤeːn	gween	mountain sacrifice	A rite of offering sacrifice to a mountain.	祭山之禮	n/v	The ritual sense also occurs at 453 with identical sound.
+453	縣	gwˤeːn	gween	hang; be far apart	Written for 懸, to hang or suspend, or to be separated by a great distance. Also occurs in the rite 庪縣.	懸掛、懸繫、懸隔；庪縣為祭山禮	v/n	Shares the mountain rite with 452.
+454	縣	gwˤeːns	gweens	county; royal domain	An administrative district or, in 縣內, the territory around the royal capital.	縣邑、行政區；天子畿內	n	
+455	彼	paiç	paix	that; he or she	A distal demonstrative or third-person pronoun. Also used as a modal particle.	那、那個、他；語氣助詞	pron/det/part	
+456	丑	hə.nrux	hy.nrux	second branch; name element	The second Earthly Branch, also an element in personal names such as 公孫丑.	地支第二；人名用字	n/pn	
+457	軍	kun	kun	army; camp; encamp	An army, a unit within it or its encampment. Also to encamp or station troops.	軍隊、軍制單位、軍營；駐紮	n/v	
+458	喪	smˤaːŋ	smaang	funeral; mourning; coffin	Funeral observances, to be in mourning, or a corpse or coffin containing it.	喪事、喪禮、居喪、屍體、靈柩	n/v	
+459	喪	smˤaːŋs	smaangs	lose; perish; live in exile	To lose or destroy, perish or flee and remain away from home.	喪失、毀滅、滅亡、流亡	v	
+460	古	kˤaːx	kaax	antiquity; ancient; the ancients	Former times, people of old or their institutions and writings. Also ancient in date.	往昔、古人、古代典籍制度；古老	n/adj	
+461	孔	kʰˤoːŋg	khoongg	hole; very; Kong	An opening, a passage or a way of gaining access. Also good or beautiful, the surname Kong, and an intensifier meaning 'very', frequent in the Odes.	孔洞、途徑、門徑；美好；甚、很；孔姓	n/adj/adv/pn	
+462	弟	lˤiːç	liix	younger brother; junior	A younger brother or a younger person generally. The ordinal use belongs to a different reading.	弟弟、年幼者	n	
+463	弟	lˤəːiç	lyyix	younger male sibling	A younger brother in relation to an elder sibling.	兄弟中的弟弟	n	
+464	弟	lˤiːs	liis	respect one's elder brother	Written for 悌, to show affection and respect toward an elder brother.	通「悌」，敬愛兄長	v	
+465	鄉	qʰaŋ	qhang	village; local district	A local community, one's neighborhood or a territorial administrative unit.	鄉里、鄉黨、鄉級行政區	n	
+466	鄉	qʰaŋs	qhangs	face; turn toward; formerly	Written for 向, to face, move toward or give allegiance to. Also at an earlier time.	朝向、面向、趨向、歸向；從前	v/adv	
+467	進	tsiŋs	tsings	advance; promote; present	To move forward, enter or rise in office, promote another, attend court, seek an audience or present an offering.	前進、入仕、晉升、提拔、進見、進奉	v	
+468	致	triks	triks	deliver; return; bring about	To present, give, return, apply or carry out. In 致師, issue a formal challenge, and in 致死, risk one's life in battle.	獻送、給予、交還、施加、施行；致師、拚死	v	
+469	癸	kwiç	kwix	tenth stem; place name	The last of the ten Heavenly Stems, also a place name.	天干第十；地名	n/pn	
+470	仁	niŋ	ning	benevolence; humane; act kindly	Humaneness or kindness, to benefit others through generosity, or a person of virtue.	仁愛、仁慈、厚道、施惠；有德者	n/adj/v	
+471	戌	smit	smit	eleventh Earthly Branch	The eleventh sign in the cycle of twelve branches.	地支第十一	n	
+472	寅	liŋ	ling	third branch; reverent; guide	The third Earthly Branch. Also respectful, to lead or to advance.	地支第三；恭敬、引導、前進	n/adj/v	
+473	太	tʰˤaːts	thaats	great; exceedingly; grand	Very great, peaceful or favorable. Also an intensifier or a title element for exalted persons, offices or institutions.	極大、順遂、安寧；甚；尊稱、官名用字	adj/adv/pref	
+474	起	ə.kʰəx	y.khyx	rise; raise; initiate	To stand up, erect, support, cure or recover, arise, set in motion or stimulate thought.	站起、豎立、扶持、治癒、康復、興起、發動、啟發	v	
+475	手	hnux	hnux	hand; grasp; personally	The hand, to take or hold in the hand, or with one's own hands.	手掌、手部；取、執持；親手	n/v/adv	
+476	飲	qumb	qumb	drink; beverage	To consume a liquid, or a drink such as water or wine.	喝；飲品、酒水	v/n	
+477	飲	qums	qums	give to drink; entertain	To provide someone with a drink or entertain a guest with wine.	給人喝、使飲、設酒款待	v	
+478	夷	ləi	lyi	level; pacify; Yi peoples	Flat, to level, subdue or injure. Also an established way, the Yi peoples, especially those to the east, and an element in names.	平坦、削平、平定、傷害；常道、東夷；人名地名用字	adj/v/n/pn	
+479	愛	ʔˤəːts	yyts	love; cherish; begrudge	Deep affection or kindness, to like or value something, or to be unwilling to part with it.	深情、仁惠、喜愛、珍惜、吝惜	n/v	
+480	論	rˤuːn	ruun	discuss; assess; expound	To deliberate with others, evaluate or develop an argument.	議論、討論、評定、論述	v	
+481	論	rˤuːns	ruuns	discourse; argument	A view expressed in speech or a reasoned exposition.	言論、論說	n	
+482	土	tʰˤaːx	thaax	soil; land; territory	Earth or soil, the territory of a state or a particular locality.	土壤、土地、國土、地區	n	
+483	或	wˤəːk	wyyk	someone; who; again	An indefinite or interrogative pronoun. Also sometimes, again or once more, and, as 惑, to find something puzzling.	有人、誰；有時、又、再；通「惑」，疑怪	pron/adv/v	
+484	益	qek	qek	increase; assist; increasingly	To add, bestow, aid or make progress. Also marks an increasing degree.	增加、賞賜、援助、長進；更加	v/adv	
+485	益	lət	lyt	overflow; spill over	Written for 溢, of water rising beyond its bounds.	通「溢」，水滿外流	v	
+486	許	hmax	hmax	Xu state; surname	The name of the state also written 鄦, or the surname Xu.	許國，亦作鄦；姓氏	pn	
+487	許	hŋax	hngax	allow; promise; about	To grant permission, agree to or praise. Also a place, or a marker of approximate quantity.	允許、答應、稱許；處所；約數	v/n/adv	
+488	許	hŋˤaːx	hngaax	rhythmic work cry	Reduplicated as 許許 for a shout made by people exerting themselves together.	「許許」，合力時的呼聲	interj/onom	
+489	壬	nəm	nym	ninth stem; grand; treacherous	The ninth Heavenly Stem. Also imposing in scale, or deceitful and flattering.	天干第九；盛大、奸佞	n/adj	
+490	強	gaŋ	gang	strong; resolute; prime of life	Powerful, flourishing or firm in character. Also the age of full strength, traditionally forty.	強大、強盛、剛強；壯年	adj/n	
+491	強	gaŋg	gangg	strive; compel; reluctantly	To exert oneself, force someone to act, or act under constraint.	勉力、強迫、勉強	v/adv	
+492	丙	praŋg	prangg	third stem; fish tail	The third Heavenly Stem, also the tail of a fish.	天干第三；魚尾	n	
+493	觀	ə.kˤoːn	y.koon	observe; admire; learn from	To look closely, enjoy a sight or draw a lesson from it.	觀看、觀察、觀賞、借鑑	v	
+494	觀	ə.kˤoːns	y.koons	tower; spectacle; display	A raised lookout or palace tower, a sight or spectacle, or to put something on view.	樓觀、宮闕、景象；展示給人看	n/v	The source notes a separate level-tone tradition for 觀兵.
+495	常	daŋ	dang	constant; often; norm	Unchanging, enduring or ordinary. Also always or often, and an established rule, institution or regular pattern.	固定、長久、平常；永遠、經常；典章、規律	adj/adv/n	
+496	祭	tsets	tsets	offer sacrifice; offering	To perform a sacrificial rite, or what is presented in the rite.	祭祀、祭品	v/n	
+497	祭	tsˤreːts	tsreets	Zhou state; surname	A Zhou state ruled by a branch of the Ji house. Also a surname and a name element in 祭伯 and 祭仲.	周代姬姓國名；姓氏、人名用字	pn	
+498	遷	tsʰan	can	move; rise; change	To change residence, ascend, transport goods for sale, transfer something or change one's conduct.	遷居、移動、上升、運銷、轉移、改變	v	
+499	戊	mus	mus	fifth Heavenly Stem	The fifth sign in the ten-stem cycle.	天干第五	n	
+500	謀	mə	my	plan; consult; strategy	To devise, deliberate or consult. Also a plan, strategy or the intelligence to devise one.	圖謀、計議、諮詢；計策、謀略、才智	v/n	
+501	害	gˤaːts	gaats	harm; calamity; envy	To injure or damage, a source of trouble, or to feel jealousy.	傷害、損害、禍害、嫉妒	v/n	
+502	害	gˤaːt	gaat	what; why; why not	Written for 曷 in questions about a choice or the reason for an action.	通「曷」，何、何不	pron/adv	
+503	舍	ɬeax	lheax	abandon; put aside; pardon	To relinquish or lay down, abolish a practice or remit a penalty.	捨棄、放下、廢除、赦免	v	
+504	舍	ɬeas	lheas	lodging; rest; march stage	A house or lodging, to stay or rest, or a stage of thirty li on a march.	房舍、館舍、住宿、止息；行軍三十里	n/v/mw	
+505	葬	tsˤaːŋ	tsaang	bury the dead	To inter the body of a deceased person.	安葬、埋葬遺體	v	
+506	盟	mraŋ	mrang	covenant; swear an oath	A pact sworn before the gods by rulers to establish mutual trust, or to make such a pact.	諸侯對神立誓締約；盟約	n/v	raw_gloss_truncated
+507	制	tets	tets	cut; restrain; institution	To cut to a pattern, sever, prohibit, sanction or subdue. Also an established system or regulation.	剪裁、切斷、禁止、制裁、制服；制度、規定	v/n	
+508	酒	tsux	tsux	fermented drink; wine	An alcoholic beverage fermented from grain, fruit or other sources of starch or sugar.	以穀物、果實等釀成的酒	n	raw_gloss_truncated
+509	邦	pˤroːŋ	proong	lord's domain; enfeoff	A state granted to a regional lord, or to grant such a domain.	諸侯封國；分封	n/v	
+510	病	braŋs	brangs	gravely ill; distressed; worry	Severe illness or injury, exhaustion, poverty or hardship. Also to be anxious about something.	重病、傷重、疲憊、貧困、艱難；憂慮	n/adj/v	
+511	玉	ŋok	ngok	jade; virtue; cherish	A fine lustrous stone, figuratively a virtue or a gifted person. Also to treasure or hold dear.	美玉；比喻美德、賢才；珍愛、珍重	n/v	
+512	趙	dreux	dreux	Zhao; move swiftly	To bound forward rapidly. Also the Zhao lineage of ministers in Jin or the state of Zhao.	騰躍疾行；晉卿趙氏、趙國	v/pn	
+513	邑	qəp	qyp	settlement; capital; state	An inhabited settlement, a capital or a lord's domain. 敝邑 refers modestly to one's own state.	聚落、國都、侯國；敝邑為本國謙稱	n	
+514	美	mrəiç	mryix	beautiful; excellent; delicious	Pleasing in appearance or artistic form, fine in character or workmanship, or good to taste.	貌美、優美、優良、精美、美味	adj	raw_gloss_truncated
+515	姓	seŋs	sengs	descent group; surname; descendants	A kin group or the name marking common descent, also descendants. 百姓 may denote official lineages or the populace.	族屬、姓氏、子孫；百姓指百官族姓或民眾	n	
+516	晏	ʔˤɹaːns	vraans	late; peaceful; bright	Vivid in color, magnificent, calm, at ease, clear of clouds or late in time. Also the surname Yan.	鮮豔、華美、平靜、安逸、晴朗、遲晚；姓	adj/pn	
+517	流	ru	ru	flow; drift; banish	To flow, float downstream, move about, wander without a home or send into exile.	流動、漂流、流浪、流放	v	
+518	卯	mˤruːx	mruux	fourth Earthly Branch	The fourth sign in the twelve-branch cycle.	地支第四	n	
+519	陰	qum	qum	shade; yin; secretly	Dark or shaded, the north side of a mountain or south bank of a river, the yin of yin and yang, or the reverse side. Also in secret.	陰暗、山北水南、陰陽之陰、背面；暗中	adj/n/adv	
+520	陰	qums	qums	shelter; shade	Written for 蔭, to provide cover or shelter from the sun.	通「蔭」，庇蔭、遮蔽	v	
+521	危	ŋoi	ngoi	dangerous; lofty; upright	Fraught with danger, to endanger, towering in height, or upright in speech and conduct.	危險、危害；高聳；端正、正直	adj/v	
+522	昔	sak	sak	formerly; yesterday; long ago	An earlier time, yesterday, or something remote in time or long established.	從前、過去、昨天；久遠、陳舊	n/adv/adj	
+523	獻	hŋars	hngars	present; worthy person; Xian	To offer respectfully, a person of worth as in 文獻, or the posthumous epithet Xian.	進獻、奉獻；賢者；諡號	v/n/pn	
+524	獻	sŋˤaːr	sngaar	strain wine; decorated ritual vessel	A method of filtering wine or an ornamented ceremonial vessel of the Zhou period.	濾酒法；周代雕飾禮器	n	
+525	佐	tsˤaːis	tsaais	assist; deputy	To aid another, a subordinate post or its holder, or someone in a supporting role.	輔助、幫助；副職、副手、陪從者	v/n	
+526	昭	tau	tau	bright; make known; Zhao	Bright or conspicuous, to make illustrious, or a lineage name in Chu and a posthumous epithet.	明亮、顯明、顯揚；姓氏、諡號	adj/v/pn	
+527	昭	dau	dau	left ancestral rank	In 昭穆, the position on the left in the ordering of ancestors in a temple.	昭穆中宗廟左列之位	n	
+528	半	pˤaːns	paans	half; middle; unseal	One of two equal parts, the middle, or to break the seal of a document.	二分之一、中間；拆封文書	num/n/v	
+529	異	jəks	jyks	different; separate; another time	Unlike, to distinguish or set apart, or at a different time, past or future.	不同、區別、分開；從前、日後	adj/v/adv	
+530	賞	staŋg	stangg	reward; appreciate; encourage	To reward, esteem, admire, encourage or advise. Also a gift made in recognition of merit.	獎賞、欣賞、推崇、勉勵、勸告；賞賜物	v/n	
+531	旦	tˤaːns	taans	dawn; day; convict category	Daybreak, morning or a given day. Also a designation for a low grade of penal laborer.	黎明、早晨、某日；低級刑徒名	n	
+532	備	brəks	bryks	complete; prepare; guard against	Fully supplied, to make ready, keep in reserve or stand on guard.	完備、齊全；準備、儲備、防備、戒備	adj/v	
+533	順	mjuns	mjuns	follow; compliant; peaceful	To conform or yield to, gentle and agreeable in manner, or at peace.	順應、依順；柔順、和順、安定	v/adj	
+534	桓	wˤaːr	waar	marker post; imposing; Huan	A conspicuous upright post, a surname or posthumous epithet. Reduplicated, martial and imposing.	表柱、諡號、姓；「桓桓」指威武貌	n/pn/adj	
+535	桓	wˤaːn	waan	linger; hesitate	In 磐桓 or 盤桓, to linger without moving forward.	「磐桓」「盤桓」，徘徊不前	v	
+536	色	srək	sryk	color; beauty; expression	A color, feminine beauty, or the complexion or expression of the face.	顏色、女子美貌、臉色、神情	n	
+537	帥	sruts	sruts	commander; general	The officer in overall command of an army.	將帥、主帥	n	
+538	帥	srut	srut	personal kerchief	A small cloth or kerchief worn as part of one's dress.	隨身佩巾	n	
+539	帥	srut	srut	lead; follow a rule	Written for 率, to lead others or follow a course or precedent.	通「率」，率領、遵循	v	
+540	初	tsʰra	cra	beginning; originally; earlier	The outset or source. Also formerly, often introducing a flashback in a narrative.	開端、本原、從前；用於追敘往事	n/adv	
+541	牛	ŋwə	ngwy	ox; cattle	A bovine animal, especially domestic cattle, individually or collectively.	牛，反芻的偶蹄獸	n	raw_gloss_truncated
+542	御	ŋax	ngax	resist; ward off	Written for 禦, to resist or keep something at bay.	通「禦」，抵禦、抗拒	v	
+543	御	ŋas	ngas	drive; govern; attend	To drive a carriage, control, govern, serve or bring into service. Also a female court official or an attendant.	駕車、駕馭、治理、侍奉、進用；女官、侍從	v/n	
+544	御	ŋˤraːs	ngraas	go out to welcome	Written for 迓, to meet and receive an arriving person.	通「迓」，迎接	v	
+545	老	kə.rˤuːx	ky.ruux	old; retire; honor elders	Old, long drawn out, tired or in want. To retire because of age or support elderly relatives. Also the senior retainer of a household.	年老、歷時久、疲乏、困頓；致仕、敬老；家臣之長	adj/v/n	
+546	甚	dəmb	dymb	very; excessive; exceed	Excessive, severe, great or deep. An intensifier, or to exceed or surpass.	過分、嚴重、盛大、深厚；很、極；超過	adj/adv/v	
+547	節	tsˤiːk	tsiik	joint; restraint; tally	A bamboo node or bodily joint, a period, a rule of ritual or a credential tally. To limit or economize.	竹節、骨節、時期、禮節、法度、符節；節制、節儉	n/v	
+548	季	kwits	kwits	youngest; last; Ji lineage	Young or youngest, fourth among siblings, the end of a period or the last month of a season. Also a lineage name.	年幼、排行第四或最小、末期、季末之月；氏名	adj/n/pn	
+549	動	dˤoːŋg	doongg	move; change; arise	To move from rest, change or waver, arise or break out.	移動、變化、動搖、萌生、發作	v	
+550	憂	ʔu	u	sorrow; fear; mourn	To grieve, fear or observe mourning. Also anxiety or a source of misfortune.	憂愁、畏懼、居喪；憂患、禍患	v/n	
+551	通	ɬˤoːŋ	lhoong	pass through; reach; communicate	To be open to passage, extend to, circulate, exchange or share. Also to have illicit relations.	通行、暢通、到達、流通、互通、共用、私通	v/adj	
+552	良	raŋ	rang	good; excellent; auspicious	Kind or worthy in character, fine in quality, or favorable as an omen.	善良、賢良、美好、精良、吉祥	adj	
+553	氣	kʰəts	khyts	vapor; breath; vital force	Cloud vapor, air or breath, bodily vitality or the force of one's bearing.	雲氣、空氣、氣息、血氣、精氣、氣勢	n	
+554	氣	qʰəts	qhyts	present provisions	Written for 餼, to give grain or livestock as provisions.	通「餼」，贈送糧米或牲畜	v	
+555	群	gun	gun	group; kind; companions	A collection of like things, a class, one's peers or a group of kinsmen.	群體、種類、朋輩、親族	n	
+556	曹	dzˤuː	dzuu	group; pair; Cao	To gather in a body. Also a company, pair or set, the state of Cao, or a surname.	成群、群集、眾人、對、組；曹國、姓	v/n/mw/pn	
+557	稱	tʰəŋ	thyng	weigh; praise; call	To weigh or assess, speak of, praise, call by a name or lift up.	稱量、權衡、稱說、稱揚、稱作、舉起	v	
+558	稱	tʰəŋs	thyngs	match; balance; set of garments	To correspond or fit. Also a weighing scale or a unit for a complete outfit.	相稱、適合；秤；一套衣服	v/n/mw	
+559	坐	dzˤoːiç	dzooix	sit; remain; seat someone	To sit, especially on the heels, stay at a post or cause someone to sit.	坐下、跪坐、坐守、使坐	v	
+560	坐	dzˤoːis	dzoois	seat; incur guilt; confront	A seat, including one set for a spirit. To be convicted on some ground, share liability or confront another in litigation.	座位；因事獲罪、連坐、對訟質證	n/v	
+561	耳	nəx	nyx	ear; hear; that is all	The ear or a paired projection like an ear. To hear or learn by report. A final particle limiting the statement to what was said.	耳朵、耳狀物；聽到、聽說；句末表「而已」	n/v/part	
+562	忠	truŋ	trung	loyal; wholehearted; sincere	Faithful and selfless, devoted to the full extent of one's powers, or honest and kind.	忠誠無私、盡心竭力、忠厚	adj/v	
+563	獨	dˤoːk	dook	alone; unique; only	By oneself, isolated or lonely, distinctive or exceptional, or with restrictive force, only.	獨自、孤立、孤獨、獨特；唯獨	adv/adj	
+564	次	tsis	tsis	Yuci place name	The second element in the place name 榆次.	榆次，地名	pn	
+565	次	tsʰis	cis	order; next; encamp	Sequence or next in order. To make camp, a stopping place or temporary quarters.	次序、其次；駐紮、處所、帳舍	n/adj/v	
+566	次	tsʰəi	cyi	falter; hesitate	In 次且, also written 趑趄, to hesitate and fail to advance.	「次且」同「趑趄」，欲行不前	v	
+567	比	piç	pix	compare; liken; juxtapose	To compare, draw an analogy or place things side by side.	比較、比擬、比喻、並列	v	
+568	比	pis	pis	near; by the time; often	To be near or draw close, by the time an event occurs, or repeatedly.	靠近、接近；等到、每每	v/prep/adv	
+569	比	bis	bis	associate; form a clique; align	To be close or partisan, arrange in succession or be in harmony.	親近、結黨、依次排列；和順	v/adj	
+570	加	kʰˤraː	khraa	contrary; perverse	In 膠加, describes a contrary or refractory disposition.	「膠加」，乖戾貌	adj	
+571	加	kˤraːi	kraai	add; impose; more	To increase, place upon, apply or exceed. Also to a greater degree.	增加、施加、超過；更加	v/adv	
+572	孟	mˤraːŋs	mraangs	eldest; first month; Meng	Eldest among siblings, the first month of a season, a beginning or a surname.	排行居長、每季首月、開始；姓	adj/n/pn	
+573	私	səi	syi	private; on one's own; favor	Belonging to an individual, on one's own initiative or alone, or to favor someone unduly.	私人的、私自、單獨；偏愛、寵愛	adj/adv/v	
+574	度	dˤaːks	daaks	norm; limit; measure	A law or institution, a limit, a unit of measurement or a person's bearing.	法度、制度、限度、度量單位、氣度	n	
+575	度	dˤaːk	daak	measure; estimate; plan	To measure dimensions, form an estimate or devise a plan.	量度、丈量、揣度、估計、謀劃	v	
+576	拜	pˤruːts	pruuts	bow; thank; appoint	A formal bow or to perform it, accept or thank with a bow, or appoint to office.	拜禮、行拜、拜受、拜謝、授官	n/v	
+577	罰	bat	bat	punishment; penalize; offense	A penalty or an offense, to impose punishment or undertake a punitive campaign.	刑罰、罪行；處罰、討伐	n/v	
+578	勞	rˤaːu	raau	toil; merit; worry	Hard work, service deserving credit or anxious care. Also to put someone to work.	辛勞、功勞、憂勞；使人勞動	n/v	
+579	勞	rˤaːus	raaus	comfort; reward for service	To acknowledge another's exertions with words of comfort or a reward.	慰勞、犒勞	v	
+580	富	pəks	pyks	wealthy; abundant; enrich	Rich in possessions, plentiful or ample, or to make another rich.	富有、充裕、豐厚、眾多；使富	adj/v	
+581	賜	sleks	sleks	bestow; favor; grant	To bestow, a favor or a gift, or a respectful way to refer to a ruler's command. Also Ci, the personal name of the disciple Zigong.	賞賜、給予、恩惠、賜物；君命敬稱；人名	v/n/pn	
+582	傷	ɬaŋ	lhang	injure; hinder; grieve	A wound, to harm, slander, impede or grieve. 何傷 asks what harm there could be.	創傷、損害、詆毀、妨礙、悲傷	n/v	
+583	興	çəŋ	shyng	rise; initiate; flourish	To arise, stand up, set in motion, prosper or recommend someone.	興起、起身、發動、興盛、舉薦	v	
+584	興	çəŋs	shyngs	interest; poetic evocation	An inclination or liking, or the poetic device of evoking a theme through an opening image.	興致、喜好；詩中由物起興的手法	n	
+585	丞	dəŋ	dyng	assistant official; assist	An official title, especially for a deputy, or to give assistance.	官名、副職；輔助	n/v	
+586	器	kʰrəts	khryts	vessel; implement; capacity	A container or tool, or a person's breadth of mind, talents or capacity.	容器、用具；度量、胸懷、才能	n	
+587	丘	kʰwə	khwy	hill; ruins; land division	A natural hillock, ruins, a unit of land or territorial administration, or the personal name of Confucius.	小土山、廢墟、田地或政區單位；孔子之名	n/pn	
+588	待	dˤəːx	dyyx	wait; treat; provide for	To await, pardon, stop or detain, treat or entertain someone, supply needs, prepare against or resist.	等待、寬宥、停留、挽留、對待、款待、供給、防禦	v	
+589	賓	pin	pin	guest; be a guest; honor	A guest, to stay as a guest, a dwelling or to show respect.	賓客、作客、房屋、尊敬	n/v	
+590	賓	pins	pins	usher; exclude	Written for 擯, to assist in receiving guests at a ceremony or to cast someone out.	通「擯」，擔任儐相、排斥	v	
+591	吳	ŋwˤaː	ngwaa	speak loudly; Wu	To speak aloud or make a clamor. Also the state of Wu or a place in the state of Wei.	大聲說話、喧譁；吳國、魏地名	v/pn	
+592	患	gˤroːns	groons	worry; affliction; illness	To worry, dislike or cause harm. Also trouble, a defect or a disease.	憂慮、厭惡、為害；禍患、弊病、疾病	v/n	
+593	退	hnˤəːps	hnyyps	withdraw; decline; yield	To move back, diminish, leave, give way, repent or return.	後退、減退、離去、退讓、悔改、返回	v	
+594	尚	daŋ	dang	official title; wander	In 尚書, an official title. In 尚羊, to wander at leisure, also written 徜徉.	尚書，官名；尚羊，徜徉	n/v	
+595	尚	daŋs	dangs	esteem; still; may it be	To revere, add or marry a princess. Also noble, still or even, or a marker of hope.	崇尚、高尚、加上、娶公主；尚且、還、庶幾	v/adj/adv	
+596	魯	rˤaːx	raax	dull; great; Lu	Slow-witted or clumsy, great or fine, or the name of the state of Lu.	遲鈍、笨拙、盛大、美好；魯國	adj/pn	
+597	由	lu	lu	reason; follow; from	A cause, opportunity or method. To follow or engage in, or a preposition marking origin. Also the personal name in 仲由.	緣由、機會、方法；遵從、從事；從、自；人名	n/v/prep/pn	The comparison in the source is assigned separately to 598.
+598	由	ju	ju	be like; resemble	Written for 猶 in a comparison, as of water tending downward.	通「猶」，如同	v	
+599	府	pox	pox	treasury; archive; custodian	A public treasury or archive, or the official in charge of one. In 六府, the six resources are water, fire, metal, wood, earth and grain.	府庫、檔案庫、掌管財物文書之官；六府	n	raw_gloss_truncated | The six resources are named in the Zuo tradition, Duke Wen, year 7.
+600	妻	tsʰˤəːi	cyyi	wife; female spouse	A woman in relation to her husband.	妻子、配偶	n	
+601	妻	tsʰˤəːis	cyyis	give a daughter as wife	To give a daughter in marriage to someone, as in 以其子妻之.	把女兒嫁給某人	v	
+602	厚	gˤroːx	groox	thick; generous; treat generously	Thick, heavy or substantial, generous in provision, or to favor someone with generous treatment.	厚重、重大、優厚、厚待	adj/v	
+603	厚	gˤroːs	groos	thickness; depth	The dimension measured between two opposite surfaces.	厚度、厚薄之量	n	
+604	寶	pˤuːx	puux	treasure; cherish; virtue	A precious object, moral excellence or a worthy principle. To prize or keep as a treasure.	珍寶、美德、善道；珍愛、珍藏	n/v	
+605	逆	ŋrak	ngrak	meet; oppose; anticipate	To welcome, receive, meet in battle, act contrary to an order or anticipate something, as when suspecting deceit in advance.	迎接、接受、迎戰、違背、預先揣度	v	
+606	惠	wˤiːts	wiits	kindness; favor; compliant	Benevolence, generosity, affection or a benefit. Also gentle or obedient, and the posthumous epithet Hui.	仁愛、寬厚、恩惠、柔順、順從；諡號	n/adj/v/pn	
+607	盜	lˤaːus	laaus	steal; slanderer; assassin	To take by stealth. Also a malicious flatterer, murderer or assassin.	偷竊；讒佞者、殺人者、刺客	v/n	
+608	爵	tseuk	tseuk	wine cup; rank; reddish black	A ritual cup for presenting or pouring wine, a noble rank or official position, or a dark reddish color.	禮用酒器、爵位、官位；赤黑色	n/adj	
+609	久	kwəx	kwyx	long-lasting; linger	Lasting a long time, to endure or to be delayed in a place.	長久、耐久、持久、滯留	adj/v	
+610	奔	pˤuːn	puun	run; flee; elope	To run swiftly, flee into exile or leave secretly with a lover.	奔跑、出奔、逃亡、私奔	v	
+611	奔	pˤuːns	puuns	head straight for; seek refuge	To hurry directly toward a destination or seek shelter with someone.	直趨、投奔	v	
+612	輕	kʰeŋ	kheng	light; belittle; lowly	Of little weight or low status, or to hold in low regard.	分量輕、地位低；輕視	adj/v	
+613	輕	kʰeŋs	khengs	frivolous; rash; easily	Flippant or careless in conduct, or done readily and with little effort.	輕佻、輕率、輕易、容易	adj/adv	
+614	律	pə.rut	py.rut	law; pitch standard; pitch pipe	A legal ordinance, discipline or rule. Also a musical pitch standard or a pipe used to establish it.	法紀、法令、規則；音律、律管	n	
+615	予	lax	lax	give; approve; sell	To grant or give, express approval, praise or sell.	賜予、給予、贊許、稱譽、出售	v	
+616	予	lax	lax	I; me	A first-person pronoun interchangeable with 余.	同「余」，我	pron	
+617	客	kʰˤraːk	khraak	guest; honored visitor	A guest or polite designation for another person. Also a new dynasty's term for descendants of the preceding house.	賓客、貴賓、對人敬稱；前朝後裔之稱	n	
+618	風	pəm	pym	wind; customs; Airs	Wind, local custom, moral influence or personal bearing. Also the Airs of the States in the Odes.	風、風俗、教化、風度；《國風》	n/pn	
+619	風	pəms	pyms	admonish indirectly; influence	Written for 諷, to guide or reform someone by indirect verbal admonition.	通「諷」，委婉勸諫、以言感化	v	
+620	魏	ŋuis	nguis	gate towers; standing alone; Wei	Towers flanking a palace entrance, standing apart, or a place, people or state named Wei.	宮門兩側樓觀；獨立貌；魏地、國族名	n/adj/pn	
+621	封	poŋ	pong	enfeoff; territory; mound earth	To grant land, rank or a title, heap or bank earth, or bury. Also a territorial boundary, domain or state.	分封、賜爵、堆土、培土、埋葬；疆域、封國	v/n	
+622	除	lə.ra	ly.ra	remove; steps; repair	To clear away, put in order or repair. Also steps leading up to a building.	去除、清理、修治；臺階	v/n	
+623	除	lə.ras	ly.ras	elapse; pass by	Of days or months, to pass or come to an end.	時光流逝、過去	v	
+624	面	mens	mens	face; expression; face toward	The face, one's appearance or expression, the space in front, or to turn toward something.	臉、相貌、神色、面前；面向	n/v	
+625	禁	krəm	krym	bear; be equal to	To withstand a strain or have the capacity to meet a task.	禁得起、勝任	v	
+626	禁	krəms	kryms	forbid; detain; prohibition	To prohibit or confine, a ban, or the restricted precincts of a palace.	禁止、拘禁；禁令、宮禁	v/n	
+627	它	ɬˤaːi	lhaai	other; another	Designates a different person or thing, or an additional one.	別的、另外的	det/pron	
+628	交	kˤreːu	kreeu	meet; associate; mutually	To touch, intersect, intermingle, mate, form friendships or interact. Also marks reciprocal action.	接觸、交錯、交配、結交、交往；互相	v/adv	
+629	宗	tsˤuːŋ	tsuung	ancestral temple; lineage; head	An ancestral shrine, ancestor, lineage or fellow member of it. Also to act as the lineage head or leader.	祖廟、祖先、宗族、同族；為宗主或首領	n/v	
+630	斗	tˤoːx	toox	wine vessel; grain measure; Dipper	A wine vessel, a grain measure of ten sheng, or the name of a stellar mansion.	酒器、十升的量器、斗宿	n/mw/pn	
+631	目	muk	muk	eye; watch; item	The eye, gaze or eyesight. To look or gaze intently, or an item in a list.	眼睛、目光、眼力；觀看、注視；條目	n/v	
+632	祀	sjəx	sjyx	sacrifice; spirit tablet; year	A spirit tablet, a rite for deities or ancestors, or a year as a unit of time.	神主、祭祀神祖之禮；年歲	n	
+633	本	pˤuːnd	puund	root; stem; foundation	The root, stem or trunk of a plant, or the basis or main part of something.	根、莖幹、根基、主體	n	
+634	威	ʔui	ui	awe; authority; intimidate	Awe-inspiring dignity, political power or military force. To compel obedience through fear, coerce or bully.	威嚴、權力、武力；震懾、脅迫、欺凌	n/v	
+635	怒	nˤaːx	naax	grow angry; surge	To become angry, or display great force or intensity.	發怒、氣勢盛大	v/adj	
+636	怒	nˤaːs	naas	anger; reproach	An alternate reading for anger, also to direct blame at someone.	憤怒、譴責（又讀）	n/v	
+637	變	prons	prons	change; upheaval; anomaly	To change or differ from before. A sudden event of consequence or an extraordinary natural phenomenon.	變化、改變；事變、災異	v/n	
+638	后	ʁoːx	ghoox	sovereign; queen; afterward	A ruler or the ruler's principal wife. To preside, or, as 後, to indicate what follows.	君主、王后；主持；通「後」，然後	n/v/adv	
+639	降	kˤruːŋs	kruungs	descend; lower; bestow	To come down, lower, be born or bestow a blessing from above.	下降、降低、降生、賜予	v	
+640	降	gˤruːŋ	gruung	submit; win willing allegiance	To yield, submit or induce someone to accept willingly.	投降、歸服、使人悅服	v	
+641	餘	la	la	remaining; ample; lasting	Left over or left behind, more than sufficient, generous in extent or enduring.	多餘、遺留、豐足、寬裕、長久	adj/v	
+642	離	rai	rai	separate; scatter; estrange	To part company, disperse or sow dissension between others.	分離、離散、離間	v	
+643	離	rˤeːs	rees	adhere; cling to	Written for 麗, to be attached to or dependent on something.	通「麗」，附著、依附	v	
+644	離	rai	rai	suffer; incur	Written for 罹, to suffer a misfortune or be overtaken by trouble.	通「罹」，遭受	v	
+645	離	rais	rais	leave a place or group	To depart from a specified place or leave a group to which one belongs.	離開某地或群體、離去	v	
+646	屬	toks	toks	count of joined sections	A unit counting the successive joined sections of lamellar armor, as in 七屬.	計算甲札連綴段數的單位	mw/n	
+647	屬	tok	tok	entrust; connect; urge to drink	To entrust, join, incline one's ear to listen or invite a guest to drink.	囑託、連接、附耳、勸酒	v	
+648	屬	ndok	ndok	kind; relatives; belong to	A class or its members, kin or subordinates. To belong to or fall under an authority.	種類、同類、親屬、部屬；隸屬、歸屬	n/v	
+649	屬	tos	tos	pour in	Read as 注 in 水屬, to pour or channel water into something.	通「注」，注入	v	
+650	婦	mə.bəx	my.byx	married woman; wife; daughter-in-law	A married woman, one's wife or the wife of one's son.	已婚女子、妻子、兒媳	n	
+651	宜	ŋai	ngai	fitting; ought to; sacrificial rite	To arrange sacrificial meat on stands for an offering. Also a dish or to serve as food. To match, be appropriate or be what one ought to do.	陳牲祭祀、菜餚、作菜；適合、相配、應當	v/n/adj/aux	
+652	爾	neç	nex	you; this; final particle	Second person singular or plural, or a near demonstrative. Also a final particle or suffix forming descriptive expressions.	你、你們、此；句末語助詞、形容詞詞尾	pron/part/suf	
+653	爾	nˤəːrd	nyyrd	in full bloom	Written for 薾, describing a profusion of blossoms.	通「薾」，花開繁盛貌	adj	
+654	庶	staks	staks	many; common; perhaps	Numerous or ordinary, the common people, perhaps or nearly, or born to a secondary wife.	眾多、普通、平民；庶幾、或許；庶出	adj/n/adv	
+655	喜	qʰəx	qhyx	glad; rejoice	To feel or express joy on a particular occasion.	喜悅、高興	adj/v	
+656	喜	qʰəs	qhys	like; happy occasion	To have a liking for something, or an occasion for celebration.	喜愛、愛好；喜慶之事	v/n	
+657	辟	pek	pek	ruler; remove; summon	A sovereign, to clear away, or to invite someone to serve in office.	君主；除去、徵召	n/v	
+658	辟	bek	bek	law; penalty; flattery	Law or penal sanction, as in 大辟. In 便辟, ingratiating or flattering.	法、刑法；便辟，諂媚	n/adj	
+659	辟	bˤeːk	beek	innermost coffin	The inner coffin immediately enclosing the body.	緊貼遺體的內棺	n	
+660	計	kˤiːts	kiits	calculate; accounts; consider	To settle accounts, compute, estimate, consider or audit. Also arithmetic or an account book.	結算、計算、推算、考慮、審核；算術、賬簿	v/n	
+661	聲	ɬeŋ	lheng	sound; reputation; proclaim	Sound, renown or impressive public presence. To claim or make public. Also a posthumous epithet.	聲音、名聲、聲勢；聲稱、聲張；諡號	n/v/pn	
+662	直	drək	dryk	straight; upright; only	Unbent, to straighten, just or upright, or an upright person. Also a restrictive adverb.	筆直、正直、公正、正直之人；伸直；只、僅	adj/v/n/adv	
+663	直	drəks	dryks	correspond to; be worth	To be equivalent in value or correspond to a given amount or occasion.	相當、值、有某種價值	v	
+664	永	wraŋg	wrangg	lasting; forever; prolong	Long in duration or forever. To extend a period or pass the time.	長久、永遠；延長、度過、消磨	adj/adv/v	
+665	男	nˤəːm	nyym	man; son; baron	A male person, a son, or the fifth noble rank, conventionally rendered baron.	男子、兒子；五等爵之末	n	
+666	智	tres	tres	wisdom; wise person; knowledge	Wisdom, intelligence or knowledge. Also clever or a person of discernment.	智慧、聰明、智者、知識	n/adj	
+667	情	dzeŋ	dzeng	feelings; nature; true circumstances	Emotion, natural disposition, sensual desire or the facts and genuine motives of a case.	感情、本性、情欲、實情、真情	n	
+668	越	wat	wat	cross; exceed; Yue	To pass over or surpass, distant, the state of Yue, or an introductory particle in 越若.	越過、渡過、超過、遙遠；越國；語助詞	v/adj/pn/part	
+669	越	wˤaːt	waat	sound hole; rush mat	A small opening in the underside of a se zither, or a rush mat as in 越席.	瑟底小孔；蒲席	n	
+670	意	ʔəks	yks	intention; wish; surmise	The sense intended, a purpose, wish or expectation, or to guess or anticipate.	意思、心意、意志、願望、意料；猜測	n/v	
+671	皇	wˤaːŋ	waang	great; Heaven; sovereign	Great or august, Heaven, a heavenly deity or a sovereign ruler.	盛大、上天、天神、君主	adj/n	
+672	升	stəŋ	styng	rise; ascend; volume measure	A measure of capacity used for wine. To rise, climb or place cooked sacrificial meat in a ritual tripod.	容量單位；升起、登上；將熟祭牲放入鼎中	mw/v	
+673	應	qəŋ	qyng	ought to; undertake; Ying	Expresses obligation. Also to accept a charge, as 膺, or the name of the state of Ying.	應當；通「膺」，承當；應國	aux/v/pn	
+674	應	qəŋs	qyngs	answer; correspond; come true	To reply, echo, adapt to circumstances or be borne out by events.	應答、回應、應和、適應、應驗	v	
+675	願	ŋons	ngons	wish; long for; be willing	A wish, to hope for or think longingly of someone, or to be willing to act.	心願、希望、思念、願意	n/v/aux	
+676	養	jaŋg	jangg	rear; cultivate; provisions	To raise children or animals, cultivate oneself, or supplies for one's upkeep.	養育、飼養、修養；給養	v/n	
+677	養	jaŋs	jangs	support parents or elders	To maintain and provide for someone, especially parents or senior relatives.	供養、奉養父母尊長	v	
+678	兄	qʰʷraŋ	qhwrang	elder brother	A male sibling older than oneself.	哥哥、兄長	n	
+679	免	mrand	mrand	exempt; escape; dismiss	To release from an obligation, escape, dismiss from office or take off an item of dress.	免除、脫免、罷免、脫去	v	
+680	免	məns	myns	newborn; tender young	A newly born creature or something still young and fragile.	初生或稚弱之物	n	
+681	財	dzˤəː	dzyy	wealth; material goods	Money and material resources considered together.	錢財、物資	n	
+682	孝	χruːs	hruus	filial devotion; sacrifice; Xiao	Good service to parents and respect for elders, a rite of sacrifice or the posthumous epithet Xiao.	孝順、敬親尊老、祭祀；諡號	n/adj/v/pn	
+683	召	daus	daus	Shao settlement and lineage	The settlement of Shao, also a lineage designation as in the title Duke of Shao.	召邑；召公之氏	pn	
+684	召	draus	draus	summon; call forth	To call someone into one's presence, summon to an audience or bring about a result.	召喚、召見、招致	v	
+685	察	tsʰˤreːt	creet	inspect; discern; understand	To investigate, perceive clearly, scrutinize severely or understand.	察看、考察、明察、苛察、明白	v/adj	
+686	任	nəm	nym	undertake; employ; trust	To hold or be equal to a post, employ, trust or vouch for someone. Also in names such as 任叔 and 大任.	擔任、勝任、任用、信任、擔保；人名用字	v/pn	
+687	任	nəms	nyms	burden; responsibility; chivalry	A load, a responsibility or post. In 任俠, to act on a personal code of chivalry.	擔子、負擔、責任、職務；任俠	n/v	
+688	棄	kʰits	khits	abandon; abolish; forget	To throw away, discontinue, do away with or put out of mind.	拋棄、廢除、忘記	v	
+689	貞	treŋ	treng	divine; steadfast; faithful	To put a question in divination, or firm in principle and unswerving in loyalty.	占卜、貞問；堅貞、忠貞	v/adj	
+690	廣	kwˤaːŋg	kwaangg	broad; extensive; expand	Wide or vast in extent, or to make something larger.	寬廣、廣大、擴大	adj/v	
+691	廣	kwˤaːŋs	kwaangs	breadth; chariot designation	Width, particularly east–west extent, or a designation for chariots in 左廣 and 右廣.	東西長度、寬度；兵車名	n	
+692	布	pˤaːs	paas	cloth; spade money; proclaim	Woven fabric, a spade-shaped cast coin or a tax. To spread out, announce or put a policy into effect.	布帛、鏟形布幣、賦稅；陳布、宣布、施行	n/v	raw_gloss_truncated
+693	廢	paps	paps	decline; discard; depose	To fall into ruin, abandon, collapse, remove from office, banish, discontinue or halt.	衰敗、廢棄、倒塌、罷黜、放逐、中止、停歇	v	
+694	盈	leŋ	leng	full; fill; sufficient	To fill or be full, sufficient, satisfying or complete in every respect.	充滿、足夠、滿足、圓滿	adj/v	
+695	還	swen	swen	wheel about; agile	To turn or circle, or graceful and nimble in movement as in 子之還兮.	旋轉、回旋；輕捷貌	v/adj	
+696	還	wˤreːn	wreen	return; give back; turn back	To come back, restore or refund something, or cause another to retreat.	返回、歸還、退還、使退卻	v	
+697	還	wˤreːns	wreens	turn around; encircle	To make a turn, turn a vehicle around or surround something.	回轉、轉車、環繞	v	
+698	嘗	ə.daŋ	y.dang	taste; try; once	To sample food, eat, test or probe. Also at some previous time, or the autumn sacrifice.	品嘗、吃、試探、試驗；曾經；秋祭	v/adv/n	
+699	絕	dzot	dzot	sever; end; cut off	To break into pieces, stop, be exhausted or lacking, preclude or reject altogether.	斷開、停止、竭盡、缺乏、杜絕、摒棄	v	
+700	滅	met	met	eliminate; extinguish; disappear	To destroy, put out a fire, submerge, efface, vanish or pass from view.	消滅、熄滅、淹沒、抹煞、消失、隱沒	v	
+701	豈	kʰəiç	khyix	how could; could it be	Introduces a question, often one expecting a negative answer. Also used for 其.	表疑問、反詰；通「其」	adv/part	
+702	恐	kʰoŋg	khongg	fear; frighten	To feel fear or cause someone else to be afraid.	害怕、恐懼、使人害怕	v	
+703	恐	kʰoŋs	khongs	perhaps; I fear	Qualifies a conjecture by expressing apprehension or doubt.	恐怕、只怕，表推測或疑慮	adv	
+704	救	skus	skus	rescue; remedy; prevent	To heal, console, remedy, correct, stop, assist or deliver someone from distress.	醫治、安慰、補救、糾正、制止、援助、使脫困	v	
+705	赤	çak	shak	red; bare; empty	Pale vermilion, bare or utterly destitute. In 赤子, a newborn child.	淺朱色、空無、一無所有；赤子指嬰兒	adj/n	
+706	幾	kəi	kyi	subtle sign; incipient change	Something minute, especially the first indication of a change. Also occurs in 庶幾, expressing hope or approximation.	細微、初現的徵兆；庶幾	adj/n/adv	
+707	幾	kəiç	kyix	how many; a few	Asks for a number or denotes a small unspecified quantity.	多少、若干	pron/det	
+708	幾	gəi	gyi	almost; in danger	Close to a point or on the verge of an event. Also in a precarious condition.	將近、幾乎；危殆	adv/adj	
+709	克	kʰˤəːk	khyyk	be able; accomplish; overcome	To be capable or equal to a task, bring it to completion, defeat or capture. Also ability itself.	能夠、勝任、完成、戰勝、攻克；能力	aux/v/n	
+710	共	goŋs	gongs	together; share	Jointly or in common, or to enjoy something with others.	共同、一起、同享	adv/v	
+711	共	kroŋ	krong	Gong state and name element	The state or locality of Gong, a lineage name derived from it, or a name element in 共工 and 魯共王.	共國、地名及所出氏名；共工、魯共王等名號用字	pn	
+712	共	goŋs	gongs	surround; converge upon	Written for 拱, to cluster around or turn toward a center, as the stars do.	通「拱」，拱向、環繞	v	
+713	共	kroŋ	krong	supply; provide	Written for 供, to furnish what is needed.	通「供」，供給	v	
+714	共	kroŋ	krong	respectful; posthumous epithet	Written for 恭, reverent in conduct or a posthumous designation, as in 楚共王.	通「恭」，恭敬；諡號	adj/pn	
+715	錢	tsand	tsand	spade-like farm implement	A digging implement of the spade type, mentioned with 鎛 in the Odes.	「錢鎛」中的鏟類農具	n	
+716	錢	dzan	dzan	coins; currency	Coined money or currency used in exchange.	錢幣、貨幣	n	
+717	適	stek	stek	go to; marry out; suit	To go or arrive, to marry into another household, to fit or please. Also just at that moment.	前往、到達、女子出嫁、適合、喜悅；恰好	v/adj/adv	
+718	適	tˤeːk	teek	principal heir; favor exclusively	Written for 嫡 in terms for the principal line of descent. Also to give special or exclusive preference.	通「嫡」，正嫡；專主、偏厚	adj/n/v	
+719	適	dˤreːk	dreek	fault; censure; celestial anomaly	A transgression, to reproach or punish, or an irregularity observed in the heavens.	過失、譴責、懲罰、天象變異	n/v	
+720	適	dˤeːk	deek	match; equal	Written for 敵, to be equal to or capable of matching another.	通「敵」，匹敵、相當	v	
+721	窮	guŋ	gung	exhaust; limit; distressed	To reach an end, the utmost limit, to run out of arguments or words, or to be impoverished or in straits.	窮盡、終點、理屈、詞窮、貧困、困窘	v/n/adj	
+722	景	kraŋg	krangg	light; shadow; great	Light or brightness, a shadow later written 影, a cloak worn against dust or the posthumous name Jing. Also great in extent.	光明、日影、影子；大；防塵外衣；諡號	n/adj/pn	
+723	景	wraŋg	wrangg	lasting; great	Read as 永 or 羕 to express long duration or greatness in phrases such as 景福 and 景命.	通「永」「羕」，長久、盛大	adj	
+724	草	tsʰˤuːx	cuux	grass; wilds; weed	Herbaceous plants, land overgrown with weeds or uncultivated country. To cut grass or remove weeds.	草本植物、草叢、荒野；割草、除草	n/v	
+725	莊	tsraŋ	tsrang	dignified; thoroughfare; Zhuang	Solemn, respectful or open to passage. Also a road leading in all directions or a posthumous epithet.	嚴正、莊重、恭敬、通達；大道、諡號	adj/n/pn	
+726	學	gˤruːk	gruuk	learn; imitate; school	To learn by study or imitation. Also a school or a body of learning.	學習、模仿；學校、學問	v/n	
+727	學	gˤruːks	gruuks	teach; instruct	Written for 斅, to impart knowledge, as in the first graph of 學學.	通「斅」，教導	v	
+728	施	ɬai	lhai	pleased with oneself	Reduplicated in 施施 for a cheerful, self-satisfied air.	「施施」，喜悅自得貌	adj	
+729	施	lais	lais	extend to; shift	To extend or spread to a place, or move from one position to another.	延及、移易	v	
+730	施	ɬai	lhai	apply; implement; arrange	To put into practice, apply, set up or lay out on display.	施行、施加、設置、陳列	v	
+731	施	ɬais	lhais	give alms; confer favors	To give to those in need or extend a benefit to another.	施捨、給予恩惠	v	
+732	賤	dzans	dzans	lowly; cheap; despise	Low in rank, price, skill or quality. To slight, despise or discard.	地位低、價廉、技藝或品質低；輕視、鄙棄	adj/v	
+733	韓	gˤaːr	gaar	state or lineage of Han	The state of Han or the lineage of high officers in Jin named Han.	韓國、晉卿韓氏	pn	
+734	夜	jeaks	jeaks	night; nightfall; before dawn	The hours between dark and dawn, especially the onset of darkness or the period before daybreak.	夜晚、天黑、黎明以前	n	raw_gloss_truncated
+735	啟	kʰˤeːç	kheex	open; pioneer; begin	To open, part, clear new ground, found something or make a start.	打開、分開、開拓、開創、開始	v	
+736	置	trəks	tryks	set up; place; release	To establish, put in position, arrange for display, pardon or set free.	設置、建立、安置、陳設、赦免、釋放	v	
+737	怨	ʔon	on	enmity; enemy	A lasting grievance or hostility, or a person against whom it is held.	仇怨、仇人	n	
+738	怨	ʔons	ons	resent; complain; lament	To bear a grudge, express blame or voice sorrow and resentment.	怨恨、埋怨、哀怨	v	
+739	魚	ŋa	nga	fish; catch fish	A fish, to fish, or a horse with white hair around both eyes.	魚類、捕魚；雙眼周圍毛白的馬	n/v	
+740	望	maŋ	mang	gaze afar; hope; look up	To look into the distance, look forward with hope or gaze upward at someone.	遠望、盼望、仰望	v	
+741	望	maŋ	mang	prestige; full moon; distant sacrifice	Reputation, the day of the full moon, resentment, or a rite performed facing a distant object of worship.	名望、月圓之日、怨望、望祭	n	
+742	燕	ʔˤeːn	een	state of Yan; surname	The state of Yan, a place name or a surname.	燕國、地名、姓氏	pn	
+743	燕	ʔˤeːns	eens	swallow (bird)	A swallow, the bird with long pointed wings and a forked tail.	燕子，鳥名	n	
+744	燕	ʔˤeːns	eens	at ease; feast	Written for 宴, to be at leisure or enjoy a banquet.	通「宴」，安閒、安樂、宴飲	adj/v	
+745	壽	ndux	ndux	lifespan; longevity; gifts for longevity	One's allotted span of life, or to live to a great age. Also to give valuables in the name of wishing someone long life.	年壽、壽限、長壽；藉祝壽之名贈金帛	n/v	
+746	壽	ndus	ndus	toast to long life	To offer wine with a wish for another's longevity.	敬酒祝壽、上壽	v	
+747	術	mlut	mlut	road; method; art of rule	A road, method, rule or technique, especially a ruler's means of managing and employing ministers.	道路、方法、法度、手段；君主馭臣之術	n	raw_gloss_truncated
+748	具	gos	gos	prepare; furnish; complete	To provide, equip, arrange or satisfy a need. Also fully supplied or entirely.	供置、備辦、配備、滿足；齊全、完全	v/adj/adv	
+749	爭	tsˤreːŋ	tsreeng	contend; compete; dispute	To compete for something, vie with others or argue a point.	爭奪、競爭、爭論、爭辯	v	
+750	爭	tsˤreːŋs	tsreengs	remonstrate; advise frankly	Written for 諍, to speak frankly in correction of a superior.	通「諍」，直言規勸	v	
+751	元	ŋon	ngon	head; great; first	The head, great, good or auspicious, or first as in the opening year of a reign.	頭、首；盛大、美善、吉祥；即位之首年	n/adj	
+752	章	taŋ	tang	pattern; emblem; make manifest	A design, mark, insignia, banner or codified institution. To display clearly or make illustrious.	花紋、標記、徽章、旌旗、典章；彰明、顯揚	n/v	
+753	思	sə	sy	think; long for; particle	To reflect, bear in mind or miss someone. Also reflection, or a medial or final particle in verse.	思考、想念、思慮；句中或句末語助詞	v/n/part	
+754	思	səs	sys	thoughts; intention; sorrow	What is on one's mind, an intention, a train of thought or mournful feeling.	心思、意思、思緒、哀思、悲愁	n	
+755	期	kə	ky	full cycle; year of mourning	A complete period, especially a full year or month, or a mourning term of one year.	一整年、完整週期；周年之喪	n	
+756	期	gə	gy	agree on; deadline; expect	To make an appointment, meet as agreed or expect. Also a fixed time limit, or with certainty.	約定、期會、期望；期限；必定	v/n/adv	
+757	市	ə.dəx	y.dyx	market; trade	A marketplace or to buy and sell goods there.	市場、貿易、交易	n/v	
+758	鬼	kuiç	kuix	ghost; ancestor; spirit	The soul of a dead person, an ancestor, a spirit inhabiting things or a supernatural being.	亡魂、祖先、精靈、鬼怪	n	
+759	尺	tʰak	thak	unit of length; ruler	A traditional unit of length or a graduated rule for measuring length.	長度單位、量長的尺具	mw/n	
+760	尹	wind	wind	govern; official title	To govern or supervise, correct by a standard, a place name or a title in offices such as 令尹.	治理、主管；合乎規格；地名、官名	v/adj/pn/n	
+761	雨	gwax	gwax	rain; rainwater	Rain as precipitation or the water it supplies.	雨、雨水	n	
+762	雨	was	was	rain down; moisten	To rain, fall from above as rain or snow, or supply moisture to the ground.	下雨、降下、潤澤	v	
+763	澤	lə.rˤaːk	ly.raak	marsh; luster; beneficence	A body of standing water, sheen, moisture, cosmetic ointment or favor bestowed on others. Also to moisten.	水澤、光澤、脂膏、恩澤；滋潤	n/v	
+764	都	tˤaː	taa	temple town; appanage; district	A town with an ancestral temple, a domain granted to royal kin or high ministers, or an administrative division.	有宗廟的城邑、王族公卿采邑、行政區	n	
+765	經	kˤeːŋ	keeng	warp; classic; administer	Warp threads, a constant principle, a standard rule or a canonical text. To manage, govern or pass through.	經線、常道、常法、經典；經營、治理、經過	n/v	
+766	經	kˤeːŋs	keengs	hang; suspend; prepare the warp	To hang by the neck, suspend an object, or stretch and align warp threads on a loom before weaving.	繫縊、懸吊；織前整經	v	raw_gloss_truncated
+767	邾	tro	tro	state of Zhu	A regional state in what is now Shandong, also the name of a locality in Chu in the Warring States period.	春秋諸侯國邾；戰國楚地名	pn	
+768	休	qʰos	qhos	cry of pain	In the exclamation 燠休, a cry uttered in pain.	「燠休」，呼痛聲	interj	
+769	休	qʰu	qhu	rest; stop; auspicious	To take rest or come to a stop. Also fine or auspicious, as in 休命.	休息、停止；美善、吉慶	v/adj	
+770	再	tsˤəːs	tsyys	twice; a second time; recur	Two times or for the second time, or to repeat or reappear.	兩次、第二次；重複、再現	adv/num/v	
+771	社	deax	deax	earth god; altar; state	The earth deity, a wooden tablet representing it or the earthen altar planted with a locally suited tree. In 社稷, the polity itself.	土地神、社主、社壇；社稷指國家	n	raw_gloss_truncated
+772	新	sə.tsʰiŋ	sy.cing	new; fresh; renew	Newly appeared, fresh or clean. To become new or make something new again.	新出現的、新潔、清新；更新、使新	adj/v	
+773	存	dzˤəːn	dzyyn	exist; preserve; remember	To exist, keep safe, inquire after, give relief to or recall with affection.	存在、保存、問候、撫恤、思念、懷念	v	
+774	海	hmˤəːx	hmyyx	sea; ocean	The sea into which rivers flow, conceived in early accounts as surrounding the inhabited land.	百川匯聚的海洋；古人以為環繞陸地	n	raw_gloss_truncated
+775	禍	gwˤaːiç	gwaaix	calamity; harm; commit wrong	A disaster or misfortune, to injure, bring trouble upon others or commit an offense.	災禍、禍患；危害、損害、作亂、犯罪	n/v	
+776	邪	jea	jea	final question particle; Langya	Written for 耶 at the end of a question. Also the second graph in the place name 琅邪.	通「耶」，句末語氣詞；琅邪為地名	part/pn	
+777	邪	sjea	sjea	crooked; wicked; oblique	Deviating from the straight or proper course, morally corrupt or slanting.	不正、邪惡、偏斜	adj	
+778	火	hmˤəːiç	hmyyix	fire; flame; Great Fire	Fire, flame, a conflagration, lamp or torch. Also to burn, or the celestial name Great Fire associated with the Heart mansion.	火焰、火災、燈燭、火把；燃燒；大火星	n/v/pn	
+779	解	kˤreːç	kreex	untie; explain; release	To take apart, undo a knot, expound a matter or free someone from constraint.	分解、解開、解說、解脫	v	
+780	解	kˤreːs	krees	remove; exempt; grow lax	To eliminate or release from an obligation. Also written for 懈, to slacken one's efforts.	消除、免除；通「懈」，懈怠	v	
+781	解	gˤreːç	greex	understand; name of a hexagram	To grasp or comprehend. Also a place name, a surname or the name of a hexagram in the Changes.	曉悟、通曉；地名、姓氏、卦名	v/pn	
+782	解	gˤreːs	grees	joint; gap	A point where parts meet, or a space between them.	接合處、縫隙	n	
+783	保	pˤuːx	puux	protect; retain; guardian	To rear, assist, protect, hold or keep possession. Also an officer charged with guiding a ruler or noble children.	養育、佐助、保護、守住、保有；輔導君主或貴族子弟之官	v/n	
+784	河	ə.gˤaːi	y.gaai	Yellow River	The Yellow River, its islets or banks. The broader use for a river in general is attested by the Western Han.	黃河、河洲、河濱；西漢已見泛指河流	pn/n	
+785	間	kˤreːn	kreen	between; gap; short while	The space between things, an opening or a brief interval of time.	中間、間隙、片刻	n	
+786	間	kˤreːns	kreens	separate; estrange; spy	To interrupt, drive a wedge between people, criticize or improve slightly in illness. Also a spy.	間隔、間斷、離間、非議、病稍癒；間諜	v/n	
+787	哀	ʔˤəːi	yyi	grieve; pity; mourn	To feel sorrow, pity or tender concern, offer condolences or mourn the dead. Also a posthumous epithet.	悲痛、憐憫、同情、慰問、哀悼；諡號	v/n/pn	
+788	更	kˤraːŋ	kraang	change; take turns; experience	To alter, replace, alternate or undergo. Also a scheduled watch of the night.	改變、更換、輪替、經歷；更次	v/n	
+789	更	kˤraːŋs	kraangs	again; even more; instead	Marks recurrence, a further increase in degree or an unexpected reversal.	再、又、更加、反而	adv	
+790	敵	dˤeːk	deek	enemy; resist; equal	An adversary, to withstand or oppose, or to be a match for another.	仇敵、抵擋、對抗、相當	n/v/adj	
+791	圍	wəi	wyi	surround; defend; wrap	To enclose on all sides, guard a place or wrap something around an object.	包圍、防守、圍裹	v	
+792	射	leaks	leaks	title and name element	Occurs in the official title 僕射 and in personal names such as 射干 and 射姑.	僕射，官名；射干、射姑等人名用字	n/pn	
+793	射	mleaks	mleaks	shoot arrows; ritual archery	To practice archery, with no expressed target as object. Also a formal archery rite.	射箭（不及物）；射禮	v/n	
+794	射	lak	lak	tire of; musical pitch	To grow tired of or reject, as in 無射. The same compound also names a pitch standard.	厭倦、厭棄；無射亦為律名	v/pn	
+795	射	mlak	mlak	hit; take by shooting	A transitive verb for hitting a specified object or taking game by shooting.	射中、射取（及物）	v	
+796	近	gənd	gynd	near; readily understood	Close at hand or familiar and easy to grasp.	近、不遠；淺近	adj	
+797	近	gəns	gyns	approach; associate closely	To move nearer or cultivate a close relationship with someone.	接近、靠近、親近	v	
+798	理	rəx	ryx	govern; pattern; nature	To put in order or govern. Also the grain or pattern in a material, or its inherent nature.	治理；紋理、本性	v/n	
+799	卿	kʰraŋ	khrang	high minister	A designation for a high-ranking officer of a state.	高級官員、卿大夫	n	
+800	福	pək	pyk	blessing; confer good fortune; offerings	Good fortune, a blessing or the wine and meat offered in sacrifice. As a verb, to bless, protect or benefit others.	幸福、福氣、賜福、保佑、造福；祭祀酒肉	n/v	
+801	侵	tsʰəm	cym	encroach; seize; offend	To intrude upon another's domain, seize by force, oppress, exceed a set limit or give offense.	侵犯、奪取、欺凌、越界、冒犯	v	raw_gloss_truncated
+802	稽	kˤiː	kii	examine; delay; agree	To check evidence, consult divination on a doubt, stay, arrive at a point or tally with something.	考察、核查、占問、停留、到達、相合	v	
+803	稽	kʰˤiːç	khiix	bow to the ground	In 稽首, to bow until the head touches the ground.	「稽首」，叩頭至地	v	
+804	穀	kˤoːk	kook	grain; stipend; nourish	Cereal crops or an official stipend. To support or feed, also good. In 不穀, part of a ruler's self-deprecating title.	穀物、官俸；贍養、善；不穀為諸侯自謙之稱	n/v/adj/pron	
+805	務	mos	mos	engage in; work; urge	To devote oneself to a task, labor at it or press someone to act. Also one's business or duties.	從事、操勞、督促；事業、工作	v/n	
+806	野	leax	leax	open country; rustic	Outlying fields or wilderness, also a district of the Zhou royal domain. Unrefined or plain in manner.	曠野、荒野、遠郊、王畿分區；粗野、質樸	n/adj	
+807	走	tsˤoːx	tsoox	run; flee; servant	To run quickly or escape by running. Also a servant or runner, as in the humble designation 牛馬走.	奔跑、逃跑；僕役	v/n	
+808	走	tsˤoːs	tsoos	run toward; head for	To hurry in the direction of a particular destination.	奔向、趨向某處	v	
+809	凶	qʰoŋ	qhong	misfortune; inauspicious; crop failure	Calamity, an unfavorable omen or adverse conditions, especially a poor harvest or famine.	禍殃、不吉、不順、歉收、災荒	n/adj	
+810	虛	qʰa	qha	empty; exhausted; loose	Devoid of contents, depleted or lacking solidity. Also to expend resources.	空無、罄盡、疏鬆；耗費	adj/v	
+811	蔡	tsʰˤaːts	caats	Cai; large tortoise	The state of Cai, a large tortoise or the surname Cai.	蔡國、大龜、姓氏	pn/n	
+812	蔡	sˤaːt	saat	banish; exile	To expel someone from a territory, as in 蔡蔡叔.	放逐、流放	v	
+813	蔡	tsʰˤeːts	ceets	wild grass	A grass or herb growing wild.	野生草類	n	
+814	鳥	tˤiːux	tiiux	bird; flying insect; Vermilion Bird	Birds generally, also flying insects or the seven southern lunar mansions of the Vermilion Bird.	飛禽、飛蟲；南方朱鳥七宿	n/pn	
+815	華	wˤraː	wraa	blossom; splendor; Huaxia	A blossom in contrast to fruit, brilliance or fine appearance, or the cultural community of Huaxia.	花、光彩、華美、華夏	n/adj/pn	The source also lists splitting at 816 and flowers at 817.
+816	華	wˤraːs	wraas	split open; Mount Hua; surname	To cleave or split open. Also Mount Hua or the surname Hua, notably that of a lineage in Song.	剖開、華山、華姓、宋國華氏	v/pn	The example 華之 is repeated at 815.
+817	華	χʷraː	hwraa	flower; bloom	A flower or bloom in the botanical sense, corresponding to 荂.	同「荂」，花朵	n	
+818	弱	neuk	neuk	soft; weak; timid	Pliable, lacking strength or courage, or small and vulnerable.	柔軟、軟弱、懦弱、弱小	adj	
+819	深	ɬum	lhum	deep; profound; intense	Deep, as of water, difficult to fathom in thought, or intense in feeling.	水深、深奧、深厚	adj	
+820	深	ɬums	lhums	depth	The measured distance down from a surface.	深度	n	
+821	藏	dzˤaːŋ	dzaang	store; conceal; withdraw	To collect and put away, hide something or keep oneself out of view.	收藏、儲藏、隱藏、隱退	v	
+822	藏	dzˤaːŋs	dzaangs	storehouse; stores; internal organs	A treasury, the goods held in it, or the internal organs in the expression 五藏.	府庫、庫藏、五臟	n	
+823	極	gək	gyk	summit; highest rank; norm	The utmost point, supreme position, a central standard of right conduct or authority.	頂點、最高地位、中正準則、權力	n	
+824	形	ʁeːŋ	gheeng	form; body; situation	Visible shape, appearance or bodily form, also a situation or configuration of affairs.	形象、面貌、形體、身體、情勢	n	
+825	惟	wi	wi	think; be; only	To think about, remember, have or be. Also a restrictive adverb singling out one possibility.	思考、思念、有、是；只、唯獨	v/adv	
+826	稷	tsək	tsyk	millet; agricultural officer; grain deity	Millet, the officer responsible for agriculture or the deity of grain.	粟米、農官、穀神	n	
+827	臨	bə.rum	by.rum	overlook; face; govern	To look down from above, confront a situation, preside over or arrive on the scene.	居高俯視、面臨、統治、到來	v	
+828	臨	bə.rums	by.rums	mourn the dead	To weep in formal mourning for a deceased person.	哭弔死者	v	
+829	賊	kdzˤəːk	kdzyyk	harm; ruin; slander	To corrupt, destroy, defeat, malign or inflict injury.	敗壞、毀壞、打敗、讒毀、傷害	v	
+830	慎	dəns	dyns	careful; sincere; by all means	Cautious or sincere, to feel apprehension, or an emphatic injunction to take care.	謹慎、真誠、憂懼；千萬、務必	adj/v/adv	
+831	暴	bˤaːus	baaus	violent; sudden; grapple barehanded	Brutal or tyrannical, sudden and forceful, or to grapple with an animal barehanded, as in 暴虎.	兇暴、暴虐、急驟；徒手搏獸	adj/v	
+832	暴	bˤaːuk	baauk	expose to sunlight; sun-dry	To put something in the sun, especially to dry it.	曝曬、曬乾	v	
+833	祿	ə.rˤoːk	y.rook	good fortune; stipend; office	Fortune or one's allotted luck, an official salary or the position carrying it.	福運、氣運、俸祿、祿位	n	
+834	廟	mraus	mraus	ancestral temple; spirit tablet	A building housing ancestral tablets, a full complex of buildings or the wooden spirit tablet itself.	宗廟、成套大屋、木製神主	n	
+835	粟	sok	sok	constrained; ill at ease	In 粟斯, describes an uneasy or constrained demeanor.	「粟斯」，局促不安貌	adj	The matching sound is at 836. Row 808 is 走.
+836	粟	sok	sok	millet; grain	Hulled millet or grain more generally, including grain given as a provision.	小米、糧食	n	
+837	懼	gwas	gwas	fear; be apprehensive	To be afraid, wary of danger or anxious about an outcome.	恐懼、戒懼、憂慮	v	
+838	詩	stə	sty	poetry; Odes; compose verse	Verse as a literary form, especially the collection known as the Odes. Also to recite or compose a poem.	詩歌、《詩》；誦詩、作詩	n/pn/v	
+839	咎	gux	gux	misfortune; fault; detest	An unfortunate event, offense or mistake. Also to hate or find repugnant.	災禍、罪過、過失；憎恨、厭惡	n/v	
+840	咎	kˤuː	kuu	Gao in proper names	Written for 皋 in 咎繇, another spelling of 皋陶, and in the state name 咎如.	通「皋」，用於咎繇、咎如等名	pn	
+841	報	pˤuːs	puus	repay; avenge; recompense	To return a gift or favor, retaliate, or the consequences that come back upon a person for a deed.	回贈、報答、報復；報應、果報	v/n	
+842	鼓	kwˤaːx	kwaax	drum; striking point; signal advance	A drum, the part of a bell or stone chime that is struck, or to signal an advance by drumming.	鼓、鐘磬的敲擊處；擊鼓令進	n/v	
+843	獄	ŋrok	ngrok	legal case; litigation; penal proceedings	A lawsuit, a dispute brought before a judge or proceedings involving criminal punishment.	訟案、爭訟、刑獄	n	
+844	祖	tsˤaːx	tsaax	ancestor; ancestral temple; founder	An ancestral shrine, a forebear from one's grandfather upward, or a title honoring a founder of a ruling house.	宗廟、祖父以上尊長、開基君主尊稱	n	
+845	奉	boŋg	bongg	hold up; present; serve	To hold in both hands, offer respectfully, give, attend upon or provide for someone.	捧持、進獻、贈與、侍奉、供養	v	
+846	奉	boŋs	bongs	official stipend	Written for 俸, the remuneration received for holding office.	通「俸」，俸祿	n	
+847	儀	ŋai	ngai	deportment; rite; model	Bearing or appearance, a ceremony, ritual or legal norm, a standard or to take as a model.	儀表、禮節、禮制、法規、準則；效法	n/v	
+848	廷	lˤeːŋs	leengs	court; audience hall; attend court	A ruler's court, the public hall of a local official or to appear before a ruler.	朝廷、官署公堂；朝見	n/v	
+849	廷	lˤeːŋ	leeng	courtyard	Written for 庭, an open court within a compound.	通「庭」，庭院	n	
+850	設	hŋet	hnget	set up; employ; display	To establish or arrange, put to use or lay out for display.	設置、安排、施用、陳列	v	
+851	獸	stus	stus	beast; dried meat; livestock	A four-footed animal with hair or fur, dried meat, or domesticated animals.	四足毛獸、乾肉、家畜	n	
+852	疑	ŋə	ngy	doubt; hesitate; conjecture	To suspect, hesitate, be puzzled, confuse or estimate. Also a doubt or unresolved question.	懷疑、遲疑、迷惑、猜度、估計；疑問	v/n	
+853	畏	ʔui	ui	fear; dislike; revere	To dread, shrink from, dislike, respect or inwardly acknowledge another's superiority.	害怕、厭惡、敬重、心服	v	
+854	積	tseks	tseks	stockpile; stored provisions	A reserve of goods or provisions accumulated for use.	積存的物資、儲備	n	
+855	積	tsek	tsek	accumulate; prolonged	To gather things over time, or long continued in duration.	積累、聚積；長久	v/adj	
+856	汝	nax	nax	you; Ru River	A pronoun for the person addressed, also the name of the Ru River.	你；汝水	pron/pn	
+857	商	staŋ	stang	trade; Shang; musical note	To measure, calculate or trade goods. Also one of the five notes and the name of the Shang dynasty.	計量、計算、經商、販賣；商音、商朝	v/n/pn	
+858	載	tsˤəːx	tsyyx	year	A unit for counting years, as in 三載, 'three years'.	年、年歲	n/mw	
+859	載	tsˤəːks	tsyyks	record; begin; then	To put on record or begin, an undertaking, or a connective particle meaning 'then' or 'again', often in pairs.	記載、開始、事業；則、又，可成對連用	v/n/part	
+860	載	dzˤəːks	dzyyks	carry; ride; load	To transport, bear a burden or ride in a vehicle. Also a conveyance or its load.	運載、擔負、乘坐；車船、所載之物	v/n	
+861	口	kʰˤoːx	khoox	mouth; person; opening	The organ of speech and eating, an individual counted in a population, or an opening into something.	嘴、人口、人數、出入口	n/mw	
+862	傳	dron	dron	transmit; teach; pass on	To convey, impart learning, circulate by tradition or pass the throne to a successor.	傳遞、傳授、流傳、傳位	v	
+863	傳	drons	drons	biography; classical commentary	An account of a person's life or a text expounding a classic.	人物傳記、解經之傳	n	
+864	傳	trons	trons	relay carriage; post station	A carriage used in a relay service or a station on the route.	驛車、驛站	n	
+865	襄	snaŋ	snang	complete; remove; inter	To bring to completion, clear away, or dig and refill a grave in burying a coffin.	完成、除去、挖穴下棺覆土	v	
+866	厥	kwat	kwat	his; its; their	An anaphoric pronoun corresponding to 其, often possessive. Also functions as a particle.	其、他的、他們的；助詞	pron/part	
+867	工	kˤoːŋ	koong	artisan; official; music master	A craft worker, an official or official duty, especially an officer in charge of music.	工匠、官吏、職事；特指樂官	n	raw_gloss_truncated | Unclosed source attribution after the artisan sense.
+868	倉	tsʰˤaːŋ	caang	granary; grain store	A building or storage facility for harvested grain.	儲糧的倉廩	n	
+869	蓋	kˤaːts	kaats	cover; shelter; probably	A lid, rain cover, thatch or building. To cover or esteem. At the start of a clause, often introduces a conjecture.	蓋子、雨具、苫蓋、房屋；覆蓋、崇尚；大概	n/v/adv	
+870	蓋	gˤaːp	gaap	why not	Written for 盍, introducing a suggestion in the form of a question.	通「盍」，何不	adv	
+871	等	tˤəːx	tyyx	rank; step; equal	A grade or distinction, a stair step, or to be the same or equal.	等級、區別、臺階的一級；相同、等同	n/adj/v	
+872	戎	noŋ	nong	shaggy; disheveled	In 蒙戎, describes tousled or shaggy hair, as on a fox-fur coat.	「蒙戎」，毛髮蓬亂貌	adj	
+873	戎	nuŋ	nung	arms; troops; Rong peoples	Arms, military affairs, troops or a war chariot. Also the western Rong peoples, or great in extent.	兵器、軍事、軍隊、戎車；西戎；大	n/pn/adj	
+874	余	la	la	I; fourth lunar month	First-person pronoun, including a ruler's 余一人. Also the fourth lunar month or part of the place name 余無.	我；農曆四月；余無為地名	pron/n/pn	
+875	占	tem	tem	divine; interpret omens	To consult signs in divination or examine what they portend.	占卜、察看兆象	v	
+876	占	tems	tems	possess; dictate; report	To take possession, deliver words orally for transcription or report to a superior.	占有、口授、上報	v	
+877	忘	maŋ	mang	forget; abandon	To let something slip from memory or leave it behind altogether.	忘記、遺棄	v	
+878	忘	maŋs	mangs	forget; fail to recall	Alternate reading for losing the memory of something.	遺忘、忘記（又讀）	v	
+879	湯	laŋ	lang	name element in Yanggu	Written for 陽 in the place name 湯谷, also written 陽谷.	湯谷之「湯」，通「陽」	pn	
+880	湯	ɬaŋ	lhang	surging; flowing mightily	Reduplicated as 湯湯 for a broad, powerful flow of water, as of the Qi River.	「湯湯」，水勢浩大貌	adj	
+881	湯	ɬˤaːŋ	lhaang	hot water; decoction; King Tang	Heated water, a medicinal liquid prepared by boiling, or Tang, the founding king of Shang.	熱水、湯藥；商湯	n/pn	
+882	湯	ɬˤaːŋs	lhaangs	scald; warm with hot water	To apply hot water to something in order to scald or warm it.	用熱水燙、溫熱	v	
+883	就	dzus	dzus	approach; seek; accomplish	To move toward, arrive, draw near, stay, seek or bring to completion. Also an achievement or an end.	趨向、到達、靠近、停留、謀求、完成；成就、終結	v/n	
+884	管	kwˤaːnd	kwaand	Guan state; take charge	The state or place Guan. As a verb, to oversee or be responsible for a matter.	管國、地名；主管、負責	pn/v	
+885	管	kˤoːnd	koond	pipe; key; Guan surname	A wind instrument, a tubular object or a key. Also a surname, as in 管仲.	管樂器、管狀物、鑰匙；管姓	n/pn	
+886	容	joŋ	jong	contain; permit; appearance	To hold, tolerate, allow or be suitable. Also a person's appearance or bearing.	容納、包容、容許、適宜；容貌、儀容	v/adj/n	
+887	戶	wˤaːx	waax	single door; opening; household unit	A door of one leaf, a cave or cavity, or a counting unit for households.	單扇門、洞穴；計戶量詞	n/mw	
+888	卜	pˤoːk	pook	divine; predict; diviner	To read cracks in a heated turtle shell in divination, infer or foresee. Also a diviner or the official entrusted with divination.	灼龜甲觀裂紋占問、推斷、預料；卜人、卜官	v/n	raw_gloss_truncated
+889	獲	wˤraːks	wraaks	strive for; win	To seek to obtain something by effort or succeed in winning it.	爭取、爭得	v	
+890	獲	wˤraːk	wraak	capture; obtain; bondservant	To take game, capture or acquire. Also a bondservant in the expression 臧獲.	獵獲、捕獲、得到；臧獲指奴婢	v/n	
+891	孰	duk	duk	who; which; ripe	Asks which person or alternative is meant. Also an early spelling of 熟, 'ripe' or 'cooked'.	誰、哪一個；「熟」的古字	pron/adj	
+892	步	mə.bˤaːs	my.baas	walk; measure by pacing; pace	To travel on foot, measure a distance or calculate. Also a unit of length whose value varied over time.	步行、量距、測算；長度單位	v/mw	
+893	伍	ə.ŋˤaːx	y.ngaax	military or household unit	A unit for organizing soldiers, registered households or chariots.	軍伍、編戶或兵車的編制單位	n/mw	
+894	張	traŋ	trang	spread; draw; Zhang	To open out, draw a bow, arrange for display or enlarge. Also the surname Zhang.	張開、拉弓、陳設、張大；張姓	v/pn	
+895	張	traŋs	trangs	tent; swollen; exaggerate	A tent or curtain, as 帳. Also to swell up or make an exaggerated claim.	通「帳」，帳幕；脹滿、誇張	n/adj/v	
+896	恆	gˤəːŋ	gyyng	constant; perseverance; rule	Enduring or fixed, constancy of purpose, or a regular pattern or principle.	長久、固定、恆心、規律、法則	adj/n	
+897	貲	tse	tse	document; value; fine	A written record or contract, monetary value, or a fine paid in goods or money. Also to impose such a fine.	文書、契約、價值、罰款；罰繳財物	n/v	
+898	收	stiu	stiu	rear crossbar of a carriage	The crosspiece at the rear of a carriage, the Mao gloss on 俴收 in the ode 小戎.	車廂後橫木，毛傳釋「俴收」為車軫	n	
+899	收	sxiu	sxiu	collect; harvest; arrest	To receive or gather in, reap a crop, take into custody or draw inward.	收取、收穫、拘捕、收斂	v	
+900	脩	sliu	sliu	dried meat; withered	Meat preserved by drying, or dried up and withered.	乾肉；乾枯	n/adj	
+901	脩	sliu	sliu	adorn; repair; cultivate	Written for 修, to embellish, put in order, study or develop one's abilities or character.	通「修」，修飾、修治、學習、培養	v	
+902	梁	raŋ	rang	bridge; beam; Liang	A bridge, river embankment, weir or roof beam. Also the name of a state, as in 梁惠王.	橋梁、河堤、堰、屋梁；梁國	n/pn	
+903	示	sdis	sdis	show; inform; teach	To become visible, put on display, make known or give instruction.	顯現、展示、告知、教導	v	
+904	示	kde	kde	earth deity	Written for 祇 in 地示, a deity associated with the earth.	通「祇」，地神	n	
+905	化	χʷraːis	hwraais	transform; teach; custom	To reshape conduct or customs through teaching, be influenced, change, grow or bring life into being. Also a prevailing custom or a being so produced.	教化、感化、風俗、變化、生長、化育、化生之物	v/n	
+906	肉	nuks	nuks	jade rim; thick	The solid rim of a jade disc surrounding its opening. Also thick or fleshy.	玉璧孔外的環邊；肥厚	n/adj	
+907	肉	nuk	nuk	flesh; meat; muscle	The flesh of an animal, meat as food or the muscular tissue of the body.	肉、獸肉、肌肉	n	
+908	路	mə.rˤaːks	my.raaks	road; proper course; carriage	A road or proper course, to pass through, or a ceremonial or military carriage. Also in 路寢, the principal chamber, and in personal names such as 子路.	道路、正道、常理；經過；車、正寢；人名用字	n/v/pn	
+909	掌	taŋg	tangg	palm; take charge of	The palm of the hand, an object shaped like it or to have charge of something.	手掌、掌狀物；掌管	n/v	
+910	辱	nok	nok	disgrace; insult; deign	Disgrace, a wrong suffered, to let someone down, defile or insult, or to be turbid. In deferential speech, to deign to do something for the speaker.	恥辱、委屈、辜負、汙濁、侮辱；敬稱對方屈尊	n/v/adj	
+911	揚	laŋ	lang	raise; spread; proclaim	To flutter, lift, scatter, promote a person, disseminate news or speak publicly of something.	飄揚、舉起、揚播、舉用、傳揚、稱說	v	
+912	誅	tro	tro	execute; reprove; demand	To put to death, punish or blame, campaign against an offender or exact something.	誅殺、責罰、責備、討伐、求索	v	
+913	誅	tros	tros	penalty; punishment imposed	A penalty imposed as the result of a judgment, the nominal counterpart of the verb 'to punish'.	刑罰、所受懲處	n	The departing-tone reading of this result noun is inferred.
+914	息	sək	syk	breath; rest; Xi	Air breathed in or out, one breath, or to sigh, breathe, stop or give rest. Also the state of Xi.	氣息、呼吸、歎氣、休息、停止；息國	n/v/pn	
+915	夕	sjak	sjak	evening; west; face west	Dusk, the west or western slope of a mountain, or to face or incline westward.	傍晚、西方、山的西面；向西、偏西	n/v	
+916	考	kʰjuːx	khjuux	examine; strike; deceased father	To examine, assess, strike or bring to completion, as in 考室. Also one's deceased father or a long life.	考察、考核、敲擊、成就；亡父、長壽	v/n	Completion is also assigned to 917 with a separate example.
+917	考	kʰˤuːx	khuux	complete a building	To bring construction to completion, as in 考仲子之宮.	建成、落成	v	
+918	率	sruts	sruts	model; commander; field officer	An example to follow, to take the lead, a commander as 帥, or an officer overseeing fields.	表率、倡導、將帥、田官	n/v	
+919	率	rut	rut	ratio; fixed norm	A proportion or prescribed numerical value, corresponding to 律.	比率、定數	n	
+920	率	srut	srut	follow; lead; generally	To follow a course or lead others. Also usually or for the most part, and in 率爾, hastily.	遵循、順著、率領；大都；率爾，急遽貌	v/adv/adj	
+921	參	tsʰrum	crum	uneven; irregular	In 參差, uneven in length or height, as of the water plants in the Odes.	「參差」，長短不齊	adj	
+922	參	srum	srum	Shen mansion; personal name	The lunar mansion Shen, or the personal name in 曾參.	參宿；曾參之名	pn	
+923	參	tsʰˤuːm	cuum	participate; verify; three	To take part, check against other evidence or stand alongside others as a third. Also the numeral three.	參與、參驗、並立；數目三	v/num	
+924	隸	ə.rˤeːs	y.rees	bondservant; put to service	An enslaved person or servant, to put someone to work, or service performed under obligation.	奴隸、奴僕；役使、役事	n/v	
+925	代	lˤəːks	lyyks	replace; generation; Dai	To substitute or succeed in turn. Also a generation, a dynasty or the state of Dai.	代替、更迭、世代、朝代；代國	v/n/pn	
+926	遇	ŋros	ngros	meet; treat; circumstances	To encounter, treat someone in a particular way, or the circumstances that befall a person.	相遇、遇到、對待；際遇	v/n	
+927	遇	ŋoŋ	ngong	place name in early histories	The second graph in the place name 曲遇, with a distinct toponymic reading.	曲遇，地名	pn	
+928	薄	bˤaːk	baak	thin; slight; approach	To reduce, despise or draw near, as at dusk. Also thin, frivolous or a particle in 薄言.	減損、輕視、迫近；單薄、輕浮；語助詞	v/adj/part	
+929	靈	rˤeːŋ	reeng	spirit; medium; Ling	A deity, supernatural being, soul or ritual medium. Also the posthumous epithet Ling.	神靈、鬼怪、魂靈、巫師；諡號	n/pn	
+930	胥	sa	sa	mutually; all; inspect	Reciprocally or all together, to examine, or a surname.	互相、皆；察看；姓氏	adv/v/pn	
+931	胥	sax	sax	minor clerk; talented	A subordinate clerk, or endowed with intelligence and ability.	小吏；有才智	n/adj	
+932	妾	tsʰap	cap	concubine; bondwoman; humble self-reference	A secondary consort, a female slave or a woman's humble way of referring to herself.	妾室、女奴；女子謙稱自己	n/pron	
+933	維	wi	wi	indeed; because of; and	Introduces an assertion or expresses identity, cause or coordination, corresponding to 乃, 是, 由於 or 與.	乃、是、由於、與、和	part/v/prep/conj	
+934	苟	kˤoːx	koox	if; carelessly; for now	Introduces a condition, conjecture or wish. Also heedless, provisionally or with reluctance.	如果、或許、但願；草率、暫且、勉強	conj/adv/adj	
+935	空	kʰˤoːŋ	khoong	empty; sky; office title	Empty or hollow, the sky, or part of the official title 司空.	空虛、天空；司空，官名	adj/n	
+936	空	kʰˤoːŋs	khoongs	vacant; destitute	Unfilled or lacking resources, especially in 屢空, repeatedly reduced to want.	空缺、窮困	adj/n	
+937	審	stəmb	stymb	examine closely; prudent; true	Detailed, cautious or true. To scrutinize, ascertain or know for certain.	詳細、慎重、真實；細察、察知、知曉	adj/v	
+938	犯	bamb	bamb	assail; violate; offend	To attack or invade, break through an encirclement, cause injury, transgress or affront.	進攻、侵犯、突圍、傷害、觸犯、冒犯	v	
+939	顯	χeːnd	heend	bright; manifest; illustrious	Luminous, visible or eminent in rank. To reveal or bring to prominence.	光明、明顯、顯赫、高貴；顯示、顯揚	adj/v	
+940	虎	χaːx	haax	tiger	The tiger, a large striped feline.	虎，猛獸名	n	
+941	達	lˤaːt	laat	reach; attain prominence; understand	To pass through or reach a goal, rise to eminence or understand thoroughly.	通達、到達、顯達、通曉	v	
+942	達	tʰˤaːt	thaat	moving briskly to and fro	In 挑達, describes light, quick movement back and forth.	「挑達」，往來輕快貌	adj	
+943	體	hrˤiːç	hriix	body; limb; whole	The body or its limbs, the main part or entirety of something, its form or a physical object.	身體、肢體、主體、整體、形體、物體	n	
+944	遺	lui	lui	lose; forget; leave behind	To mislay, forget, leave as a remainder or abandon.	遺失、遺忘、遺留、遺棄	v	
+945	遺	luiç	luix	following in succession	Reduplicated as 遺遺 for people or things moving one after another.	「遺遺」，相隨而行貌	adj	
+946	遺	luis	luis	give; send a gift	To present or send something to a recipient, as in 遺之粟.	贈送、給予	v	
+947	圖	dˤaː	daa	plan; picture; map	To devise a plan or seek an end. Also a drawing or geographical map.	圖謀、謀劃、謀求；圖畫、地圖	v/n	
+948	圖	dˤaːs	daas	intention; scheme	An intended end or a scheme devised to attain it.	意圖、計策	n	Evidence for a distinct departing-tone reading is still needed.
+949	諫	kˤraːns	kraans	remonstrate; supervise; rectify	To advise against a course of action, oversee, correct or try to reverse a decision.	諫諍、規勸、監察、匡正、挽回	v	
+950	奚	gˤeː	gee	bondservant; what; why	A category of enslaved servant. Also an interrogative pronoun asking what or why.	奴僕的一種；什麼、為何	n/pron	
+951	類	ruts	ruts	kind; principle; resemble	A category or kin group, a rule or rationale, outward appearance or image, or to resemble.	種類、族類、法則、事理、形貌、形象；相似	n/v	
+952	宣	sxʷar	sxwar	proclaim; widespread; Xuan	Pervasive, broad or great. To announce, spread or make clear. Also the posthumous epithet Xuan.	普遍、廣大；宣布、宣揚、彰明；諡號	adj/v/pn	
+953	寒	gˤaːn	gaan	cold; cold season; Han	Cold weather or the season of cold, to cool down, or the name of the polity associated with 寒浞.	寒冷、寒季、冷卻；寒浞所屬的寒國	adj/n/v/pn	
+954	約	qeuk	qeuk	concise; bind; agree	Simple or concise, in straitened circumstances, to restrain, tie or agree. Also a binding cord or a compact.	簡約、窮困；約束、纏束、約定；繩索、盟約	adj/v/n	
+955	約	qeuks	qeuks	covenant; pledged words	An agreement sworn between parties or the specific words pledged in making it.	盟約、約定之言	n	
+956	微	məi	myi	minute; subtle; were it not for	To hide, subtle or profound, small, few or declining. Introduces a negative counterfactual condition. Also in 微子, title of the lord of Wei.	隱藏、精微、細小、衰弱；若非；微子之「微」	v/adj/conj/pn	
+957	羊	jaŋ	jang	sheep or goat; wander	A sheep or goat. In 相羊, to wander at leisure. Also in the place name 羊角 and the lineage name 羊舌 in Jin.	羊類；相羊，徘徊；羊角為地名，羊舌為氏名	n/v/pn	
+958	殷	ʔən	yn	Yin dynasty; abundant; well balanced	The Yin dynasty or state, great in scale or numbers, or properly balanced.	殷朝、盛大、眾多、中正	pn/adj	
+959	殷	ʔənd	ynd	rumble of thunder	Imitates the rolling sound of thunder, as in 殷其雷.	雷聲隆隆	onom	
+960	殷	ʔˤɹəːn	vryyn	dark red	A red so deep that it approaches black, as in 朱殷.	深紅近黑、赤黑色	adj	
+961	畜	çuks	shuks	livestock; domestic animals	Birds and beasts kept and reared by people.	家養的禽獸	n	
+962	畜	çuk	shuk	rear; nourish; shelter	To raise or feed, receive into one's care or give shelter.	畜養、養育、容納、收容	v	
+963	畜	tʰruk	thruk	accumulate; restrain	To store up or hold back, as in the hexagram names 小畜 and 大畜.	蓄積、制止；用於小畜、大畜卦名	v	
+964	虞	ŋwa	ngwa	warden; funeral rite; Yu	A warden of hills and marshes, a rite after burial, a danger, or to anticipate. Also the Youyu lineage, the state or surname Yu, and part of 鮮虞.	山澤之官、虞祭、憂患、料度；有虞氏、虞國、姓、鮮虞	n/v/pn	
+965	虞	ŋwas	ngwas	foresee; be apprehensive	A reading in the Odes for anticipating or worrying about an event, as in 不虞.	料想、憂慮（詩讀）	v	
+966	語	ŋax	ngax	speak; words; proverb	To speak or discuss. Also an utterance, speech or a proverbial saying.	說話、談論、言語、諺語	v/n	
+967	語	ŋas	ngas	tell; inform	To convey information to a particular addressee, as in 吾語女.	告訴、告知某人	v	
+968	光	kwˤaːŋ	kwaang	light; radiance; glorify	Light, brilliance or a lively expression, bright or smooth, or to make illustrious. Also a personal name.	光線、光明、神采、光滑；發揚、使顯耀；人名	n/adj/v/pn	
+969	寧	nˤeːŋ	neeng	peaceful; visit one's parents	At peace or settled. In 歸寧, of a married woman, to visit her parents in her natal home.	安寧、安定；歸寧，回娘家省親	adj/v	
+970	寧	nˤeːŋs	neengs	could it be; would rather	Marks surprise, a conclusion or a rhetorical question, or expresses preference for one alternative.	竟、乃、豈、難道；寧可、寧願	adv/aux	
+971	擇	lə.rˤaːk	ly.raak	choose; distinguish; reject	To select among alternatives, tell apart or turn down.	挑選、區別、拒絕	v	
+972	職	tək	tyk	office; duty; function	An official post and its duties, to take charge or hold office, or the function or effect of something.	職務、職位、職責；主管、任職；功能、效用	n/v	
+973	旅	rax	rax	military unit; traveler; numerous	A military unit, an office, a guest or traveler, or a rite for mountains and rivers. Also to arrange in rows, numerous or together. Occurs in the personal name 楚子旅.	軍制單位、官名、賓旅、山川祭；眾多、一同、陳列；人名	n/adj/adv/v/pn	
+974	州	tu	tu	household unit; territorial division	A group of households or a district, including territory beyond two hundred li from the royal domain. Also in personal names and in the place name 州來.	編戶單位、行政區、畿外之地；人名及州來等地名用字	n/pn	
+975	簋	krux	krux	ritual grain vessel	A ritual serving vessel for grain, used in offerings and formal meals.	盛放穀物的禮器	n	
+976	莒	krax	krax	state or town of Ju	A regional state under the Zhou, also a town name in the Spring and Autumn period.	周代諸侯國莒；春秋邑名	pn	
+977	狀	dzraŋs	dzrangs	form; circumstances; supporting signs	Shape, appearance, circumstances or grounds for an event. Also to have a factual basis or be indicated by observable signs.	形態、容貌、情狀、情由；有實據或跡象	n/v	
+978	果	kˤoːiç	kooix	fruit; indeed; resolute	The fruit of a plant, indeed or in the end, or bold and decisive in action.	果實；果然、終究；果敢、果斷	n/adv/adj	
+979	果	kˤroːi	krooi	attend upon; serve	Written for 婐, to wait on someone personally, under the interpretation of 二女果 in the Mencius.	通「婐」，親自侍奉、侍候	v	
+980	紀	kəx	kyx	thread end; order; rule	The end of a silk thread, to sort loose threads, an organizing principle or rule, or the Jiang-surnamed state of Ji.	絲緒、整理散絲；綱領、法則；姜姓紀國	n/v/pn	
+981	鼎	tˤeːŋg	teengg	cooking vessel; hexagram	A ding vessel for cooking or holding cooked sacrificial meat, also the name of a hexagram in the Changes.	烹煮或盛熟牲的鼎；卦名	n/pn	
+982	產	sə.ŋrand	sy.ngrand	give birth; produce; livelihood	To raise, be born, come into being or arise. Also produce, a livelihood or occupation. In 子產, part of the courtesy name of Gongsun Qiao of Zheng.	養育、出生、產生、物產、生業；子產為鄭公孫僑之字	v/n/pn	
+983	到	tˤaːus	taaus	arrive; reach; deceive	To come to or reach a destination, or to deceive someone.	來到、到達、欺騙	v	
+984	卑	pe	pe	low; humble; despise	Low in height or rank, of humble condition, or to regard as beneath oneself.	低矮、低下、卑賤；輕視、賤視	adj/v	
+985	盛	deŋ	deng	fill a vessel; contain	To put something in a vessel or have room to hold it.	盛放、裝入器中、容納	v	
+986	盛	deŋs	dengs	flourishing; plentiful; splendid	Great in scale, prosperous or abundant, or formal and splendid, as of ceremonial dress.	盛大、興盛、豐盛、隆重	adj	
+987	貧	brən	bryn	poor; impoverished	Lacking money or material possessions.	缺少財物、貧困	adj	
+988	林	rəm	rym	grove; countryside; numerous	A stand of trees or bamboo, the open country, or numerous. Also an element in personal names.	樹林、竹林、野外；眾多貌；人名用字	n/adj/pn	
+989	友	wəx	wyx	friend; befriend	A companion of shared interests, to show mutual affection or form a friendship.	志趣相投的朋友；親愛、結交	n/v	
+990	承	dəŋ	dyng	receive; undertake; obey	To hold up respectfully, receive, take responsibility, comply with or flatter.	奉持、接受、承擔、順從、奉承	v	
+991	假	ə.kˤraːx	y.kraax	borrow; false; provisionally	To borrow, lend or rely on something. Also false or inauthentic, or temporarily and provisionally.	借用、借給、憑藉；虛假、暫且	v/adj/adv	
+992	假	kˤraːs	kraas	leave of absence	A period of authorized release from duties, or to take such leave.	假期、休假	n/v	
+993	假	gˤraːs	graas	fine; excellent	Written for 嘉, expressing approval of something fine or good.	通「嘉」，美好	adj	
+994	假	kˤraːk	kraak	arrive; reach	Written for 格, to come to or reach a place.	通「格」，至、到	v	
+995	建	kars	kars	establish; erect; proclaim	To found, set upright or make public. Also an element in personal names such as 屈建.	建立、創立、豎起、公布；人名用字	v/pn	
+996	云	wən	wyn	say; thus; final particle	To circle, turn back, return in allegiance or speak. Also 'thus', or a closing particle in 云爾 and 云乎.	周旋、回旋、歸附；說、如此；句末語氣詞	v/adv/part	
+997	奪	lˤoːts	loots	locality in the Book of Rites	A place named in the account of Duke Zhuang of Qi and the state of Ju in the Tan Gong chapter of the Book of Rites.	地名，見《禮記·檀弓下》	pn	
+998	奪	ə.lˤoːt	y.loot	seize; alter; deprive	To take by force, change a person's resolve or strip someone of a possession or privilege.	強取、奪走、改變、削奪	v	
+999	懷	gˤruːi	gruui	cherish; bosom; embrace	To miss, remain attached to, treasure, contain or surround. The breast or space within one's arms. Also a posthumous epithet.	思念、留戀、愛惜、包容、包圍；胸前、懷中；諡號	v/n/pn	
+1000	修	sliu	sliu	adorn; repair; put into practice	To embellish or mend, study or cultivate a quality, or engage in and carry out a practice.	修飾、修理、學習、培養、實行、從事	v	

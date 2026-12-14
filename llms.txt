@@ -1,0 +1,58 @@
+# Ngraax (雅言, ŋˤraːx) · Spoken Old Chinese
+
+> 雅言（Ngraax）· 上古漢語口語復興（兩周之際）. Historically constrained, speakable Old Chinese (~Western–Eastern Zhou), co-developed under JykGuum.
+
+## Core Overview
+- **Positioning**: Not an arbitrary conlang or invented smoothing. Every reading is strictly anchored in primary philological evidence (pre-Qin rhymes, phonetic series, excavated manuscripts, Han glosses, and Qieyun correspondences), on equal footing with mainstream reconstructions.
+- **Chronological Default**: Each entry targets its earliest evidence-backed stage (roughly centered around the Western–Eastern Zhou transition, with earlier items traced to Western Zhou and later words anchored in Eastern Zhou), unified into a single practical default compromise for reading pre-Qin texts aloud and communicating. An experimental, hypothetical 3-stage sound-shift demo is provided separately for illustration only.
+- **Empirical Benchmarks**: Across five compared Old Chinese systems on internal quantitative evaluations documented in the working papers, Ngraax reduces weighted articulatory transition cost by roughly 42%–54% and degraded compound ambiguity by 2.6×–5.3× (backed by 30 English working papers; standalone benchmark verification scripts scheduled for upcoming release).
+- **Scale (Rev 7)**: 5,426 unique characters, 6,709 audited readings, 3,615 unique vocabulary entries (3,769 vocabulary rows), Rime three-stage input method, and 30 English working papers. Ongoing blind statistical audit (n = 180) reports 0/180 hard phonological errors (95% Wilson CI upper bound: 2.1%).
+- **Authorship & License**: Co-developed under JykGuum by two collaborators from completely different cultures and continents (one bringing a deep background in Old Chinese paleography and classical texts). MIT License.
+- **Source Code**: https://github.com/JykGuum/Ngraax-Old-Chinese
+- **Hugging Face Dataset**: https://huggingface.co/datasets/JykGuum/ngraax-old-chinese
+- **Kaggle Dataset**: https://www.kaggle.com/datasets/jykguum/ngraax-spoken-old-chinese-dataset
+
+## Core Pages & Open Data Files
+- [Home](https://ngraax.org/): Quick first-sentence introduction and portal to core Ngraax tools (~Western–Eastern Zhou default).
+- [1-Page Starter Card](https://ngraax.org/starter_card.html): Offline printable A4 quick-reference card covering key spelling and pronunciation cues.
+- [Learn Ngraax (Dual-Layer Pronunciation Guide)](https://ngraax.org/learn.html): Dual-layer (Beginner / Dual / Scholar) guide to vowels, voicing, laterals, 273 presyllables, toneless codas, live -s derivation, and annotated classical readings.
+- [Old Chinese Classics (36 Annotated Texts)](https://ngraax.org/classics/index.html): 36 static pre-Qin poetry and prose pages (Shijing, Chuci, Laozi, Lunyu, Mengzi, Daxue, Zhuangzi) with character-by-character Ngraax IPA, spelling, and reading notes.
+- [Seal Card Studio](https://ngraax.org/ngraax_seal_card.html): Offline bilingual poetry and seal card generator with Rev 7 readings, optional local ancient-script font hooks, and PNG export.
+- [Full Dictionary](https://ngraax.org/dictionary.html): Search 5,426 characters (6,709 readings) and 3,615 unique vocabulary entries across Traditional/Simplified Chinese, English glosses, and Ngraax spelling.
+- [Core 1,000 Readings English Gloss Table (TSV)](https://ngraax.org/data/ngraax_core1000_en_gloss.tsv): Tab-separated English gloss data for 1,000 core Rev 7 readings.
+- [Working Papers Index](https://ngraax.org/papers.html): Interactive index and full text of all 30 English working papers on Old Chinese phonology and empirical benchmarks.
+- [Rime Input Method](https://ngraax.org/ime.html): Download, setup guide, and root Plum recipe (`ngraax.recipe.yaml` + 5 root `.yaml` files) for the Rev 7 Rime schema (Windows, macOS, Linux, Android, iOS).
+- [Vertical ’Phags-pa](https://ngraax.org/phagspa.html): Experimental vertical right-to-left ’Phags-pa script specimens.
+- [Evolution Matrix (Experimental Reference)](https://ngraax.org/evolution.html): Experimental hypothetical 3-stage onset, division, and tonogenesis illustration down to Qieyun Middle Chinese.
+
+## Working Papers (30 Standalone English Monographs)
+- [NP-01: Why Our Rising Tone Ends in -x/-ç Instead of Stamping *-ʔ Everywhere](https://ngraax.org/papers/np-01.html) (Codas & Tonogenesis) — ≥20.5% text density · 163 RTR minimal pairs · Western Zhou OR 3.13 → 2.73 → 1.33
+- [NP-02: Post-Nasal Voiced Stops (-mb, -nd, -ŋg, -rd): Why -mp/-nt/-ŋk Broke in Fast Speech](https://ngraax.org/papers/np-02.html) (Codas & Tonogenesis) — 448 rows (-nd 198 · -ŋg 146 · -mb 87 · -rd 17) · 69 A-class RTR nasal pairs
+- [NP-03: Type A Isn't Length vs. Pharyngealization — Real Register Languages Use Both](https://ngraax.org/papers/np-03.html) (A/B & Vowels) — 98.6% A no-r → Div I/IV · 72.9% A with-r → Div II · 99.6% B no-r → Div III
+- [NP-04: Why Type-A Syllables Never Get Uvular Stops (q / qʰ)](https://ngraax.org/papers/np-04.html) (Onsets & Clusters) — 182/182 = 100% MC 影曉匣 · Zero kˤ/q collisions
+- [NP-05: Stop Teleporting lə.r- Straight Into dr-: The Missing [ɭ] Bridge (59 Rows)](https://ngraax.org/papers/np-05.html) (Onsets & Clusters) — 59/59 = 100% MC 澄 (治, 陳, 除, 澤, 蟲)
+- [NP-06: The Nasal Twin: How nə.r- Compresses Into Retroflex ɳ (21 Rows)](https://ngraax.org/papers/np-06.html) (Onsets & Clusters) — 18/18 = 100% MC 娘 (女, 尼, 匿, 鐃)
+- [NP-07: Cutting Visual Clutter: Why tɬ Is Spelled tl- Instead of tlh- (14 Rows)](https://ngraax.org/papers/np-07.html) (Onsets & Clusters) — 14/14 = 100% MC 徹 (徹, 逞, 暢, 抽, 諂)
+- [NP-08: Keeping the Voiceless Lateral ɬˤ Alive Through Zhou (70 Rows)](https://ngraax.org/papers/np-08.html) (Onsets & Clusters) — 70 Type-A ɬˤ rows · Explains 透母/書母 phonetic series
+- [NP-09: Swapping Out a Rare Pure Voiceless Trill: *r̥ → Pre-Aspirated hr / hrˤ](https://ngraax.org/papers/np-09.html) (Onsets & Clusters) — 8 core hr/hrˤ rows (體, 寵, 瘳, 敕…) · 0 added collisions
+- [NP-10: Why Real Languages Don't Cram *mdr- and *mg- Into One Tight Onset](https://ngraax.org/papers/np-10.html) (Onsets & Clusters) — 24 audited rows · 0 net homophone collisions
+- [NP-11: Why 舞 ('Dance') Is kə.max Instead of Tight *km-](https://ngraax.org/papers/np-11.html) (Onsets & Clusters) — 舞 kə.max · 儛 kə.max · Matches 2025 revision
+- [NP-12: Unpacking *hŋr- and *sŋr- on Everyday Words Like 所, 朔, and 產 (17 Rows)](https://ngraax.org/papers/np-12.html) (Onsets & Clusters) — 17 audited rows · Dual-track Early/Middle equivalence
+- [NP-13: Retiring Legacy Double-Fricative sx / sxʷ Onsets (21 Rows)](https://ngraax.org/papers/np-13.html) (Onsets & Clusters) — 21 audited rows · Clean alignment with uvular χ notation
+- [NP-14: One Symbol, One Gesture: Unifying ʔw → ɰʷ (vv-) and ɹ → r](https://ngraax.org/papers/np-14.html) (Onsets & Clusters) — Zero net collisions · Unified IPA-to-spelling pipeline
+- [NP-15: Why -x → -ʔ Never Crashed Into Departing Tone *-s](https://ngraax.org/papers/np-15.html) (Codas & Tonogenesis) — 99.0% Qieyun accuracy (1,511/1,526) · Dated Eastern Han -s proof
+- [NP-16: Cantonese Checked Stops Are Glottalized. That Doesn't Mean Western Zhou Stops Were.](https://ngraax.org/papers/np-16.html) (Codas & Tonogenesis) — 99.1% Qieyun accuracy (1,107/1,117) · Pure oral stops in Early Zhou
+- [NP-17: How Do You Pronounce a 'Long Schwa' (əː)? Stop Thinking of English.](https://ngraax.org/papers/np-17.html) (A/B & Vowels) — a 33.0% · ə 17.6% · e 14.5% · o 13.5% · u 12.8% · i 8.7%
+- [NP-18: Sound Changes Don't Check the Dynastic Calendar](https://ngraax.org/papers/np-18.html) (Methodology & Audits) — c. 10th–8th c. BCE · c. 8th–3rd c. BCE · c. 2nd c. BCE–2nd c. CE
+- [NP-19: Garbage Denominators, Garbage Statistics: Our Source Hierarchy](https://ngraax.org/papers/np-19.html) (Methodology & Audits) — Tier 1 Bronze/Bamboo > Early Poetry > Paleography > Han–Wei > Qieyun
+- [NP-20: Spreadsheet Symmetry Is Not Linguistic Simplicity](https://ngraax.org/papers/np-20.html) (Methodology & Audits) — 6,445 rows audited · 98.9% Qieyun accuracy · 0 unintended collisions
+- [NP-21: Keeping Real -s Morphology (Po-Du) Without Swallowing 86 False Pairs](https://ngraax.org/papers/np-21.html) (Codas & Tonogenesis) — 623 rows audited · 258 distinct contrasts · 14 dual-attested core anchors + 153 structured candidates · 86 false/variant pairs filtered
+- [NP-22: Can a Toneless Old Chinese Carry Enough Information? We Tested It Against 7 Languages](https://ngraax.org/papers/np-22.html) (Methodology & Audits) — 8 languages aligned on 883 verses · 15,558 syllables (1.00×) · 946 types @ 10k · H₀ = 8.183 bits/syl · 3.63% bigram ambiguity
+- [NP-23: 11 Old Chinese Systems on the Exact Same Analects: Who Can You Actually Read Aloud?](https://ngraax.org/papers/np-23.html) (Methodology & Audits) — 11 OC systems · 15,933 Analects tokens · 2,186 PHOIBLE languages · Ngraax #1 Pareto (avg rank 3.40) · 0.00% uncertain
+- [NP-25: Fact-Checking Our Own Rising-Tone Argument: 45 Papers on RTR, Creak, and Convergence](https://ngraax.org/papers/np-25.html) (Codas & Tonogenesis) — 45 citations · 32 cross-linguistic parallels · 1,209 shang readings (746 fricative / 463 stop) · 65.10% bare-deletion collision
+- [NP-26: We Fed Four Popular Old Chinese Tables Straight Into a Literal Speech Parser](https://ngraax.org/papers/np-26.html) (Methodology & Audits) — 4 systems · 15,933 Analects tokens · 8,264 matched junctions · 2,186 PHOIBLE languages · 964 shared graph types
+- [NP-27: Why Raw CCC+ Cluster Counts Lie: Weighted Junction Cost Across Five Systems](https://ngraax.org/papers/np-27.html) (Methodology & Audits) — 5 systems · 954 graphs · 13,182 tokens · 4,267 pair types · 8,248 junctions · 66.77/100 weighted cost
+- [NP-28: Grading All 267 of Our Own Presyllables — Only 11 Cleared Tier A](https://ngraax.org/papers/np-28.html) (Onsets & Clusters) — 267 readings (242 graphs) · Tier A 4.12% · Tier B 22.85% · Tier C 65.54% · Tier D 7.49% · 0 Analects mergers (drop D)
+- [NP-29: Why /dzr-/ Feels Ten Times Harder Than /tsr-/ and /sr-/ (And It's Not a 'Triple Aerodynamic Conflict')](https://ngraax.org/papers/np-29.html) (Onsets & Clusters) — 441 readings (372 graphs) · 44 /dzr-/ rows (39 graphs, 32 distinct IPAs) · Primary target [d͡zɹ]
+- [NP-30: Single-Cue Error Tolerance: Ngraax Scores Right Between Spanish and French (Grade: B)](https://ngraax.org/papers/np-30.html) (Methodology & Audits) — 7 living controls · 177,788 classical tokens · 30.12% token-weighted collision · 17.72% type-weighted · Rating B
+- [NP-30b: Re-Running NP-30 on 457,905 Characters of Shiji: Monosyllables Collide 31%, Compounds 0.87%](https://ngraax.org/papers/np-30b.html) (Methodology & Audits) — Shiji 112 chapters (457,905 chars, 99.59% cov.) · 26.94% strict collision · 0.87% polysyllabic collision · Rating B
