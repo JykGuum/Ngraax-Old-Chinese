@@ -1,0 +1,116 @@
+# Rime schema: Ngraax International (Old Chinese Rev.7 / v1.6)
+# encoding: utf-8
+schema:
+  schema_id: yayan_intl
+  name: Ngraax 雅言 (Intl)
+  version: "2026.12.15"
+  author:
+    - Tim (Ngraax Project)
+  description: |
+    Ngraax (雅言, Spoken Old Chinese, Rev.7 / v1.6) International Rime Input Method.
+    Type Old Chinese directly using Ngraax 3-stage spelling (5,426 chars / 6,709 readings),
+    or reverse-lookup exact Hanzi + Ngraax Rev.7 spelling + IPA (U+02E4 ˤ) via:
+      - Backtick ` or /py : Modern Mandarin Full Pinyin (e.g. `shui, `long, /pywang)
+      - /en               : English gloss keywords (e.g. /enwater, /enriver, /enhorse, /endragon, /enking)
+  dependencies:
+    - yayan
+    - yayan_pinyin
+    - yayan_en
+    - yayan_intl_note
+
+switches:
+  - name: ascii_mode
+    reset: 0
+    states: [ Ngraax, ASCII ]
+  - name: full_shape
+    states: [ Half, Full ]
+  - name: ascii_punct
+    states: [ "。，", ".," ]
+
+engine:
+  processors:
+    - ascii_composer
+    - recognizer
+    - key_binder
+    - speller
+    - punctuator
+    - selector
+    - navigator
+    - express_editor
+  segmentors:
+    - ascii_segmentor
+    - matcher
+    - affix_segmentor@yayan_pinyin
+    - affix_segmentor@yayan_pinyin_slash
+    - affix_segmentor@yayan_en
+    - abc_segmentor
+    - punct_segmentor
+    - fallback_segmentor
+  translators:
+    - punct_translator
+    - script_translator
+    - script_translator@yayan_pinyin
+    - script_translator@yayan_pinyin_slash
+    - table_translator@yayan_en
+  filters:
+    - reverse_lookup_filter@yayan_intl_reverse_lookup
+    - uniquifier
+
+speller:
+  alphabet: zyxwvutsrqponmlkjihgfedcba
+  delimiter: " '"
+
+translator:
+  dictionary: yayan
+  prism: yayan
+  spelling_hints: 8
+  enable_user_dict: true
+  enable_completion: true
+
+yayan_pinyin:
+  tag: yayan_pinyin
+  dictionary: yayan_pinyin
+  prism: yayan_pinyin
+  prefix: "`"
+  suffix: "'"
+  tips: "[Pinyin -> Ngraax]"
+  enable_user_dict: false
+  enable_completion: true
+
+yayan_pinyin_slash:
+  tag: yayan_pinyin_slash
+  dictionary: yayan_pinyin
+  prism: yayan_pinyin
+  prefix: "/py"
+  suffix: "'"
+  tips: "[Pinyin -> Ngraax]"
+  enable_user_dict: false
+  enable_completion: true
+
+yayan_en:
+  tag: yayan_en
+  dictionary: yayan_en
+  prefix: "/en"
+  suffix: "'"
+  tips: "[English -> Ngraax]"
+  enable_user_dict: false
+  enable_sentence: false
+  enable_completion: true
+
+yayan_intl_reverse_lookup:
+  tags: [ yayan_pinyin, yayan_pinyin_slash, yayan_en ]
+  overwrite_comment: true
+  dictionary: yayan_intl_note
+
+punctuator:
+  import_preset: default
+
+key_binder:
+  import_preset: default
+
+recognizer:
+  import_preset: default
+  patterns:
+    yayan_pinyin: "^`[a-z]*'?$"
+    yayan_pinyin_slash: "^/py[a-z]*'?$"
+    yayan_en: "^/en[a-z]*'?$"

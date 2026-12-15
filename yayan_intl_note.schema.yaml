@@ -1,0 +1,26 @@
+# Rime schema: Ngraax International reverse-lookup annotation helper
+# encoding: utf-8
+schema:
+  schema_id: yayan_intl_note
+  name: Ngraax Reverse Lookup Notes (Spelling + IPA)
+  version: "2026.12.15"
+  description: Internal annotation table displaying Ngraax Rev.7 spelling and IPA (U+02E4 ˤ).
+
+engine:
+  processors:
+    - ascii_composer
+    - speller
+    - selector
+    - navigator
+    - express_editor
+  segmentors:
+    - abc_segmentor
+    - fallback_segmentor
+  translators:
+    - script_translator
+
+speller:
+  alphabet: zyxwvutsrqponmlkjihgfedcba
+
+translator:
+  dictionary: yayan_intl_note

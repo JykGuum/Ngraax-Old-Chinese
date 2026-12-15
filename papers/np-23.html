@@ -36,7 +36,7 @@
   "url": "https://ngraax.org/papers/np-23.html",
   "mainEntityOfPage": "https://ngraax.org/papers/np-23.html",
   "image": "https://ngraax.org/social-preview.png",
-  "dateModified": "2026-12-14",
+  "dateModified": "2026-12-15",
   "articleSection": "Methodology & Audits",
   "about": [
     "Old Chinese",
@@ -94,10 +94,11 @@
       <a class="nav-item" href="../index.html">Home</a>
       <a class="nav-item" href="../learn.html">Learn</a>
       <a class="nav-item" href="../classics/index.html">Classics</a>
-      <a class="nav-item" href="../dictionary.html">Dictionary</a>
+      <a class="nav-item" href="../starter_card.html">Starter Card</a>
       <a class="nav-item" href="../ngraax_seal_card.html">Seal Card</a>
-      <a class="nav-item active" href="../papers.html">Papers</a>
+      <a class="nav-item" href="../dictionary.html">Dictionary</a>
       <a class="nav-item" href="../ime.html">IME</a>
+      <a class="nav-item active" href="../papers.html">Papers</a>
       <a class="nav-item" href="../phagspa.html">’Phags-pa</a>
     </div></div>
   </div>
@@ -115,11 +116,11 @@
 <main class="light-sec" style="padding:32px 0 56px;">
   <div class="sp-wrap">
     <article class="sp-article">
-      <div class="sp-metrics"><strong>Key metrics:</strong> 11 OC systems · 15,933 Analects tokens · 2,186 PHOIBLE languages · Ngraax #1 Pareto (avg rank 3.40) · 0.00% uncertain</div>
+      <div class="sp-metrics"><strong>Key metrics:</strong> 11 OC configurations (6 Layer-1 non-dominated) · 15,933 Analects tokens · 2,186 PHOIBLE languages · Ngraax #1 on 5-axis Pareto Layer 1 (avg rank 3.40) · U = 0.00% (reported separately)</div>
 
       <section class="sp-sec">
         <div class="paper-sec-lbl">The Setup</div>
-        <p class="paper-p">Put eleven Old Chinese systems side by side on the Kyoto UD Analects (r2.19; 15,933 character tokens, 1,355 graphs) and benchmark their consonant inventories against PHOIBLE 2.0 (2,186 languages; P5–P95 = 12–40 consonants). On the 14,300-token core readable intersection (B_read), Ngraax Stage 1 posts 0.00% uncertain notation, 14.99% single-character ambiguity (PBOC: 25.33%, Zhengzhang: 25.24%, Pan 2024: 23.66%), 3.41% pair ambiguity, and 10.29% onset-internal SSP violations (1.54% all-token; Baxter–Sagart B hits 25.71%, Pan 2024 hits 41.11%). Across all 11 systems on the 13,397-token ranking overlap (B_read_rank), Ngraax Stage 1 takes #1 (Pareto Layer 1, average rank 3.40) under vowel-hosted RTR (36 consonants).</p>
+        <p class="paper-p">Put eleven Old Chinese systems side by side on the Kyoto UD Analects (r2.19; 15,933 character tokens, 1,355 graphs) and benchmark their consonant inventories against PHOIBLE 2.0 (2,186 languages; P5–P95 = 12–40 consonants). On the 14,300-token core readable intersection (B_read), Ngraax Stage 1 posts 0.00% uncertain notation, 14.99% single-character ambiguity (Baseline OC: 25.33%, Zhengzhang: 25.24%, Pan 2024: 23.66%), 3.41% pair ambiguity, and 10.29% onset-internal SSP violations (1.54% all-token; Baxter–Sagart B hits 25.71%, Pan 2024 hits 41.11%). Across all 11 configurations on the 13,397-token ranking overlap (B_read_rank), 6 systems are Pareto Layer-1 non-dominated on the 5-axis vector (PHOIBLE inventory distance D, cross-boundary 3C+ rate, all-token SSP violation rate, single-character ambiguity, and adjacent word-pair ambiguity; uncertain-segment rate U = 0.00% is reported separately), with Ngraax Stage 1 taking #1 by average rank (3.40) under vowel-hosted RTR (36 consonants).</p>
       </section>
       
       <section class="sp-sec">
@@ -128,7 +129,7 @@
           <table class="paper-tbl">
             <thead><tr><th>System (B_read: 14,300 tokens)</th><th>Syllables</th><th>CCC+ Boundary</th><th>Onset SSP</th><th>Char Amb / Pair Amb</th><th>Uncertain</th></tr></thead>
             <tbody>
-              <tr><td>Ngraax Stage 1 (36 C)</td><td>14,993</td><td>21.76%</td><td>10.29%</td><td>14.99% / 3.41%</td><td>0.00%</td></tr><tr><td>Ngraax Stage 2 (105 fused)</td><td>14,867</td><td>21.98%</td><td>9.96%</td><td>14.99% / 3.41%</td><td>0.00%</td></tr><tr><td>PBOC (2026-11-21, 29 C)</td><td>14,431</td><td>18.91%</td><td>9.64%</td><td>25.33% / 4.28%</td><td>0.85%</td></tr><tr><td>Baxter–Sagart 2014 B (readable)</td><td>15,656</td><td>27.67%</td><td>25.71%</td><td>12.50% / 3.18%</td><td>62.45% (raw A)</td></tr><tr><td>Zhengzhang Shangfang</td><td>14,300</td><td>43.86%</td><td>3.90% (49.4% hard)</td><td>25.24% / 6.28%</td><td>0.00%</td></tr><tr><td>Pan Wuyun 2024 (75–100 C)</td><td>14,300</td><td>34.09%</td><td>41.11%</td><td>23.66% / 5.62%</td><td>0.00%</td></tr>
+              <tr><td>Ngraax Stage 1 (36 C)</td><td>14,993</td><td>21.76%</td><td>10.29%</td><td>14.99% / 3.41%</td><td>0.00%</td></tr><tr><td>Ngraax Stage 2 (105 fused)</td><td>14,867</td><td>21.98%</td><td>9.96%</td><td>14.99% / 3.41%</td><td>0.00%</td></tr><tr><td>Baseline OC (2026-11-21, 29 C)</td><td>14,431</td><td>18.91%</td><td>9.64%</td><td>25.33% / 4.28%</td><td>0.85%</td></tr><tr><td>Baxter–Sagart 2014 B (readable)</td><td>15,656</td><td>27.67%</td><td>25.71%</td><td>12.50% / 3.18%</td><td>62.45% (raw A)</td></tr><tr><td>Zhengzhang Shangfang</td><td>14,300</td><td>43.86%</td><td>3.90% (49.4% hard)</td><td>25.24% / 6.28%</td><td>0.00%</td></tr><tr><td>Pan Wuyun 2024 (75–100 C)</td><td>14,300</td><td>34.09%</td><td>41.11%</td><td>23.66% / 5.62%</td><td>0.00%</td></tr>
             </tbody>
           </table>
         </div>
@@ -136,16 +137,16 @@
       <section class="sp-sec">
         <div class="paper-sec-lbl">How It Actually Works</div>
         <p class="paper-p">The biggest divide is simply whether a table gives you something pronounceable on every character. Academic comparative notations do a different job: raw Baxter–Sagart A leaves 62.45% of Analects tokens carrying brackets or undetermined segments, shrinking the strictly readable overlap to 5,606 tokens. Ngraax commits to a directly speakable form on 99.87% of tokens with zero placeholder marks.</p>
-        <p class="paper-p">Every speakable system trades something off. Compared with PBOC, Ngraax eats +2.85 percentage points more cross-boundary CCC+ clusters (21.76% vs. 18.91%) and buys more than 10 percentage points less single-character ambiguity (14.99% vs. 25.33%). On the heavy-cluster end, it steers well clear of Zhengzhang (43.86% CCC+) and Pan 2024 (41.11% SSP, 75–100 consonants).</p>
+        <p class="paper-p">Every speakable system trades something off. Compared with Baseline OC, Ngraax eats +2.85 percentage points more cross-boundary CCC+ clusters (21.76% vs. 18.91%) and buys more than 10 percentage points less single-character ambiguity (14.99% vs. 25.33%). On the heavy-cluster end, it steers well clear of Zhengzhang (43.86% CCC+) and Pan 2024 (41.11% SSP, 75–100 consonants).</p>
         <p class="paper-p">Switching on Ngraax&#x27;s Stage 2 Spring-and-Autumn fusions (105 lexicon rows: 59 lə.r→ɭ, 23 nə.r→ɳ, and 23 documented fusions) trims 126 running syllables off the Analects and edges onset SSP down from 10.29% to 9.96%, with zero bump in character or pair ambiguity.</p>
       </section>
 
       <section class="sp-sec">
         <div class="paper-sec-lbl">Pushback &amp; Limits</div>
-        <p class="paper-p">Wait: doesn&#x27;t parking pharyngealization (ˤ) on vowels instead of consonants game the consonant count down? We scored both ways so nobody has to guess. Vowel-hosted RTR puts Ngraax at 36 consonants (inside PHOIBLE&#x27;s 12–40 P5–P95 band) and #1 overall (average rank 3.40). Flip ˤ onto the consonants (59 C) and Ngraax moves from #1 to #2 across all 11 systems.</p>
+        <p class="paper-p">Wait: doesn&#x27;t parking pharyngealization (ˤ) on vowels instead of consonants game the consonant count down? We scored both ways so nobody has to guess. Vowel-hosted RTR puts Ngraax at 36 consonants (inside PHOIBLE&#x27;s 12–40 P5–P95 band) and #1 overall (average rank 3.40). Flip ˤ onto the consonants (59 C) and Ngraax moves from #1 to #2 across all 11 configurations.</p>
       </section>
 
-      <div class="paper-ruling"><strong>Where Ngraax lands: </strong>On identical Analects prose, Ngraax lands on the Pareto front between direct readability, cross-linguistic inventory size, and low running-text ambiguity.</div>
+      <div class="paper-ruling"><strong>Where Ngraax lands: </strong>On identical Analects prose across 11 configurations (6 Layer-1 non-dominated), Ngraax sits at #1 on the 5-axis Pareto front (D, cross-boundary 3C+, all-token SSP violation, single-character ambiguity, and adjacent word-pair ambiguity; avg rank 3.40), while reporting uncertain-segment rate U = 0.00% separately.</div>
 
       <div class="sp-cta">
         <a class="sp-btn sp-btn-pri" href="../dictionary.html">Search the Dictionary (6,709 Readings)</a>
@@ -164,7 +165,7 @@
 <footer class="footer">
   <div class="wrap footer-inner">
     <div><strong>NGRAAX</strong> — Old Chinese Working Papers (NP-23)</div>
-    <div><a href="../papers.html" style="color:var(--gold);text-decoration:none;">All 30 Notes</a> · <a href="../evolution.html" style="color:var(--text-on-dark-muted);text-decoration:none;border-bottom:1px dotted rgba(255,255,255,0.28);">Evolution Matrix (experimental)</a> · <a href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;">GitHub</a></div>
+    <div><a href="../papers.html" style="color:var(--gold);text-decoration:none;">All 30 Notes</a> · <a href="../evolution.html" style="color:var(--text-on-dark-muted);text-decoration:none;border-bottom:1px dotted rgba(255,255,255,0.28);">Evolution Matrix (experimental)</a> · <a href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;">GitHub</a> · <a href="https://bsky.app/profile/ngraax.org" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;">Bluesky</a> · <a href="https://www.youtube.com/@JykGuum" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;">YouTube</a> · <a href="https://ko-fi.com/ngraax" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;">Ko-fi</a> · <a href="https://doi.org/10.5281/zenodo.25197275" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;">DOI: 10.5281/zenodo.25197275</a></div>
   </div>
 </footer>
 </body>

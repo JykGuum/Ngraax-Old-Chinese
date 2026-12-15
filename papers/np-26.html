@@ -8,12 +8,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css">
-<meta name="description" content="NP-26 (Methodology &amp; Audits): PBOC, Pan 2024, Jin 2023, and msoegDK at 4.5 syllables/second on the Kyoto Analects">
+<meta name="description" content="NP-26 (Methodology &amp; Audits): Baseline OC, Pan 2024, Jin 2023, and msoegDK at 4.5 syllables/second on the Kyoto Analects">
 <link rel="canonical" href="https://ngraax.org/papers/np-26.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Ngraax (雅言) · Spoken Old Chinese">
 <meta property="og:title" content="NP-26: We Fed Four Popular Old Chinese Tables Straight Into a Literal Speech Parser">
-<meta property="og:description" content="NP-26 (Methodology &amp; Audits): PBOC, Pan 2024, Jin 2023, and msoegDK at 4.5 syllables/second on the Kyoto Analects">
+<meta property="og:description" content="NP-26 (Methodology &amp; Audits): Baseline OC, Pan 2024, Jin 2023, and msoegDK at 4.5 syllables/second on the Kyoto Analects">
 <meta property="og:url" content="https://ngraax.org/papers/np-26.html">
 <meta property="og:image" content="https://ngraax.org/social-preview.png">
 <meta property="og:image:width" content="1280">
@@ -21,7 +21,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://ngraax.org/social-preview.png">
 <meta name="twitter:title" content="NP-26: We Fed Four Popular Old Chinese Tables Straight Into a Literal Speech Parser">
-<meta name="twitter:description" content="NP-26 (Methodology &amp; Audits): PBOC, Pan 2024, Jin 2023, and msoegDK at 4.5 syllables/second on the Kyoto Analects">
+<meta name="twitter:description" content="NP-26 (Methodology &amp; Audits): Baseline OC, Pan 2024, Jin 2023, and msoegDK at 4.5 syllables/second on the Kyoto Analects">
 <link rel="icon" type="image/png" href="../favicon.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <script type="application/ld+json">
@@ -30,8 +30,8 @@
   "@type": "ScholarlyArticle",
   "identifier": "NP-26",
   "headline": "We Fed Four Popular Old Chinese Tables Straight Into a Literal Speech Parser",
-  "alternativeHeadline": "PBOC, Pan 2024, Jin 2023, and msoegDK at 4.5 syllables/second on the Kyoto Analects",
-  "description": "NP-26 (Methodology & Audits): PBOC, Pan 2024, Jin 2023, and msoegDK at 4.5 syllables/second on the Kyoto Analects",
+  "alternativeHeadline": "Baseline OC, Pan 2024, Jin 2023, and msoegDK at 4.5 syllables/second on the Kyoto Analects",
+  "description": "NP-26 (Methodology & Audits): Baseline OC, Pan 2024, Jin 2023, and msoegDK at 4.5 syllables/second on the Kyoto Analects",
   "inLanguage": "en",
   "url": "https://ngraax.org/papers/np-26.html",
   "mainEntityOfPage": "https://ngraax.org/papers/np-26.html",
@@ -94,10 +94,11 @@
       <a class="nav-item" href="../index.html">Home</a>
       <a class="nav-item" href="../learn.html">Learn</a>
       <a class="nav-item" href="../classics/index.html">Classics</a>
-      <a class="nav-item" href="../dictionary.html">Dictionary</a>
+      <a class="nav-item" href="../starter_card.html">Starter Card</a>
       <a class="nav-item" href="../ngraax_seal_card.html">Seal Card</a>
-      <a class="nav-item active" href="../papers.html">Papers</a>
+      <a class="nav-item" href="../dictionary.html">Dictionary</a>
       <a class="nav-item" href="../ime.html">IME</a>
+      <a class="nav-item active" href="../papers.html">Papers</a>
       <a class="nav-item" href="../phagspa.html">’Phags-pa</a>
     </div></div>
   </div>
@@ -108,7 +109,7 @@
     <a class="sp-crumb" href="../papers.html">← All 30 Working Papers (25/30)</a>
     <div class="hero-kicker">NP-26 · Methodology &amp; Audits</div>
     <h1 style="font-size:clamp(1.75rem,3.6vw,2.65rem); line-height:1.18;">We Fed Four Popular Old Chinese Tables Straight Into a Literal Speech Parser</h1>
-    <p class="lead" style="margin-bottom:0;">PBOC, Pan 2024, Jin 2023, and msoegDK at 4.5 syllables/second on the Kyoto Analects</p>
+    <p class="lead" style="margin-bottom:0;">Baseline OC, Pan 2024, Jin 2023, and msoegDK at 4.5 syllables/second on the Kyoto Analects</p>
   </div>
 </header>
 
@@ -119,7 +120,7 @@
 
       <section class="sp-sec">
         <div class="paper-sec-lbl">The Setup</div>
-        <p class="paper-p">Sooner or later, every widely circulated Old Chinese chart gets read aloud literally online. We took four of them — PBOC (2026-11-21; 11,353 rows / 10,045 heads), Pan Wuyun (2024; 18,879 rows / 13,445 heads), Jin Lixin (2023; 3,115 rows / 2,916 heads), and msoegDK (Guangyun phonetic-series reference transcription; 21,000 rows / 17,303 heads) — and parsed each strictly as written at a stipulated 4.5 syllables per second on the Kyoto Analects (15,933 tokens, 3,593 lines, 1,355 graph types; 8,264 matched junctions; 964 shared readable graphs), checked against 2,186 PHOIBLE languages (3,020 inventories, median-within-language consonant P95 = 40).</p>
+        <p class="paper-p">Sooner or later, every widely circulated Old Chinese chart gets read aloud literally online. We took four of them — Baseline OC (2026-11-21; 11,353 rows / 10,045 heads), Pan Wuyun (2024; 18,879 rows / 13,445 heads), Jin Lixin (2023; 3,115 rows / 2,916 heads), and msoegDK (Guangyun phonetic-series reference transcription; 21,000 rows / 17,303 heads) — and parsed each strictly as written at a stipulated 4.5 syllables per second on the Kyoto Analects (15,933 tokens, 3,593 lines, 1,355 graph types; 8,264 matched junctions; 964 shared readable graphs), checked against 2,186 PHOIBLE languages (3,020 inventories, median-within-language consonant P95 = 40).</p>
       </section>
       
       <section class="sp-sec">
@@ -128,14 +129,14 @@
           <table class="paper-tbl">
             <thead><tr><th>System</th><th>Full C / V (C÷V)</th><th>Directly Readable %</th><th>CCC+ / CCCC+ %</th><th>SSP Onset / Coda %</th><th>Ambiguity Base → No-Laryngeal</th></tr></thead>
             <tbody>
-              <tr><td>PBOC (2026-11)</td><td>56 / 6 (9.33)</td><td>99.12%</td><td>20.18% / 1.77%</td><td>1.44% / 0.46%</td><td>21.37% (+17.74 pp)</td></tr><tr><td>Pan Wuyun (2024)</td><td>100 / 22 (4.55)</td><td>98.76%</td><td>34.69% / 9.40%</td><td>13.00% / 4.26%</td><td>23.24% (+7.47 pp)</td></tr><tr><td>Jin Lixin (2023)</td><td>31 / 12 (2.58)</td><td>93.30%</td><td>20.10% / 1.04%</td><td>1.24% / 0.00%</td><td>22.93% (+14.73 pp)</td></tr><tr><td>msoegDK (2022/2024)</td><td>60 / 6 (10.00)</td><td>88.73%</td><td>20.27% / 1.80%</td><td>1.27% / 4.87%</td><td>21.89% (+19.92 pp)</td></tr>
+              <tr><td>Baseline OC (2026-11)</td><td>56 / 6 (9.33)</td><td>99.12%</td><td>20.18% / 1.77%</td><td>1.44% / 0.46%</td><td>21.37% (+17.74 pp)</td></tr><tr><td>Pan Wuyun (2024)</td><td>100 / 22 (4.55)</td><td>98.76%</td><td>34.69% / 9.40%</td><td>13.00% / 4.26%</td><td>23.24% (+7.47 pp)</td></tr><tr><td>Jin Lixin (2023)</td><td>31 / 12 (2.58)</td><td>93.30%</td><td>20.10% / 1.04%</td><td>1.24% / 0.00%</td><td>22.93% (+14.73 pp)</td></tr><tr><td>msoegDK (2022/2024)</td><td>60 / 6 (10.00)</td><td>88.73%</td><td>20.27% / 1.80%</td><td>1.27% / 4.87%</td><td>21.89% (+19.92 pp)</td></tr>
             </tbody>
           </table>
         </div>
       </section>
       <section class="sp-sec">
         <div class="paper-sec-lbl">How It Actually Works</div>
-        <p class="paper-p">Nobody wins every column, and every author clearly picked a different bill to pay. PBOC leads on direct token readability (99.12%) and lowest baseline single-graph ambiguity (21.37%; 3.20% adjacent pairs; 0.85% candidate-marked first readings). The trade-off is how much weight sits on its two laryngeal endings: strip both and graph-type ambiguity spikes by +17.74 percentage points (1.36 final -ʔ targets/s).</p>
+        <p class="paper-p">Nobody wins every column, and every author clearly picked a different bill to pay. Baseline OC leads on direct token readability (99.12%) and lowest baseline single-graph ambiguity (21.37%; 3.20% adjacent pairs; 0.85% candidate-marked first readings). The trade-off is how much weight sits on its two laryngeal endings: strip both and graph-type ambiguity spikes by +17.74 percentage points (1.36 final -ʔ targets/s).</p>
         <p class="paper-p">Pan Wuyun (2024) carries the heaviest cross-boundary pileups on the 8,264 matched junctions (34.69% CCC+, 9.40% CCCC+; 13.00% onset and 4.26% coda SSP violations; 1.34 final -ʔ/s). In exchange, its 22 vowel targets cushion it hard against laryngeal deletion (only +7.47 pp). One neat finding: devoicing all voiced coda stops in Pan touches 248 graph types and adds 0 joint ambiguity.</p>
         <p class="paper-p">Jin Lixin (2023) is the leanest on consonants (31 C, C÷V = 2.58, comfortably inside PHOIBLE&#x27;s P95 of 40) with 0.00% coda SSP violations (1.04% CCCC+; 1.46 final -ʔ/s). That contrast load moves into the vowels instead: flattening underlined vs. plain vowels alone jumps ambiguity by +13.59 pp.</p>
         <p class="paper-p">msoegDK keeps initial-stop load light in tripartite onsets (1.27% onset SSP; 1.30 final -ʔ/s), while showing 688 running tokens with post-stop coda h, 4.87% coda SSP violations, 10.87% candidate/uncertain-marked first readings, and the steepest jump under matched laryngeal deletion (+19.92 pp).</p>
@@ -165,7 +166,7 @@
 <footer class="footer">
   <div class="wrap footer-inner">
     <div><strong>NGRAAX</strong> — Old Chinese Working Papers (NP-26)</div>
-    <div><a href="../papers.html" style="color:var(--gold);text-decoration:none;">All 30 Notes</a> · <a href="../evolution.html" style="color:var(--text-on-dark-muted);text-decoration:none;border-bottom:1px dotted rgba(255,255,255,0.28);">Evolution Matrix (experimental)</a> · <a href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;">GitHub</a></div>
+    <div><a href="../papers.html" style="color:var(--gold);text-decoration:none;">All 30 Notes</a> · <a href="../evolution.html" style="color:var(--text-on-dark-muted);text-decoration:none;border-bottom:1px dotted rgba(255,255,255,0.28);">Evolution Matrix (experimental)</a> · <a href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;">GitHub</a> · <a href="https://bsky.app/profile/ngraax.org" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;">Bluesky</a> · <a href="https://www.youtube.com/@JykGuum" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;">YouTube</a> · <a href="https://ko-fi.com/ngraax" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;">Ko-fi</a> · <a href="https://doi.org/10.5281/zenodo.25197275" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;">DOI: 10.5281/zenodo.25197275</a></div>
   </div>
 </footer>
 </body>

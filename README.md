@@ -11,6 +11,9 @@
     <a href="https://www.kaggle.com/datasets/jykguum/ngraax-spoken-old-chinese-dataset"><img src="https://img.shields.io/badge/Kaggle-Dataset-20BEFF?style=for-the-badge" alt="Kaggle Dataset"></a>
     <a href="https://ngraax.org/papers.html"><img src="https://img.shields.io/badge/Working%20Papers-30%20Monographs-D4AF6A?style=for-the-badge" alt="Working Papers"></a>
     <a href="https://doi.org/10.5281/zenodo.25197275"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25197275-007EC6?style=for-the-badge" alt="Zenodo DOI"></a>
+    <a href="https://bsky.app/profile/ngraax.org"><img src="https://img.shields.io/badge/Bluesky-%40ngraax.org-1185FE?style=for-the-badge" alt="Bluesky @ngraax.org"></a>
+    <a href="https://www.youtube.com/@JykGuum"><img src="https://img.shields.io/badge/YouTube-%40JykGuum-FF0000?style=for-the-badge" alt="YouTube @JykGuum"></a>
+    <a href="https://ko-fi.com/ngraax"><img src="https://img.shields.io/badge/Ko--fi-ngraax-FF5E5B?style=for-the-badge" alt="Support on Ko-fi"></a>
     <img src="https://img.shields.io/badge/Qieyun%20Accuracy-98.9%25-12161C?style=for-the-badge" alt="Qieyun Accuracy">
     <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License">
   </p>
@@ -20,13 +23,26 @@
 
 ## Overview · 專案簡介（上古漢語／上古汉语）
 
-Most academic reconstructions of Old Chinese serve primarily as comparative paper notation rather than practical spoken standards. **Ngraax** (`ŋˤraːx`, **雅言**) is a philologically constrained phonological reconstruction — not an a priori constructed language — drawing on the same primary sources used across mainstream Old Chinese scholarship (pre-Qin rhymes, phonetic series, excavated manuscripts, Han glosses, and *Qieyun* correspondences) while prioritizing phonetic explicitness and feasibility for reading aloud. In this reconstruction, lexical tone is not posited; contrasts are carried instead by syllable structure, onset clusters, unstressed minor syllables, six vowel-length pairs, and coda consonants (resonants, fricatives, and stops). Across five compared systems in internal rule-based evaluations documented in **30 English working papers**, Ngraax records roughly **42%–54%** lower weighted phonotactic junction cost (a symbolic rule metric, not a biomechanical or fluid simulation) and **2.6×–5.3×** lower degraded compound ambiguity *(standalone single-file benchmark verification scripts are being bundled for an upcoming release)*. Each entry targets the earliest evidence-backed stage — roughly centered around the **~Western–Eastern Zhou** transition, with earlier items traced to Western Zhou and later words anchored in Eastern Zhou — forming a unified default baseline for reading and reciting pre-Qin texts (Western Zhou through the Warring States). It includes **5,426 characters (6,709 readings)**, **3,615 vocabulary entries**, and a **Rime input method**. *(An experimental, hypothetical 3-stage sound-shift demo is included separately for illustration only.)*
+Most academic reconstructions of Old Chinese serve primarily as comparative paper notation rather than practical spoken standards. **Ngraax** (`ŋˤraːx`, **雅言**) is a philologically constrained phonological reconstruction — not an a priori constructed language — drawing on the same primary sources used across mainstream Old Chinese scholarship (pre-Qin rhymes, phonetic series, excavated manuscripts, Han glosses, and *Qieyun* correspondences) while prioritizing phonetic explicitness and feasibility for reading aloud. In this reconstruction, lexical tone is not posited; contrasts are carried instead by syllable structure, onset clusters, unstressed minor syllables, six vowel-length pairs, and coda consonants (resonants, fricatives, and stops). Across five compared systems in internal rule-based evaluations documented in **30 English working papers**, Ngraax records roughly **42%–54%** lower weighted phonotactic junction cost (a symbolic rule metric, not a biomechanical or fluid simulation) and **2.6×–5.3×** lower degraded compound ambiguity *(standalone single-file benchmark verification scripts are being bundled for an upcoming release)*. Each entry targets the earliest evidence-backed stage — roughly centered around the **~Western–Eastern Zhou** transition, with earlier items traced to Western Zhou and later words anchored in Eastern Zhou — forming a unified default baseline for reading and reciting pre-Qin texts (Western Zhou through the Warring States). This repository is a **text-based phonological derivation & Rime input toolkit** (spoken recitation demonstrations are published separately on [YouTube @JykGuum](https://www.youtube.com/@JykGuum)). It ships **5,426 distinct characters (6,709 sense-indexed reading records; 6,588 distinct char–IPA pairs)**, **3,615 unique vocabulary headwords** (`3,769` master lexicon rows; `3,758` complete live rows in `dict_data.js`), and a **Rime input method**. *(An experimental, hypothetical 3-stage sound-shift matrix is included separately for illustration only.)*
 
 Historical phonology rarely converges with quantitative phonotactic evaluation, software tooling, and systematic recitation practice within a single project. Co-developed under **JykGuum** by two collaborators from different cultures and continents — combining training in Old Chinese paleography and classical texts with computational and typological analysis — Ngraax aims to provide an explicit, fully specified reconstruction that can be read, written, typed, and recited. Every proposed reading remains open to scrutiny and revision against primary textual evidence and reproducible verification.
 
 **雅言（Ngraax，`ŋˤraːx`）**並非任意架空造語，而是與主流上古音研究同樣依據第一手文獻證據（先秦押韻、諧聲、出土簡帛、漢魏音注與《切韻》／切韵對應）所建立的**上古漢語／上古汉语**口語復興構擬方案。於本構擬中不設詞彙聲調對立，而以音節結構、輔音叢、輕短前置音節、六組長短元音及韻尾輔音（響音、擦音與塞音）區分詞形。逐字溯至最早有證層次，整體大約錨定於**兩周之際**（早溯西周、晚錨東周），統一為兼顧誦讀先秦文獻與實際口語使用的預設基準；目前收錄 **5,426 漢字、6,709 讀項、3,615 核心詞彙**（含 Rime 輸入法與 30 篇英文專論）。在五家體系對照的內部音位規則評分（屬符號統計，非生理或流體模擬）中，加權連讀銜接代價低約 **42%–54%**、雙字退化歧義低 **2.6×–5.3×**。（三階段音變示意另作實驗性／假想演變附錄單獨列出。）
 
-> **Stability Commitment & Ongoing Audit**: Core phonological architecture and spelling rules are locked, with over 99% of readings stable for learners. An ongoing blind statistical audit (`n = 180`) shows **0/180** hard phonological errors (Wilson 95% CI upper bound: `2.1%`). Annual scholarly reviews refine rare edge cases (`<1%`) transparently.
+> **Stability Commitment & Ongoing Audit**: Core phonological architecture and spelling rules are locked, with over 99% of readings stable for learners. An ongoing blind statistical audit (`n = 240` across 6 batches) shows **0/240** hard phonological errors (Wilson 95% CI upper bound: `1.6%`). Annual scholarly reviews refine rare edge cases (`<1%`) transparently.
+
+## Transparency, Exact Counts & Verification · 數據透明與一鍵複驗
+
+- **Scope & Modality**: This repository is a **text-based phonological derivation & Rime input toolkit** (no embedded audio synthesizer or TTS engine); spoken demonstrations of Ngraax recitation are hosted separately on [YouTube (@JykGuum)](https://www.youtube.com/@JykGuum).
+- **Character Table (`dict_data.js` / Rev 7)**: **5,426** distinct characters, **6,709** sense-indexed reading records, and **6,588** distinct `(character, IPA)` pairs (**121** same-reading distinct-sense entries such as `粟 /sok/`), with **0** IPA ↔ spelling bijection conflicts.
+- **Vocabulary Table Reconciliation**: The unified master lexicon contains **3,615** unique classical headwords (**3,769** total rows). The live web dictionary (`dict_data.js`) ships **3,758** complete rows (**3,604** unique classical headwords / **3,755** unique modern-gloss entries), intentionally omitting **11** incomplete/pending entries so zero `∅` placeholders appear in the live lookup index.
+- **Methodological Boundaries**:
+  - The **98.9%** *Qieyun* tone-to-coda correspondence is an **internal rule-consistency check** verifying deterministic alignment within the reconstruction table, **not** independent historical proof.
+  - Rising-tone oral codas (`-x`, `-ç`, `-ŋg`, `-nd`, `-mb`) are an **explicit spoken-system engineering choice** synthesized on top of mainstream Old Chinese phonological frameworks (Baxter–Sagart, Zhengzhang, Pan, etc.) to keep non-tonal distinctions audibly clear in connected speech.
+- **Reproducible Self-Verification**: Run the zero-dependency repository check directly from the repo root:
+  ```bash
+  python3 scripts/verify_ngraax_claims.py
+  ```
 
 ## Live Portal & Modules · 線上入口與核心模組
 
@@ -49,7 +65,16 @@ Historical phonology rarely converges with quantitative phonotactic evaluation, 
 - **Hugging Face**: https://huggingface.co/datasets/JykGuum/ngraax-old-chinese
 - **Kaggle**: https://www.kaggle.com/datasets/jykguum/ngraax-spoken-old-chinese-dataset
 - **Zenodo Archive (Permanent DOI)**: https://doi.org/10.5281/zenodo.25197275
+- **Bluesky**: https://bsky.app/profile/ngraax.org
+- **YouTube**: https://www.youtube.com/@JykGuum
+- **Ko-fi**: https://ko-fi.com/ngraax
 - **Core 1,000 English Gloss TSV**: [data/ngraax_core1000_en_gloss.tsv](data/ngraax_core1000_en_gloss.tsv)
+
+## What’s New (2026-12-15 · v1.6.5) · 更新日誌
+
+- **Reproducible Self-Verification (`scripts/verify_ngraax_claims.py`)**: Added a zero-dependency Python 3 verifier that parses `dict_data.js` directly and checks all published counts (`5,426` chars / `6,709` reading records / `6,588` char–IPA pairs / `3,758` live vocab rows), IPA ↔ spelling bijection (`0` conflicts), data-hygiene zero-residuals, and the Wilson 95% CI upper bound (`0/240` → `1.6%`).
+- **`dict_data.js` Hygiene Cleanup**: Removed substring-leaked English tags from vocabulary entries (including all non-`子` `"master child son prince"` leaks), enriched `675` core character readings from `data/ngraax_core1000_en_gloss.tsv`, and cleaned leftover scratch notes and internal audit-ID fragments with zero IPA/spelling mutations.
+- **Audit Transparency Alignment**: Clarified text-based toolkit scope (with spoken demonstrations on YouTube), reconciled `3,769` master vs. `3,758` live web vocabulary counts, and stated explicit methodological boundaries for the `98.9%` *Qieyun* internal consistency check and oral rising-tone coda design.
 
 ## What’s New (2026-12-14 · v1.6 / v1.6.1) · 更新日誌
 
@@ -62,7 +87,7 @@ Historical phonology rarely converges with quantitative phonotactic evaluation, 
 - **30 Standalone Working Paper Pages (`papers/np-01.html` – `np-30b.html`)**: Every English working paper from `v1.4` now has its own static, crawlable HTML URL with canonical metadata, `ScholarlyArticle` JSON-LD, and adjacent-note navigation.
 - **Large Social Preview Banner (`social-preview.png`)**: Upgraded Open Graph and Twitter/X cards across all core pages and all 30 monograph pages to `summary_large_image` (`1280×640`).
 - **AI Search / Crawlability**: Added root [`llms.txt`](https://ngraax.org/llms.txt) and expanded `sitemap.xml` from 7 to **37 URLs**; embedded a static fallback index inside `papers.html`.
-- **Synced Overview Copy**: Updated project description to the locked December 2026 positioning and noted the ongoing blind audit baseline (`0/180` hard phonological errors, Wilson 95% CI upper bound `2.1%`).
+- **Synced Overview Copy**: Updated project description to the locked December 2026 positioning and noted the ongoing blind audit baseline (`0/240` hard phonological errors across 6 batches, Wilson 95% CI upper bound `1.6%`).
 
 ## What’s New (2026-12-13 · v1.3) · 更新日誌
 
@@ -88,7 +113,7 @@ For the optional experimental 3-stage reference (`evolution.html`), Ngraax adopt
 
 ## Empirical Highlights · 核心數據與證據鏈
 
-- **98.9% Qieyun Derivation Accuracy（切韻演變準確率 98.9%）**: Level `98.8%` · Rising `99.0%` · Departing `99.0%` · Entering `99.1%` · Type B no-`r` → Div III `99.6%` · Type A no-`r` → Div I/IV `98.6%` · Type A gutturals `ʔˤ/χ/ʁ` → 影曉匣 `182/182 (100%)`.
+- **98.9% Qieyun Tone-to-Coda Internal Rule Consistency（切韻規則內部一致性 98.9%，屬表內規則一致檢驗而非獨立歷史證明）**: Level `98.8%` · Rising `99.0%` · Departing `99.0%` · Entering `99.1%` · Type B no-`r` → Div III `99.6%` · Type A no-`r` → Div I/IV `98.6%` · Type A gutturals `ʔˤ/χ/ʁ` → 影曉匣 `182/182 (100%)`.
 - **Evidence Hierarchy（取證優先級）**: 出土金文簡帛 > 先秦早詩押韻 > 古文字諧聲 > 漢魏聲訓注音 > 601 CE《切韻》 > 現代各家擬音。
 - **Bilingual Interface（雙語介面）**: Client-side `EN | 中文` switching across core interface pages, with working papers published in English.
 
@@ -122,4 +147,4 @@ For the optional experimental 3-stage reference (`evolution.html`), Ngraax adopt
 
 ## License
 
-Released under the [MIT License](LICENSE). Hosted automatically via Cloudflare Workers + GitHub.
+Repository code and website pages are released under the [MIT License](LICENSE); the [Hugging Face open dataset](https://huggingface.co/datasets/JykGuum/ngraax-old-chinese) is released under CC-BY-4.0. Hosted automatically via Cloudflare Workers + GitHub.

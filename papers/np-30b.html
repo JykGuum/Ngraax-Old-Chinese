@@ -36,7 +36,7 @@
   "url": "https://ngraax.org/papers/np-30b.html",
   "mainEntityOfPage": "https://ngraax.org/papers/np-30b.html",
   "image": "https://ngraax.org/social-preview.png",
-  "dateModified": "2026-12-14",
+  "dateModified": "2026-12-15",
   "articleSection": "Methodology & Audits",
   "about": [
     "Old Chinese",
@@ -94,10 +94,11 @@
       <a class="nav-item" href="../index.html">Home</a>
       <a class="nav-item" href="../learn.html">Learn</a>
       <a class="nav-item" href="../classics/index.html">Classics</a>
-      <a class="nav-item" href="../dictionary.html">Dictionary</a>
+      <a class="nav-item" href="../starter_card.html">Starter Card</a>
       <a class="nav-item" href="../ngraax_seal_card.html">Seal Card</a>
-      <a class="nav-item active" href="../papers.html">Papers</a>
+      <a class="nav-item" href="../dictionary.html">Dictionary</a>
       <a class="nav-item" href="../ime.html">IME</a>
+      <a class="nav-item active" href="../papers.html">Papers</a>
       <a class="nav-item" href="../phagspa.html">’Phags-pa</a>
     </div></div>
   </div>
@@ -115,11 +116,11 @@
 <main class="light-sec" style="padding:32px 0 56px;">
   <div class="sp-wrap">
     <article class="sp-article">
-      <div class="sp-metrics"><strong>Key metrics:</strong> Shiji 112 chapters (457,905 chars, 99.59% cov.) · 26.94% strict collision · 0.87% polysyllabic collision · Rating B</div>
+      <div class="sp-metrics"><strong>Key metrics:</strong> Shiji 112 chapters (457,905 chars, 99.59% lexical lookup coverage) · 26.94% strict collision · 31.01% monosyllabic vs 0.87% polysyllabic (same segmentation) · Rating B</div>
 
       <section class="sp-sec">
         <div class="paper-sec-lbl">The Setup</div>
-        <p class="paper-p">Maybe NP-30&#x27;s 30.12% looked harsh partly because the Analects talks in clipped aphorisms. To test that without moving the goalposts, we froze the Rev 6 table and perturbation engine and applied a uniform 2,192-item restricted compound list (attested compounds, official titles, proper names, and lexicalized function words) — plus a broad track adding 47 tight grammatical chunks appearing ≥15 times (like 不可, 不能, 無所) — across all 112 narrative chapters of Shiji (12 Basic Annals, 30 Hereditary Houses, 70 Biographies; 457,905 chars, 99.59% coverage, 411,857 strict tokens) and three Late Warring States texts (Zhanguoce 122,530, Hanfeizi 106,216, Lüshi Chunqiu 100,766; 329,512 combined).</p>
+        <p class="paper-p">Maybe NP-30&#x27;s 30.12% looked harsh partly because the Analects talks in clipped aphorisms. To test that without moving the goalposts, we froze the Rev 6 table and perturbation engine and applied a uniform 2,192-item restricted compound list (attested compounds, official titles, proper names, and lexicalized function words) — plus a broad track adding 47 tight grammatical chunks appearing ≥15 times (like 不可, 不能, 無所) — across all 112 narrative chapters of Shiji (12 Basic Annals, 30 Hereditary Houses, 70 Biographies; 457,905 chars, 99.59% lexical lookup coverage — character-table lookup rate, not contextual reading accuracy — 411,857 strict tokens) and three Late Warring States texts (Zhanguoce 122,530, Hanfeizi 106,216, Lüshi Chunqiu 100,766; 329,512 combined).</p>
       </section>
       
       <section class="sp-sec">
@@ -136,7 +137,7 @@
       <section class="sp-sec">
         <div class="paper-sec-lbl">How It Actually Works</div>
         <p class="paper-p">Polysyllabic tokens rise to 14.10% across full readable Shiji under the restricted list and 15.11% on the broad track (13.52%–14.53% inside Top 3,000; multi-character forms 9.77%–10.81%). Top 3,000 frequency-weighted R/D/F collision drops to 26.94% strict (−3.18 pp from NP-30&#x27;s 30.12%; broad: 26.34%), slipping under both French (33.14%) and Spanish (28.15%), while unique nearest-word recovery climbs from 12.59% to 17.60% strict (18.56% broad).</p>
-        <p class="paper-p">The split inside the exact same text is brutal: monosyllabic tokens collide at 31.01% (strict), while polysyllabic tokens collide at 0.87% (broad: 30.67% vs. 0.83%). That gap also fixes NP-30&#x27;s merged-cue scare: collapse ˤ and ː into one jointly erasable Type-A cue and Shiji lands at 30.36% strict (29.64% broad), staying cleanly under French&#x27;s 33.14%. Conditional syllable entropy on restricted Shiji comes out to 7.999 bits/syllable (4.876 syl/s implied at 39 bits/s).</p>
+        <p class="paper-p">Within the exact same restricted segmentation (not a before/after intervention), the contrast between input types is stark: monosyllabic tokens collide at 31.01% (strict), while polysyllabic tokens collide at 0.87% (broad: 30.67% vs. 0.83%). That gap also fixes NP-30&#x27;s merged-cue scare: collapse ˤ and ː into one jointly erasable Type-A cue and Shiji lands at 30.36% strict (29.64% broad), staying cleanly under French&#x27;s 33.14%. Conditional syllable entropy on restricted Shiji comes out to 7.999 bits/syllable (4.876 syl/s implied at 39 bits/s).</p>
         <p class="paper-p">Did our new segmenter just cheat the score down by gluing pairs together aggressively? Control check on the exact same Zhanguoce text under old vs. new segmentation: 27.52% → 27.57%. Basically flat. The drop from 30.12% to 26.94% comes from narrative genre and corpus scale, not gluing tricks.</p>
       </section>
 
@@ -145,7 +146,7 @@
         <p class="paper-p">Still a B, because two gaps didn&#x27;t budge. First, the tighter argumentative prose of the three Late Warring States works stays at 30.24% strict (33.63% merged ˤ+ː, a hair above French) because polysyllabic share only reaches 10.09%. Second, equal-type collision on restricted Shiji is still 16.36% (broad: 15.89%) — well above English (10.57%) and miles above Cantonese (4.09%) and Vietnamese (5.21%). Coda deletion still drives 14.96 pp of total collision risk, and narrative written history with lots of proper names still isn&#x27;t a raw transcript of Zhou dinner-table speech.</p>
       </section>
 
-      <div class="paper-ruling"><strong>Where Ngraax lands: </strong>Hold the rating at B. Narrative Shiji puts frequency-weighted Ngraax ahead of both French and Spanish even under merged ˤ+ː deletion, while the 31.01% vs. 0.87% split makes the practical lesson obvious: using attested multi-character compounds (the dictionary has already doubled past 3,700 classical entries from its earlier 1,891 baseline) does more for spoken clarity than any single phoneme tweak.</div>
+      <div class="paper-ruling"><strong>Where Ngraax lands: </strong>Hold the rating at B. Narrative Shiji puts frequency-weighted Ngraax ahead of both French and Spanish even under merged ˤ+ː deletion, while the 31.01% monosyllabic vs. 0.87% polysyllabic split under the same segmentation (a within-corpus comparison of input types, not a before/after intervention) shows why attested multi-character compounds (the dictionary has already doubled past 3,700 classical entries from its earlier 1,891 baseline) carry far lower single-cue collision risk than isolated monosyllables.</div>
 
       <div class="sp-cta">
         <a class="sp-btn sp-btn-pri" href="../dictionary.html">Search the Dictionary (6,709 Readings)</a>
@@ -164,7 +165,7 @@
 <footer class="footer">
   <div class="wrap footer-inner">
     <div><strong>NGRAAX</strong> — Old Chinese Working Papers (NP-30b)</div>
-    <div><a href="../papers.html" style="color:var(--gold);text-decoration:none;">All 30 Notes</a> · <a href="../evolution.html" style="color:var(--text-on-dark-muted);text-decoration:none;border-bottom:1px dotted rgba(255,255,255,0.28);">Evolution Matrix (experimental)</a> · <a href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;">GitHub</a></div>
+    <div><a href="../papers.html" style="color:var(--gold);text-decoration:none;">All 30 Notes</a> · <a href="../evolution.html" style="color:var(--text-on-dark-muted);text-decoration:none;border-bottom:1px dotted rgba(255,255,255,0.28);">Evolution Matrix (experimental)</a> · <a href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;">GitHub</a> · <a href="https://bsky.app/profile/ngraax.org" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;">Bluesky</a> · <a href="https://www.youtube.com/@JykGuum" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;">YouTube</a> · <a href="https://ko-fi.com/ngraax" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;">Ko-fi</a> · <a href="https://doi.org/10.5281/zenodo.25197275" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;">DOI: 10.5281/zenodo.25197275</a></div>
   </div>
 </footer>
 </body>
