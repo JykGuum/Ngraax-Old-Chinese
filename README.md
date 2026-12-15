@@ -10,7 +10,9 @@
     <a href="https://huggingface.co/datasets/JykGuum/ngraax-old-chinese"><img src="https://img.shields.io/badge/Hugging%20Face-Dataset-FFD21E?style=for-the-badge" alt="Hugging Face Dataset"></a>
     <a href="https://www.kaggle.com/datasets/jykguum/ngraax-spoken-old-chinese-dataset"><img src="https://img.shields.io/badge/Kaggle-Dataset-20BEFF?style=for-the-badge" alt="Kaggle Dataset"></a>
     <a href="https://ngraax.org/papers.html"><img src="https://img.shields.io/badge/Working%20Papers-30%20Monographs-D4AF6A?style=for-the-badge" alt="Working Papers"></a>
-    <a href="https://doi.org/10.5281/zenodo.25197275"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25197275-007EC6?style=for-the-badge" alt="Zenodo DOI"></a>
+    <a href="https://doi.org/10.5281/zenodo.25197275"><img src="https://img.shields.io/badge/Dataset%20DOI-10.5281%2Fzenodo.25197275-007EC6?style=for-the-badge" alt="Zenodo Dataset DOI"></a>
+    <a href="https://doi.org/10.5281/zenodo.25234904"><img src="https://img.shields.io/badge/Preprint%20%231-10.5281%2Fzenodo.25234904-1F6F6B?style=for-the-badge" alt="Zenodo Preprint #1 DOI"></a>
+    <a href="https://doi.org/10.5281/zenodo.25238383"><img src="https://img.shields.io/badge/Preprint%20%232-10.5281%2Fzenodo.25238383-9E2A22?style=for-the-badge" alt="Zenodo Preprint #2 DOI"></a>
     <a href="https://bsky.app/profile/ngraax.org"><img src="https://img.shields.io/badge/Bluesky-%40ngraax.org-1185FE?style=for-the-badge" alt="Bluesky @ngraax.org"></a>
     <a href="https://www.youtube.com/@JykGuum"><img src="https://img.shields.io/badge/YouTube-%40JykGuum-FF0000?style=for-the-badge" alt="YouTube @JykGuum"></a>
     <a href="https://ko-fi.com/ngraax"><img src="https://img.shields.io/badge/Ko--fi-ngraax-FF5E5B?style=for-the-badge" alt="Support on Ko-fi"></a>
@@ -60,15 +62,22 @@ Historical phonology rarely converges with quantitative phonotactic evaluation, 
 | **Vertical ’Phags-pa · 豎排八思巴文** | [ngraax.org/phagspa.html](https://ngraax.org/phagspa.html) | Traditional vertical right-to-left ’Phags-pa orthography specimens · 傳統右行直排八思巴文拼寫與書法展示 |
 | **Evolution Matrix · 歷時演變總表** *(Experimental)* | [ngraax.org/evolution.html](https://ngraax.org/evolution.html) | *(Experimental reference)* Hypothetical 3-stage onset, division & tonogenesis illustration · （實驗性參考）連續三階段音變示意矩陣 |
 
-## Open Datasets · 公開資料集
+## Open Datasets & Zenodo Preprints · 公開資料集與 Zenodo 預印本
 
 - **Hugging Face**: https://huggingface.co/datasets/JykGuum/ngraax-old-chinese
 - **Kaggle**: https://www.kaggle.com/datasets/jykguum/ngraax-spoken-old-chinese-dataset
-- **Zenodo Archive (Permanent DOI)**: https://doi.org/10.5281/zenodo.25197275
+- **Zenodo Dataset Archive (Permanent DOI)**: https://doi.org/10.5281/zenodo.25197275
+- **Zenodo Preprint #1 (`A02 v2.0`, Open Dataset & Quantitative Benchmarks · OpenAIRE Indexed)**: https://doi.org/10.5281/zenodo.25234904 *(Concept DOI: https://doi.org/10.5281/zenodo.25234903)*
+- **Zenodo Preprint #2 (`A03 v1`, *Did Old Chinese rising-tone syllables end alike?* · OpenAIRE Indexed)**: https://doi.org/10.5281/zenodo.25238383 *(Concept DOI: https://doi.org/10.5281/zenodo.25238382)*
 - **Bluesky**: https://bsky.app/profile/ngraax.org
 - **YouTube**: https://www.youtube.com/@JykGuum
 - **Ko-fi**: https://ko-fi.com/ngraax
 - **Core 1,000 English Gloss TSV**: [data/ngraax_core1000_en_gloss.tsv](data/ngraax_core1000_en_gloss.tsv)
+
+## What’s New (2026-12-15 · v1.6.6) · 更新日誌
+
+- **Dual Zenodo Archival Preprints (OpenAIRE Indexed)**: Embedded permanent DOIs for **Preprint #1 (`A02 v2.0`, Open Dataset & Quantitative Benchmarks)**: [`10.5281/zenodo.25234904`](https://doi.org/10.5281/zenodo.25234904) *(Concept DOI [`10.5281/zenodo.25234903`](https://doi.org/10.5281/zenodo.25234903))* and **Preprint #2 (`A03 v1`, *Did Old Chinese rising-tone syllables end alike?*)**: [`10.5281/zenodo.25238383`](https://doi.org/10.5281/zenodo.25238383) *(Concept DOI [`10.5281/zenodo.25238382`](https://doi.org/10.5281/zenodo.25238382))* alongside the Dataset Archive DOI [`10.5281/zenodo.25197275`](https://doi.org/10.5281/zenodo.25197275) across `README.md`, `llms.txt`, `index.html`, and `papers.html`.
+- **Papers Portal Top Archive Banner**: Added a dedicated *Zenodo Archival Preprints (OpenAIRE Indexed)* section at the top of `papers.html` linking both preprints and the dataset archive.
 
 ## What’s New (2026-12-15 · v1.6.5) · 更新日誌
 
@@ -127,9 +136,11 @@ For the optional experimental 3-stage reference (`evolution.html`), Ngraax adopt
 
 ## How to Cite · 引用方式
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25197275.svg)](https://doi.org/10.5281/zenodo.25197275)
+[![Dataset DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25197275.svg)](https://doi.org/10.5281/zenodo.25197275) [![Preprint #1 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25234904.svg)](https://doi.org/10.5281/zenodo.25234904) [![Preprint #2 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25238383.svg)](https://doi.org/10.5281/zenodo.25238383)
 
-> JykGuum (2026). *Ngraax (雅言) · Spoken Old Chinese* (v1.6). Zenodo. https://doi.org/10.5281/zenodo.25197275
+- **Dataset Archive (`v1.6`)**: JykGuum (2026). *Ngraax (雅言) · Spoken Old Chinese* (v1.6). Zenodo. https://doi.org/10.5281/zenodo.25197275
+- **Preprint #1 (`A02 v2.0`, OpenAIRE Indexed)**: JykGuum (2026). *Ngraax (Rev.7 / v1.6): An Open, Machine-Readable Dataset and Quantitative Benchmark Suite for Reconstructed Spoken Old Chinese* (v2.0). Zenodo. https://doi.org/10.5281/zenodo.25234904 *(Concept DOI: https://doi.org/10.5281/zenodo.25234903)*
+- **Preprint #2 (`A03 v1`, OpenAIRE Indexed)**: JykGuum (2026). *Did Old Chinese rising-tone syllables end alike? Testing a context-conditioned reconstruction of shǎngshēng 上聲* (v1). Zenodo. https://doi.org/10.5281/zenodo.25238383 *(Concept DOI: https://doi.org/10.5281/zenodo.25238382)*
 
 ```bibtex
 @misc{jykguum_2026_ngraax_v1_6,
@@ -140,6 +151,26 @@ For the optional experimental 3-stage reference (`evolution.html`), Ngraax adopt
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.25197275},
   url       = {https://doi.org/10.5281/zenodo.25197275}
+}
+
+@misc{jykguum_2026_ngraax_preprint1_a02,
+  author    = {JykGuum},
+  title     = {Ngraax (Rev.7 / v1.6): An Open, Machine-Readable Dataset and Quantitative Benchmark Suite for Reconstructed Spoken Old Chinese},
+  version   = {v2.0},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25234904},
+  url       = {https://doi.org/10.5281/zenodo.25234904}
+}
+
+@misc{jykguum_2026_ngraax_preprint2_a03,
+  author    = {JykGuum},
+  title     = {Did Old Chinese rising-tone syllables end alike? Testing a context-conditioned reconstruction of sh{\v{a}}ngsh{\={e}}ng 上聲},
+  version   = {v1},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25238383},
+  url       = {https://doi.org/10.5281/zenodo.25238383}
 }
 ```
 

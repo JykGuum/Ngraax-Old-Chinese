@@ -29,6 +29,152 @@
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta property="og:image:alt" content="Ngraax (雅言) · Spoken Old Chinese (~Western–Eastern Zhou)">
+<style>
+.zenodo-preprints {
+  background: var(--paper-2);
+  border: 1px solid var(--line-light);
+  border-top: 3px solid var(--cinnabar);
+  border-radius: 12px;
+  padding: 22px 24px;
+  margin-bottom: 26px;
+}
+.zp-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px 16px;
+  margin-bottom: 14px;
+}
+.zp-kicker {
+  font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--cinnabar);
+  margin-bottom: 4px;
+}
+.zp-title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(1.35rem, 2.4vw, 1.7rem);
+  line-height: 1.2;
+  color: var(--ink);
+  font-weight: 700;
+}
+.zp-dataset-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  font-size: 0.76rem;
+  color: var(--jade);
+  background: var(--paper);
+  border: 1px solid rgba(31, 111, 107, 0.32);
+  border-radius: 999px;
+  padding: 5px 12px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.zp-dataset-pill:hover {
+  border-color: var(--jade);
+  background: #FFFFFF;
+}
+.zp-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.zp-card {
+  background: var(--paper);
+  border: 1px solid var(--line-light);
+  border-radius: 10px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: border-color 0.16s, box-shadow 0.16s;
+}
+.zp-card:hover {
+  border-color: #BFA97E;
+  box-shadow: 0 6px 20px rgba(18, 20, 23, 0.06);
+}
+.zp-badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  font-size: 0.72rem;
+}
+.zp-tag {
+  background: rgba(196, 59, 46, 0.1);
+  color: var(--cinnabar);
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+.zp-tag.jade {
+  background: rgba(31, 111, 107, 0.12);
+  color: var(--jade);
+}
+.zp-meta {
+  color: var(--ink-muted);
+}
+.zp-card-title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.22rem;
+  line-height: 1.28;
+  font-weight: 700;
+  color: var(--ink);
+}
+.zp-card-title a {
+  color: inherit;
+  text-decoration: none;
+}
+.zp-card-title a:hover {
+  color: var(--cinnabar);
+}
+.zp-card-desc {
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+  line-height: 1.55;
+}
+.zp-links {
+  margin-top: auto;
+  padding-top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  font-size: 0.75rem;
+}
+.zp-doi-link {
+  color: var(--cinnabar);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(196, 59, 46, 0.35);
+}
+.zp-doi-link:hover {
+  border-bottom-color: var(--cinnabar);
+}
+.zp-concept-link {
+  color: var(--ink-muted);
+  text-decoration: none;
+  border-bottom: 1px dotted rgba(108, 114, 125, 0.45);
+}
+.zp-concept-link:hover {
+  color: var(--ink);
+}
+@media (max-width: 780px) {
+  .zp-grid {
+    grid-template-columns: 1fr;
+  }
+  .zenodo-preprints {
+    padding: 18px 16px;
+  }
+}
+</style>
 </head>
 <body>
 <nav class="nav">
@@ -67,6 +213,52 @@
 
 <section class="light-sec" style="padding-top:34px;">
   <div class="wrap">
+    <section class="zenodo-preprints" aria-labelledby="zenodo-preprints-heading">
+      <div class="zp-head">
+        <div>
+          <div class="zp-kicker">OpenAIRE Indexed · Permanent Zenodo DOIs</div>
+          <h2 id="zenodo-preprints-heading" class="zp-title">Zenodo Archival Preprints (OpenAIRE Indexed)</h2>
+        </div>
+        <a class="zp-dataset-pill" href="https://doi.org/10.5281/zenodo.25197275" target="_blank" rel="noopener">
+          Dataset Archive · DOI: 10.5281/zenodo.25197275 ↗
+        </a>
+      </div>
+      <div class="zp-grid">
+        <article class="zp-card">
+          <div class="zp-badge-row">
+            <span class="zp-tag jade">PREPRINT #1 · A02 v2.0</span>
+            <span class="zp-meta">Open Dataset &amp; Quantitative Benchmarks · 2026-12-15</span>
+          </div>
+          <h3 class="zp-card-title">
+            <a href="https://doi.org/10.5281/zenodo.25234904" target="_blank" rel="noopener">Ngraax (Rev.7 / v1.6): An Open, Machine-Readable Dataset and Quantitative Benchmark Suite for Reconstructed Spoken Old Chinese</a>
+          </h3>
+          <p class="zp-card-desc">
+            Full open-access specification of the frozen Rev.7 / v1.6 lexicon (5,426 characters, 6,709 readings, 3,615 words; ~Western–Eastern Zhou baseline, U+02E4 ˤ) and reproducible multi-system phonotactic, typological, and blind-audit benchmarks.
+          </p>
+          <div class="zp-links">
+            <a class="zp-doi-link" href="https://doi.org/10.5281/zenodo.25234904" target="_blank" rel="noopener">DOI: 10.5281/zenodo.25234904 ↗</a>
+            <a class="zp-concept-link" href="https://doi.org/10.5281/zenodo.25234903" target="_blank" rel="noopener">Concept DOI: 10.5281/zenodo.25234903</a>
+          </div>
+        </article>
+        <article class="zp-card">
+          <div class="zp-badge-row">
+            <span class="zp-tag">PREPRINT #2 · A03 v1</span>
+            <span class="zp-meta">Historical Phonology &amp; Tonogenesis · 2026-12-15</span>
+          </div>
+          <h3 class="zp-card-title">
+            <a href="https://doi.org/10.5281/zenodo.25238383" target="_blank" rel="noopener">Did Old Chinese rising-tone syllables end alike? Testing a context-conditioned reconstruction of <em>shǎngshēng</em> 上聲</a>
+          </h3>
+          <p class="zp-card-desc">
+            Systematic philological, typological, and quantitative evaluation of context-conditioned oral rising-tone codas (-x / -ç after vowels and -mb / -nd / -ŋg / -rd after sonorants) versus uniform bare *-ʔ across pre-Qin rhymes and Han convergence.
+          </p>
+          <div class="zp-links">
+            <a class="zp-doi-link" href="https://doi.org/10.5281/zenodo.25238383" target="_blank" rel="noopener">DOI: 10.5281/zenodo.25238383 ↗</a>
+            <a class="zp-concept-link" href="https://doi.org/10.5281/zenodo.25238382" target="_blank" rel="noopener">Concept DOI: 10.5281/zenodo.25238382</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <div class="papers-toolbar">
       <div class="papers-cats" id="paper-cats">
         <button id="paper-cat-all" class="p-cat-btn active" onclick="filterPapers('All', this)">All (30)</button>
@@ -120,7 +312,7 @@
 <footer class="footer">
   <div class="wrap footer-inner">
     <div><strong>NGRAAX · 雅言</strong> — Old Chinese Phonology Notes &amp; Audits</div>
-    <div><span id="footer-paper-count">30 Notes Published</span> · <a href="evolution.html" style="color:var(--text-on-dark-muted);text-decoration:none;border-bottom:1px dotted rgba(255,255,255,0.28);">Evolution Matrix (experimental)</a> · <a href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">GitHub</a> · <a href="https://bsky.app/profile/ngraax.org" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">Bluesky</a> · <a href="https://www.youtube.com/@JykGuum" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">YouTube</a> · <a href="https://ko-fi.com/ngraax" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">Ko-fi</a> · <a href="https://doi.org/10.5281/zenodo.25197275" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">DOI: 10.5281/zenodo.25197275</a></div>
+    <div><span id="footer-paper-count">30 Notes Published</span> · <a href="evolution.html" style="color:var(--text-on-dark-muted);text-decoration:none;border-bottom:1px dotted rgba(255,255,255,0.28);">Evolution Matrix (experimental)</a> · <a href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">GitHub</a> · <a href="https://bsky.app/profile/ngraax.org" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">Bluesky</a> · <a href="https://www.youtube.com/@JykGuum" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">YouTube</a> · <a href="https://ko-fi.com/ngraax" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">Ko-fi</a> · <a href="https://doi.org/10.5281/zenodo.25197275" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">Dataset DOI: 10.5281/zenodo.25197275</a> · <a href="https://doi.org/10.5281/zenodo.25234904" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">Preprint #1: 10.5281/zenodo.25234904</a> · <a href="https://doi.org/10.5281/zenodo.25238383" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">Preprint #2: 10.5281/zenodo.25238383</a></div>
   </div>
 </footer>
 

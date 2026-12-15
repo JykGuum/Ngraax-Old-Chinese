@@ -12,8 +12,10 @@
 - **Reproducible Verification**: Run `python3 scripts/verify_ngraax_claims.py` from the repository root to verify all published counts, bijection integrity, data-hygiene checks, and Wilson 95% CI math directly against `dict_data.js`.
 - **Authorship & License**: Co-developed under JykGuum by two collaborators from different cultures and continents, combining training in Old Chinese paleography and classical texts with computational and typological analysis. MIT License.
 - **Source Code**: https://github.com/JykGuum/Ngraax-Old-Chinese
-- **Zenodo DOI**: https://doi.org/10.5281/zenodo.25197275
-- **Suggested Citation**: JykGuum (2026). Ngraax (雅言) · Spoken Old Chinese (v1.6). Zenodo. https://doi.org/10.5281/zenodo.25197275
+- **Zenodo Dataset DOI**: https://doi.org/10.5281/zenodo.25197275
+- **Zenodo Preprint #1 DOI (A02 v2.0, Open Dataset & Quantitative Benchmarks · OpenAIRE Indexed)**: https://doi.org/10.5281/zenodo.25234904 (Concept DOI: https://doi.org/10.5281/zenodo.25234903)
+- **Zenodo Preprint #2 DOI (A03 v1, Did Old Chinese rising-tone syllables end alike? · OpenAIRE Indexed)**: https://doi.org/10.5281/zenodo.25238383 (Concept DOI: https://doi.org/10.5281/zenodo.25238382)
+- **Suggested Dataset Citation**: JykGuum (2026). Ngraax (雅言) · Spoken Old Chinese (v1.6). Zenodo. https://doi.org/10.5281/zenodo.25197275
 - **Hugging Face Dataset**: https://huggingface.co/datasets/JykGuum/ngraax-old-chinese
 - **Kaggle Dataset**: https://www.kaggle.com/datasets/jykguum/ngraax-spoken-old-chinese-dataset
 - **Bluesky**: https://bsky.app/profile/ngraax.org
@@ -32,6 +34,11 @@
 - [Rime Input Method](https://ngraax.org/ime.html): Download, setup guide, and root Plum recipe (`ngraax.recipe.yaml` + 5 root `.yaml` files) for the Rev 7 Rime schema (Windows, macOS, Linux, Android, iOS).
 - [Vertical ’Phags-pa](https://ngraax.org/phagspa.html): Experimental vertical right-to-left ’Phags-pa script specimens.
 - [Evolution Matrix (Experimental Reference)](https://ngraax.org/evolution.html): Experimental hypothetical 3-stage onset, division, and tonogenesis illustration down to Qieyun Middle Chinese.
+
+## Zenodo Archival Preprints (OpenAIRE Indexed)
+- **Dataset Archive (`v1.6`)**: [Ngraax (雅言) · Spoken Old Chinese](https://doi.org/10.5281/zenodo.25197275) — DOI `10.5281/zenodo.25197275`
+- **Preprint #1 (`A02 v2.0`)**: [Ngraax (Rev.7 / v1.6): An Open, Machine-Readable Dataset and Quantitative Benchmark Suite for Reconstructed Spoken Old Chinese](https://doi.org/10.5281/zenodo.25234904) — Version DOI `10.5281/zenodo.25234904` · Concept DOI `10.5281/zenodo.25234903` (https://doi.org/10.5281/zenodo.25234903)
+- **Preprint #2 (`A03 v1`)**: [Did Old Chinese rising-tone syllables end alike? Testing a context-conditioned reconstruction of shǎngshēng 上聲](https://doi.org/10.5281/zenodo.25238383) — Version DOI `10.5281/zenodo.25238383` · Concept DOI `10.5281/zenodo.25238382` (https://doi.org/10.5281/zenodo.25238382)
 
 ## Working Papers (30 Standalone English Monographs)
 *(Titles reproduced verbatim from the published working paper pages.)*
