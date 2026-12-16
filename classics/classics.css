@@ -24,7 +24,7 @@ header{border-bottom:1px solid var(--line)}
 .top{min-height:76px}
 .brand{gap:12px;font:600 26px/1 var(--roman);letter-spacing:-.8px}
 .seal{display:inline-flex;align-items:center;justify-content:center;background:var(--red);color:var(--paper);border:1px solid var(--red);box-shadow:0 0 0 2px var(--paper) inset;outline:1px solid var(--red);width:42px;height:36px;font:700 16px/1 var(--song);letter-spacing:.5px;transform:rotate(-2deg);border-radius:3px}
-nav{gap:30px;font-size:14px}
+nav{gap:clamp(10px,1.6vw,22px);flex-wrap:wrap;font-size:14px}
 nav a[aria-current]{color:var(--red);font-weight:650}
 h1,h2,h3,p,ol,ul{margin:0}
 h1,h2,h3{font-family:var(--song);line-height:1.32}

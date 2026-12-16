@@ -3,168 +3,990 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Old Chinese Rime IME (上古漢語輸入法) — Ngraax (雅言)</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<!-- SEO-START -->
-<meta name="description" content="Type Classical and Modern Chinese in Old Chinese via Rime (Rev 7 · 5,426 characters, 6,709 readings, 2,204 multi-character compounds, 13,331 entries). 支援三階段拼寫與多字連打的 Rime 上古漢語雅言輸入法。">
-<meta name="keywords" content="Old Chinese IME, Old Chinese keyboard, 上古漢語輸入法, 上古音輸入法, 雅言輸入法, Rime 上古漢語, 同文輸入法">
+<meta name="theme-color" content="#F7F3EA">
+<title>Old Chinese Rime IME (上古漢語輸入法) · Ngraax</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20fill%3D%27%239E2A22%27/%3E%3Crect%20x%3D%275%27%20y%3D%275%27%20width%3D%2754%27%20height%3D%2754%27%20fill%3D%27none%27%20stroke%3D%27%23FCF9F3%27%20stroke-opacity%3D%270.52%27%20stroke-width%3D%272%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2745%27%20text-anchor%3D%27middle%27%20fill%3D%27%23FCF9F3%27%20font-family%3D%27serif%27%20font-size%3D%2736%27%20font-weight%3D%27700%27%3E%E9%9B%85%3C/text%3E%3C/svg%3E">
+<meta name="author" content="Tim JykGuum">
+<meta name="description" content="Type Classical and Modern Chinese in Old Chinese via Rime (Rev.7 · 5,426 characters, 6,709 readings, 13,331 entries).">
 <link rel="canonical" href="https://ngraax.org/ime.html">
-<meta property="og:type" content="website">
+<meta property="og:type" content="article">
 <meta property="og:site_name" content="Ngraax (雅言) · Spoken Old Chinese">
-<meta property="og:title" content="Old Chinese Rime IME (上古漢語輸入法) — Ngraax (雅言)">
-<meta property="og:description" content="Type Classical and Modern Chinese in Old Chinese via Rime (Rev 7 · 5,426 characters, 6,709 readings, 2,204 multi-character compounds, 13,331 entries). 支援三階段拼寫與多字連打的 Rime 上古漢語雅言輸入法。">
+<meta property="og:title" content="Old Chinese Rime IME (上古漢語輸入法) · Ngraax">
+<meta property="og:description" content="Type Classical and Modern Chinese in Old Chinese via Rime (Rev.7 · 5,426 characters, 6,709 readings, 13,331 entries).">
 <meta property="og:url" content="https://ngraax.org/ime.html">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://ngraax.org/social-preview.png">
-<meta name="twitter:title" content="Old Chinese Rime IME (上古漢語輸入法) — Ngraax (雅言)">
-<meta name="twitter:description" content="Type Classical and Modern Chinese in Old Chinese via Rime (Rev 7 · 5,426 characters, 6,709 readings, 2,204 multi-character compounds, 13,331 entries). 支援三階段拼寫與多字連打的 Rime 上古漢語雅言輸入法。">
-
-<!-- SEO-END -->
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:image" content="https://ngraax.org/social-preview.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta property="og:image:alt" content="Ngraax (雅言) · Spoken Old Chinese (~Western–Eastern Zhou)">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root {
+  --paper: #F7F3EA;
+  --paper-2: #EFE9DC;
+  --paper-3: #F4EFE4;
+  --silk: #FCF9F3;
+  --ink: #16181D;
+  --ink-soft: #2B2F38;
+  --muted: #505561;
+  --red: #9E2A22;
+  --red-deep: #7A1E17;
+  --gold: #9A7735;
+  --bronze: #6E4F19;
+  --teal: #1E373A;
+  --line: #D6CEBE;
+  --fine: #E4DDD0;
+  --rule-strong: #B2A690;
+  --cjk-serif: "Noto Serif TC", "Noto Serif CJK TC", "Songti TC", "Source Han Serif TC", PMingLiU, Georgia, serif;
+  --display: "Cormorant Garamond", "EB Garamond", Georgia, var(--cjk-serif);
+  --body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "Noto Sans CJK TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --mono: "IBM Plex Mono", "DejaVu Sans Mono", "SFMono-Regular", Consolas, "Microsoft JhengHei", monospace;
+  --ipa: "DejaVu Sans", "Charis SIL", "Doulos SIL", "Gentium Plus", "Noto Sans", "Lucida Sans Unicode", "Segoe UI", "Arial Unicode MS", "Times New Roman", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  --nav-h: 58px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--nav-h) + 14px);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+html[lang="en"] .zh,
+html[lang="zh-Hant"] .en {
+  display: none !important;
+}
+
+h1, h2, h3, p, ul, ol, dl, dd {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input {
+  font: inherit;
+  color: inherit;
+  min-width: 0;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: #E6D4B8;
+}
+
+.skip-link {
+  position: absolute;
+  top: -80px;
+  left: 12px;
+  z-index: 200;
+  background: var(--teal);
+  color: #FCF9F3;
+  padding: 8px 14px;
+  font-size: 0.875rem;
+}
+.skip-link:focus {
+  top: 10px;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 1140px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 28px;
+  padding-right: 28px;
+}
+
+.mono {
+  font-family: var(--mono);
+}
+
+.ipa {
+  font-family: var(--ipa);
+  letter-spacing: 0.01em;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+/* Navigation: solid paper header with hairline rule */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.nav-inner {
+  max-width: 1140px;
+  min-height: var(--nav-h);
+  margin-left: auto;
+  margin-right: auto;
+  padding: 8px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.brand-seal {
+  width: 30px;
+  height: 30px;
+  background: var(--red);
+  color: #FCF9F3;
+  font-family: var(--cjk-serif);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 28px;
+  text-align: center;
+  margin-right: 11px;
+  border: 1px solid var(--red-deep);
+  outline: 1px solid rgba(252, 249, 243, 0.48);
+  outline-offset: -3px;
+  flex-shrink: 0;
+}
+
+.brand-title {
+  font-family: var(--display);
+  font-size: 1.24rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  line-height: 1.05;
+  color: var(--ink);
+}
+
+.brand-sub {
+  font-size: 0.69rem;
+  color: var(--muted);
+  letter-spacing: 0.01em;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  order: 3;
+  flex-shrink: 0;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  order: 2;
+  margin-left: auto;
+  margin-right: 16px;
+}
+
+.nav-item {
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+  padding: 5px 0 4px;
+  margin-left: 17px;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+  transition: color 0.14s ease, border-color 0.14s ease;
+}
+
+.nav-item:first-child {
+  margin-left: 0;
+}
+
+.nav-item:hover {
+  color: var(--red);
+  border-bottom-color: var(--rule-strong);
+}
+
+.nav-item.active {
+  color: var(--red);
+  font-weight: 600;
+  border-bottom-color: var(--red);
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--rule-strong);
+  background: var(--silk);
+  flex-shrink: 0;
+}
+
+.lang-btn {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  color: var(--muted);
+  line-height: 1.15;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.lang-btn + .lang-btn {
+  border-left: 1px solid var(--rule-strong);
+}
+
+.lang-btn:hover {
+  color: var(--ink);
+}
+
+.lang-btn.active {
+  background: var(--ink);
+  color: #FCF9F3;
+}
+
+.nav-toggle {
+  display: none;
+  margin-left: 8px;
+  padding: 5px 10px;
+  border: 1px solid var(--rule-strong);
+  background: var(--silk);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.15;
+  flex-shrink: 0;
+}
+
+/* Footer: flat archival colophon */
+footer {
+  background: var(--ink);
+  color: rgba(252, 249, 243, 0.82);
+  padding: 26px 0 28px;
+  font-size: 0.8rem;
+  border-top: 2px solid var(--ink);
+}
+
+.foot-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.foot-left {
+  margin-right: 24px;
+  margin-bottom: 10px;
+}
+
+.foot-brand {
+  font-family: var(--display);
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #FCF9F3;
+  letter-spacing: 0.02em;
+}
+
+html[lang="zh-Hant"] .foot-brand {
+  font-family: var(--cjk-serif);
+  font-size: 0.98rem;
+}
+
+.foot-sub {
+  color: rgba(252, 249, 243, 0.68);
+  font-size: 0.77rem;
+  margin-top: 2px;
+}
+
+.foot-right {
+  text-align: right;
+  margin-bottom: 10px;
+}
+
+.foot-stats {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  color: rgba(252, 249, 243, 0.78);
+}
+
+.foot-links {
+  margin-top: 5px;
+  font-size: 0.77rem;
+  line-height: 1.75;
+}
+
+.foot-links a {
+  color: #DFC690;
+  border-bottom: 1px solid rgba(223, 198, 144, 0.35);
+  margin-left: 14px;
+}
+
+.foot-links a:first-child {
+  margin-left: 0;
+}
+
+.foot-links a:hover {
+  color: #FCF9F3;
+  border-bottom-color: #FCF9F3;
+}
+
+.foot-exp {
+  margin-top: 12px;
+  padding-top: 11px;
+  border-top: 1px solid rgba(252, 249, 243, 0.14);
+  font-size: 0.74rem;
+  color: rgba(252, 249, 243, 0.64);
+  line-height: 1.58;
+  overflow-wrap: anywhere;
+}
+
+.foot-exp a {
+  color: rgba(223, 198, 144, 0.85);
+  border-bottom: 1px solid rgba(223, 198, 144, 0.4);
+}
+
+.foot-exp a:hover {
+  color: #FCF9F3;
+  border-bottom-color: #FCF9F3;
+}
+
+/* The two controls stay together. The nine destinations form a 3 × 3 menu on narrow screens. */
+.nav-inner { column-gap: 18px; }
+.nav-menu, .nav-right { flex-wrap: nowrap; }
+.nav-item { line-height: 1.5; }
+.nav-right { gap: 0; }
+.lang-btn, .nav-toggle { min-height: 32px; white-space: nowrap; }
+.nav .lang-btn { min-width: 40px; }
+.nav-item:focus-visible, .lang-btn:focus-visible, .nav-toggle:focus-visible { outline-offset: 2px; }
+.nav .brand:focus-visible { outline-offset: 4px; }
+@media (max-width: 68em) {
+  .nav-inner { flex-wrap: wrap; padding: 9px 18px; column-gap: 8px; row-gap: 0; }
+  .nav-toggle { display: inline-flex; align-items: center; justify-content: center; }
+  .nav-right { order: 2; }
+  .nav-menu {
+    display: none;
+    order: 3;
+    width: 100%;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 0 8px;
+    margin: 9px 0 0;
+    padding: 5px 0 3px;
+    border-top: 1px solid var(--line);
+    max-height: calc(100vh - 85px);
+    max-height: calc(100dvh - 85px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .nav-menu.open { display: grid; }
+  .nav-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    margin: 0;
+    padding: 7px 1px;
+    border-bottom: 1px solid var(--fine);
+    white-space: normal;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+  .nav-item.active { border-bottom-color: var(--red); }
+  .nav-item:focus-visible { outline-offset: -2px; }
+  .lang-btn, .nav-toggle { min-height: 38px; }
+}
+@media (max-width: 640px) {
+  .nav-inner { padding-inline: 16px; }
+  .brand-sub { display: none; }
+  .brand-seal { margin-right: 8px; }
+  .nav-menu { column-gap: 5px; }
+  .wrap { padding-inline: 16px; }
+  .foot-right { text-align: left; }
+}
+@media (max-width: 360px) {
+  .nav-inner { padding-inline: 10px; }
+  .nav-toggle, .lang-btn { padding-inline: 6px; }
+  .nav-item { font-size: .79rem; }
+  .nav .lang-btn { min-width: 35px; }
+  .nav-toggle { margin-left: 5px; }
+}
+@media (max-width: 300px) {
+  .nav-menu { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .brand-title { font-size: 1.05rem; }
+  .nav-inner { row-gap: 6px; }
+}
+
+.foot-row { gap: 12px 24px; }
+.foot-left, .foot-right { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.foot-left { flex: 1 1 275px; }
+.foot-right { flex: 2 1 510px; }
+.foot-links { display: flex; flex-wrap: wrap; gap: 4px 15px; justify-content: flex-end; }
+.foot-links a { margin: 0; }
+.foot-links a, .foot-exp a { text-underline-offset: 3px; }
+.foot-exp { margin-top: 17px; padding-top: 14px; font-size: .8rem; line-height: 1.8; color: #c8c7c4; }
+.foot-exp p + p { margin-top: 3px; }
+.foot-exp a { color: #DFC690; overflow-wrap: anywhere; }
+footer :focus-visible { outline-color: var(--silk); }
+@media (max-width: 880px) {
+  .foot-row { flex-direction: column; }
+  .foot-left, .foot-right { flex: auto; max-width: 100%; text-align: left; }
+  .foot-links { justify-content: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+}
+
+/* Column */
+.reading-column {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: clamp(26px, 4vw, 55px) 0 clamp(46px, 6vw, 76px);
+}
+.reader-links, .reader-links > div {
+  display: flex;
+  align-items: center;
+  gap: 9px 16px;
+  flex-wrap: wrap;
+}
+.reader-links {
+  justify-content: space-between;
+  font: 500 .85rem/1.4 var(--body);
+  color: var(--muted);
+}
+.reader-links a { display: inline-flex; align-items: center; min-height: 36px; }
+.reader-links a:hover, .reader-links a:focus-visible {
+  color: var(--red);
+  text-decoration: underline;
+  text-underline-offset: .26em;
+}
+.reader-links .series {
+  color: var(--red);
+  letter-spacing: .09em;
+  font: 600 .78rem/1.4 var(--mono);
+  text-transform: uppercase;
+  border-left: 1px solid var(--rule-strong);
+  padding-left: 16px;
+}
+.reader-links .jump { gap: 0; }
+.jump > span { margin-right: 6px; }
+.jump a {
+  color: var(--red);
+  min-width: 34px;
+  justify-content: center;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.jump a:last-child { margin-right: -8px; }
+.reader-end {
+  margin-top: 35px;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule-strong);
+  color: var(--red);
+}
+.essay {
+  max-width: 740px;
+  line-height: 1.75;
+  font-family: var(--body);
+  font-size: clamp(1rem, calc(.95rem + .2vw), 1.1rem);
+  color: var(--ink-soft);
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+.essay h1, .essay h2, .essay h3 {
+  font-family: var(--display);
+  font-weight: 700;
+  color: var(--ink);
+  font-variant-numeric: lining-nums;
+  text-wrap: balance;
+}
+.essay h1 {
+  margin: 13px 0 24px;
+  font-size: clamp(2.02rem, 5vw, 3.08rem);
+  letter-spacing: -.023em;
+  line-height: 1.12;
+}
+.essay .edition {
+  font: 400 .86rem/1.8 var(--body);
+  margin: 0 0 29px;
+  padding: 13px 0;
+  color: var(--muted);
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--rule-strong);
+}
+.essay .edition strong { color: var(--ink); }
+.essay .edition code { font-family: var(--ipa); font-size: 1em; padding: 0; }
+.essay .edition a { display: inline; white-space: nowrap; }
+.essay .edition + p { font-size: 1.075em; color: var(--ink); }
+.essay h2 {
+  margin: 2em 0 .7em;
+  padding-top: .82em;
+  border-top: 1px solid var(--rule-strong);
+  font-size: clamp(1.55rem, 3.25vw, 2.04rem);
+  line-height: 1.22;
+  letter-spacing: -.015em;
+}
+.essay h3 {
+  margin: 1.65em 0 .65em;
+  font-size: clamp(1.25rem, 2.55vw, 1.52rem);
+  line-height: 1.32;
+}
+.essay .sec-num, .essay a { color: var(--red); }
+.essay a {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  text-decoration-thickness: 1px;
+  text-decoration-color: rgba(158,42,34,.5);
+}
+.essay a:hover, .essay a:focus-visible { color: var(--red-deep); text-decoration-color: currentColor; }
+.essay p, .essay ul, .essay ol { margin: 0 0 1.08em; }
+.essay ul, .essay ol { padding-left: 1.65em; }
+.essay li { padding-left: .28em; }
+.essay li + li { margin-top: .72em; }
+.essay li::marker { color: var(--red); font-weight: 600; }
+.essay strong { color: var(--ink); font-weight: 650; }
+.essay code {
+  font-family: var(--ipa);
+  font-size: .97em;
+  font-variant-ligatures: none;
+  color: var(--teal);
+  padding-inline: .025em;
+  letter-spacing: .01em;
+  line-height: inherit;
+}
+.essay code.datum {
+  font-family: var(--mono);
+  font-size: .9em;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0;
+}
+.essay :is(h2,h3) code { font-size: .83em; letter-spacing: 0; }
+.essay code.phones { white-space: nowrap; }
+.essay .math, .essay .entropy {
+  font-family: "Cambria Math", Cambria, Georgia, var(--ipa);
+  font-size: 1.04em;
+  line-height: 1;
+  color: var(--ink);
+  white-space: nowrap;
+}
+.essay .math i, .essay .entropy i { font-family: Cambria, Georgia, "Times New Roman", serif; }
+.essay sub { font-size: .73em; line-height: 0; }
+.essay .entropy sub { font-size: 1em; vertical-align: baseline; }
+@media (max-width: 640px) {
+  .reading-column { padding-top: 16px; }
+  .reader-links, .reader-links > div { gap: 4px 10px; font-size: .8rem; }
+  .reader-links .series { padding-left: 10px; font-size: .73rem; letter-spacing: .04em; }
+  .reader-links a { min-height: 40px; }
+  .reader-links .jump { gap: 0; }
+  .jump a { min-width: 32px; }
+  .jump > span { margin-right: 2px; }
+  .essay h1 { margin: 9px 0 19px; }
+  .essay .edition { margin-bottom: 22px; line-height: 1.7; }
+  .essay .edition code, .essay .edition a { white-space: normal; }
+  .essay .edition a { display: inline-block; max-width: 100%; }
+  .essay ul, .essay ol { padding-left: 1.35em; }
+  .essay li { padding-left: .1em; }
+}
+@media (max-width: 360px) {
+  .jump > span { display: none; }
+  .essay .math, .essay .entropy, .essay code.phones { white-space: normal; }
+}
+@media print {
+  .nav, .skip-link, .reader-links, footer { display: none; }
+  html, body { background: white; }
+  .wrap { padding: 0; }
+  .reading-column { padding: 0; max-width: none; }
+  .essay { max-width: none; font-size: 11pt; color: black; }
+  .essay h1 { font-size: 24pt; }
+  .essay h2, .essay h3 { break-after: avoid; }
+  .essay p, .essay li { orphans: 3; widows: 3; }
+}
+
+.essay-byline {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line, #E2D9C8);
+  font-family: 'Cormorant Garamond', 'Noto Serif TC', Georgia, serif;
+  font-size: 1.15rem;
+  font-style: italic;
+  color: var(--ink-soft, #5A5247);
+  text-align: right;
+}
+.reading-column {
+  padding-top: 2.5rem;
+}
+
+.page-wrap { max-width: 960px; margin: 0 auto; padding: 3rem 1.5rem 4rem; }
+.page-kicker {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--seal, #9B2C22);
+  margin-bottom: 0.75rem;
+}
+.page-title {
+  font-family: 'Cormorant Garamond', 'Noto Serif TC', Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+  font-weight: 700;
+  color: var(--ink, #1C1915);
+  margin: 0 0 1rem;
+}
+.page-lead {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: var(--ink-soft, #5A5247);
+  max-width: 720px;
+  margin: 0 0 2.25rem;
+}
+.sec-h2 {
+  font-family: 'Cormorant Garamond', 'Noto Serif TC', Georgia, serif;
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: var(--ink, #1C1915);
+  margin: 2.5rem 0 0.75rem;
+}
+.table-scroll {
+  overflow-x: auto;
+  border: 1px solid var(--line, #E2D9C8);
+  border-radius: 10px;
+  background: #FFFDF8;
+  margin: 1.25rem 0 2rem;
+}
+table.editorial-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+}
+table.editorial-table th, table.editorial-table td {
+  padding: 0.85rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--line, #E2D9C8);
+}
+table.editorial-table th {
+  background: #F2ECE0;
+  font-weight: 600;
+  color: var(--ink, #1C1915);
+  white-space: nowrap;
+}
+table.editorial-table tr:last-child td { border-bottom: none; }
+.mono {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.9em;
+  background: #F2ECE0;
+  padding: 0.12em 0.4em;
+  border-radius: 4px;
+}
+.dl-card {
+  background: #FFFDF8;
+  border: 1px solid var(--line, #E2D9C8);
+  border-radius: 12px;
+  padding: 1.75rem 2rem;
+  margin-top: 1.5rem;
+}
+.dl-badge {
+  display: inline-block;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--seal, #9B2C22);
+  background: #F9EFE9;
+  border: 1px solid #E8C9BE;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  margin-bottom: 0.9rem;
+}
+.dl-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.25rem 0 1.5rem;
+}
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: var(--ink, #1C1915);
+  color: #FFFDF8 !important;
+  text-decoration: none;
+  padding: 0.7rem 1.25rem;
+  border-radius: 999px;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+.btn-primary:hover { background: var(--seal, #9B2C22); }
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: transparent;
+  color: var(--ink, #1C1915) !important;
+  text-decoration: none;
+  padding: 0.7rem 1.25rem;
+  border-radius: 999px;
+  border: 1px solid var(--line, #D7CCB8);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+.btn-ghost:hover { border-color: var(--ink, #1C1915); }
+.steps-box {
+  background: var(--paper, #F7F3EB);
+  border: 1px solid var(--line, #E2D9C8);
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  font-size: 0.93rem;
+  line-height: 1.75;
+}
+.steps-box ol { margin: 0.5rem 0 0 1.25rem; padding: 0; }
+.steps-box li { margin-bottom: 0.45rem; }
+.acc-pill {
+  display: inline-block;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.8rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background: #E8F1EE;
+  color: #1D5C63;
+  font-weight: 600;
+}
+</style>
+<noscript>
+  <style>
+    .nav-right { display: none; }
+    @media (max-width: 68em) { .nav-menu { display: grid; max-height: none; } .nav { position: static; } }
+  </style>
+</noscript>
 </head>
 <body>
-<nav class="nav">
+<a class="skip-link" href="#main-content">
+  <span class="en">Skip to main content</span>
+  <span class="zh">跳至主要內容</span>
+</a>
+
+<nav class="nav" aria-label="Primary Navigation">
   <div class="nav-inner">
     <a class="brand" href="index.html">
-      <span class="brand-seal">雅</span>
-      <div><div class="brand-title">NGRAAX</div><div class="brand-sub">Spoken Old Chinese</div></div>
+      <span class="brand-seal" aria-hidden="true">雅</span>
+      <div>
+        <div class="brand-title">Ngraax</div>
+        <div class="brand-sub">
+          <span class="en">Spoken Old Chinese</span>
+          <span class="zh">上古漢語口語復興</span>
+        </div>
+      </div>
     </a>
-    <div class="nav-right"><div class="nav-menu">
-      <a class="nav-item" href="index.html">Home</a>
-      <a class="nav-item" href="learn.html">Learn</a>
-      <a class="nav-item" href="classics/index.html">Classics</a>
-      <a class="nav-item" href="starter_card.html">Starter Card</a>
-      <a class="nav-item" href="ngraax_seal_card.html">Seal Card</a>
-      <a class="nav-item" href="dictionary.html">Dictionary</a>
-      <a class="nav-item active" href="ime.html">IME</a>
-      <a class="nav-item" href="papers.html">Papers</a>
-      <a class="nav-item" href="phagspa.html">’Phags-pa</a>
+    <div class="nav-right">
+      <div class="lang-switch" role="group" aria-label="Language Switcher">
+        <button type="button" class="lang-btn active" lang="en" data-lang="en" aria-pressed="true" onclick="setNgraaxLang('en')">EN</button>
+        <button type="button" class="lang-btn" lang="zh-Hant" data-lang="zh" aria-pressed="false" onclick="setNgraaxLang('zh')">中文</button>
+      </div>
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" onclick="toggleNav()">
+        <span class="en">Menu</span>
+        <span class="zh">選單</span>
+      </button>
     </div>
-      <div class="lang-switch" aria-label="Language Switcher">
-        <button type="button" class="lang-btn active" data-lang="en" onclick="setNgraaxLang('en')">EN</button>
-        <button type="button" class="lang-btn" data-lang="zh" onclick="setNgraaxLang('zh')">中文</button>
-      </div></div>
+    <div id="nav-menu" class="nav-menu">
+      <a class="nav-item" href="index.html"><span class="en">Home</span><span class="zh">首頁</span></a>
+      <a class="nav-item" href="learn.html"><span class="en">Learn</span><span class="zh">入門</span></a>
+      <a class="nav-item" href="classics/index.html"><span class="en">Classics</span><span class="zh">古詩文</span></a>
+      <a class="nav-item" href="starter_card.html"><span class="en">Starter Card</span><span class="zh">速查卡</span></a>
+      <a class="nav-item" href="ngraax_seal_card.html"><span class="en">Seal Card</span><span class="zh">詩印</span></a>
+      <a class="nav-item" href="dictionary.html"><span class="en">Dictionary</span><span class="zh">辭典</span></a>
+      <a class="nav-item active" href="ime.html" aria-current="page"><span class="en">IME</span><span class="zh">輸入法</span></a>
+      <a class="nav-item" href="columns.html"><span class="en">Columns</span><span class="zh">專欄</span></a>
+    </div>
   </div>
 </nav>
 
-<header class="page-hero">
-  <div class="wrap">
-    <div class="hero-kicker">Rime Input Method · Multi-Stage Support</div>
-    <h1>Type Classical Chinese in <em>Old Chinese</em></h1>
-    <p class="lead">Built on the open-source Rime engine (Windows, macOS, Linux, iOS, Android) so you can type Hanzi directly using Ngraax phonology across all three continuous historical stages.</p>
+
+<main id="main-content" class="page-wrap">
+
+  <div class="page-kicker"><span class="en">Rime Input Method · Multi-Stage Support</span><span class="zh">Rime 輸入法 · 三階段拼寫支援</span></div>
+  <h1 class="page-title"><span class="en">Type Classical Chinese in Old Chinese</span><span class="zh">用上古漢語直接打出漢字</span></h1>
+  <p class="page-lead">
+    <span class="en">Built on the open-source Rime engine (Windows, macOS, Linux, iOS, Android) so you can type Hanzi directly using Ngraax phonology across all three continuous historical stages.</span>
+    <span class="zh">基於開源 Rime 引擎（支援 Windows、macOS、Linux、iOS、Android），直接以雅言音系跨三階段連打漢字與先秦複詞。</span>
+  </p>
+
+  <h2 class="sec-h2"><span class="en">One Schema, All Three Stages Accepted</span><span class="zh">一套方案，同時相容三階段拼寫</span></h2>
+  <p class="page-lead" style="margin-bottom:1.25rem;">
+    <span class="en">Whether you prefer typing transparent Western Zhou archaic roots, compressed middle-stage forms, or late fortited colloquial forms, the IME recognizes every valid stage seamlessly.</span>
+    <span class="zh">無論習慣輸入早期透明構形、中期壓縮態，還是晚期強化態，輸入法均可直接識別並精準出字。</span>
+  </p>
+
+  <div class="table-scroll">
+    <table class="editorial-table">
+      <thead>
+        <tr>
+          <th><span class="en">Character</span><span class="zh">漢字</span></th>
+          <th><span class="en">Stage 1 · Archaic</span><span class="zh">早期 · 存古</span></th>
+          <th><span class="en">Stage 2 · Compressed</span><span class="zh">中期 · 壓縮</span></th>
+          <th><span class="en">Stage 3 · Fortited</span><span class="zh">晚期 · 強化</span></th>
+          <th><span class="en">Meaning</span><span class="zh">釋義</span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>治</strong></td><td><span class="mono">ly.ry</span></td><td><span class="mono">lry</span></td><td><span class="mono">dry</span></td><td><span class="en">To govern / regulate</span><span class="zh">治理、整治</span></td></tr>
+        <tr><td><strong>女</strong></td><td><span class="mono">ny.rax</span></td><td><span class="mono">nrax</span></td><td><span class="mono">nrax</span></td><td><span class="en">Woman / maiden</span><span class="zh">女子、女兒</span></td></tr>
+        <tr><td><strong>天</strong></td><td><span class="mono">lhiing</span></td><td><span class="mono">lhiing</span></td><td><span class="mono">thiing</span></td><td><span class="en">Heaven / sky</span><span class="zh">蒼天、天空</span></td></tr>
+        <tr><td><strong>徹</strong></td><td><span class="mono">tlet</span></td><td><span class="mono">tlet</span></td><td><span class="mono">thret</span></td><td><span class="en">Penetrate / clear</span><span class="zh">貫徹、通達</span></td></tr>
+        <tr><td><strong>所</strong></td><td><span class="mono">hy.ngrax</span></td><td><span class="mono">srax</span></td><td><span class="mono">srax</span></td><td><span class="en">Place / that which</span><span class="zh">處所、代詞</span></td></tr>
+      </tbody>
+    </table>
   </div>
-</header>
 
-<section class="light-sec">
-  <div class="wrap">
-    <div class="sec-tag">How Multi-Stage Typing Works</div>
-    <h2 class="sec-h2">One Schema, All Three Stages Accepted</h2>
-    <p class="sec-lead">Whether you prefer typing transparent Western Zhou archaic roots, compressed middle-stage forms, or late fortited colloquial forms, the IME recognizes every valid stage seamlessly.</p>
-    <div class="table-box">
-      <table class="mat">
-        <thead>
-          <tr><th>Character</th><th>Stage 1 · Archaic</th><th>Stage 2 · Compressed</th><th>Stage 3 · Fortited</th><th>Meaning</th></tr>
-        </thead>
-        <tbody>
-          <tr><td><strong>治</strong></td><td class="mono">ly.ry</td><td class="mono">lry</td><td class="mono">dry</td><td>To govern / regulate</td></tr>
-          <tr><td><strong>女</strong></td><td class="mono">ny.rax</td><td class="mono">nrax</td><td class="mono">nrax</td><td>Woman / maiden</td></tr>
-          <tr><td><strong>天</strong></td><td class="mono">lhiing</td><td class="mono">lhiing</td><td class="mono">thiing</td><td>Heaven / sky</td></tr>
-          <tr><td><strong>徹</strong></td><td class="mono">tlet</td><td class="mono">tlet</td><td class="mono">thret</td><td>Penetrate / clear</td></tr>
-          <tr><td><strong>所</strong></td><td class="mono">hy.ngrax</td><td class="mono">srax</td><td class="mono">srax</td><td>Place / that which</td></tr>
-        </tbody>
-      </table>
+  <div class="dl-card">
+    <span class="dl-badge">Rev.7 · 5,426 Characters · 13,331 Entries</span>
+    <h2 class="sec-h2" style="margin-top:0;"><span class="en">Download 3-Stage Rime IME Package</span><span class="zh">下載三階段 Rime 雅言輸入法包</span></h2>
+    <p style="line-height:1.75;color:var(--ink-soft);">
+      <span class="en">Synced to the <strong>Rev.7 master lexicon</strong>: <strong>5,426</strong> unique characters, <strong>6,709</strong> audited readings, <strong>9,933</strong> lowercase three-stage single-character codes (omit the presyllable dot when typing, e.g. <span class="mono">y.kun</span> → <span class="mono">ykun</span>), <strong>2,204</strong> multi-character compounds (+<strong>1,194</strong> fused shorthand codes), and <strong>13,331</strong> total dictionary entries, plus a rebuilt 6,709-reading reverse-lookup table (<span class="mono">yayan_note.dict.yaml</span>).</span>
+      <span class="zh">完整對齊 <strong>Rev.7 凍結母表</strong>：涵蓋 <strong>5,426</strong> 唯一漢字、<strong>6,709</strong> 條標準讀音、<strong>9,933</strong> 條小寫三階段單字碼（打字時省略前置音節圓點，如 <span class="mono">y.kun</span> → <span class="mono">ykun</span>）、<strong>2,204</strong> 條先秦複詞（另含 <strong>1,194</strong> 條連打簡碼），總計 <strong>13,331</strong> 條詞庫，並附 6,709 條反查濾鏡表（<span class="mono">yayan_note.dict.yaml</span>）。</span>
+    </p>
+    <div class="dl-actions">
+      <a class="btn-primary" href="ngraax_rime_ime.zip" download><span class="en">Download 3-Stage Rime IME (.zip) ↓</span><span class="zh">下載三階段 Rime 輸入法（.zip）↓</span></a>
+      <a class="btn-ghost" href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener noreferrer"><span class="en">Browse Repository on GitHub ↗</span><span class="zh">前往 GitHub 倉庫 ↗</span></a>
     </div>
-    <div class="card" style="max-width:820px;cursor:default;">
-      <span class="badge">Available Now · 2026-12-11 (Rev 7)</span>
-      <h3>Download 3-Stage Rime IME Package</h3>
-      <p>Synced to the <strong>Rev 7 master lexicon</strong>: <strong>5,426</strong> unique characters, <strong>6,709</strong> audited readings, <strong>9,933</strong> lowercase three-stage single-character codes (omit the presyllable dot when typing, e.g. <span class="mono">y.kun</span> → <span class="mono">ykun</span>), <strong>2,204</strong> multi-character compounds (+<strong>1,194</strong> fused shorthand codes), and <strong>13,331</strong> total dictionary entries — plus a rebuilt 6,709-reading reverse-lookup table (<span class="mono">yayan_note.dict.yaml</span>).</p>
-      <ul style="margin:12px 0 0 18px;font-size:0.9rem;color:var(--ink-soft);line-height:1.7;">
-        <li>Removes deprecated glottalized rising <span class="mono">-q</span> codes; all three stages keep pure oral rising codas (<span class="mono">-x / -mb / -nd / -ngg / -rd</span>).</li>
-        <li>Separates pre-aspirated <span class="mono">hr-</span> (<span class="mono">rh-/th-</span> variants) from uvular <span class="mono">χr-</span>, and locks 崇／俟 initials to <span class="mono">dzr-</span>.</li>
-        <li>Drops untypeable dotted entries and weights candidates by Pre-Qin <em>Four Books</em> character frequency.</li>
-      </ul>
-      <div style="margin-top:18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
-        <a class="btn btn-gold" href="ngraax_rime_ime.zip" download>Download 3-Stage Rime IME (.zip · 188 KB) ↓</a>
-        <a class="btn btn-outline" style="color:var(--ink);border-color:var(--line-light);" href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener">Browse Repository on GitHub →</a>
-      </div>
-      <div style="margin-top:20px;padding:16px 20px;border-radius:10px;background:var(--paper);border:1px solid var(--line-light);font-size:0.88rem;color:var(--ink-soft);line-height:1.7;">
-        <div style="font-weight:700;color:var(--ink);margin-bottom:6px;">4-Step Installation (Upgrade or Fresh Install)</div>
-        <ol style="margin:0 0 0 18px;">
-          <li>Open your Rime user folder — <strong>Windows (Weasel / 小狼毫)</strong>: tray icon → User Folder; <strong>macOS (Squirrel / 鼠鬚管)</strong>: menu bar → User Settings; <strong>Android (Trime / 同文)</strong>: <span class="mono">rime/</span> directory; <strong>iOS (Hamster / 倉)</strong>: Files → On My iPhone → Hamster → Rime.</li>
-          <li>Unzip and copy all <strong>5 <span class="mono">.yaml</span> files</strong> into that folder (overwrite existing files when upgrading).</li>
-          <li>First-time install only: add <span class="mono">- schema: yayan</span> under <span class="mono">schema_list</span> in <span class="mono">default.custom.yaml</span>.</li>
-          <li>Click <strong>Deploy (重新部署)</strong>. Press <span class="mono">`</span> (left of <span class="mono">1</span>) to reverse-look up Ngraax spellings and polyphone glosses via Mandarin Flypy double pinyin (小鶴雙拼).</li>
-        </ol>
-      </div>
+    <div class="steps-box">
+      <strong><span class="en">4-Step Installation (Upgrade or Fresh Install)</span><span class="zh">四步安裝（全新安裝或覆蓋升級）</span></strong>
+      <ol>
+        <li><span class="en">Open your Rime user folder: <strong>Windows (Weasel)</strong> tray icon → User Folder; <strong>macOS (Squirrel)</strong> menu bar → User Settings; <strong>Android (Trime)</strong> <span class="mono">rime/</span> directory; <strong>iOS (Hamster)</strong> Files → On My iPhone → Hamster → Rime.</span><span class="zh">打開 Rime 用戶資料夾：<strong>Windows（小狼毫）</strong>右鍵托盤→用戶資料夾；<strong>macOS（鼠鬚管）</strong>頂欄→用戶設定；<strong>Android（同文）</strong><span class="mono">rime/</span> 目錄；<strong>iOS（倉輸入法）</strong>檔案→我的 iPhone→Hamster→Rime。</span></li>
+        <li><span class="en">Unzip and copy all <strong>5 <span class="mono">.yaml</span> files</strong> into that folder (overwrite existing files when upgrading).</span><span class="zh">解壓並將全部 <strong>5 個 <span class="mono">.yaml</span> 檔</strong>複製進該資料夾（升級時直接覆蓋同名檔案）。</span></li>
+        <li><span class="en">First-time install only: add <span class="mono">- schema: yayan</span> under <span class="mono">schema_list</span> in <span class="mono">default.custom.yaml</span>.</span><span class="zh">僅首次安裝需於 <span class="mono">default.custom.yaml</span> 的 <span class="mono">schema_list</span> 下加入 <span class="mono">- schema: yayan</span>。</span></li>
+        <li><span class="en">Click <strong>Deploy</strong>. Press <span class="mono">`</span> (left of <span class="mono">1</span>) to reverse-look up Ngraax spellings and polyphone glosses via Mandarin double pinyin.</span><span class="zh">點擊<strong>重新部署</strong>即可使用；按 <span class="mono">`</span> 鍵（數字 1 左側）可透過小鶴雙拼反查雅言拼寫與破讀簡義。</span></li>
+      </ol>
     </div>
   </div>
-</section>
 
-
+</main>
 <footer>
-  <div class="wrap foot-row">
-    <div><div class="foot-brand">Ngraax · 雅言</div><div>Independent Spoken Old Chinese Revival</div></div>
-    <div class="mono" style="font-size:0.78rem;">5,426 Characters · 6,709 Readings · 3,615 Vocabulary · <a href="evolution.html" style="color:var(--text-on-dark-muted);text-decoration:none;border-bottom:1px dotted rgba(255,255,255,0.28);">Evolution Matrix (experimental)</a> · <a href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">GitHub</a> · <a href="https://bsky.app/profile/ngraax.org" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">Bluesky</a> · <a href="https://www.youtube.com/@JykGuum" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">YouTube</a> · <a href="https://ko-fi.com/ngraax" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">Ko-fi</a> · <a href="https://doi.org/10.5281/zenodo.25197275" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">DOI: 10.5281/zenodo.25197275</a></div>
+  <div class="wrap">
+    <div class="foot-row">
+      <div class="foot-left">
+        <div class="foot-brand">
+          <span class="en">Ngraax (雅言) · Spoken Old Chinese</span>
+          <span class="zh">雅言（Ngraax）· 上古漢語口語復興</span>
+        </div>
+        <div class="foot-sub">
+          <span class="en">~Western–Eastern Zhou</span><span class="zh">兩周之際基準</span> · Tim JykGuum
+        </div>
+      </div>
+      <div class="foot-right">
+        <div class="foot-stats">
+          <span class="en">Master lexicon · 5,426 characters · 6,709 readings · 3,615 headwords</span>
+          <span class="zh">總表 · 5,426 字 · 6,709 讀項 · 3,615 個詞頭</span>
+        </div>
+        <div class="foot-links">
+          <a href="https://ngraax.org" target="_blank" rel="noopener noreferrer">ngraax.org</a>
+          <a href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://bsky.app/profile/ngraax.org" target="_blank" rel="noopener noreferrer">Bluesky</a>
+          <a href="https://www.youtube.com/@JykGuum" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://ko-fi.com/ngraax" target="_blank" rel="noopener noreferrer">Ko-fi</a>
+          <a href="https://huggingface.co/datasets/JykGuum/ngraax-old-chinese" target="_blank" rel="noopener noreferrer">Hugging Face</a>
+          <a href="https://www.kaggle.com/datasets/jykguum/ngraax-spoken-old-chinese-dataset" target="_blank" rel="noopener noreferrer">Kaggle</a>
+          <a href="mailto:jykguum@proton.me">jykguum@proton.me</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-exp">
+      <p><span class="en">Citation</span><span class="zh">建議引用</span> · Tim JykGuum (<a href="https://orcid.org/0009-0006-4619-6266" target="_blank" rel="noopener noreferrer">ORCID: 0009-0006-4619-6266</a>) (2026). <em>Ngraax (雅言) · Spoken Old Chinese</em> (v1.6). <a href="https://doi.org/10.5281/zenodo.25197275" target="_blank" rel="noopener noreferrer">Zenodo DOI: 10.5281/zenodo.25197275</a></p>
+      <p><span class="en">Preprints (OpenAIRE)</span><span class="zh">預印本（OpenAIRE 索引）</span> · <a href="https://doi.org/10.5281/zenodo.25234904" target="_blank" rel="noopener noreferrer">A02 v2.0 (10.5281/zenodo.25234904)</a> · <a href="https://doi.org/10.5281/zenodo.25238383" target="_blank" rel="noopener noreferrer">A03 v1 (10.5281/zenodo.25238383)</a></p>
+      <p><a href="evolution.html"><span class="en">Diachronic evolution chart</span><span class="zh">歷時演變對照頁</span></a> · <span class="en">Experimental reference (lower reliability than the default ~Western–Eastern Zhou reconstruction).</span><span class="zh">實驗性參考（可靠度低於預設兩周之際構擬基準）。</span></p>
+    </div>
   </div>
 </footer>
-
-
-
-<div id="mod-modal" class="modal-backdrop" onclick="if(event.target===this) closeModule()">
-  <div class="modal-card">
-    <span id="mod-badge" class="badge soon">In Development</span>
-    <h3 id="mod-title">Module Title</h3>
-    <p id="mod-body"></p>
-    <p id="mod-note" style="font-size:0.84rem; color:#6C727D;"></p>
-    <button class="modal-close" onclick="closeModule()">← Back to Page</button>
-  </div>
-</div>
-
 <script>
-const MODULES = {
-  m1: { badge:"Module 01 · Interactive Web Lesson In Progress", title:"6 Pure Vowels & A/B Length Contrast",
-        body:"Old Chinese runs on just six pure vowels: a, e, i, o, u, and central y [ə]. Doubled letters (aa, ee, ii, oo, uu, yy) mark A-class lengthened vowels with slight tongue-root retraction (e.g. 魚 nga vs 吾 ngaa, 心 sym vs 門 myyn).",
-        note:"Full interactive exercises and spoken examples are being prepared for this page." },
-  m2: { badge:"Module 02 · Interactive Web Lesson In Progress", title:"Voicing, Laterals & Minor Syllables",
-        body:"Covers the three-way stop series (p/ph/b, t/th/d, k/kh/g), voiceless laterals lh [ɬ] & tl [tɬ], pre-aspirated hr, and Khmer-style minor syllables (ky.luux 道, by.rong 龍, ly.ry 治, ny.rax 女).",
-        note:"Full interactive exercises and 3-stage pronunciation drills are currently under construction." },
-  m3: { badge:"Module 03 · Interactive Web Lesson In Progress", title:"A World Without Tones: Codas & -s Morphology",
-        body:"Explains how word-final consonants (-x, -mb/-nd/-ŋg/-rd, -s, -p/-t/-k) carried lexical distinctions before tonogenesis, and how adding -s flips nouns into verbs (王 wang → wangs, 雨 gwax → was).",
-        note:"Interactive poem breakdown and audio playback will be added here soon." },
-  m4: { badge:"Module 04 · Under Active Development", title:"Pre-Qin Grammar: Copulas & Pronoun Cases",
-        body:"We are adapting our complete Pre-Qin Reference Grammar into bite-sized English web lessons covering nominal predicates (甲，乙也), why 是 (dex) meant 'this', and subject/object pronoun cases.",
-        note:"Status: Currently being edited for web release." },
-  m5: { badge:"Module 05 · Under Active Development", title:"Questions, Inversion & Graded Classical Readings",
-        body:"Will feature interactive annotated readings from Confucius’s Analects, Laozi’s Dao De Jing, and Shijing with toggleable 3-stage Ngraax ruby annotations.",
-        note:"Status: Currently being prepared for web release." },
-  audio: { badge:"Audio Library · Planned", title:"Spoken Ngraax Audio Recordings",
-        body:"This repository is a text-based phonological derivation & Rime input toolkit; spoken recitation demonstrations of showcase words and classical passages are published on YouTube (@JykGuum).",
-        note:"Status: Recording & integration planned." },
-  ime_dl: { badge:"Available Now · 2026-12-11 (Rev 7)", title:"Downloadable Multi-Stage Rime Package",
-        body:"The 2026-12-11 Rev 7 Rime package is live with 5,426 characters, 6,709 audited readings, 9,933 three-stage single-character codes, 2,204 multi-character compounds (+1,194 fused shorthand codes), and a rebuilt 6,709-reading reverse-lookup table. Deprecated -q rising codas and hr-/χr- overlaps have been removed.",
-        note:"Visit the IME page (ime.html) to download ngraax_rime_ime.zip directly and follow the 4-step setup guide." }
-};
-function openModule(id) {
-  const m = MODULES[id];
-  if (!m) return;
-  document.getElementById('mod-badge').textContent = m.badge;
-  document.getElementById('mod-title').textContent = m.title;
-  document.getElementById('mod-body').textContent = m.body;
-  document.getElementById('mod-note').textContent = m.note;
-  document.getElementById('mod-modal').classList.add('open');
-}
-function closeModule() {
-  document.getElementById('mod-modal').classList.remove('open');
-}
+window.toggleNav = function() {
+    var menu = document.getElementById('nav-menu');
+    var btn = document.getElementById('nav-toggle');
+    if (!menu || !btn) return;
+    var open = !menu.classList.contains('open');
+    menu.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  };
+(function () {
+  function showLanguage(lang) {
+    const zh = lang === 'zh';
+    document.documentElement.lang = zh ? 'zh-Hant' : 'en';
+    document.querySelectorAll('.lang-btn').forEach(function (button) {
+      const active = button.dataset.lang === (zh ? 'zh' : 'en');
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-pressed', String(active));
+    });
+    const jumpEl = document.querySelector('.jump'); if (jumpEl) jumpEl.setAttribute('aria-label', zh ? '跳至章節' : 'Jump to section');
+  }
+  window.setNgraaxLang = function (lang) {
+    const choice = lang === 'zh' ? 'zh' : 'en';
+    try { localStorage.setItem('ngraax_lang', choice); } catch (e) {}
+    showLanguage(choice);
+  };
+  window.applyCurrentNgraaxLang = function () {
+    const lang = new URLSearchParams(window.location.search).get('lang');
+    let choice = 'en';
+    try { choice = localStorage.getItem('ngraax_lang'); } catch (e) {}
+    showLanguage(lang === 'zh' || lang === 'en' ? lang : choice);
+  };
+  window.applyCurrentNgraaxLang();
+})();
+// Keep programmatic navigation and keyboard navigation in sync.
+(function () {
+  const nav = document.querySelector('.nav');
+  const menu = document.getElementById('nav-menu');
+  const toggle = document.getElementById('nav-toggle');
+  const small = window.matchMedia('(max-width: 68em)');
+  function closeMenu(restoreFocus) {
+    if (!menu.classList.contains('open')) return;
+    menu.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+    if (restoreFocus) toggle.focus();
+  }
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape') closeMenu(true);
+  });
+  document.addEventListener('click', function (event) {
+    if (!nav.contains(event.target) || event.target.closest('.nav-item, .brand')) closeMenu(false);
+  });
+  document.addEventListener('focusin', function (event) {
+    if (!nav.contains(event.target)) closeMenu(false);
+  });
+  if (small.addEventListener) small.addEventListener('change', function () { closeMenu(false); });
+  window.addEventListener('pageshow', function () { closeMenu(false); });
+
+  function updateLabels() {
+    const zh = document.documentElement.lang === 'zh-Hant';
+    nav.setAttribute('aria-label', zh ? '主選單' : 'Primary navigation');
+    nav.querySelector('.lang-switch').setAttribute('aria-label', zh ? '介面語言' : 'Interface language');
+    nav.querySelectorAll('.lang-btn').forEach(function (btn) {
+      const selected = btn.dataset.lang === (zh ? 'zh' : 'en');
+      btn.setAttribute('aria-pressed', String(selected));
+    });
+    const search = document.querySelector('#dict-input, #home-search-input');
+    if (search) search.setAttribute('aria-label', zh ? '查詢辭典' : 'Dictionary search query');
+  }
+  updateLabels();
+  new MutationObserver(updateLabels).observe(document.documentElement, { attributeFilter: ['lang'] });
+})();
 </script>
-<script src="lang.js"></script>
 </body>
 </html>
