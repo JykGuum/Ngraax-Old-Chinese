@@ -5,7 +5,7 @@ schema:
   name: Ngraax 雅言 (Intl)
   version: "2026.12.15"
   author:
-    - Tim (Ngraax Project)
+    - JykGuum
   description: |
     Ngraax (雅言, Spoken Old Chinese, Rev.7 / v1.6) International Rime Input Method.
     Type Old Chinese directly using Ngraax 3-stage spelling (5,426 chars / 6,709 readings),

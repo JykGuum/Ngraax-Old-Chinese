@@ -5,7 +5,7 @@ schema:
   name: 雅言
   version: "2026.12.11"
   author:
-    - Tim
+    - JykGuum
   description: |
     雅言（Ngraax，上古漢語口語）三軌全收輸入法・修訂版 7（2026-12-11）。
     收錄 5,426 字／6,709 正式讀項與先秦兩漢多字連打詞庫；前置成分的點不用打（y.kun 打 ykun）。
