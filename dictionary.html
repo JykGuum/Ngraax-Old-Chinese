@@ -29,6 +29,72 @@
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta property="og:image:alt" content="Ngraax (雅言) · Spoken Old Chinese (~Western–Eastern Zhou)">
+<style>
+.nav-open-bar {
+  background: rgba(18, 21, 27, 0.96);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.nav-open-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 7px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  font-size: 0.76rem;
+}
+.nav-gh-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--gold, #D4AF6A);
+  color: #111318;
+  font-weight: 700;
+  font-size: 0.76rem;
+  text-decoration: none;
+  border: 1px solid var(--gold, #D4AF6A);
+  transition: opacity 0.14s ease;
+}
+.nav-gh-btn:hover {
+  opacity: 0.88;
+}
+.nav-id-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.86);
+  border: 1px solid rgba(212, 175, 106, 0.32);
+  font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  font-size: 0.72rem;
+  text-decoration: none;
+  transition: border-color 0.14s ease, color 0.14s ease;
+}
+.nav-id-pill:hover {
+  border-color: var(--gold, #D4AF6A);
+  color: var(--gold, #D4AF6A);
+}
+.orcid-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #A6CE39;
+  flex-shrink: 0;
+}
+@media (max-width: 760px) {
+  .nav-open-inner {
+    padding: 7px 16px;
+    justify-content: flex-start;
+  }
+}
+</style>
 </head>
 <body>
 <nav class="nav">
@@ -52,6 +118,16 @@
         <button type="button" class="lang-btn active" data-lang="en" onclick="setNgraaxLang('en')">EN</button>
         <button type="button" class="lang-btn" data-lang="zh" onclick="setNgraaxLang('zh')">中文</button>
       </div></div>
+  </div>
+  <div class="nav-open-bar" aria-label="Open Data and Identifiers">
+    <div class="nav-open-inner">
+      <a class="nav-gh-btn" href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener">
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+        GitHub (Open Data &amp; Code)
+      </a>
+      <a class="nav-id-pill" href="https://doi.org/10.5281/zenodo.25197275" target="_blank" rel="noopener">Zenodo DOI: 10.5281/zenodo.25197275</a>
+      <a class="nav-id-pill" href="https://orcid.org/0009-0006-4619-6266" target="_blank" rel="noopener"><span class="orcid-dot" aria-hidden="true"></span>ORCID: 0009-0006-4619-6266</a>
+    </div>
   </div>
 </nav>
 
@@ -99,7 +175,7 @@
 <footer class="footer">
   <div class="wrap footer-inner">
     <div><strong>NGRAAX · 雅言</strong> — Spoken Old Chinese · 上古漢語口語復興</div>
-    <div>5,426 Characters · 6,709 Readings · 3,615 Vocabulary · <a href="evolution.html" style="color:var(--text-on-dark-muted);text-decoration:none;border-bottom:1px dotted rgba(255,255,255,0.28);">Evolution Matrix (experimental)</a> · <a href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">GitHub</a> · <a href="https://bsky.app/profile/ngraax.org" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">Bluesky</a> · <a href="https://www.youtube.com/@JykGuum" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">YouTube</a> · <a href="https://ko-fi.com/ngraax" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">Ko-fi</a> · <a href="https://doi.org/10.5281/zenodo.25197275" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">DOI: 10.5281/zenodo.25197275</a></div>
+    <div>5,426 Characters · 6,709 Readings · 3,615 Vocabulary · <a href="evolution.html" style="color:var(--text-on-dark-muted);text-decoration:none;border-bottom:1px dotted rgba(255,255,255,0.28);">Evolution Matrix (experimental)</a> · <a href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);font-weight:600;">GitHub (Open Data &amp; Code)</a> · <a href="https://bsky.app/profile/ngraax.org" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">Bluesky</a> · <a href="https://www.youtube.com/@JykGuum" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">YouTube</a> · <a href="https://ko-fi.com/ngraax" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">Ko-fi</a> · <a href="https://doi.org/10.5281/zenodo.25197275" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">Zenodo DOI: 10.5281/zenodo.25197275</a> · <a href="https://orcid.org/0009-0006-4619-6266" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,175,106,0.4);">ORCID: 0009-0006-4619-6266</a></div>
   </div>
 </footer>
 
