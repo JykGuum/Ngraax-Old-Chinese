@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#F7F3EA">
 <title>Why Ngraax Uses Two Oral Endings for Old Chinese Rising Tone · Ngraax</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20fill%3D%27%239E2A22%27/%3E%3Crect%20x%3D%275%27%20y%3D%275%27%20width%3D%2754%27%20height%3D%2754%27%20fill%3D%27none%27%20stroke%3D%27%23FCF9F3%27%20stroke-opacity%3D%270.52%27%20stroke-width%3D%272%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2745%27%20text-anchor%3D%27middle%27%20fill%3D%27%23FCF9F3%27%20font-family%3D%27serif%27%20font-size%3D%2736%27%20font-weight%3D%27700%27%3E%E9%9B%85%3C/text%3E%3C/svg%3E">
-<meta name="author" content="Tim JykGuum">
+<meta name="author" content="JykGuum">
 <meta name="description" content="Why Ngraax reconstructs two kinds of Rising-tone codas in Zhou Chinese, what the inscriptions show, and how to test the proposal with 428 minimal pairs.">
 <link rel="canonical" href="https://ngraax.org/columns.html">
 <meta property="og:type" content="article">
@@ -482,24 +482,6 @@ footer :focus-visible { outline-color: var(--silk); }
   text-decoration: underline;
   text-underline-offset: .26em;
 }
-.reader-links .series {
-  color: var(--red);
-  letter-spacing: .09em;
-  font: 600 .78rem/1.4 var(--mono);
-  text-transform: uppercase;
-  border-left: 1px solid var(--rule-strong);
-  padding-left: 16px;
-}
-.reader-links .jump { gap: 0; }
-.jump > span { margin-right: 6px; }
-.jump a {
-  color: var(--red);
-  min-width: 34px;
-  justify-content: center;
-  font-weight: 600;
-  font-variant-numeric: tabular-nums;
-}
-.jump a:last-child { margin-right: -8px; }
 .reader-end {
   margin-top: 35px;
   padding-top: 14px;
@@ -530,16 +512,12 @@ footer :focus-visible { outline-color: var(--silk); }
 }
 .essay .edition {
   font: 400 .86rem/1.8 var(--body);
-  margin: 0 0 29px;
-  padding: 13px 0;
+  margin: 0;
   color: var(--muted);
   border-top: 2px solid var(--ink);
   border-bottom: 1px solid var(--rule-strong);
 }
 .essay .edition strong { color: var(--ink); }
-.essay .edition code { font-family: var(--ipa); font-size: 1em; padding: 0; }
-.essay .edition a { display: inline; white-space: nowrap; }
-.essay .edition + p { font-size: 1.075em; color: var(--ink); }
 .essay h2 {
   margin: 2em 0 .7em;
   padding-top: .82em;
@@ -597,21 +575,13 @@ footer :focus-visible { outline-color: var(--silk); }
 @media (max-width: 640px) {
   .reading-column { padding-top: 16px; }
   .reader-links, .reader-links > div { gap: 4px 10px; font-size: .8rem; }
-  .reader-links .series { padding-left: 10px; font-size: .73rem; letter-spacing: .04em; }
   .reader-links a { min-height: 40px; }
-  .reader-links .jump { gap: 0; }
-  .jump a { min-width: 32px; }
-  .jump > span { margin-right: 2px; }
   .essay h1 { margin: 9px 0 19px; }
-  .essay .edition { margin-bottom: 22px; line-height: 1.7; }
-  .essay .edition code, .essay .edition a { white-space: normal; }
-  .essay .edition a { display: inline-block; max-width: 100%; }
   .essay ul, .essay ol { padding-left: 1.35em; }
   .essay li { padding-left: .1em; }
 }
 @media (max-width: 360px) {
-  .jump > span { display: none; }
-  .essay .math, .essay .entropy, .essay code.phones { white-space: normal; }
+  .essay .math, .essay .entropy { white-space: normal; }
 }
 @media print {
   .nav, .skip-link, .reader-links, footer { display: none; }
@@ -624,18 +594,335 @@ footer :focus-visible { outline-color: var(--silk); }
   .essay p, .essay li { orphans: 3; widows: 3; }
 }
 
-.essay-byline {
-  margin-top: 2.5rem;
+/* Four essays share the same paper, type and measure. */
+.col-switcher {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  margin: 0 0 clamp(1.5rem, 3.4vw, 2.45rem);
+  border-block: 1px solid var(--rule-strong);
+}
+.col-switcher a {
+  display: flex;
+  gap: .55rem;
+  align-items: baseline;
+  position: relative;
+  padding: .8rem 0;
+  color: var(--ink-soft);
+  font: 600 .98rem/1.35 var(--display);
+}
+.col-num {
+  color: var(--muted);
+  font: 500 .76rem/1.35 var(--mono);
+  letter-spacing: .035em;
+}
+.col-switcher :is(.active,a:hover,a:focus-visible),
+.col-switcher :is(.active,a:hover,a:focus-visible) .col-num { color: var(--red); }
+.col-switcher .active::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -1px;
+  border-bottom: 2px solid currentColor;
+}
+.col-switcher a:focus-visible { outline-offset: 0; }
+
+.essay .edition {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin-bottom: 0;
+  padding-block: 11px;
+  font-variant-numeric: tabular-nums;
+}
+.edition > span {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0 .85rem;
+}
+.edition .series {
+  color: var(--red);
+  font: 600 .77rem/1.4 var(--mono);
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+.edition time, .edition strong {
+  padding-left: .85rem;
+  border-left: 1px solid var(--rule-strong);
+  line-height: 1.1;
+}
+
+/* The navigation label follows the existing interface language handler.
+   All link titles come from the English section headings. */
+.essay .jump {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0,1fr);
+  margin-bottom: clamp(1.35rem, 3vw, 1.85rem);
+  padding: .8rem 0;
+  border-bottom: 1px solid var(--rule-strong);
+  font: 500 .885rem/1.45 var(--body);
+}
+.jump::before {
+  content: attr(aria-label);
+  padding: .32rem 0;
+  font-size: .83rem;
+  color: var(--muted);
+}
+.essay .jump ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.essay .jump li { margin: 0; padding: 0; }
+.essay .jump a {
+  display: grid;
+  grid-template-columns: 1.85rem minmax(0,1fr);
+  padding: .28rem 0;
+  color: var(--ink-soft);
+  text-decoration: none;
+}
+.jump-num {
+  color: var(--red);
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-size: .94em;
+}
+.essay .jump a:is(:hover,:focus-visible) {
+  color: var(--red);
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+.essay .jump + p { font-size: 1.075em; color: var(--ink); }
+.essay :is(h2,h3):target { scroll-margin-top: .45rem; }
+.essay .essay-byline {
+  margin: 2.5rem 0 0;
   padding-top: 1.25rem;
-  border-top: 1px solid var(--line, #E2D9C8);
-  font-family: 'Cormorant Garamond', 'Noto Serif TC', Georgia, serif;
-  font-size: 1.15rem;
-  font-style: italic;
-  color: var(--ink-soft, #5A5247);
+  border-top: 1px solid var(--line);
+  font: italic 1.15rem/1.5 var(--display);
   text-align: right;
 }
-.reading-column {
-  padding-top: 2.5rem;
+.essay code.datum { white-space: nowrap; }
+.essay code.phones.flow { white-space: normal; }
+.essay img { max-width: 100%; height: auto; }
+.essay blockquote {
+  margin: 1.3em 0;
+  border-left: 2px solid var(--red);
+  padding-left: 1.2em;
+  color: var(--ink);
+  font: 600 1.15em/1.75 var(--display);
+}
+.essay blockquote p { margin: 0; }
+
+/* Comparative table */
+.essay table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.8em 0;
+  text-align: left;
+  font-size: .875em;
+  line-height: 1.55;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--rule-strong);
+}
+.essay th, .essay td {
+  text-align: left;
+  vertical-align: top;
+  padding: .87em .7em;
+}
+.essay tr > :first-child { padding-left: 0; width: 21%; }
+.essay tr > :last-child { padding-right: 0; }
+.essay thead th {
+  color: var(--ink);
+  font-weight: 650;
+  border-bottom: 1px solid var(--rule-strong);
+}
+.essay tbody th { font-weight: 500; }
+.essay tbody tr + tr { border-top: 1px solid var(--line); }
+.essay table code.datum { font-size: .96em; }
+.essay table thead th:nth-child(2) { color: var(--red); }
+
+/* Dot and range plots from the two shared-sample measures in essay 04. */
+.benchmark {
+  margin: 2.15em 0 1em;
+  border-block: 1px solid var(--rule-strong);
+  padding: 1.1em 0 1.55em;
+  color: var(--ink);
+}
+.benchmark figcaption { font: 700 1.31em/1.3 var(--display); }
+.benchmark .legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+  margin-top: .55em;
+  color: var(--muted);
+  font-size: .79em;
+}
+.legend span { display: inline-flex; gap: .55em; align-items: center; }
+.legend span:first-child::before, .plot-point::after {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border: 5px solid var(--red);
+  border-radius: 50%;
+}
+.legend span + span::before {
+  content: "";
+  width: 1.6em;
+  border-top: 3px solid var(--teal);
+}
+.measure {
+  margin-top: 1.15rem;
+  padding-top: .8rem;
+  border-top: 1px solid var(--fine);
+  font-size: .88em;
+}
+.scale {
+  height: 2.7rem;
+  margin: .3rem .95rem 2.25rem;
+  position: relative;
+  border-bottom: 1px solid var(--rule-strong);
+  font: 500 .81rem/1.3 var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+.plot-point, .plot-range, .tick {
+  position: absolute;
+  left: var(--pos);
+  bottom: 0;
+}
+.plot-point {
+  color: var(--red);
+  transform: translateX(-50%);
+  font-weight: 600;
+  padding-bottom: .78rem;
+}
+.plot-point::after {
+  position: absolute;
+  left: 50%;
+  bottom: -5.5px;
+  transform: translateX(-50%);
+}
+.plot-range {
+  width: var(--extent);
+  color: var(--teal);
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+  display: flex;
+  justify-content: center;
+  padding-bottom: .78rem;
+}
+.plot-range::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -2px;
+  border-top: 3px solid var(--teal);
+}
+.plot-range::before {
+  content: "";
+  position: absolute;
+  inset: auto 0 -5px;
+  height: 9px;
+  border-inline: 2px solid var(--teal);
+}
+.tick {
+  top: 100%;
+  bottom: auto;
+  white-space: nowrap;
+  width: max-content;
+  padding-top: .54rem;
+  color: var(--muted);
+  font-size: .92em;
+  transform: translateX(-50%);
+}
+.tick::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  height: .27rem;
+  border-left: 1px solid var(--rule-strong);
+}
+@media (max-width: 44em) {
+  .col-switcher {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    column-gap: 1.4rem;
+    margin-bottom: 1.35rem;
+  }
+  .col-switcher a { padding-block: .68rem; min-height: 44px; }
+  .col-switcher a:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .col-switcher .active::after { z-index: 1; }
+  .essay .jump { grid-template-columns: 1fr; }
+  .jump::before { padding: 0 0 .25rem; }
+  .essay .jump a { padding: .42rem 0; }
+}
+@media (max-width: 34em) {
+  .essay .edition { display: grid; gap: .3rem; font-size: .83rem; }
+  .edition > span { gap: 0 .7rem; }
+  .edition strong, .edition time { padding-left: .7rem; }
+  .essay .jump { font-size: .86rem; }
+  .essay .jump a { grid-template-columns: 1.7rem minmax(0,1fr); }
+  .essay .jump code.phones, .essay :is(h2,h3) code.phones { white-space: normal; }
+  .scale { font-size: .75rem; }
+}
+@media (max-width: 425px) {
+  .col-switcher { grid-template-columns: minmax(0,.94fr) minmax(0,1.06fr); column-gap: .82rem; }
+  .col-switcher a { font-size: clamp(.82rem, 3.98vw, .98rem); gap: .34rem; letter-spacing: -.01em; }
+  .col-num { font-size: .71rem; }
+}
+@media (max-width: 375px) {
+  .essay .math, .essay .entropy, .essay code.datum { white-space: normal; }
+  .scale { margin-inline: .68rem; font-size: .71rem; }
+}
+@media screen and (max-width: 46em) {
+  .essay table, .essay tbody, .essay tr, .essay tbody th, .essay tbody td {
+    display: block;
+    width: 100%;
+  }
+  .essay table { font-size: .94em; }
+  .essay thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .essay tbody tr { padding-block: .9em; }
+  .essay tbody tr + tr { border-color: var(--rule-strong); }
+  .essay tbody tr > :first-child {
+    width: 100%;
+    font: 700 1.15em/1.35 var(--display);
+    padding: 0 0 .25rem;
+  }
+  .essay tbody td {
+    display: grid;
+    grid-template-columns: minmax(8.5rem,30%) minmax(0,1fr);
+    gap: 1rem;
+    padding: .42em 0;
+  }
+  .essay tbody td::before {
+    content: attr(data-label);
+    font-size: .88em;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  .essay tbody td:nth-child(2)::before { color: var(--red); }
+}
+@media screen and (max-width: 32em) {
+  .essay tbody td { grid-template-columns: minmax(0,1fr); gap: .16rem; }
+}
+@media print {
+  .col-switcher, .essay .jump { display: none; }
+  .essay .edition { margin-bottom: 1.25em; break-after: avoid; }
+  .essay h1, .essay h2, .essay h3 { break-after: avoid; }
+  .essay table { font-size: 9pt; line-height: 1.4; }
+  .essay th, .essay td { padding: .55em; }
+  .essay code.datum, .essay code.phones { white-space: normal; }
+  .essay thead { display: table-header-group; }
+  .essay tr, .essay blockquote, .essay figure, .essay-byline { break-inside: avoid; }
+  .essay .essay-byline { break-before: avoid; }
+  .essay .sec-num, .benchmark { print-color-adjust: exact; }
 }
 </style>
 <noscript>
@@ -689,21 +976,39 @@ footer :focus-visible { outline-color: var(--silk); }
 <main id="main-content" class="wrap">
   <div class="reading-column">
 
+    <nav class="col-switcher" aria-label="Columns" lang="en">
+      <a href="columns.html" class="active" aria-current="page"><span class="col-num">01</span> <span>Rising Tone</span></a>
+      <a href="column-02.html"><span class="col-num">02</span> <span>Square Brackets</span></a>
+      <a href="column-03.html"><span class="col-num">03</span> <span>Type A Twice</span></a>
+      <a href="column-04.html"><span class="col-num">04</span> <span>First Principles</span></a>
+    </nav>
+
     <article class="essay" lang="en">
 <h1>Why Ngraax Uses Two Oral Endings for Old Chinese Rising Tone</h1>
-<p>Open almost any modern handbook of Old Chinese and you will see the same default: from the Western Zhou (<code class="datum">c. 1000 BCE</code>) down to the Han dynasty, every Rising-tone word is written with a final glottal stop <code>*-ʔ</code> (<code>*-aʔ, *-amʔ, *-anʔ, *-aŋʔ, *-arʔ</code>).</p>
-<p>In Ngraax, we take a different route for Early and Middle Old Chinese (Western through Eastern Zhou). Instead of putting <code>*-ʔ</code> everywhere, we give open-syllable Rising words a dorsal fricative (<strong><code>-x</code></strong> or <strong><code>-ç</code></strong>) and give nasal and liquid Rising words a homorganic voiced stop (<strong><code>-mb</code></strong>, <strong><code>-nd</code></strong>, <strong><code>-ŋg</code></strong>, or <strong><code>-rd</code></strong>). Only in the Late (Han) stage, when two-syllable words and emerging pitch or voice-quality cues give the language more room for error, do those oral endings weaken to <code>-ʔ</code> on the way to the Middle Chinese <em>Qieyun</em> Rising tone.</p>
+<div class="edition">
+  <span><span class="series">Column 01</span> <strong>JykGuum</strong></span>
+  <span>Ngraax v1.6 <time datetime="2026-12-16">16 Dec 2026</time></span>
+</div>
+<nav class="jump" aria-label="Jump to section">
+  <ol lang="en" role="list">
+    <li><a href="#section-1"><span class="jump-num">01</span> <span>The Problem with Stamping <code class="phones">*-ʔ</code> on Everything</span></a></li>
+    <li><a href="#section-2"><span class="jump-num">02</span> <span>Why Ngraax Uses Two Oral Endings (<code class="phones">-x / -ç</code> and <code class="phones">-mb / -nd / -ŋg / -rd</code>)</span></a></li>
+    <li><a href="#section-3"><span class="jump-num">03</span> <span>Where the Evidence Stops, and How to Prove Us Wrong</span></a></li>
+  </ol>
+</nav>
+<p>Open almost any modern handbook of Old Chinese and you will see the same default: from the Western Zhou (<code class="datum">c. 1000 BCE</code>) down to the Han dynasty, every Rising-tone word is written with a final glottal stop <code class="phones">*-ʔ</code> (<code class="phones flow">*-aʔ, *-amʔ, *-anʔ, *-aŋʔ, *-arʔ</code>).</p>
+<p>In Ngraax, we take a different route for Early and Middle Old Chinese (Western through Eastern Zhou). Instead of putting <code class="phones">*-ʔ</code> everywhere, we give open-syllable Rising words a dorsal fricative (<strong><code class="phones">-x</code></strong> or <strong><code class="phones">-ç</code></strong>) and give nasal and liquid Rising words a homorganic voiced stop (<strong><code class="phones">-mb</code></strong>, <strong><code class="phones">-nd</code></strong>, <strong><code class="phones">-ŋg</code></strong>, or <strong><code class="phones">-rd</code></strong>). Only in the Late (Han) stage, when two-syllable words and emerging pitch or voice-quality cues give the language more room for error, do those oral endings weaken to <code class="phones">-ʔ</code> on the way to the Middle Chinese <em>Qieyun</em> Rising tone.</p>
 <p>Two questions get tangled together in this debate: what comparative philology can strictly prove about when a sound change happened, and what spoken realization actually holds up in connected speech while fitting early Pre-Qin evidence. This essay keeps those two questions separate.</p>
-<h2 id="section-1"><span class="sec-num">1.</span> The Problem with Stamping <code>*-ʔ</code> on Everything</h2>
-<p>Reconstructing a single glottal stop <code>*-ʔ</code> on every Rising-tone word across nearly a thousand years runs into two practical problems for a living spoken language. First, it confuses a sound being <strong>common on the surface</strong> with a sound being able to carry a <strong>heavy lexical contrast</strong> on its own. Second, it assumes that features found separately in different languages can all be piled into one toneless, mostly monosyllabic language without consequence.</p>
+<h2 id="section-1"><span class="sec-num">1.</span> The Problem with Stamping <code class="phones">*-ʔ</code> on Everything</h2>
+<p>Reconstructing a single glottal stop <code class="phones">*-ʔ</code> on every Rising-tone word across nearly a thousand years runs into two practical problems for a living spoken language. First, it confuses a sound being <strong>common on the surface</strong> with a sound being able to carry a <strong>heavy lexical contrast</strong> on its own. Second, it assumes that features found separately in different languages can all be piled into one toneless, mostly monosyllabic language without consequence.</p>
 <h3 id="section-1-1"><span class="sec-num">1.1</span> Frequency Is Not Functional Load</h3>
-<p>Many living languages have plenty of glottal stops <code>[ʔ]</code>. In most of them, though, <code>[ʔ]</code> marks prosodic boundaries or reinforces another cue rather than carrying the main burden of telling words apart. If it weakens to creaky voice or drops out in rapid speech, longer words and context easily pick up the slack.</p>
-<p>Phonetic studies point to two physical limits on glottal stops. First, they are unstable in running speech: work on Hawaiian (<strong>Davidson &amp; Parker Jones 2023</strong>) and atonal Garo (<strong>A&#39;gitok 2023</strong>) shows that glottal codas routinely weaken into creaky voice or lose full closure depending on prosodic position and speed. Second, because the closure happens at the larynx without moving the lips or tongue, <code>[ʔ]</code> leaves <strong>no oral formant transitions (F2 / F3)</strong> on the preceding vowel to help the ear in noise.</p>
-<p>Can a listener still tell 甘 from 敢 when the glottal closure disappears? Creaky voice on the vowel could preserve part of the contrast. In early Old Chinese, however, creak shares the same laryngeal-pharyngeal space as Type A pharyngealization (RTR) and still offers no oral F2 / F3 cue. Under a uniform-<code>-ʔ</code> model, that fragile gesture has to fire <strong><code class="datum">1.30–1.46</code> times per second</strong> (at <code class="datum">4.5</code> syllables per second in our <em>Analects</em> tests, <code class="datum">NP-26</code> / <code class="datum">NP-27</code>) across a toneless, overwhelmingly monosyllabic vocabulary.</p>
+<p>Many living languages have plenty of glottal stops <code class="phones">[ʔ]</code>. In most of them, though, <code class="phones">[ʔ]</code> marks prosodic boundaries or reinforces another cue rather than carrying the main burden of telling words apart. If it weakens to creaky voice or drops out in rapid speech, longer words and context easily pick up the slack.</p>
+<p>Phonetic studies point to two physical limits on glottal stops. First, they are unstable in running speech: work on Hawaiian (<strong>Davidson &amp; Parker Jones 2023</strong>) and atonal Garo (<strong>A&#39;gitok 2023</strong>) shows that glottal codas routinely weaken into creaky voice or lose full closure depending on prosodic position and speed. Second, because the closure happens at the larynx without moving the lips or tongue, <code class="phones">[ʔ]</code> leaves <strong>no oral formant transitions (F2 / F3)</strong> on the preceding vowel to help the ear in noise.</p>
+<p>Can a listener still tell 甘 from 敢 when the glottal closure disappears? Creaky voice on the vowel could preserve part of the contrast. In early Old Chinese, however, creak shares the same laryngeal-pharyngeal space as Type A pharyngealization (RTR) and still offers no oral F2 / F3 cue. Under a uniform-<code class="phones">-ʔ</code> model, that fragile gesture has to fire <strong><code class="datum">1.30–1.46</code> times per second</strong> (at <code class="datum">4.5</code> syllables per second in our <em>Analects</em> tests, <code class="datum">NP-26</code> / <code class="datum">NP-27</code>) across a toneless, overwhelmingly monosyllabic vocabulary.</p>
 <p>Our deletion tests (<code class="datum">NP-25</code>, <code class="datum">NP-26</code>) measure how much <strong>potential lexical ambiguity</strong> sits behind that single cue when it drops without replacement:</p>
 <ul>
 <li>Across <code class="datum">6,462</code> readings in our master table, dropping the Rising coda causes <strong><code class="datum">65.10%</code> (<code class="datum">787 / 1,209</code>)</strong> of Rising readings to match an existing Level-tone word (such as 董 collapsing into 東), creating <strong><code class="datum">+405</code> new homophone groups</strong> and <strong><code class="datum">2,108</code> character collisions</strong>.</li>
-<li>Across four public Old Chinese reconstructions tested on the <em>Analects</em>, dropping final <code>-ʔ</code> alone raises single-character ambiguity by <strong><code class="datum">+9.23</code> to <code class="datum">+9.65</code> percentage points</strong>; dropping both <code>-ʔ</code> and <code>-h</code> raises it by <strong><code class="datum">+14.73</code> to <code class="datum">+19.92</code> percentage points</strong>.</li>
+<li>Across four public Old Chinese reconstructions tested on the <em>Analects</em>, dropping final <code class="phones">-ʔ</code> alone raises single-character ambiguity by <strong><code class="datum">+9.23</code> to <code class="datum">+9.65</code> percentage points</strong>; dropping both <code class="phones">-ʔ</code> and <code class="phones">-h</code> raises it by <strong><code class="datum">+14.73</code> to <code class="datum">+19.92</code> percentage points</strong>.</li>
 </ul>
 <p>How often real listeners would mishear a word in full conversation remains an open empirical question. What these numbers show is how thin the margin becomes when a language relies on a single laryngeal gesture to keep so many basic words apart.</p>
 <h3 id="section-1-2"><span class="sec-num">1.2</span> Five Pressures at Once</h3>
@@ -716,21 +1021,21 @@ footer :focus-visible { outline-color: var(--silk); }
 <li>Post-sonorant glottal codas (<code class="phones">-mʔ / -nʔ / -ŋʔ / -rʔ</code>);</li>
 <li>Roughly <strong><code class="datum">37.4%–41.5%</code></strong> Type A pharyngealization (RTR), which already lowers spectral tilt and crowds the same back cavity (<code class="datum">163</code> Type A RTR Level-vs-Rising minimal groups, or <code class="datum">676</code> word pairs).</li>
 </ol>
-<p>Tibeto-Burman cognates such as Chepang <code>khaʔ</code> and <code>waʔ</code> raise a genuine comparative question (see Mei 2023). Still, external cognates alone cannot tell us how Western Zhou speakers pronounced the coda: conservative Written Tibetan (<code>tsha-po</code>) and Japhug Rgyalrong (<code>tɯ-ftsa</code>) have no <code>-ʔ</code> on 子, Dominic Yu lists <code>*r-wa-s</code> among several Proto-Tibeto-Burman options for 雨, and <strong>Sagart (§7.1)</strong> shows in Karo Batak how oral voiced stops can erode downstream into nasal-plus-glottal endings (<code>*-b / -d / -g → *-mʔ / -nʔ / -ŋʔ</code>).</p>
+<p>Tibeto-Burman cognates such as Chepang <code class="phones">khaʔ</code> and <code class="phones">waʔ</code> raise a genuine comparative question (see Mei 2023). Still, external cognates alone cannot tell us how Western Zhou speakers pronounced the coda: conservative Written Tibetan (<code class="phones">tsha-po</code>) and Japhug Rgyalrong (<code class="phones">tɯ-ftsa</code>) have no <code class="phones">-ʔ</code> on 子, Dominic Yu lists <code class="phones">*r-wa-s</code> among several Proto-Tibeto-Burman options for 雨, and <strong>Sagart (§7.1)</strong> shows in Karo Batak how oral voiced stops can erode downstream into nasal-plus-glottal endings (<code class="phones flow">*-b / -d / -g → *-mʔ / -nʔ / -ŋʔ</code>).</p>
 <h2 id="section-2"><span class="sec-num">2.</span> Why Ngraax Uses Two Oral Endings (<code class="phones">-x / -ç</code> and <code class="phones">-mb / -nd / -ŋg / -rd</code>)</h2>
 <p>If you want to actually speak early Old Chinese rather than leave abstract symbols on a page, you need a concrete realization that keeps words audible, feels natural in the mouth, and fits Pre-Qin texts.</p>
-<p>Our choice follows one simple idea: <strong>move the Rising-tone contrast out of the crowded throat and into the mouth</strong>, where tongue and lip movements leave clear <strong>F2 / F3 formant transitions</strong> and stay out of the way of Type A RTR (<code>ˤ</code>). Across all <code class="datum">1,248</code> Rising-tone readings in frozen <code class="datum">Rev.7</code> (<code class="datum">6,709</code> readings total), that splits cleanly into two oral patterns:</p>
+<p>Our choice follows one simple idea: <strong>move the Rising-tone contrast out of the crowded throat and into the mouth</strong>, where tongue and lip movements leave clear <strong>F2 / F3 formant transitions</strong> and stay out of the way of Type A RTR (<code class="phones">ˤ</code>). Across all <code class="datum">1,248</code> Rising-tone readings in frozen <code class="datum">Rev.7</code> (<code class="datum">6,709</code> readings total), that splits cleanly into two oral patterns:</p>
 <ul>
-<li><strong>Open syllables (<code class="datum">763</code> rows):</strong> <strong><code>-x</code></strong> after back, low, and central vowels (<code>a, ə, o, u</code>; <code class="datum">538</code> rows: <code>a</code> <code class="datum">181</code>, <code>ə</code> <code class="datum">117</code>, <code>o</code> <code class="datum">64</code>, <code>u</code> <code class="datum">176</code>), and <strong><code>-ç</code></strong> after front vowels (<code>i, e</code>) or <code>-i</code> (<code class="datum">225</code> rows: <code>i</code> <code class="datum">187</code>, <code>e</code> <code class="datum">38</code>, such as 是 <code>deç</code> and 此 <code>tsʰeç</code>).</li>
-<li><strong>Nasal and liquid syllables (<code class="datum">485</code> rows):</strong> homorganic voiced stops <strong><code>-mb</code></strong> (<code class="datum">95</code> rows), <strong><code>-nd</code></strong> (<code class="datum">209</code> rows), <strong><code>-ŋg</code></strong> (<code class="datum">164</code> rows), and <strong><code>-rd</code></strong> (<code class="datum">17</code> rows).</li>
+<li><strong>Open syllables (<code class="datum">763</code> rows):</strong> <strong><code class="phones">-x</code></strong> after back, low, and central vowels (<code class="phones">a, ə, o, u</code>; <code class="datum">538</code> rows: <code class="phones">a</code> <code class="datum">181</code>, <code class="phones">ə</code> <code class="datum">117</code>, <code class="phones">o</code> <code class="datum">64</code>, <code class="phones">u</code> <code class="datum">176</code>), and <strong><code class="phones">-ç</code></strong> after front vowels (<code class="phones">i, e</code>) or <code class="phones">-i</code> (<code class="datum">225</code> rows: <code class="phones">i</code> <code class="datum">187</code>, <code class="phones">e</code> <code class="datum">38</code>, such as 是 <code class="phones">deç</code> and 此 <code class="phones">tsʰeç</code>).</li>
+<li><strong>Nasal and liquid syllables (<code class="datum">485</code> rows):</strong> homorganic voiced stops <strong><code class="phones">-mb</code></strong> (<code class="datum">95</code> rows), <strong><code class="phones">-nd</code></strong> (<code class="datum">209</code> rows), <strong><code class="phones">-ŋg</code></strong> (<code class="datum">164</code> rows), and <strong><code class="phones">-rd</code></strong> (<code class="datum">17</code> rows).</li>
 </ul>
-<h3 id="section-2-1"><span class="sec-num">2.1</span> Open Syllables: <code>-x</code> and <code>-ç</code></h3>
-<p>Choosing <code>-x</code> and <code>-ç</code> adds no extra phoneme to the language. When you make a dorsal fricative after back, low, or central vowels (<code>a, ə, o, u</code>), the tongue body naturally narrows at the velum (<code>-x</code>). After front vowels (<code>i, e</code>), the raised front tongue body pulls the constriction forward to the palate (<code>-ç</code>). Across all <code class="datum">763</code> open Rising readings in <code class="datum">Rev.7</code>, <code>-x</code> and <code>-ç</code> are in <strong><code class="datum">100%</code> complementary distribution</strong>, avoiding awkward tongue jumps.</p>
-<p>Why a fricative rather than a stop <code>-k</code>? Entering tone already fills the voiceless oral stops (<code class="phones">-p / -t / -k</code>, <code class="datum">1,162</code> rows). A dorsal fricative keeps a clear <strong>manner contrast</strong> (continuous friction versus full stop closure) so Rising words do not merge with Entering words, while sharing the <strong>back oral place of articulation</strong>. That gives listeners strong F2 / F3 cues and matches the early Rising-Entering rhyme affinity in bronze inscriptions.</p>
-<p>There is also a natural phonetic path toward later tone. In Eastern Khmu, <strong>Kirby et al. (2024)</strong> found higher fundamental frequency (<span class="math"><i>F</i><sub>0</sub></span>) on vowels before nonsonorant codas than before sonorants. We predict a similar micro-prosodic lift before <code class="phones">-x / -ç</code>. Over time, <code>oral dorsal obstruent → glottal stop (-ʔ) → tone</code> follows a common one-way weakening path (comparable to Proto-Indo-European <code>*h₂</code> → Balto-Slavic <code>-ʔ</code> → acute tone).</p>
-<h3 id="section-2-2"><span class="sec-num">2.2</span> Nasal and Liquid Codas: <code>-mb</code>, <code>-nd</code>, <code>-ŋg</code>, and <code>-rd</code></h3>
-<p>After a final nasal <code>[m, n, ŋ]</code>, the vocal folds are already vibrating and the lips, tongue tip, or tongue back are already closed. As <strong>Hayes &amp; Stivers (1995)</strong> explain, airflow in this position naturally favors voicing into a following stop: raising the velum a split-second before releasing the mouth closure produces a homorganic voiced stop <code>[b, d, g]</code> with no extra tongue movement and no abrupt glottal catch. That gives clean, audible pairs across everyday words: <code class="phones">甘 kˤaːm / 敢 kˤaːmb</code>, <code class="phones">奔 pˤuːn / 本 pˤuːnd</code>, <code class="phones">官 kwˤaːn / 管 kwˤaːnd</code>, <code class="phones">空 kʰˤoːŋ / 孔 kʰˤoːŋg</code>, <code class="phones">光 kwˤaːŋ / 廣 kwˤaːŋg</code>, <code class="phones">常 daŋ / 上 daŋg</code>, and <code class="phones">端 tˤoːr / 短 tˤoːrd</code>.</p>
-<p>Voiceless post-nasal stops (<code class="phones">-mp / -nt / -ŋk</code>) do not hold up as well. When we tested them on <code class="datum">431</code> nasal Rising rows (<code class="datum">NP-02</code> / <code class="datum">Q323</code>), weakening or masking the nasal in fast speech caused <strong><code class="datum">195 / 431</code> (<code class="datum">45.24%</code>)</strong> to collide with Entering-tone <code class="phones">-p / -t / -k</code> (such as 善 <code>*dent</code> colliding with 折 <code>det</code>, 反 <code>*pant</code> with 發 <code>pat</code>, and 長 <code>*traŋk</code> with 著 <code>trak</code>). Voiced <code class="phones">-mb / -nd / -ŋg</code> keep a wider phonetic gap from Entering tone on both voicing and release.</p>
+<h3 id="section-2-1"><span class="sec-num">2.1</span> Open Syllables: <code class="phones">-x</code> and <code class="phones">-ç</code></h3>
+<p>Choosing <code class="phones">-x</code> and <code class="phones">-ç</code> adds no extra phoneme to the language. When you make a dorsal fricative after back, low, or central vowels (<code class="phones">a, ə, o, u</code>), the tongue body naturally narrows at the velum (<code class="phones">-x</code>). After front vowels (<code class="phones">i, e</code>), the raised front tongue body pulls the constriction forward to the palate (<code class="phones">-ç</code>). Across all <code class="datum">763</code> open Rising readings in <code class="datum">Rev.7</code>, <code class="phones">-x</code> and <code class="phones">-ç</code> are in <strong><code class="datum">100%</code> complementary distribution</strong>, avoiding awkward tongue jumps.</p>
+<p>Why a fricative rather than a stop <code class="phones">-k</code>? Entering tone already fills the voiceless oral stops (<code class="phones">-p / -t / -k</code>, <code class="datum">1,162</code> rows). A dorsal fricative keeps a clear <strong>manner contrast</strong> (continuous friction versus full stop closure) so Rising words do not merge with Entering words, while sharing the <strong>back oral place of articulation</strong>. That gives listeners strong F2 / F3 cues and matches the early Rising-Entering rhyme affinity in bronze inscriptions.</p>
+<p>There is also a natural phonetic path toward later tone. In Eastern Khmu, <strong>Kirby et al. (2024)</strong> found higher fundamental frequency (<span class="math"><i>F</i><sub>0</sub></span>) on vowels before nonsonorant codas than before sonorants. We predict a similar micro-prosodic lift before <code class="phones">-x / -ç</code>. Over time, <code class="phones flow">oral dorsal obstruent → glottal stop (-ʔ) → tone</code> follows a common one-way weakening path (comparable to Proto-Indo-European <code class="phones">*h₂</code> → Balto-Slavic <code class="phones">-ʔ</code> → acute tone).</p>
+<h3 id="section-2-2"><span class="sec-num">2.2</span> Nasal and Liquid Codas: <code class="phones">-mb</code>, <code class="phones">-nd</code>, <code class="phones">-ŋg</code>, and <code class="phones">-rd</code></h3>
+<p>After a final nasal <code class="phones">[m, n, ŋ]</code>, the vocal folds are already vibrating and the lips, tongue tip, or tongue back are already closed. As <strong>Hayes &amp; Stivers (1995)</strong> explain, airflow in this position naturally favors voicing into a following stop: raising the velum a split-second before releasing the mouth closure produces a homorganic voiced stop <code class="phones">[b, d, g]</code> with no extra tongue movement and no abrupt glottal catch. That gives clean, audible pairs across everyday words: <code class="phones">甘 kˤaːm / 敢 kˤaːmb</code>, <code class="phones">奔 pˤuːn / 本 pˤuːnd</code>, <code class="phones">官 kwˤaːn / 管 kwˤaːnd</code>, <code class="phones">空 kʰˤoːŋ / 孔 kʰˤoːŋg</code>, <code class="phones">光 kwˤaːŋ / 廣 kwˤaːŋg</code>, <code class="phones">常 daŋ / 上 daŋg</code>, and <code class="phones">端 tˤoːr / 短 tˤoːrd</code>.</p>
+<p>Voiceless post-nasal stops (<code class="phones">-mp / -nt / -ŋk</code>) do not hold up as well. When we tested them on <code class="datum">431</code> nasal Rising rows (<code class="datum">NP-02</code> / <code class="datum">Q323</code>), weakening or masking the nasal in fast speech caused <strong><code class="datum">195 / 431</code> (<code class="datum">45.24%</code>)</strong> to collide with Entering-tone <code class="phones">-p / -t / -k</code> (such as 善 <code class="phones">*dent</code> colliding with 折 <code class="phones">det</code>, 反 <code class="phones">*pant</code> with 發 <code class="phones">pat</code>, and 長 <code class="phones">*traŋk</code> with 著 <code class="phones">trak</code>). Voiced <code class="phones">-mb / -nd / -ŋg</code> keep a wider phonetic gap from Entering tone on both voicing and release.</p>
 <p>Later weakening does not erase the nasal. Karo Batak (<strong>Sagart §7.1</strong>) offers a typological precedent for oral voiced stops (<code class="phones">*-b / -d / -g</code>) turning into nasal-plus-glottal endings (<code class="phones">*-mʔ / -nʔ / -ŋʔ</code>). Our proposed <code class="phones">-mb / -nd / -ŋg</code> clusters and their two-step erosion (final stop devoicing, then debuccalization of only the final stop release: <code class="phones">-mb → -mʔ</code>, <code class="phones">-nd → -nʔ</code>, <code class="phones">-ŋg → -ŋʔ</code>, plus <code class="phones">-rd → -rʔ</code> feeding the regular <code class="phones">-r → -n</code> shift) are explicit hypotheses that carry the preceding nasal or coronal place cleanly into Middle Chinese.</p>
 <h3 id="section-2-3"><span class="sec-num">2.3</span> What Early Inscriptions and Poems Actually Show</h3>
 <p>In <strong>Behr&#39;s</strong> 196-inscription bronze rhyme matrix (<code class="datum">Q323</code> and <code class="datum">Q323 Round 4</code>), Western Zhou inscriptions (<code class="datum">110</code> texts) rhyme Rising with Entering at <strong><code class="datum">10.85%</code> (<code class="datum">28 / 258</code>)</strong>, nearly double the Level-Entering rate of <strong><code class="datum">5.79%</code> (<code class="datum">19 / 328</code>)</strong> (<code class="datum">OR = 1.98</code>, nominal <strong><span class="math"><i>p</i> = 0.031</span></strong>; across all Zhou periods combined, <strong><span class="math"><i>p</i> = 0.0083</span></strong>). Within the Western Zhou, raw Rising-Entering rates are <code class="datum">10 / 43</code> (<code class="datum">23.26%</code>) in Early, <code class="datum">9 / 139</code> (<code class="datum">6.47%</code>) in Middle, and <code class="datum">9 / 76</code> (<code class="datum">11.84%</code>) in Late inscriptions, while the <strong>Western Zhou odds ratios fall steadily (<code class="datum">3.13 → 2.73 → 1.33</code>)</strong>. Spring &amp; Autumn gives <code class="datum">16 / 158</code> (<code class="datum">10.13%</code>, <code class="datum">OR = 1.74</code>) against <code class="datum">0 / 19</code> in the Warring States (two-sided Fisher <span class="math"><i>p</i> = 0.224</span>). That pattern shows a genuine early rhyme affinity between Rising and Entering, though inscriptions alone cannot name the exact coda consonant or date its disappearance.</p>
@@ -738,35 +1043,35 @@ footer :focus-visible { outline-color: var(--silk); }
 <ul>
 <li><strong>Excavated bronze and bamboo subset</strong> (bronze excerpts, Stone Drums, Tsinghua, Guodian, and Shanghai Museum bamboo strips): Rising-Entering <strong><code class="datum">5 / 17</code></strong> versus Level-Entering <strong><code class="datum">2 / 36</code></strong> (<strong><span class="math"><i>p</i> = 0.028</span></strong>).</li>
 <li><strong><em>Shijing</em> rhyme layers</strong> (Baxter&#39;s corpus, <code class="datum">293</code> poems / <code class="datum">1,483</code> stanzas): Rising-Entering contact runs from Early <strong><code class="datum">7.25%</code> (<code class="datum">5 / 69</code>)</strong> to Middle <strong><code class="datum">4.79%</code> (<code class="datum">8 / 167</code>)</strong> to Late <strong><code class="datum">1.42%</code> (<code class="datum">2 / 141</code>)</strong> (nominal trend <span class="math"><i>p</i> = 0.0324</span>).</li>
-<li><strong>Individual rhymes and paleography:</strong> <em>Shijing</em> (<em>Daya</em>, &quot;Zhaomin&quot;) rhymes labial-nasal Rising <strong>玷 / 貶</strong> directly with labial Entering <strong>業 (<code>-p</code>)</strong>; <em>Shijing</em> (<em>Daya</em>, &quot;Jiale&quot;) rhymes open Rising <strong>子</strong> with <strong><code>-k</code></strong> coda <strong>德</strong>; Pre-Qin paleographic <em>xiesheng</em> sampling shows <code class="datum">2 / 17</code> open-Rising-to-<code>-k</code> contacts (<code>小/雀</code>, <code>酉/复</code>) versus <code class="datum">0 / 20</code> for open Level.</li>
-<li><strong>Early Sino-Vietnamese loans:</strong> <em>sắc</em>-tone borrowings such as <em>báu</em> 寶 &#39;precious&#39; and <em>búa</em> 斧 &#39;axe&#39; (<strong>Alves</strong>, Table D) fit a later stage where both tracks had converged onto glottalization.</li>
+<li><strong>Individual rhymes and paleography:</strong> <em>Shijing</em> (<em>Daya</em>, &quot;Zhaomin&quot;) rhymes labial-nasal Rising <strong>玷 / 貶</strong> directly with labial Entering <strong>業 (<code class="phones">-p</code>)</strong>; <em>Shijing</em> (<em>Daya</em>, &quot;Jiale&quot;) rhymes open Rising <strong>子</strong> with <strong><code class="phones">-k</code></strong> coda <strong>德</strong>; Pre-Qin paleographic <em>xiesheng</em> sampling shows <code class="datum">2 / 17</code> open-Rising-to-<code class="phones">-k</code> contacts (<code>小/雀</code>, <code>酉/复</code>) versus <code class="datum">0 / 20</code> for open Level.</li>
+<li><strong>Early Sino-Vietnamese loans:</strong> <em>sắc</em>-tone borrowings such as <em><code class="phones">báu</code></em> 寶 &#39;precious&#39; and <em><code class="phones">búa</code></em> 斧 &#39;axe&#39; (<strong>Alves</strong>, Table D) fit a later stage where both tracks had converged onto glottalization.</li>
 </ul>
 <h3 id="section-2-4"><span class="sec-num">2.4</span> Could Rising and Departing Have Collided?</h3>
-<p>A fair objection is that weakening <code class="phones">-x → -ʔ</code> might pass through <code>-h</code> and collide with Departing tone <code class="phones">*-s → -h</code>. Two facts keep them apart in Ngraax (<code class="datum">NP-15</code>). First, in Lokakṣema&#39;s late 2nd-century CE <em>Daoxing Borejing</em>, 阿迦貳吒 represents the Gāndhārī <code>/niʂ/</code> corresponding to Sanskrit <em>Akaniṣṭha</em>, supporting a surviving sibilant in this <code>*-ts</code>-type Departing word (<strong>Baley 2026 §4.1</strong>). While the relative timing of open <code>*-Vs</code> versus <code>*-ts</code> remains open, the two categories stay distinct in our transition. Second, the glottal endpoints are opposites: back <code>-x</code> tightens toward <strong>glottal closure (<code>-ʔ</code>)</strong>, whereas front <code>-s</code> opens into <strong>breathy friction (<code>-h</code>)</strong>. Both categories converge onto the <em>Qieyun</em> at <strong><code class="datum">99.0%</code></strong> (Rising <code class="datum">99.0%</code>; Departing <code class="datum">1,511 / 1,526 = 99.0%</code>).</p>
+<p>A fair objection is that weakening <code class="phones">-x → -ʔ</code> might pass through <code class="phones">-h</code> and collide with Departing tone <code class="phones">*-s → -h</code>. Two facts keep them apart in Ngraax (<code class="datum">NP-15</code>). First, in Lokakṣema&#39;s late 2nd-century CE <em>Daoxing Borejing</em>, 阿迦貳吒 represents the Gāndhārī <code class="phones">/niʂ/</code> corresponding to Sanskrit <em>Akaniṣṭha</em>, supporting a surviving sibilant in this <code class="phones">*-ts</code>-type Departing word (<strong>Baley 2026 §4.1</strong>). While the relative timing of open <code class="phones">*-Vs</code> versus <code class="phones">*-ts</code> remains open, the two categories stay distinct in our transition. Second, the glottal endpoints are opposites: back <code class="phones">-x</code> tightens toward <strong>glottal closure (<code class="phones">-ʔ</code>)</strong>, whereas front <code class="phones">-s</code> opens into <strong>breathy friction (<code class="phones">-h</code>)</strong>. Both categories converge onto the <em>Qieyun</em> at <strong><code class="datum">99.0%</code></strong> (Rising <code class="datum">99.0%</code>; Departing <code class="datum">1,511 / 1,526 = 99.0%</code>).</p>
 <p>Across our five-system connected-speech <em>Analects</em> comparison (<code class="datum">NP-27</code>: <code class="datum">964</code> shared types, <code class="datum">13,196</code> tokens, <code class="datum">8,264</code> boundaries at <code class="datum">4.5</code> syllables/sec) and twelve-system perceptual comparison (<code class="datum">Q239</code>), the two oral endings also show clear practical gains:</p>
 <ul>
 <li><strong>Weighted transition cost:</strong> Ngraax scores <strong><code class="datum">66.83</code> per 100 boundaries</strong>, <strong><code class="datum">41.7%–54.2%</code> lower</strong> than the other four public systems (<code class="datum">114.44–145.85</code>, mean <code class="datum">125.26</code>), with <strong><code class="datum">0.00</code> glottal stops per second</strong> (versus <code class="datum">1.30–1.46</code>/sec). Even when we artificially penalize <code class="phones">-x / -ç</code> at level ≥ 2 in sensitivity tests, Ngraax only rises to <code class="datum">95.47</code>, still ahead of all four baselines.</li>
 <li><strong>Distinct readings after simulated cue loss:</strong> After two tiers of simulated fast-speech erosion, Ngraax keeps <strong><code class="datum">81.97%</code></strong> single-character uniqueness (versus <code class="datum">42.66%–53.88%</code>) and <strong><code class="datum">2.78%</code></strong> adjacent bigram ambiguity (<code class="datum">119 / 4,282</code>, versus <code class="datum">7.41%–14.91%</code>).</li>
-<li><strong>Single-feature check (<code class="datum">Q239</code>):</strong> Replacing bare <code>-ʔ</code> with oral Rising fricatives alone reduces the modeled homophony rate by <strong><code class="datum">1.91</code> percentage points</strong> (<code class="datum">5.29</code> percentage points across all five Ngraax features combined).</li>
+<li><strong>Single-feature check (<code class="datum">Q239</code>):</strong> Replacing bare <code class="phones">-ʔ</code> with oral Rising fricatives alone reduces the modeled homophony rate by <strong><code class="datum">1.91</code> percentage points</strong> (<code class="datum">5.29</code> percentage points across all five Ngraax features combined).</li>
 </ul>
 <h3 id="section-2-5"><span class="sec-num">2.5</span> Why Could a Glottal Ending Work Later in the Han Dynasty?</h3>
-<p>Here is the sharpest pushback against our own timeline: if <code>-ʔ</code> creates heavy ambiguity risk in the Western Zhou, why does Ngraax still let <code>-ʔ</code> appear in the Late (Han) stage without breaking communication?</p>
+<p>Here is the sharpest pushback against our own timeline: if <code class="phones">-ʔ</code> creates heavy ambiguity risk in the Western Zhou, why does Ngraax still let <code class="phones">-ʔ</code> appear in the Late (Han) stage without breaking communication?</p>
 <p>To answer honestly, we cannot strip Western Zhou speakers of context and voice quality while handing Han speakers both for free. Real speakers in <em>both</em> eras had discourse context and vocal-fold modulation. What changed by the Han era was the <strong>size of the safety margin</strong>, driven by three concrete shifts that ease the five pressures from Section 1.2:</p>
 <ol>
 <li><strong>Two-syllable words cut word-level collision sharply (<code class="datum">NP-30b</code>, <code class="datum">Q231</code>).</strong> In <code class="datum">Q231</code> (<code class="datum">1,664</code> words), monosyllables average <strong><code class="datum">8.48</code></strong> one-step near-homophone neighbors, while two-syllable compounds average <strong><code class="datum">0.35</code></strong>. In our <code class="datum">NP-30b</code> segmentation of <strong><code class="datum">457,905</code> characters in <em>Shiji</em></strong> (Top <code class="datum">3,000</code> word-frequency-weighted benchmark, where polysyllabic words are <code class="datum">13.52%</code> of tokens, and <code class="datum">14.10%</code> across the full text), <strong>monosyllables show a <code class="datum">31.01%</code> collision rate under cue loss (<code class="datum">33.57%</code> in late Warring States prose), while polysyllabic compounds drop to <code class="datum">0.87%</code> (<code class="datum">0.57%</code> in late Warring States)</strong>. That brings total Top <code class="datum">3,000</code> token-weighted collision down to <strong><code class="datum">26.94%</code></strong> (below Spanish <code class="datum">28.15%</code> and French <code class="datum">33.14%</code>), and prior-word context adds <strong><code class="datum">0.574</code> bits per word</strong> of predictability (<code class="entropy"><i>H</i><sub>₀</sub> → <i>H</i><sub>₁</sub> = 9.769 → 9.194</code>). A second syllable absorbs coda erosion far better than a bare monosyllable.</li>
-<li><strong>Pitch and voice quality share the work.</strong> As dorsal constriction eroded toward <code>-ʔ</code>, any vowel <span class="math"><i>F</i><sub>0</sub></span> lift and laryngealization (consistent with early Sino-Vietnamese <em>sắc</em> loans) could carry part of the contrast alongside <code>-ʔ</code> instead of leaving bare glottal closure alone on a flat pitch.</li>
-<li><strong>Other concurrent contrasts dropped away.</strong> By the Late stage, vowel length <code>ː</code> faded as <code>ˤ</code> carried the division contrast and most presyllables simplified (<code class="phones">ɭ / ɳ</code> and cluster reduction), leaving the rest of the syllable much lighter.</li>
+<li><strong>Pitch and voice quality share the work.</strong> As dorsal constriction eroded toward <code class="phones">-ʔ</code>, any vowel <span class="math"><i>F</i><sub>0</sub></span> lift and laryngealization (consistent with early Sino-Vietnamese <em>sắc</em> loans) could carry part of the contrast alongside <code class="phones">-ʔ</code> instead of leaving bare glottal closure alone on a flat pitch.</li>
+<li><strong>Other concurrent contrasts dropped away.</strong> By the Late stage, vowel length <code class="phones">ː</code> faded as <code class="phones">ˤ</code> carried the division contrast and most presyllables simplified (<code class="phones">ɭ / ɳ</code> and cluster reduction), leaving the rest of the syllable much lighter.</li>
 </ol>
 <p>Whether that extra margin was large enough to tip the balance between Western Zhou and Han is itself an empirical question: a fair head-to-head listener test has to give both periods realistic voice quality and context.</p>
 <h2 id="section-3"><span class="sec-num">3.</span> Where the Evidence Stops, and How to Prove Us Wrong</h2>
 <p>If listeners distinguish more pairs with the glottal version at the same speed and noise level, we will revise our model. Three limits deserve to be stated plainly (<code class="datum">D01_v2</code>, <code class="datum">D02</code>):</p>
 <ol>
-<li><strong><em>Shijing</em> limits:</strong> Open Rising and open Level show similar raw rates of contact with <code>-k</code> in the <em>Shijing</em> (<code class="datum">12 / 15</code> vs. <code class="datum">18 / 22</code>, with no significant <code>-k</code> skew even after controlling for rhyme group). Removing repeated copies of the ritual formula &quot;以享以祀，以介景福&quot; (<em>yǐ xiǎng yǐ sì, yǐ jiè jǐng fú</em>) also softens the three-layer downward trend from <span class="math"><i>p</i> = 0.0324</span> to <span class="math"><i>p</i> = 0.0746</span>. Our strongest textual anchor is therefore the <strong>Western Zhou bronze matrix (<span class="math"><i>p</i> = 0.031</span>)</strong> and the <strong>excavated bronze and bamboo subset (<span class="math"><i>p</i> = 0.028</span>)</strong>.</li>
-<li><strong>The <code class="datum">17</code> <code>-rd</code> words need separate evidence:</strong> Liquid <code>r</code> has no nasal velic valve, and Mualang post-ploded nasals do not occur word-finally (<strong>Tjia 2007</strong>). We therefore flag our <code class="datum">17</code> <code>-rd</code> readings (such as 短 <code>tˤoːrd</code> and 旱 <code>gˤaːrd</code>) separately rather than claiming nasal aerodynamics covers them.</li>
-<li><strong>A public <code class="datum">428</code>-pair listening test:</strong> We publish <strong><code class="datum">428</code> minimal pairs</strong> in our open repository (<a href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://doi.org/10.5281/zenodo.25197275" target="_blank" rel="noopener noreferrer">Zenodo DOI: 10.5281/zenodo.25197275</a>): <code>-x</code> (<code class="datum">176</code>), <code>-ç</code> (<code class="datum">78</code>), <code>-mb</code> (<code class="datum">26</code>), <code>-nd</code> (<code class="datum">68</code>), <code>-ŋg</code> (<code class="datum">73</code>), and <code>-rd</code> (<code class="datum">7</code>). Let <span class="math"><i>p</i></span> be the listener error rate on open-syllable <code class="phones">-x / -ç</code> pairs, <span class="math"><i>q</i></span> the error rate on <code class="phones">-mb / -nd / -ŋg / -rd</code> pairs, and <span class="math"><i>r</i></span> the error rate on the uniform-<code>-ʔ</code> baseline at matched speed and noise. Our oral endings hold up only if <span class="math">3<i>p</i> + 2<i>q</i> &lt; 5<i>r</i></span> (by character type) and <span class="math">2157<i>p</i> + 386<i>q</i> &lt; 2543<i>r</i></span> (by running text frequency); if real listener data flip those inequalities, our model fails the test and we will update it openly.</li>
+<li><strong><em>Shijing</em> limits:</strong> Open Rising and open Level show similar raw rates of contact with <code class="phones">-k</code> in the <em>Shijing</em> (<code class="datum">12 / 15</code> vs. <code class="datum">18 / 22</code>, with no significant <code class="phones">-k</code> skew even after controlling for rhyme group). Removing repeated copies of the ritual formula &quot;以享以祀，以介景福&quot; (<em>yǐ xiǎng yǐ sì, yǐ jiè jǐng fú</em>) also softens the three-layer downward trend from <span class="math"><i>p</i> = 0.0324</span> to <span class="math"><i>p</i> = 0.0746</span>. Our strongest textual anchor is therefore the <strong>Western Zhou bronze matrix (<span class="math"><i>p</i> = 0.031</span>)</strong> and the <strong>excavated bronze and bamboo subset (<span class="math"><i>p</i> = 0.028</span>)</strong>.</li>
+<li><strong>The <code class="datum">17</code> <code class="phones">-rd</code> words need separate evidence:</strong> Liquid <code class="phones">r</code> has no nasal velic valve, and Mualang post-ploded nasals do not occur word-finally (<strong>Tjia 2007</strong>). We therefore flag our <code class="datum">17</code> <code class="phones">-rd</code> readings (such as 短 <code class="phones">tˤoːrd</code> and 旱 <code class="phones">gˤaːrd</code>) separately rather than claiming nasal aerodynamics covers them.</li>
+<li><strong>A public <code class="datum">428</code>-pair listening test:</strong> We publish <strong><code class="datum">428</code> minimal pairs</strong> in our open repository (<a href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://doi.org/10.5281/zenodo.25197275" target="_blank" rel="noopener noreferrer">Zenodo DOI: 10.5281/zenodo.25197275</a>): <code class="phones">-x</code> (<code class="datum">176</code>), <code class="phones">-ç</code> (<code class="datum">78</code>), <code class="phones">-mb</code> (<code class="datum">26</code>), <code class="phones">-nd</code> (<code class="datum">68</code>), <code class="phones">-ŋg</code> (<code class="datum">73</code>), and <code class="phones">-rd</code> (<code class="datum">7</code>). Let <span class="math"><i>p</i></span> be the listener error rate on open-syllable <code class="phones">-x / -ç</code> pairs, <span class="math"><i>q</i></span> the error rate on <code class="phones">-mb / -nd / -ŋg / -rd</code> pairs, and <span class="math"><i>r</i></span> the error rate on the uniform-<code class="phones">-ʔ</code> baseline at matched speed and noise. Our oral endings hold up only if <span class="math">3<i>p</i> + 2<i>q</i> &lt; 5<i>r</i></span> (by character type) and <span class="math">2157<i>p</i> + 386<i>q</i> &lt; 2543<i>r</i></span> (by running text frequency); if real listener data flip those inequalities, our model fails the test and we will update it openly.</li>
 </ol>
     
-<p class="essay-byline">Tim JykGuum</p>
+<p class="essay-byline">JykGuum</p>
     </article>
 
     <div class="reader-links reader-end">
@@ -785,7 +1090,7 @@ footer :focus-visible { outline-color: var(--silk); }
           <span class="zh">雅言（Ngraax）· 上古漢語口語復興</span>
         </div>
         <div class="foot-sub">
-          <span class="en">~Western–Eastern Zhou</span><span class="zh">兩周之際基準</span> · Tim JykGuum
+          <span class="en">~Western–Eastern Zhou</span><span class="zh">兩周之際基準</span> · JykGuum
         </div>
       </div>
       <div class="foot-right">
@@ -806,7 +1111,7 @@ footer :focus-visible { outline-color: var(--silk); }
       </div>
     </div>
     <div class="foot-exp">
-      <p><span class="en">Citation</span><span class="zh">建議引用</span> · Tim JykGuum (<a href="https://orcid.org/0009-0006-4619-6266" target="_blank" rel="noopener noreferrer">ORCID: 0009-0006-4619-6266</a>) (2026). <em>Ngraax (雅言) · Spoken Old Chinese</em> (v1.6). <a href="https://doi.org/10.5281/zenodo.25197275" target="_blank" rel="noopener noreferrer">Zenodo DOI: 10.5281/zenodo.25197275</a></p>
+      <p><span class="en">Citation</span><span class="zh">建議引用</span> · JykGuum (<a href="https://orcid.org/0009-0006-4619-6266" target="_blank" rel="noopener noreferrer">ORCID: 0009-0006-4619-6266</a>) (2026). <em>Ngraax (雅言) · Spoken Old Chinese</em> (v1.6). <a href="https://doi.org/10.5281/zenodo.25197275" target="_blank" rel="noopener noreferrer">Zenodo DOI: 10.5281/zenodo.25197275</a></p>
       <p><span class="en">Preprints (OpenAIRE)</span><span class="zh">預印本（OpenAIRE 索引）</span> · <a href="https://doi.org/10.5281/zenodo.25234904" target="_blank" rel="noopener noreferrer">A02 v2.0 (10.5281/zenodo.25234904)</a> · <a href="https://doi.org/10.5281/zenodo.25238383" target="_blank" rel="noopener noreferrer">A03 v1 (10.5281/zenodo.25238383)</a></p>
       <p><a href="evolution.html"><span class="en">Diachronic evolution chart</span><span class="zh">歷時演變對照頁</span></a> · <span class="en">Experimental reference (lower reliability than the default ~Western–Eastern Zhou reconstruction).</span><span class="zh">實驗性參考（可靠度低於預設兩周之際構擬基準）。</span></p>
     </div>

@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#F7F3EA">
+<title>Why I Mark Type A Twice in Spoken Old Chinese · Ngraax (雅言)</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20fill%3D%27%239E2A22%27/%3E%3Crect%20x%3D%275%27%20y%3D%275%27%20width%3D%2754%27%20height%3D%2754%27%20fill%3D%27none%27%20stroke%3D%27%23FCF9F3%27%20stroke-opacity%3D%270.52%27%20stroke-width%3D%272%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2745%27%20text-anchor%3D%27middle%27%20fill%3D%27%23FCF9F3%27%20font-family%3D%27serif%27%20font-size%3D%2736%27%20font-weight%3D%27700%27%3E%E9%9B%85%3C/text%3E%3C/svg%3E">
+<meta name="author" content="JykGuum">
+<meta name="description" content="Why Ngraax pairs pharyngealization (ˤ) with vowel length (ː) to keep Old Chinese Type A/B contrasts audible in connected speech.">
+<link rel="canonical" href="https://ngraax.org/column-03.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ngraax (雅言) · Spoken Old Chinese">
+<meta property="og:title" content="Why I Mark Type A Twice in Spoken Old Chinese · Ngraax">
+<meta property="og:description" content="Why Ngraax pairs pharyngealization (ˤ) with vowel length (ː) to keep Old Chinese Type A/B contrasts audible in connected speech.">
+<meta property="og:url" content="https://ngraax.org/column-03.html">
+<meta property="og:image" content="https://ngraax.org/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Ngraax (雅言) · Spoken Old Chinese (~Western–Eastern Zhou)">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root {
+  --paper: #F7F3EA;
+  --paper-2: #EFE9DC;
+  --paper-3: #F4EFE4;
+  --silk: #FCF9F3;
+  --ink: #16181D;
+  --ink-soft: #2B2F38;
+  --muted: #505561;
+  --red: #9E2A22;
+  --red-deep: #7A1E17;
+  --gold: #9A7735;
+  --bronze: #6E4F19;
+  --teal: #1E373A;
+  --line: #D6CEBE;
+  --fine: #E4DDD0;
+  --rule-strong: #B2A690;
+  --cjk-serif: "Noto Serif TC", "Noto Serif CJK TC", "Songti TC", "Source Han Serif TC", PMingLiU, Georgia, serif;
+  --display: "Cormorant Garamond", "EB Garamond", Georgia, var(--cjk-serif);
+  --body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "Noto Sans CJK TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --mono: "IBM Plex Mono", "DejaVu Sans Mono", "SFMono-Regular", Consolas, "Microsoft JhengHei", monospace;
+  --ipa: "DejaVu Sans", "Charis SIL", "Doulos SIL", "Gentium Plus", "Noto Sans", "Lucida Sans Unicode", "Segoe UI", "Arial Unicode MS", "Times New Roman", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  --nav-h: 58px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--nav-h) + 14px);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+html[lang="en"] .zh,
+html[lang="zh-Hant"] .en {
+  display: none !important;
+}
+
+h1, h2, h3, p, ul, ol, dl, dd {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input {
+  font: inherit;
+  color: inherit;
+  min-width: 0;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: #E6D4B8;
+}
+
+.skip-link {
+  position: absolute;
+  top: -80px;
+  left: 12px;
+  z-index: 200;
+  background: var(--teal);
+  color: #FCF9F3;
+  padding: 8px 14px;
+  font-size: 0.875rem;
+}
+.skip-link:focus {
+  top: 10px;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 1140px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 28px;
+  padding-right: 28px;
+}
+
+.mono {
+  font-family: var(--mono);
+}
+
+.ipa {
+  font-family: var(--ipa);
+  letter-spacing: 0.01em;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+/* Navigation: solid paper header with hairline rule */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.nav-inner {
+  max-width: 1140px;
+  min-height: var(--nav-h);
+  margin-left: auto;
+  margin-right: auto;
+  padding: 8px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.brand-seal {
+  width: 30px;
+  height: 30px;
+  background: var(--red);
+  color: #FCF9F3;
+  font-family: var(--cjk-serif);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 28px;
+  text-align: center;
+  margin-right: 11px;
+  border: 1px solid var(--red-deep);
+  outline: 1px solid rgba(252, 249, 243, 0.48);
+  outline-offset: -3px;
+  flex-shrink: 0;
+}
+
+.brand-title {
+  font-family: var(--display);
+  font-size: 1.24rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  line-height: 1.05;
+  color: var(--ink);
+}
+
+.brand-sub {
+  font-size: 0.69rem;
+  color: var(--muted);
+  letter-spacing: 0.01em;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  order: 3;
+  flex-shrink: 0;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  order: 2;
+  margin-left: auto;
+  margin-right: 16px;
+}
+
+.nav-item {
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+  padding: 5px 0 4px;
+  margin-left: 17px;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+  transition: color 0.14s ease, border-color 0.14s ease;
+}
+
+.nav-item:first-child {
+  margin-left: 0;
+}
+
+.nav-item:hover {
+  color: var(--red);
+  border-bottom-color: var(--rule-strong);
+}
+
+.nav-item.active {
+  color: var(--red);
+  font-weight: 600;
+  border-bottom-color: var(--red);
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--rule-strong);
+  background: var(--silk);
+  flex-shrink: 0;
+}
+
+.lang-btn {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  color: var(--muted);
+  line-height: 1.15;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.lang-btn + .lang-btn {
+  border-left: 1px solid var(--rule-strong);
+}
+
+.lang-btn:hover {
+  color: var(--ink);
+}
+
+.lang-btn.active {
+  background: var(--ink);
+  color: #FCF9F3;
+}
+
+.nav-toggle {
+  display: none;
+  margin-left: 8px;
+  padding: 5px 10px;
+  border: 1px solid var(--rule-strong);
+  background: var(--silk);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.15;
+  flex-shrink: 0;
+}
+
+/* Footer: flat archival colophon */
+footer {
+  background: var(--ink);
+  color: rgba(252, 249, 243, 0.82);
+  padding: 26px 0 28px;
+  font-size: 0.8rem;
+  border-top: 2px solid var(--ink);
+}
+
+.foot-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.foot-left {
+  margin-right: 24px;
+  margin-bottom: 10px;
+}
+
+.foot-brand {
+  font-family: var(--display);
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #FCF9F3;
+  letter-spacing: 0.02em;
+}
+
+html[lang="zh-Hant"] .foot-brand {
+  font-family: var(--cjk-serif);
+  font-size: 0.98rem;
+}
+
+.foot-sub {
+  color: rgba(252, 249, 243, 0.68);
+  font-size: 0.77rem;
+  margin-top: 2px;
+}
+
+.foot-right {
+  text-align: right;
+  margin-bottom: 10px;
+}
+
+.foot-stats {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  color: rgba(252, 249, 243, 0.78);
+}
+
+.foot-links {
+  margin-top: 5px;
+  font-size: 0.77rem;
+  line-height: 1.75;
+}
+
+.foot-links a {
+  color: #DFC690;
+  border-bottom: 1px solid rgba(223, 198, 144, 0.35);
+  margin-left: 14px;
+}
+
+.foot-links a:first-child {
+  margin-left: 0;
+}
+
+.foot-links a:hover {
+  color: #FCF9F3;
+  border-bottom-color: #FCF9F3;
+}
+
+.foot-exp {
+  margin-top: 12px;
+  padding-top: 11px;
+  border-top: 1px solid rgba(252, 249, 243, 0.14);
+  font-size: 0.74rem;
+  color: rgba(252, 249, 243, 0.64);
+  line-height: 1.58;
+  overflow-wrap: anywhere;
+}
+
+.foot-exp a {
+  color: rgba(223, 198, 144, 0.85);
+  border-bottom: 1px solid rgba(223, 198, 144, 0.4);
+}
+
+.foot-exp a:hover {
+  color: #FCF9F3;
+  border-bottom-color: #FCF9F3;
+}
+
+/* The two controls stay together. The nine destinations form a 3 × 3 menu on narrow screens. */
+.nav-inner { column-gap: 18px; }
+.nav-menu, .nav-right { flex-wrap: nowrap; }
+.nav-item { line-height: 1.5; }
+.nav-right { gap: 0; }
+.lang-btn, .nav-toggle { min-height: 32px; white-space: nowrap; }
+.nav .lang-btn { min-width: 40px; }
+.nav-item:focus-visible, .lang-btn:focus-visible, .nav-toggle:focus-visible { outline-offset: 2px; }
+.nav .brand:focus-visible { outline-offset: 4px; }
+@media (max-width: 68em) {
+  .nav-inner { flex-wrap: wrap; padding: 9px 18px; column-gap: 8px; row-gap: 0; }
+  .nav-toggle { display: inline-flex; align-items: center; justify-content: center; }
+  .nav-right { order: 2; }
+  .nav-menu {
+    display: none;
+    order: 3;
+    width: 100%;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 0 8px;
+    margin: 9px 0 0;
+    padding: 5px 0 3px;
+    border-top: 1px solid var(--line);
+    max-height: calc(100vh - 85px);
+    max-height: calc(100dvh - 85px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .nav-menu.open { display: grid; }
+  .nav-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    margin: 0;
+    padding: 7px 1px;
+    border-bottom: 1px solid var(--fine);
+    white-space: normal;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+  .nav-item.active { border-bottom-color: var(--red); }
+  .nav-item:focus-visible { outline-offset: -2px; }
+  .lang-btn, .nav-toggle { min-height: 38px; }
+}
+@media (max-width: 640px) {
+  .nav-inner { padding-inline: 16px; }
+  .brand-sub { display: none; }
+  .brand-seal { margin-right: 8px; }
+  .nav-menu { column-gap: 5px; }
+  .wrap { padding-inline: 16px; }
+  .foot-right { text-align: left; }
+}
+@media (max-width: 360px) {
+  .nav-inner { padding-inline: 10px; }
+  .nav-toggle, .lang-btn { padding-inline: 6px; }
+  .nav-item { font-size: .79rem; }
+  .nav .lang-btn { min-width: 35px; }
+  .nav-toggle { margin-left: 5px; }
+}
+@media (max-width: 300px) {
+  .nav-menu { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .brand-title { font-size: 1.05rem; }
+  .nav-inner { row-gap: 6px; }
+}
+
+.foot-row { gap: 12px 24px; }
+.foot-left, .foot-right { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.foot-left { flex: 1 1 275px; }
+.foot-right { flex: 2 1 510px; }
+.foot-links { display: flex; flex-wrap: wrap; gap: 4px 15px; justify-content: flex-end; }
+.foot-links a { margin: 0; }
+.foot-links a, .foot-exp a { text-underline-offset: 3px; }
+.foot-exp { margin-top: 17px; padding-top: 14px; font-size: .8rem; line-height: 1.8; color: #c8c7c4; }
+.foot-exp p + p { margin-top: 3px; }
+.foot-exp a { color: #DFC690; overflow-wrap: anywhere; }
+footer :focus-visible { outline-color: var(--silk); }
+@media (max-width: 880px) {
+  .foot-row { flex-direction: column; }
+  .foot-left, .foot-right { flex: auto; max-width: 100%; text-align: left; }
+  .foot-links { justify-content: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+}
+
+/* Column */
+.reading-column {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: clamp(26px, 4vw, 55px) 0 clamp(46px, 6vw, 76px);
+}
+.reader-links, .reader-links > div {
+  display: flex;
+  align-items: center;
+  gap: 9px 16px;
+  flex-wrap: wrap;
+}
+.reader-links {
+  justify-content: space-between;
+  font: 500 .85rem/1.4 var(--body);
+  color: var(--muted);
+}
+.reader-links a { display: inline-flex; align-items: center; min-height: 36px; }
+.reader-links a:hover, .reader-links a:focus-visible {
+  color: var(--red);
+  text-decoration: underline;
+  text-underline-offset: .26em;
+}
+.reader-end {
+  margin-top: 35px;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule-strong);
+  color: var(--red);
+}
+.essay {
+  max-width: 740px;
+  line-height: 1.75;
+  font-family: var(--body);
+  font-size: clamp(1rem, calc(.95rem + .2vw), 1.1rem);
+  color: var(--ink-soft);
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+.essay h1, .essay h2, .essay h3 {
+  font-family: var(--display);
+  font-weight: 700;
+  color: var(--ink);
+  font-variant-numeric: lining-nums;
+  text-wrap: balance;
+}
+.essay h1 {
+  margin: 13px 0 24px;
+  font-size: clamp(2.02rem, 5vw, 3.08rem);
+  letter-spacing: -.023em;
+  line-height: 1.12;
+}
+.essay .edition {
+  font: 400 .86rem/1.8 var(--body);
+  margin: 0;
+  color: var(--muted);
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--rule-strong);
+}
+.essay .edition strong { color: var(--ink); }
+.essay h2 {
+  margin: 2em 0 .7em;
+  padding-top: .82em;
+  border-top: 1px solid var(--rule-strong);
+  font-size: clamp(1.55rem, 3.25vw, 2.04rem);
+  line-height: 1.22;
+  letter-spacing: -.015em;
+}
+.essay h3 {
+  margin: 1.65em 0 .65em;
+  font-size: clamp(1.25rem, 2.55vw, 1.52rem);
+  line-height: 1.32;
+}
+.essay .sec-num, .essay a { color: var(--red); }
+.essay a {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  text-decoration-thickness: 1px;
+  text-decoration-color: rgba(158,42,34,.5);
+}
+.essay a:hover, .essay a:focus-visible { color: var(--red-deep); text-decoration-color: currentColor; }
+.essay p, .essay ul, .essay ol { margin: 0 0 1.08em; }
+.essay ul, .essay ol { padding-left: 1.65em; }
+.essay li { padding-left: .28em; }
+.essay li + li { margin-top: .72em; }
+.essay li::marker { color: var(--red); font-weight: 600; }
+.essay strong { color: var(--ink); font-weight: 650; }
+.essay code {
+  font-family: var(--ipa);
+  font-size: .97em;
+  font-variant-ligatures: none;
+  color: var(--teal);
+  padding-inline: .025em;
+  letter-spacing: .01em;
+  line-height: inherit;
+}
+.essay code.datum {
+  font-family: var(--mono);
+  font-size: .9em;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0;
+}
+.essay :is(h2,h3) code { font-size: .83em; letter-spacing: 0; }
+.essay code.phones { white-space: nowrap; }
+.essay .math, .essay .entropy {
+  font-family: "Cambria Math", Cambria, Georgia, var(--ipa);
+  font-size: 1.04em;
+  line-height: 1;
+  color: var(--ink);
+  white-space: nowrap;
+}
+.essay .math i, .essay .entropy i { font-family: Cambria, Georgia, "Times New Roman", serif; }
+.essay sub { font-size: .73em; line-height: 0; }
+.essay .entropy sub { font-size: 1em; vertical-align: baseline; }
+@media (max-width: 640px) {
+  .reading-column { padding-top: 16px; }
+  .reader-links, .reader-links > div { gap: 4px 10px; font-size: .8rem; }
+  .reader-links a { min-height: 40px; }
+  .essay h1 { margin: 9px 0 19px; }
+  .essay ul, .essay ol { padding-left: 1.35em; }
+  .essay li { padding-left: .1em; }
+}
+@media (max-width: 360px) {
+  .essay .math, .essay .entropy { white-space: normal; }
+}
+@media print {
+  .nav, .skip-link, .reader-links, footer { display: none; }
+  html, body { background: white; }
+  .wrap { padding: 0; }
+  .reading-column { padding: 0; max-width: none; }
+  .essay { max-width: none; font-size: 11pt; color: black; }
+  .essay h1 { font-size: 24pt; }
+  .essay h2, .essay h3 { break-after: avoid; }
+  .essay p, .essay li { orphans: 3; widows: 3; }
+}
+
+/* Four essays share the same paper, type and measure. */
+.col-switcher {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  margin: 0 0 clamp(1.5rem, 3.4vw, 2.45rem);
+  border-block: 1px solid var(--rule-strong);
+}
+.col-switcher a {
+  display: flex;
+  gap: .55rem;
+  align-items: baseline;
+  position: relative;
+  padding: .8rem 0;
+  color: var(--ink-soft);
+  font: 600 .98rem/1.35 var(--display);
+}
+.col-num {
+  color: var(--muted);
+  font: 500 .76rem/1.35 var(--mono);
+  letter-spacing: .035em;
+}
+.col-switcher :is(.active,a:hover,a:focus-visible),
+.col-switcher :is(.active,a:hover,a:focus-visible) .col-num { color: var(--red); }
+.col-switcher .active::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -1px;
+  border-bottom: 2px solid currentColor;
+}
+.col-switcher a:focus-visible { outline-offset: 0; }
+
+.essay .edition {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin-bottom: 0;
+  padding-block: 11px;
+  font-variant-numeric: tabular-nums;
+}
+.edition > span {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0 .85rem;
+}
+.edition .series {
+  color: var(--red);
+  font: 600 .77rem/1.4 var(--mono);
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+.edition time, .edition strong {
+  padding-left: .85rem;
+  border-left: 1px solid var(--rule-strong);
+  line-height: 1.1;
+}
+
+/* The navigation label follows the existing interface language handler.
+   All link titles come from the English section headings. */
+.essay .jump {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0,1fr);
+  margin-bottom: clamp(1.35rem, 3vw, 1.85rem);
+  padding: .8rem 0;
+  border-bottom: 1px solid var(--rule-strong);
+  font: 500 .885rem/1.45 var(--body);
+}
+.jump::before {
+  content: attr(aria-label);
+  padding: .32rem 0;
+  font-size: .83rem;
+  color: var(--muted);
+}
+.essay .jump ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.essay .jump li { margin: 0; padding: 0; }
+.essay .jump a {
+  display: grid;
+  grid-template-columns: 1.85rem minmax(0,1fr);
+  padding: .28rem 0;
+  color: var(--ink-soft);
+  text-decoration: none;
+}
+.jump-num {
+  color: var(--red);
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-size: .94em;
+}
+.essay .jump a:is(:hover,:focus-visible) {
+  color: var(--red);
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+.essay .jump + p { font-size: 1.075em; color: var(--ink); }
+.essay :is(h2,h3):target { scroll-margin-top: .45rem; }
+.essay .essay-byline {
+  margin: 2.5rem 0 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+  font: italic 1.15rem/1.5 var(--display);
+  text-align: right;
+}
+.essay code.datum { white-space: nowrap; }
+.essay code.phones.flow { white-space: normal; }
+.essay img { max-width: 100%; height: auto; }
+.essay blockquote {
+  margin: 1.3em 0;
+  border-left: 2px solid var(--red);
+  padding-left: 1.2em;
+  color: var(--ink);
+  font: 600 1.15em/1.75 var(--display);
+}
+.essay blockquote p { margin: 0; }
+
+/* Comparative table */
+.essay table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.8em 0;
+  text-align: left;
+  font-size: .875em;
+  line-height: 1.55;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--rule-strong);
+}
+.essay th, .essay td {
+  text-align: left;
+  vertical-align: top;
+  padding: .87em .7em;
+}
+.essay tr > :first-child { padding-left: 0; width: 21%; }
+.essay tr > :last-child { padding-right: 0; }
+.essay thead th {
+  color: var(--ink);
+  font-weight: 650;
+  border-bottom: 1px solid var(--rule-strong);
+}
+.essay tbody th { font-weight: 500; }
+.essay tbody tr + tr { border-top: 1px solid var(--line); }
+.essay table code.datum { font-size: .96em; }
+.essay table thead th:nth-child(2) { color: var(--red); }
+
+/* Dot and range plots from the two shared-sample measures in essay 04. */
+.benchmark {
+  margin: 2.15em 0 1em;
+  border-block: 1px solid var(--rule-strong);
+  padding: 1.1em 0 1.55em;
+  color: var(--ink);
+}
+.benchmark figcaption { font: 700 1.31em/1.3 var(--display); }
+.benchmark .legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+  margin-top: .55em;
+  color: var(--muted);
+  font-size: .79em;
+}
+.legend span { display: inline-flex; gap: .55em; align-items: center; }
+.legend span:first-child::before, .plot-point::after {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border: 5px solid var(--red);
+  border-radius: 50%;
+}
+.legend span + span::before {
+  content: "";
+  width: 1.6em;
+  border-top: 3px solid var(--teal);
+}
+.measure {
+  margin-top: 1.15rem;
+  padding-top: .8rem;
+  border-top: 1px solid var(--fine);
+  font-size: .88em;
+}
+.scale {
+  height: 2.7rem;
+  margin: .3rem .95rem 2.25rem;
+  position: relative;
+  border-bottom: 1px solid var(--rule-strong);
+  font: 500 .81rem/1.3 var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+.plot-point, .plot-range, .tick {
+  position: absolute;
+  left: var(--pos);
+  bottom: 0;
+}
+.plot-point {
+  color: var(--red);
+  transform: translateX(-50%);
+  font-weight: 600;
+  padding-bottom: .78rem;
+}
+.plot-point::after {
+  position: absolute;
+  left: 50%;
+  bottom: -5.5px;
+  transform: translateX(-50%);
+}
+.plot-range {
+  width: var(--extent);
+  color: var(--teal);
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+  display: flex;
+  justify-content: center;
+  padding-bottom: .78rem;
+}
+.plot-range::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -2px;
+  border-top: 3px solid var(--teal);
+}
+.plot-range::before {
+  content: "";
+  position: absolute;
+  inset: auto 0 -5px;
+  height: 9px;
+  border-inline: 2px solid var(--teal);
+}
+.tick {
+  top: 100%;
+  bottom: auto;
+  white-space: nowrap;
+  width: max-content;
+  padding-top: .54rem;
+  color: var(--muted);
+  font-size: .92em;
+  transform: translateX(-50%);
+}
+.tick::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  height: .27rem;
+  border-left: 1px solid var(--rule-strong);
+}
+@media (max-width: 44em) {
+  .col-switcher {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    column-gap: 1.4rem;
+    margin-bottom: 1.35rem;
+  }
+  .col-switcher a { padding-block: .68rem; min-height: 44px; }
+  .col-switcher a:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .col-switcher .active::after { z-index: 1; }
+  .essay .jump { grid-template-columns: 1fr; }
+  .jump::before { padding: 0 0 .25rem; }
+  .essay .jump a { padding: .42rem 0; }
+}
+@media (max-width: 34em) {
+  .essay .edition { display: grid; gap: .3rem; font-size: .83rem; }
+  .edition > span { gap: 0 .7rem; }
+  .edition strong, .edition time { padding-left: .7rem; }
+  .essay .jump { font-size: .86rem; }
+  .essay .jump a { grid-template-columns: 1.7rem minmax(0,1fr); }
+  .essay .jump code.phones, .essay :is(h2,h3) code.phones { white-space: normal; }
+  .scale { font-size: .75rem; }
+}
+@media (max-width: 425px) {
+  .col-switcher { grid-template-columns: minmax(0,.94fr) minmax(0,1.06fr); column-gap: .82rem; }
+  .col-switcher a { font-size: clamp(.82rem, 3.98vw, .98rem); gap: .34rem; letter-spacing: -.01em; }
+  .col-num { font-size: .71rem; }
+}
+@media (max-width: 375px) {
+  .essay .math, .essay .entropy, .essay code.datum { white-space: normal; }
+  .scale { margin-inline: .68rem; font-size: .71rem; }
+}
+@media screen and (max-width: 46em) {
+  .essay table, .essay tbody, .essay tr, .essay tbody th, .essay tbody td {
+    display: block;
+    width: 100%;
+  }
+  .essay table { font-size: .94em; }
+  .essay thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .essay tbody tr { padding-block: .9em; }
+  .essay tbody tr + tr { border-color: var(--rule-strong); }
+  .essay tbody tr > :first-child {
+    width: 100%;
+    font: 700 1.15em/1.35 var(--display);
+    padding: 0 0 .25rem;
+  }
+  .essay tbody td {
+    display: grid;
+    grid-template-columns: minmax(8.5rem,30%) minmax(0,1fr);
+    gap: 1rem;
+    padding: .42em 0;
+  }
+  .essay tbody td::before {
+    content: attr(data-label);
+    font-size: .88em;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  .essay tbody td:nth-child(2)::before { color: var(--red); }
+}
+@media screen and (max-width: 32em) {
+  .essay tbody td { grid-template-columns: minmax(0,1fr); gap: .16rem; }
+}
+@media print {
+  .col-switcher, .essay .jump { display: none; }
+  .essay .edition { margin-bottom: 1.25em; break-after: avoid; }
+  .essay h1, .essay h2, .essay h3 { break-after: avoid; }
+  .essay table { font-size: 9pt; line-height: 1.4; }
+  .essay th, .essay td { padding: .55em; }
+  .essay code.datum, .essay code.phones { white-space: normal; }
+  .essay thead { display: table-header-group; }
+  .essay tr, .essay blockquote, .essay figure, .essay-byline { break-inside: avoid; }
+  .essay .essay-byline { break-before: avoid; }
+  .essay .sec-num, .benchmark { print-color-adjust: exact; }
+}
+</style>
+<noscript>
+  <style>
+    .nav-right { display: none; }
+    @media (max-width: 68em) { .nav-menu { display: grid; max-height: none; } .nav { position: static; } }
+  </style>
+</noscript>
+</head>
+<body>
+<a class="skip-link" href="#main-content">
+  <span class="en">Skip to main content</span>
+  <span class="zh">跳至主要內容</span>
+</a>
+
+<nav class="nav" aria-label="Primary Navigation">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-seal" aria-hidden="true">雅</span>
+      <div>
+        <div class="brand-title">Ngraax</div>
+        <div class="brand-sub">
+          <span class="en">Spoken Old Chinese</span>
+          <span class="zh">上古漢語口語復興</span>
+        </div>
+      </div>
+    </a>
+    <div class="nav-right">
+      <div class="lang-switch" role="group" aria-label="Language Switcher">
+        <button type="button" class="lang-btn active" lang="en" data-lang="en" aria-pressed="true" onclick="setNgraaxLang('en')">EN</button>
+        <button type="button" class="lang-btn" lang="zh-Hant" data-lang="zh" aria-pressed="false" onclick="setNgraaxLang('zh')">中文</button>
+      </div>
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" onclick="toggleNav()">
+        <span class="en">Menu</span>
+        <span class="zh">選單</span>
+      </button>
+    </div>
+    <div id="nav-menu" class="nav-menu">
+      <a class="nav-item" href="index.html"><span class="en">Home</span><span class="zh">首頁</span></a>
+      <a class="nav-item" href="learn.html"><span class="en">Learn</span><span class="zh">入門</span></a>
+      <a class="nav-item" href="classics/index.html"><span class="en">Classics</span><span class="zh">古詩文</span></a>
+      <a class="nav-item" href="starter_card.html"><span class="en">Starter Card</span><span class="zh">速查卡</span></a>
+      <a class="nav-item" href="ngraax_seal_card.html"><span class="en">Seal Card</span><span class="zh">詩印</span></a>
+      <a class="nav-item" href="dictionary.html"><span class="en">Dictionary</span><span class="zh">辭典</span></a>
+      <a class="nav-item" href="ime.html"><span class="en">IME</span><span class="zh">輸入法</span></a>
+      <a class="nav-item active" href="columns.html" aria-current="page"><span class="en">Columns</span><span class="zh">專欄</span></a>
+    </div>
+  </div>
+</nav>
+
+<main id="main-content" class="wrap">
+  <div class="reading-column">
+
+    <nav class="col-switcher" aria-label="Columns" lang="en">
+      <a href="columns.html"><span class="col-num">01</span> <span>Rising Tone</span></a>
+      <a href="column-02.html"><span class="col-num">02</span> <span>Square Brackets</span></a>
+      <a href="column-03.html" class="active" aria-current="page"><span class="col-num">03</span> <span>Type A Twice</span></a>
+      <a href="column-04.html"><span class="col-num">04</span> <span>First Principles</span></a>
+    </nav>
+
+    <article class="essay" lang="en">
+<h1>Why I Mark Type A Twice in Spoken Old Chinese</h1>
+<div class="edition">
+  <span><span class="series">Column 03</span> <strong>JykGuum</strong></span>
+  <span>Ngraax v1.6 <time datetime="2026-12-20">20 Dec 2026</time></span>
+</div>
+<nav class="jump" aria-label="Jump to section">
+  <ol lang="en" role="list">
+    <li><a href="#section-1"><span class="jump-num">01</span> <span>Heaven and Humanity</span></a></li>
+    <li><a href="#section-2"><span class="jump-num">02</span> <span>What the Dictionary Shows</span></a></li>
+    <li><a href="#section-3"><span class="jump-num">03</span> <span>What Survives in the Vowel</span></a></li>
+    <li><a href="#section-4"><span class="jump-num">04</span> <span>When Both Cues Fail</span></a></li>
+    <li><a href="#section-5"><span class="jump-num">05</span> <span>How the Contrast Might Have Changed</span></a></li>
+  </ol>
+</nav>
+<p>I can erase every pharyngealization mark in the Ngraax dictionary of Old Chinese without making a single pair of distinct pronunciations look alike. Put the marks back and I can do the same with every sign of vowel length. So yes, there’s redundancy. To call it waste is to save the printer a drop of ink and credit the saving to the ear.</p>
+<p>Across a crowded dinner table, you have to pick my words out of half a dozen conversations. If I give you two clues to the same distinction, one may still reach you when somebody talks over the other. That second clue earns its keep precisely because it tells you something you were supposed to know already.</p>
+<h2 id="section-1"><span class="sec-num">1.</span> Heaven and Humanity</h2>
+<p>Consider the difficulty of telling Heaven from a human being.</p>
+<p>In his <a href="https://zh.wikisource.org/wiki/荀子/天論篇">“Discourse on Heaven”</a>, the Chinese philosopher Xunzi asks us to be clear about what falls to Heaven and what falls to us. Whether the rains come is one question. Whether we’ve laid in enough food to survive a drought is another. In the phrase 天人之分, “the division between Heaven and humanity,” the two parties stand side by side.</p>
+<p><a href="https://ngraax.org">Ngraax</a> (雅言) is an open project to give people a way to speak the Old Chinese of the Zhou period. We read 天 “Heaven” as <code class="phones">/ɬˤiːŋ/</code> and 人 “a person” as <code class="phones">/niŋ/</code>. Both close with the nasal sound you hear at the end of English <em><code class="phones">sing</code></em>. They begin quite differently. For 天, air hisses past the sides of the tongue. For 人, it goes through the nose.</p>
+<p>Now imagine that I’ve recorded the two words separately, picked one by tossing a coin and skipped straight to the start of the vowel. How much of Xunzi’s distinction can you still hear?</p>
+<p>In the transcription of 天, the <code class="phones">ː</code> after the vowel asks you to stay on it longer. The <code class="phones">ˤ</code> beside the opening consonant asks you to draw the root of your tongue back a little, narrowing the space behind it. That narrowing is called pharyngealization. It can change the sound of the vowel even after the consonant has finished. I’ve cut the consonant out of the recording. Have I cut out everything it did?</p>
+<p>The usual objection to Ngraax comes at this from the other end. Patterns in the later history of Chinese lead us to sort Old Chinese syllables into two broad classes, Type A and Type B. 天 belongs to A, 人 to B. If one mark can tell you which class you’re dealing with, isn’t the second mark phonemically redundant?</p>
+<h2 id="section-2"><span class="sec-num">2.</span> What the Dictionary Shows</h2>
+<p>Let’s put the objection to the whole dictionary. We give <code class="datum">6,709</code> standardized readings for <code class="datum">5,426</code> different characters. Some characters have several readings. The proportion of readings that leave the speaker with an unpronounceable wildcard is <code class="datum">0.00%</code>. We can compare every last one as printed.</p>
+<p>A long vowel appears in <code class="datum">2,889</code> readings, or <code class="datum">43.06%</code>. An explicit <code class="phones">ˤ</code> appears in <code class="datum">2,785</code>, or <code class="datum">41.51%</code>. Every one of those <code class="datum">2,785</code> also has a long vowel. Another <code class="datum">104</code> have length without the separate mark. None of those <code class="datum">104</code> has a short counterpart otherwise written exactly the same way. So the familiar signs of Type A turn up in roughly <code class="datum">42%</code> to <code class="datum">43%</code> of the inventory. How often you’ll meet them in a conversation depends on which words you say.</p>
+<p>Count identical pronunciations just once, however many characters share them. That leaves <code class="datum">3,504</code> distinct forms. Erase length throughout and count again. Still <code class="datum">3,504</code>. Restore length, erase pharyngealization and you get <code class="datum">3,504</code>. Erase both and you’re down to <code class="datum">2,876</code>. Exactly <code class="datum">628</code> pairs have fallen together.</p>
+<p>Across those <code class="datum">628</code> pairs, one phonemic distinction does the work. Choose A or B. A phonetic cue is a piece of evidence in the sound that lets you hear which choice I made. Where did we get the rule that each distinction is entitled to only one piece of evidence?</p>
+<h2 id="section-3"><span class="sec-num">3.</span> What Survives in the Vowel</h2>
+<p>Give an English speaker a pencil and say, <em>Put the sheep on the ship</em>.</p>
+<p>For many English speakers, the tense vowel of <em><code class="phones">sheep</code></em> <a href="https://doi.org/10.1121/1.4954737">lasts longer</a> than the lax vowel of <em><code class="phones">ship</code></em>. The vowels also differ in quality, the part of a vowel’s sound you can change while singing the same note at the same volume. Draw out <em><code class="phones">ship</code></em> in exasperation because your illustrator keeps putting the boat on the animal. You can stretch that vowel quite a way and still get a boat.</p>
+<p>Duration and quality usually point in the same direction here. How much work should each do? In <code class="datum">2004</code> <a href="https://doi.org/10.1017/CBO9780511486401.008">Edward Flemming</a> set out the competing demands on a sound system. Speakers have good reason to economize on effort. Listeners want words to sound comfortably far apart. In the same volume, <a href="https://doi.org/10.1017/CBO9780511486401.002">Richard Wright</a> asked what makes a cue survive. Where else in the syllable does the evidence turn up? How readily can another sound drown it out?</p>
+<p>A stopwatch has a particular weakness here. As <a href="https://www.isca-archive.org/psp_2005/hirata05_psp.html">Yukari Hirata</a> points out, a Japanese long vowel spoken fast can take less time than a short one spoken slowly. Japanese listeners do remarkably well by judging the vowel against the pace of the sentence. Now think of the coin toss. You’ve been given one word in isolation and you’ve missed the beginning. What pace should you judge it by?</p>
+<p>For a glimpse of what can survive in the vowel, consider the experiment <a href="https://doi.org/10.1016/j.wocn.2010.11.007">Allard Jongman and his colleagues</a> published in <code class="datum">2011</code> on Urban Jordanian Arabic. Arabic has pairs of consonants in which one member, called emphatic, involves an extra narrowing toward the back of the vocal tract. The researchers took recordings of words that differed in one consonant and swapped pieces between them.</p>
+<p>Thirty native listeners heard the results. When the researchers took the opening consonant from the emphatic word and the rest from its plain partner, listeners chose the emphatic word just <code class="datum">15%</code> of the time. Reverse the operation, putting a plain consonant in front of the vowel and final consonant from the emphatic word, and the figure rose to <code class="datum">69%</code>.</p>
+<p>The best place to listen for a property of the first consonant was often somewhere else.</p>
+<p>Your vocal tract boosts some frequencies more than others. We call its resonances formants and number them from lowest to highest. Across studies of Arabic emphasis, the most consistent finding is a drop in the second formant, <span class="math"><i>F</i><sub>2</sub></span>, in the adjacent vowel. Subtract <span class="math"><i>F</i><sub>2</sub></span> beside a plain consonant from <span class="math"><i>F</i><sub>2</sub></span> beside its emphatic partner and the usual result is <span class="math">Δ<i>F</i><sub>2</sub> &lt; 0</span>. You can get that drop without singing a lower note.</p>
+<p>The splice carried the whole remainder of the word, so <span class="math"><i>F</i><sub>2</sub></span> can’t take all the credit. And several kinds of narrowing can lower it. Still, we have good reason to keep listening for the consonant well into the vowel.</p>
+<p>How hard should you pull back? Try reading 安 <code class="phones">/ʔˤaːn/</code>, “peace,” and 寒 <code class="phones">/gˤaːn/</code>, “cold.” Let the vowel last. Keep the backward movement small. Imagine a passage with four Type A syllables in every ten. I’d worry about fatigue if a learner forced a deep constriction that often. Aim for a movement you can keep up through a page of prose. The length gives you time to hear its effect. In return, the change in quality gives you something to go on when the timing gets tight.</p>
+<p>Linguists use the term <em>register</em> for certain contrasts in which several properties of a syllable vary together. In Mon, a language of the Mon-Khmer group, <a href="https://doi.org/10.1515/phon-2024-0047">Sireemas Maspong and colleagues</a> found that pitch and voice quality varied together in recordings of seventeen speakers of Mon from Myanmar. Listeners relied most on pitch. When it could go either way, the breathiness of the voice and the quality of the vowel carried more weight.</p>
+<p>If you want to know what a supposedly redundant cue does, make life difficult for the strongest one.</p>
+<h2 id="section-4"><span class="sec-num">4.</span> When Both Cues Fail</h2>
+<p>Information theory puts a useful limit on the claim. Suppose I send you one of two equally likely messages, written <code class="datum">00</code> and <code class="datum">11</code>. I’ve used two digits to send one bit of information. If a blot covers either digit, you can still read the message. If you receive <code class="datum">01</code>, you know something went wrong but you can’t tell which digit to trust. That’s the limit of this little error-correcting code. It can recover a missing digit. It can’t settle a disagreement.</p>
+<p>Speech gives us degrees of doubt where the little code gives us a blot. A short burst of noise may hide the point at which a vowel ends and leave its quality quite audible. A longer burst may swallow both clues. The value of the second cue depends on how often it survives the very conditions that spoil the first.</p>
+<p>We tested how often one change to the pronunciation of a common word would land us on another word in a list of <code class="datum">3,000</code>. Take 敢 <code class="phones">/kˤaːmb/</code>, “to dare.” Lose the very last consonant and you have 甘 <code class="phones">/kˤaːm/</code>, “sweet.” That’s what a collision looks like. A damaged pronunciation that matches nothing on the list escapes the count, however much trouble it might give a listener.</p>
+<p>For this test we counted words in the <em>Analects</em> and selections from the <em>Mencius</em>, the <em>Strategies of the Warring States</em> and the <em>Songs of Chu</em>. We took the <code class="datum">3,000</code> most frequent word forms with readings in the dictionary at the time, including words of several syllables. A word occurring a hundred times carried a hundred times the weight of a word occurring once. That’s a count of words in books. How often people said them over dinner is anybody’s guess.</p>
+<p>We allowed one change per trial. It could be a substitution, say one vowel for another or one consonant for another. It could be the loss of a syllable’s final consonant. Or we could erase a cue such as length. For each word we gave equal weight to the kinds of change it allowed, then equal weight to the eligible positions within each kind. Each possible replacement within a sound class was equally likely. We worked through every possibility.</p>
+<p>Look just at cases where we removed vowel length alone. The collision rate rounded to <code class="datum">0.00%</code>. Remove pharyngealization alone and it also rounded to <code class="datum">0.00%</code>. Where the cues occur together, the surviving one still stands between the word and its rival.</p>
+<p>Now count all three kinds of damage. When an error could erase only one of the two cues at a time, the overall collision rate was <code class="datum">30.12%</code>. We then changed one rule. A single loss could now take out both cues in the same syllable. The overall rate rose to <code class="datum">33.37%</code>. That’s a jump of <code class="datum">3.25</code> percentage points. A comparable test on <code class="datum">3,000</code> words of modern French came to <code class="datum">33.14%</code>. We went from below the French figure to a hair above it.</p>
+<p>The French list came from a different body of writing. What interests me is how easily we crossed that line without changing a single word of our own.</p>
+<p>A dictionary can reject an unfamiliar string of sounds. A listener might confidently supply the wrong word. And you could ace my coin-toss test for the wrong reason. The nasal opening of 人 could leave a trace in the vowel too.</p>
+<p>So for a listening test I’d draw on those <code class="datum">628</code> pairs, where the consonants otherwise match. Record them at several speeds. Reduce the difference in duration, bring the vowel qualities closer together, do both or leave both alone. Mix in competing speech and give each word an equal chance. How often does the second cue save you from a mistake? Those <code class="datum">3.25</code> points measure the effect of changing a rule. We still have to measure the benefit to the ear.</p>
+<h2 id="section-5"><span class="sec-num">5.</span> How the Contrast Might Have Changed</h2>
+<p>Even if the pairing works beautifully today, what business do I have putting both cues into the mouth of an ancient speaker?</p>
+<p>For a start, I refuse to make a thousand years of speech sit still for a choice between length and pharyngealization. Zhengzhang Shangfang reconstructed long vowels for Type A and short ones for Type B. <a href="https://doi.org/10.1163/2405478X-00902002">William H. Baxter and Laurent Sagart</a> put pharyngealization on the opening consonants of Type A. The interesting question is how a child could learn to hear a difference in one place that a grandparent made most clearly in another.</p>
+<p>Consider the words for “field” and “seed” in two varieties of Qiang spoken in Sichuan. <a href="https://doi.org/10.1017/S0025100315000146">Jonathan Evans and colleagues</a> found that “seed” has a vowel made with a movement toward the uvula, the little projection hanging at the back of the mouth. “Field” has its plain partner. Ultrasound of one speaker showed the tongue moving back, then heading toward the position for the plain vowel. Sometimes the backward movement was already under way during the preceding consonant.</p>
+<p>For medieval Tangut, another Qiangic language, we have to work backward from written evidence. In <code class="datum">2020</code> <a href="https://doi.org/10.1075/lali.00060.gon">Xun Gong</a> compared Tangut words with relatives in the Gyalrongic languages and proposed that two traditional classes of syllables, Grades I and II, had this uvular coloring while Grade III was plain. Uvularization narrows the vocal tract higher up than pharyngealization does. Either gesture can give a whole class of syllables its distinctive sound.</p>
+<p>Here’s the relay I propose for Old Chinese. Early on, length does most of the work. In the middle stage, the one we teach in Ngraax, a longer vowel and moderate tongue-root retraction go together in Type A. A child who hears both can learn to rely more heavily on the change in vowel quality. Later, as the length difference fades, pharyngealization carries most of the load. Its effect on the vowel helps shape the divisions we find in Middle Chinese.</p>
+<p>The <em>Qieyun</em>, a Chinese rhyme dictionary compiled in <code class="datum">601 CE</code>, preserves distinctions that later scholars arranged into four grades. 天 falls in Grade IV and 人 in Grade III. A sound that complicates the picture is the medial <em><code class="phones">r</code></em> between an opening consonant and a vowel. Both 馬 <code class="phones">/mˤraːx/</code>, “horse,” and 山 <code class="phones">/sran/</code>, “mountain,” have it. Only the first has our two marks. Both land in Grade II.</p>
+<p>We checked <code class="datum">6,281</code> readings against the grades. Look at the two groups without that medial <em><code class="phones">r</code></em>. Of <code class="datum">2,724</code> Type B readings, <code class="datum">2,712</code> belong to Grade III, or <code class="datum">99.6%</code>. Of <code class="datum">1,970</code> Type A readings, <code class="datum">1,942</code> belong to Grades I or IV, or <code class="datum">98.6%</code>.</p>
+<p>Those later categories helped define A and B in the first place. Erase every length mark again and you can keep both percentages. They check the sorting. They can’t tell us how long Xunzi held a vowel. To date the handover, I’d look for a language that distinguished long vowels from short ones and borrowed Chinese words at several different periods. Did it treat Type A vowels the same way each time?</p>
+<p>As for writing the distinction just once, here are Heaven and humanity in the ordinary Ngraax spelling.</p>
+<p><em><code class="phones">lhiing ning</code></em></p>
+<p>The double <em><code class="phones">i</code></em> in 天 tells a trained reader to give the vowel more time and draw the tongue root back a little. Where’s the separate sign for pharyngealization?</p>
+<p>I’ve already saved you the ink.</p>
+<p class="essay-byline">JykGuum</p>
+    </article>
+
+    <div class="reader-links reader-end">
+      <a href="index.html"><span class="en">← Back to Home</span><span class="zh">← 返回首頁</span></a>
+      <a href="#main-content"><span class="en">Back to top ↑</span><span class="zh">回到頁首 ↑</span></a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <div class="foot-left">
+        <div class="foot-brand">
+          <span class="en">Ngraax (雅言) · Spoken Old Chinese</span>
+          <span class="zh">雅言（Ngraax）· 上古漢語口語復興</span>
+        </div>
+        <div class="foot-sub">
+          <span class="en">~Western–Eastern Zhou</span><span class="zh">兩周之際基準</span> · JykGuum
+        </div>
+      </div>
+      <div class="foot-right">
+        <div class="foot-stats">
+          <span class="en">Master lexicon · 5,426 characters · 6,709 readings · 3,615 headwords</span>
+          <span class="zh">總表 · 5,426 字 · 6,709 讀項 · 3,615 個詞頭</span>
+        </div>
+        <div class="foot-links">
+          <a href="https://ngraax.org" target="_blank" rel="noopener noreferrer">ngraax.org</a>
+          <a href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://bsky.app/profile/ngraax.org" target="_blank" rel="noopener noreferrer">Bluesky</a>
+          <a href="https://www.youtube.com/@JykGuum" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://ko-fi.com/ngraax" target="_blank" rel="noopener noreferrer">Ko-fi</a>
+          <a href="https://huggingface.co/datasets/JykGuum/ngraax-old-chinese" target="_blank" rel="noopener noreferrer">Hugging Face</a>
+          <a href="https://www.kaggle.com/datasets/jykguum/ngraax-spoken-old-chinese-dataset" target="_blank" rel="noopener noreferrer">Kaggle</a>
+          <a href="mailto:jykguum@proton.me">jykguum@proton.me</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-exp">
+      <p><span class="en">Citation</span><span class="zh">建議引用</span> · JykGuum (<a href="https://orcid.org/0009-0006-4619-6266" target="_blank" rel="noopener noreferrer">ORCID: 0009-0006-4619-6266</a>) (2026). <em>Ngraax (雅言) · Spoken Old Chinese</em> (v1.6). <a href="https://doi.org/10.5281/zenodo.25197275" target="_blank" rel="noopener noreferrer">Zenodo DOI: 10.5281/zenodo.25197275</a></p>
+      <p><span class="en">Preprints (OpenAIRE)</span><span class="zh">預印本（OpenAIRE 索引）</span> · <a href="https://doi.org/10.5281/zenodo.25234904" target="_blank" rel="noopener noreferrer">A02 v2.0 (10.5281/zenodo.25234904)</a> · <a href="https://doi.org/10.5281/zenodo.25238383" target="_blank" rel="noopener noreferrer">A03 v1 (10.5281/zenodo.25238383)</a></p>
+      <p><a href="evolution.html"><span class="en">Diachronic evolution chart</span><span class="zh">歷時演變對照頁</span></a> · <span class="en">Experimental reference (lower reliability than the default ~Western–Eastern Zhou reconstruction).</span><span class="zh">實驗性參考（可靠度低於預設兩周之際構擬基準）。</span></p>
+    </div>
+  </div>
+</footer>
+<script>
+window.toggleNav = function() {
+    var menu = document.getElementById('nav-menu');
+    var btn = document.getElementById('nav-toggle');
+    if (!menu || !btn) return;
+    var open = !menu.classList.contains('open');
+    menu.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  };
+(function () {
+  function showLanguage(lang) {
+    const zh = lang === 'zh';
+    document.documentElement.lang = zh ? 'zh-Hant' : 'en';
+    document.querySelectorAll('.lang-btn').forEach(function (button) {
+      const active = button.dataset.lang === (zh ? 'zh' : 'en');
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-pressed', String(active));
+    });
+    const jumpEl = document.querySelector('.jump'); if (jumpEl) jumpEl.setAttribute('aria-label', zh ? '跳至章節' : 'Jump to section');
+  }
+  window.setNgraaxLang = function (lang) {
+    const choice = lang === 'zh' ? 'zh' : 'en';
+    try { localStorage.setItem('ngraax_lang', choice); } catch (e) {}
+    showLanguage(choice);
+  };
+  window.applyCurrentNgraaxLang = function () {
+    const lang = new URLSearchParams(window.location.search).get('lang');
+    let choice = 'en';
+    try { choice = localStorage.getItem('ngraax_lang'); } catch (e) {}
+    showLanguage(lang === 'zh' || lang === 'en' ? lang : choice);
+  };
+  window.applyCurrentNgraaxLang();
+})();
+// Keep programmatic navigation and keyboard navigation in sync.
+(function () {
+  const nav = document.querySelector('.nav');
+  const menu = document.getElementById('nav-menu');
+  const toggle = document.getElementById('nav-toggle');
+  const small = window.matchMedia('(max-width: 68em)');
+  function closeMenu(restoreFocus) {
+    if (!menu.classList.contains('open')) return;
+    menu.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+    if (restoreFocus) toggle.focus();
+  }
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape') closeMenu(true);
+  });
+  document.addEventListener('click', function (event) {
+    if (!nav.contains(event.target) || event.target.closest('.nav-item, .brand')) closeMenu(false);
+  });
+  document.addEventListener('focusin', function (event) {
+    if (!nav.contains(event.target)) closeMenu(false);
+  });
+  if (small.addEventListener) small.addEventListener('change', function () { closeMenu(false); });
+  window.addEventListener('pageshow', function () { closeMenu(false); });
+
+  function updateLabels() {
+    const zh = document.documentElement.lang === 'zh-Hant';
+    nav.setAttribute('aria-label', zh ? '主選單' : 'Primary navigation');
+    nav.querySelector('.lang-switch').setAttribute('aria-label', zh ? '介面語言' : 'Interface language');
+    nav.querySelectorAll('.lang-btn').forEach(function (btn) {
+      const selected = btn.dataset.lang === (zh ? 'zh' : 'en');
+      btn.setAttribute('aria-pressed', String(selected));
+    });
+    const search = document.querySelector('#dict-input, #home-search-input');
+    if (search) search.setAttribute('aria-label', zh ? '查詢辭典' : 'Dictionary search query');
+  }
+  updateLabels();
+  new MutationObserver(updateLabels).observe(document.documentElement, { attributeFilter: ['lang'] });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#F7F3EA">
+<title>You Can’t Pronounce a Square Bracket · Ngraax (雅言)</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20fill%3D%27%239E2A22%27/%3E%3Crect%20x%3D%275%27%20y%3D%275%27%20width%3D%2754%27%20height%3D%2754%27%20fill%3D%27none%27%20stroke%3D%27%23FCF9F3%27%20stroke-opacity%3D%270.52%27%20stroke-width%3D%272%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2745%27%20text-anchor%3D%27middle%27%20fill%3D%27%23FCF9F3%27%20font-family%3D%27serif%27%20font-size%3D%2736%27%20font-weight%3D%27700%27%3E%E9%9B%85%3C/text%3E%3C/svg%3E">
+<meta name="author" content="JykGuum">
+<meta name="description" content="Why spoken Old Chinese must turn parenthetical scholarly notation into transparent, accountable pronunciation decisions.">
+<link rel="canonical" href="https://ngraax.org/column-02.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ngraax (雅言) · Spoken Old Chinese">
+<meta property="og:title" content="You Can’t Pronounce a Square Bracket · Ngraax">
+<meta property="og:description" content="Why spoken Old Chinese must turn parenthetical scholarly notation into transparent, accountable pronunciation decisions.">
+<meta property="og:url" content="https://ngraax.org/column-02.html">
+<meta property="og:image" content="https://ngraax.org/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Ngraax (雅言) · Spoken Old Chinese (~Western–Eastern Zhou)">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root {
+  --paper: #F7F3EA;
+  --paper-2: #EFE9DC;
+  --paper-3: #F4EFE4;
+  --silk: #FCF9F3;
+  --ink: #16181D;
+  --ink-soft: #2B2F38;
+  --muted: #505561;
+  --red: #9E2A22;
+  --red-deep: #7A1E17;
+  --gold: #9A7735;
+  --bronze: #6E4F19;
+  --teal: #1E373A;
+  --line: #D6CEBE;
+  --fine: #E4DDD0;
+  --rule-strong: #B2A690;
+  --cjk-serif: "Noto Serif TC", "Noto Serif CJK TC", "Songti TC", "Source Han Serif TC", PMingLiU, Georgia, serif;
+  --display: "Cormorant Garamond", "EB Garamond", Georgia, var(--cjk-serif);
+  --body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "Noto Sans CJK TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --mono: "IBM Plex Mono", "DejaVu Sans Mono", "SFMono-Regular", Consolas, "Microsoft JhengHei", monospace;
+  --ipa: "DejaVu Sans", "Charis SIL", "Doulos SIL", "Gentium Plus", "Noto Sans", "Lucida Sans Unicode", "Segoe UI", "Arial Unicode MS", "Times New Roman", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  --nav-h: 58px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--nav-h) + 14px);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+html[lang="en"] .zh,
+html[lang="zh-Hant"] .en {
+  display: none !important;
+}
+
+h1, h2, h3, p, ul, ol, dl, dd {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input {
+  font: inherit;
+  color: inherit;
+  min-width: 0;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: #E6D4B8;
+}
+
+.skip-link {
+  position: absolute;
+  top: -80px;
+  left: 12px;
+  z-index: 200;
+  background: var(--teal);
+  color: #FCF9F3;
+  padding: 8px 14px;
+  font-size: 0.875rem;
+}
+.skip-link:focus {
+  top: 10px;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 1140px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 28px;
+  padding-right: 28px;
+}
+
+.mono {
+  font-family: var(--mono);
+}
+
+.ipa {
+  font-family: var(--ipa);
+  letter-spacing: 0.01em;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+/* Navigation: solid paper header with hairline rule */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.nav-inner {
+  max-width: 1140px;
+  min-height: var(--nav-h);
+  margin-left: auto;
+  margin-right: auto;
+  padding: 8px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.brand-seal {
+  width: 30px;
+  height: 30px;
+  background: var(--red);
+  color: #FCF9F3;
+  font-family: var(--cjk-serif);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 28px;
+  text-align: center;
+  margin-right: 11px;
+  border: 1px solid var(--red-deep);
+  outline: 1px solid rgba(252, 249, 243, 0.48);
+  outline-offset: -3px;
+  flex-shrink: 0;
+}
+
+.brand-title {
+  font-family: var(--display);
+  font-size: 1.24rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  line-height: 1.05;
+  color: var(--ink);
+}
+
+.brand-sub {
+  font-size: 0.69rem;
+  color: var(--muted);
+  letter-spacing: 0.01em;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  order: 3;
+  flex-shrink: 0;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  order: 2;
+  margin-left: auto;
+  margin-right: 16px;
+}
+
+.nav-item {
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+  padding: 5px 0 4px;
+  margin-left: 17px;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+  transition: color 0.14s ease, border-color 0.14s ease;
+}
+
+.nav-item:first-child {
+  margin-left: 0;
+}
+
+.nav-item:hover {
+  color: var(--red);
+  border-bottom-color: var(--rule-strong);
+}
+
+.nav-item.active {
+  color: var(--red);
+  font-weight: 600;
+  border-bottom-color: var(--red);
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--rule-strong);
+  background: var(--silk);
+  flex-shrink: 0;
+}
+
+.lang-btn {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  color: var(--muted);
+  line-height: 1.15;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.lang-btn + .lang-btn {
+  border-left: 1px solid var(--rule-strong);
+}
+
+.lang-btn:hover {
+  color: var(--ink);
+}
+
+.lang-btn.active {
+  background: var(--ink);
+  color: #FCF9F3;
+}
+
+.nav-toggle {
+  display: none;
+  margin-left: 8px;
+  padding: 5px 10px;
+  border: 1px solid var(--rule-strong);
+  background: var(--silk);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.15;
+  flex-shrink: 0;
+}
+
+/* Footer: flat archival colophon */
+footer {
+  background: var(--ink);
+  color: rgba(252, 249, 243, 0.82);
+  padding: 26px 0 28px;
+  font-size: 0.8rem;
+  border-top: 2px solid var(--ink);
+}
+
+.foot-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.foot-left {
+  margin-right: 24px;
+  margin-bottom: 10px;
+}
+
+.foot-brand {
+  font-family: var(--display);
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #FCF9F3;
+  letter-spacing: 0.02em;
+}
+
+html[lang="zh-Hant"] .foot-brand {
+  font-family: var(--cjk-serif);
+  font-size: 0.98rem;
+}
+
+.foot-sub {
+  color: rgba(252, 249, 243, 0.68);
+  font-size: 0.77rem;
+  margin-top: 2px;
+}
+
+.foot-right {
+  text-align: right;
+  margin-bottom: 10px;
+}
+
+.foot-stats {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  color: rgba(252, 249, 243, 0.78);
+}
+
+.foot-links {
+  margin-top: 5px;
+  font-size: 0.77rem;
+  line-height: 1.75;
+}
+
+.foot-links a {
+  color: #DFC690;
+  border-bottom: 1px solid rgba(223, 198, 144, 0.35);
+  margin-left: 14px;
+}
+
+.foot-links a:first-child {
+  margin-left: 0;
+}
+
+.foot-links a:hover {
+  color: #FCF9F3;
+  border-bottom-color: #FCF9F3;
+}
+
+.foot-exp {
+  margin-top: 12px;
+  padding-top: 11px;
+  border-top: 1px solid rgba(252, 249, 243, 0.14);
+  font-size: 0.74rem;
+  color: rgba(252, 249, 243, 0.64);
+  line-height: 1.58;
+  overflow-wrap: anywhere;
+}
+
+.foot-exp a {
+  color: rgba(223, 198, 144, 0.85);
+  border-bottom: 1px solid rgba(223, 198, 144, 0.4);
+}
+
+.foot-exp a:hover {
+  color: #FCF9F3;
+  border-bottom-color: #FCF9F3;
+}
+
+/* The two controls stay together. The nine destinations form a 3 × 3 menu on narrow screens. */
+.nav-inner { column-gap: 18px; }
+.nav-menu, .nav-right { flex-wrap: nowrap; }
+.nav-item { line-height: 1.5; }
+.nav-right { gap: 0; }
+.lang-btn, .nav-toggle { min-height: 32px; white-space: nowrap; }
+.nav .lang-btn { min-width: 40px; }
+.nav-item:focus-visible, .lang-btn:focus-visible, .nav-toggle:focus-visible { outline-offset: 2px; }
+.nav .brand:focus-visible { outline-offset: 4px; }
+@media (max-width: 68em) {
+  .nav-inner { flex-wrap: wrap; padding: 9px 18px; column-gap: 8px; row-gap: 0; }
+  .nav-toggle { display: inline-flex; align-items: center; justify-content: center; }
+  .nav-right { order: 2; }
+  .nav-menu {
+    display: none;
+    order: 3;
+    width: 100%;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 0 8px;
+    margin: 9px 0 0;
+    padding: 5px 0 3px;
+    border-top: 1px solid var(--line);
+    max-height: calc(100vh - 85px);
+    max-height: calc(100dvh - 85px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .nav-menu.open { display: grid; }
+  .nav-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    margin: 0;
+    padding: 7px 1px;
+    border-bottom: 1px solid var(--fine);
+    white-space: normal;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+  .nav-item.active { border-bottom-color: var(--red); }
+  .nav-item:focus-visible { outline-offset: -2px; }
+  .lang-btn, .nav-toggle { min-height: 38px; }
+}
+@media (max-width: 640px) {
+  .nav-inner { padding-inline: 16px; }
+  .brand-sub { display: none; }
+  .brand-seal { margin-right: 8px; }
+  .nav-menu { column-gap: 5px; }
+  .wrap { padding-inline: 16px; }
+  .foot-right { text-align: left; }
+}
+@media (max-width: 360px) {
+  .nav-inner { padding-inline: 10px; }
+  .nav-toggle, .lang-btn { padding-inline: 6px; }
+  .nav-item { font-size: .79rem; }
+  .nav .lang-btn { min-width: 35px; }
+  .nav-toggle { margin-left: 5px; }
+}
+@media (max-width: 300px) {
+  .nav-menu { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .brand-title { font-size: 1.05rem; }
+  .nav-inner { row-gap: 6px; }
+}
+
+.foot-row { gap: 12px 24px; }
+.foot-left, .foot-right { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.foot-left { flex: 1 1 275px; }
+.foot-right { flex: 2 1 510px; }
+.foot-links { display: flex; flex-wrap: wrap; gap: 4px 15px; justify-content: flex-end; }
+.foot-links a { margin: 0; }
+.foot-links a, .foot-exp a { text-underline-offset: 3px; }
+.foot-exp { margin-top: 17px; padding-top: 14px; font-size: .8rem; line-height: 1.8; color: #c8c7c4; }
+.foot-exp p + p { margin-top: 3px; }
+.foot-exp a { color: #DFC690; overflow-wrap: anywhere; }
+footer :focus-visible { outline-color: var(--silk); }
+@media (max-width: 880px) {
+  .foot-row { flex-direction: column; }
+  .foot-left, .foot-right { flex: auto; max-width: 100%; text-align: left; }
+  .foot-links { justify-content: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+}
+
+/* Column */
+.reading-column {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: clamp(26px, 4vw, 55px) 0 clamp(46px, 6vw, 76px);
+}
+.reader-links, .reader-links > div {
+  display: flex;
+  align-items: center;
+  gap: 9px 16px;
+  flex-wrap: wrap;
+}
+.reader-links {
+  justify-content: space-between;
+  font: 500 .85rem/1.4 var(--body);
+  color: var(--muted);
+}
+.reader-links a { display: inline-flex; align-items: center; min-height: 36px; }
+.reader-links a:hover, .reader-links a:focus-visible {
+  color: var(--red);
+  text-decoration: underline;
+  text-underline-offset: .26em;
+}
+.reader-end {
+  margin-top: 35px;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule-strong);
+  color: var(--red);
+}
+.essay {
+  max-width: 740px;
+  line-height: 1.75;
+  font-family: var(--body);
+  font-size: clamp(1rem, calc(.95rem + .2vw), 1.1rem);
+  color: var(--ink-soft);
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+.essay h1, .essay h2, .essay h3 {
+  font-family: var(--display);
+  font-weight: 700;
+  color: var(--ink);
+  font-variant-numeric: lining-nums;
+  text-wrap: balance;
+}
+.essay h1 {
+  margin: 13px 0 24px;
+  font-size: clamp(2.02rem, 5vw, 3.08rem);
+  letter-spacing: -.023em;
+  line-height: 1.12;
+}
+.essay .edition {
+  font: 400 .86rem/1.8 var(--body);
+  margin: 0;
+  color: var(--muted);
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--rule-strong);
+}
+.essay .edition strong { color: var(--ink); }
+.essay h2 {
+  margin: 2em 0 .7em;
+  padding-top: .82em;
+  border-top: 1px solid var(--rule-strong);
+  font-size: clamp(1.55rem, 3.25vw, 2.04rem);
+  line-height: 1.22;
+  letter-spacing: -.015em;
+}
+.essay h3 {
+  margin: 1.65em 0 .65em;
+  font-size: clamp(1.25rem, 2.55vw, 1.52rem);
+  line-height: 1.32;
+}
+.essay .sec-num, .essay a { color: var(--red); }
+.essay a {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  text-decoration-thickness: 1px;
+  text-decoration-color: rgba(158,42,34,.5);
+}
+.essay a:hover, .essay a:focus-visible { color: var(--red-deep); text-decoration-color: currentColor; }
+.essay p, .essay ul, .essay ol { margin: 0 0 1.08em; }
+.essay ul, .essay ol { padding-left: 1.65em; }
+.essay li { padding-left: .28em; }
+.essay li + li { margin-top: .72em; }
+.essay li::marker { color: var(--red); font-weight: 600; }
+.essay strong { color: var(--ink); font-weight: 650; }
+.essay code {
+  font-family: var(--ipa);
+  font-size: .97em;
+  font-variant-ligatures: none;
+  color: var(--teal);
+  padding-inline: .025em;
+  letter-spacing: .01em;
+  line-height: inherit;
+}
+.essay code.datum {
+  font-family: var(--mono);
+  font-size: .9em;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0;
+}
+.essay :is(h2,h3) code { font-size: .83em; letter-spacing: 0; }
+.essay code.phones { white-space: nowrap; }
+.essay .math, .essay .entropy {
+  font-family: "Cambria Math", Cambria, Georgia, var(--ipa);
+  font-size: 1.04em;
+  line-height: 1;
+  color: var(--ink);
+  white-space: nowrap;
+}
+.essay .math i, .essay .entropy i { font-family: Cambria, Georgia, "Times New Roman", serif; }
+.essay sub { font-size: .73em; line-height: 0; }
+.essay .entropy sub { font-size: 1em; vertical-align: baseline; }
+@media (max-width: 640px) {
+  .reading-column { padding-top: 16px; }
+  .reader-links, .reader-links > div { gap: 4px 10px; font-size: .8rem; }
+  .reader-links a { min-height: 40px; }
+  .essay h1 { margin: 9px 0 19px; }
+  .essay ul, .essay ol { padding-left: 1.35em; }
+  .essay li { padding-left: .1em; }
+}
+@media (max-width: 360px) {
+  .essay .math, .essay .entropy { white-space: normal; }
+}
+@media print {
+  .nav, .skip-link, .reader-links, footer { display: none; }
+  html, body { background: white; }
+  .wrap { padding: 0; }
+  .reading-column { padding: 0; max-width: none; }
+  .essay { max-width: none; font-size: 11pt; color: black; }
+  .essay h1 { font-size: 24pt; }
+  .essay h2, .essay h3 { break-after: avoid; }
+  .essay p, .essay li { orphans: 3; widows: 3; }
+}
+
+/* Four essays share the same paper, type and measure. */
+.col-switcher {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  margin: 0 0 clamp(1.5rem, 3.4vw, 2.45rem);
+  border-block: 1px solid var(--rule-strong);
+}
+.col-switcher a {
+  display: flex;
+  gap: .55rem;
+  align-items: baseline;
+  position: relative;
+  padding: .8rem 0;
+  color: var(--ink-soft);
+  font: 600 .98rem/1.35 var(--display);
+}
+.col-num {
+  color: var(--muted);
+  font: 500 .76rem/1.35 var(--mono);
+  letter-spacing: .035em;
+}
+.col-switcher :is(.active,a:hover,a:focus-visible),
+.col-switcher :is(.active,a:hover,a:focus-visible) .col-num { color: var(--red); }
+.col-switcher .active::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -1px;
+  border-bottom: 2px solid currentColor;
+}
+.col-switcher a:focus-visible { outline-offset: 0; }
+
+.essay .edition {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin-bottom: 0;
+  padding-block: 11px;
+  font-variant-numeric: tabular-nums;
+}
+.edition > span {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0 .85rem;
+}
+.edition .series {
+  color: var(--red);
+  font: 600 .77rem/1.4 var(--mono);
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+.edition time, .edition strong {
+  padding-left: .85rem;
+  border-left: 1px solid var(--rule-strong);
+  line-height: 1.1;
+}
+
+/* The navigation label follows the existing interface language handler.
+   All link titles come from the English section headings. */
+.essay .jump {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0,1fr);
+  margin-bottom: clamp(1.35rem, 3vw, 1.85rem);
+  padding: .8rem 0;
+  border-bottom: 1px solid var(--rule-strong);
+  font: 500 .885rem/1.45 var(--body);
+}
+.jump::before {
+  content: attr(aria-label);
+  padding: .32rem 0;
+  font-size: .83rem;
+  color: var(--muted);
+}
+.essay .jump ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.essay .jump li { margin: 0; padding: 0; }
+.essay .jump a {
+  display: grid;
+  grid-template-columns: 1.85rem minmax(0,1fr);
+  padding: .28rem 0;
+  color: var(--ink-soft);
+  text-decoration: none;
+}
+.jump-num {
+  color: var(--red);
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-size: .94em;
+}
+.essay .jump a:is(:hover,:focus-visible) {
+  color: var(--red);
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+.essay .jump + p { font-size: 1.075em; color: var(--ink); }
+.essay :is(h2,h3):target { scroll-margin-top: .45rem; }
+.essay .essay-byline {
+  margin: 2.5rem 0 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+  font: italic 1.15rem/1.5 var(--display);
+  text-align: right;
+}
+.essay code.datum { white-space: nowrap; }
+.essay code.phones.flow { white-space: normal; }
+.essay img { max-width: 100%; height: auto; }
+.essay blockquote {
+  margin: 1.3em 0;
+  border-left: 2px solid var(--red);
+  padding-left: 1.2em;
+  color: var(--ink);
+  font: 600 1.15em/1.75 var(--display);
+}
+.essay blockquote p { margin: 0; }
+
+/* Comparative table */
+.essay table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.8em 0;
+  text-align: left;
+  font-size: .875em;
+  line-height: 1.55;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--rule-strong);
+}
+.essay th, .essay td {
+  text-align: left;
+  vertical-align: top;
+  padding: .87em .7em;
+}
+.essay tr > :first-child { padding-left: 0; width: 21%; }
+.essay tr > :last-child { padding-right: 0; }
+.essay thead th {
+  color: var(--ink);
+  font-weight: 650;
+  border-bottom: 1px solid var(--rule-strong);
+}
+.essay tbody th { font-weight: 500; }
+.essay tbody tr + tr { border-top: 1px solid var(--line); }
+.essay table code.datum { font-size: .96em; }
+.essay table thead th:nth-child(2) { color: var(--red); }
+
+/* Dot and range plots from the two shared-sample measures in essay 04. */
+.benchmark {
+  margin: 2.15em 0 1em;
+  border-block: 1px solid var(--rule-strong);
+  padding: 1.1em 0 1.55em;
+  color: var(--ink);
+}
+.benchmark figcaption { font: 700 1.31em/1.3 var(--display); }
+.benchmark .legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+  margin-top: .55em;
+  color: var(--muted);
+  font-size: .79em;
+}
+.legend span { display: inline-flex; gap: .55em; align-items: center; }
+.legend span:first-child::before, .plot-point::after {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border: 5px solid var(--red);
+  border-radius: 50%;
+}
+.legend span + span::before {
+  content: "";
+  width: 1.6em;
+  border-top: 3px solid var(--teal);
+}
+.measure {
+  margin-top: 1.15rem;
+  padding-top: .8rem;
+  border-top: 1px solid var(--fine);
+  font-size: .88em;
+}
+.scale {
+  height: 2.7rem;
+  margin: .3rem .95rem 2.25rem;
+  position: relative;
+  border-bottom: 1px solid var(--rule-strong);
+  font: 500 .81rem/1.3 var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+.plot-point, .plot-range, .tick {
+  position: absolute;
+  left: var(--pos);
+  bottom: 0;
+}
+.plot-point {
+  color: var(--red);
+  transform: translateX(-50%);
+  font-weight: 600;
+  padding-bottom: .78rem;
+}
+.plot-point::after {
+  position: absolute;
+  left: 50%;
+  bottom: -5.5px;
+  transform: translateX(-50%);
+}
+.plot-range {
+  width: var(--extent);
+  color: var(--teal);
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+  display: flex;
+  justify-content: center;
+  padding-bottom: .78rem;
+}
+.plot-range::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -2px;
+  border-top: 3px solid var(--teal);
+}
+.plot-range::before {
+  content: "";
+  position: absolute;
+  inset: auto 0 -5px;
+  height: 9px;
+  border-inline: 2px solid var(--teal);
+}
+.tick {
+  top: 100%;
+  bottom: auto;
+  white-space: nowrap;
+  width: max-content;
+  padding-top: .54rem;
+  color: var(--muted);
+  font-size: .92em;
+  transform: translateX(-50%);
+}
+.tick::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  height: .27rem;
+  border-left: 1px solid var(--rule-strong);
+}
+@media (max-width: 44em) {
+  .col-switcher {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    column-gap: 1.4rem;
+    margin-bottom: 1.35rem;
+  }
+  .col-switcher a { padding-block: .68rem; min-height: 44px; }
+  .col-switcher a:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .col-switcher .active::after { z-index: 1; }
+  .essay .jump { grid-template-columns: 1fr; }
+  .jump::before { padding: 0 0 .25rem; }
+  .essay .jump a { padding: .42rem 0; }
+}
+@media (max-width: 34em) {
+  .essay .edition { display: grid; gap: .3rem; font-size: .83rem; }
+  .edition > span { gap: 0 .7rem; }
+  .edition strong, .edition time { padding-left: .7rem; }
+  .essay .jump { font-size: .86rem; }
+  .essay .jump a { grid-template-columns: 1.7rem minmax(0,1fr); }
+  .essay .jump code.phones, .essay :is(h2,h3) code.phones { white-space: normal; }
+  .scale { font-size: .75rem; }
+}
+@media (max-width: 425px) {
+  .col-switcher { grid-template-columns: minmax(0,.94fr) minmax(0,1.06fr); column-gap: .82rem; }
+  .col-switcher a { font-size: clamp(.82rem, 3.98vw, .98rem); gap: .34rem; letter-spacing: -.01em; }
+  .col-num { font-size: .71rem; }
+}
+@media (max-width: 375px) {
+  .essay .math, .essay .entropy, .essay code.datum { white-space: normal; }
+  .scale { margin-inline: .68rem; font-size: .71rem; }
+}
+@media screen and (max-width: 46em) {
+  .essay table, .essay tbody, .essay tr, .essay tbody th, .essay tbody td {
+    display: block;
+    width: 100%;
+  }
+  .essay table { font-size: .94em; }
+  .essay thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .essay tbody tr { padding-block: .9em; }
+  .essay tbody tr + tr { border-color: var(--rule-strong); }
+  .essay tbody tr > :first-child {
+    width: 100%;
+    font: 700 1.15em/1.35 var(--display);
+    padding: 0 0 .25rem;
+  }
+  .essay tbody td {
+    display: grid;
+    grid-template-columns: minmax(8.5rem,30%) minmax(0,1fr);
+    gap: 1rem;
+    padding: .42em 0;
+  }
+  .essay tbody td::before {
+    content: attr(data-label);
+    font-size: .88em;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  .essay tbody td:nth-child(2)::before { color: var(--red); }
+}
+@media screen and (max-width: 32em) {
+  .essay tbody td { grid-template-columns: minmax(0,1fr); gap: .16rem; }
+}
+@media print {
+  .col-switcher, .essay .jump { display: none; }
+  .essay .edition { margin-bottom: 1.25em; break-after: avoid; }
+  .essay h1, .essay h2, .essay h3 { break-after: avoid; }
+  .essay table { font-size: 9pt; line-height: 1.4; }
+  .essay th, .essay td { padding: .55em; }
+  .essay code.datum, .essay code.phones { white-space: normal; }
+  .essay thead { display: table-header-group; }
+  .essay tr, .essay blockquote, .essay figure, .essay-byline { break-inside: avoid; }
+  .essay .essay-byline { break-before: avoid; }
+  .essay .sec-num, .benchmark { print-color-adjust: exact; }
+}
+</style>
+<noscript>
+  <style>
+    .nav-right { display: none; }
+    @media (max-width: 68em) { .nav-menu { display: grid; max-height: none; } .nav { position: static; } }
+  </style>
+</noscript>
+</head>
+<body>
+<a class="skip-link" href="#main-content">
+  <span class="en">Skip to main content</span>
+  <span class="zh">跳至主要內容</span>
+</a>
+
+<nav class="nav" aria-label="Primary Navigation">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-seal" aria-hidden="true">雅</span>
+      <div>
+        <div class="brand-title">Ngraax</div>
+        <div class="brand-sub">
+          <span class="en">Spoken Old Chinese</span>
+          <span class="zh">上古漢語口語復興</span>
+        </div>
+      </div>
+    </a>
+    <div class="nav-right">
+      <div class="lang-switch" role="group" aria-label="Language Switcher">
+        <button type="button" class="lang-btn active" lang="en" data-lang="en" aria-pressed="true" onclick="setNgraaxLang('en')">EN</button>
+        <button type="button" class="lang-btn" lang="zh-Hant" data-lang="zh" aria-pressed="false" onclick="setNgraaxLang('zh')">中文</button>
+      </div>
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" onclick="toggleNav()">
+        <span class="en">Menu</span>
+        <span class="zh">選單</span>
+      </button>
+    </div>
+    <div id="nav-menu" class="nav-menu">
+      <a class="nav-item" href="index.html"><span class="en">Home</span><span class="zh">首頁</span></a>
+      <a class="nav-item" href="learn.html"><span class="en">Learn</span><span class="zh">入門</span></a>
+      <a class="nav-item" href="classics/index.html"><span class="en">Classics</span><span class="zh">古詩文</span></a>
+      <a class="nav-item" href="starter_card.html"><span class="en">Starter Card</span><span class="zh">速查卡</span></a>
+      <a class="nav-item" href="ngraax_seal_card.html"><span class="en">Seal Card</span><span class="zh">詩印</span></a>
+      <a class="nav-item" href="dictionary.html"><span class="en">Dictionary</span><span class="zh">辭典</span></a>
+      <a class="nav-item" href="ime.html"><span class="en">IME</span><span class="zh">輸入法</span></a>
+      <a class="nav-item active" href="columns.html" aria-current="page"><span class="en">Columns</span><span class="zh">專欄</span></a>
+    </div>
+  </div>
+</nav>
+
+<main id="main-content" class="wrap">
+  <div class="reading-column">
+
+    <nav class="col-switcher" aria-label="Columns" lang="en">
+      <a href="columns.html"><span class="col-num">01</span> <span>Rising Tone</span></a>
+      <a href="column-02.html" class="active" aria-current="page"><span class="col-num">02</span> <span>Square Brackets</span></a>
+      <a href="column-03.html"><span class="col-num">03</span> <span>Type A Twice</span></a>
+      <a href="column-04.html"><span class="col-num">04</span> <span>First Principles</span></a>
+    </nav>
+
+    <article class="essay" lang="en">
+<h1>You Can’t Pronounce a Square Bracket</h1>
+<div class="edition">
+  <span><span class="series">Column 02</span> <strong>JykGuum</strong></span>
+  <span>Ngraax v1.6 <time datetime="2026-12-20">20 Dec 2026</time></span>
+</div>
+<nav class="jump" aria-label="Jump to section">
+  <ol lang="en" role="list">
+    <li><a href="#section-1"><span class="jump-num">01</span> <span>One Word in Three Stanzas</span></a></li>
+    <li><a href="#section-2"><span class="jump-num">02</span> <span>Two Senses of “Defeat”</span></a></li>
+    <li><a href="#section-3"><span class="jump-num">03</span> <span>The Cost of an Extra Syllable</span></a></li>
+    <li><a href="#section-4"><span class="jump-num">04</span> <span>When Two Words Meet</span></a></li>
+    <li><a href="#section-5"><span class="jump-num">05</span> <span>A Listening Test for “Ruler” and “Army”</span></a></li>
+  </ol>
+</nav>
+<p>The easiest way to hide a guess about Old Chinese is to tell someone to read it exactly as printed.</p>
+<p>Hand two readers the reconstruction <code class="phones">*ŋ(r)aj</code> that William H. Baxter and Laurent Sagart give for 宜, “fitting” or “proper.” The first reader pronounces the <code class="phones">r</code>. The second leaves it out. Which one disobeyed?</p>
+<p>Now ask them to teach the word to a third person.</p>
+<p>I am sometimes asked how I can take the brackets out of a scholarly reconstruction and still claim to respect the evidence. The question confuses two obligations. A comparative dictionary owes us the range of possibilities the evidence leaves open. A teacher leading a class in recitation owes the class a decision. Leave it to whoever happens to be holding the book and you may never find out who made it or why. I want that decision in print, with my name on it.</p>
+<h2 id="section-1"><span class="sec-num">1.</span> One Word in Three Stanzas</h2>
+<p>There are three chances to make it in a single wedding song. In “The Peach Tree” (桃夭), from the <em>Book of Songs</em>, the tree is first bright with blossom, then heavy with fruit, then thick with leaves. A young woman is going to her new home. Each stanza closes with a wish for harmony in the household.</p>
+<blockquote lang="lzh"><p>宜其室家。宜其家室。宜其家人。</p></blockquote>
+<p>Even if you read no Chinese, you can see the last two characters change places and then a new one come in. The word we need stands at the head of all three lines.</p>
+<p>The asterisk in <code class="phones">*ŋ(r)aj</code> marks a reconstructed form. The parentheses tell us that the evidence leaves room for an <code class="phones">r</code> before the vowel. Baxter and Sagart make a point of saying that the notation in itself supplies no positive evidence for putting one there.</p>
+<p>Suppose I sing the <code class="phones">r</code> in the first stanza, leave it out in the second and bring it back for the third. I can do that. But if I teach you that the singers of this song were free to alternate between the two, I have just turned our uncertainty about their language into a claim about how they sang.</p>
+<p>That little trick deserves far more scrutiny than the missing parentheses.</p>
+<p><a href="https://ngraax.org">Ngraax</a> (雅言) is an open project to give people a way to speak the Old Chinese of the Zhou period. In Ngraax I read 宜 as <code class="phones">ŋai</code>, spelled <code class="phones">ngai</code>, all three times. For a rough first try, start with the last sound of English <em><code class="phones">sing</code></em> and go straight into <em><code class="phones">eye</code></em>.</p>
+<p>Why leave the <code class="phones">r</code> out? Where the evidence allows either reading, I need a reason to add the extra consonant. I would take a close interest in a manuscript whose scribe repeatedly used 宜 to write words independently known to have that consonant, especially if the same scribe used a different spelling for otherwise similar words lacking it. The song gives me three occasions to pronounce 宜 and no such reason.</p>
+<h2 id="section-2"><span class="sec-num">2.</span> Two Senses of “Defeat”</h2>
+<p>With 敗, “defeat,” even the question of whether to read the same character the same way twice has a history.</p>
+<p>The <em>Spring and Autumn Annals</em> record a battle in the tenth year of Duke Zhuang’s reign in Lu. The entry reads 公敗齊師于長勺, “The duke defeated the army of Qi at Changshao.” In the <em>Zuo Commentary</em>, the men of Qi beat their drums three times before the duke gets the signal to strike. Then comes the line 齊師敗績, “The army of Qi was routed.”</p>
+<p>Watch 齊師, the army of Qi, move from one side of 敗 to the other. In English we could say that the duke <em><code class="phones">broke</code></em> the army and that the army <em><code class="phones">broke</code></em>. We would pronounce <em><code class="phones">broke</code></em> exactly alike. Should we do that with 敗?</p>
+<p>In the sixth century, Yan Zhitui reported that scholars south of the Yangtze had a rule for reading the <em>Zuo Commentary</em> aloud. They gave 敗 one reading when an army suffered defeat and another when it defeated somebody else. Yan had looked for authority for the distinction and found the case painfully thin. His verdict in his <em>Family Instructions</em> was 此為穿鑿耳. “They’re forcing it.”</p>
+<p>I owe that man a debt. In the act of trying to discredit a reading rule, he preserved a description of people using it.</p>
+<p>The <em>Guangyun</em>, a Chinese rhyme dictionary completed in <code class="datum">1008</code>, gives the two senses separate entries. For defeating an opponent it gives the spelling 補邁切. For suffering defeat it gives 薄邁切. The trick to reading these spellings, called <em>fanqie</em>, is to take the opening consonant from the first character and the rest of the syllable, including the tone, from the second. The last sign, 切, tells you to perform that operation. Both instructions end in 邁切. In the sound system the dictionary records, 補 supplies a voiceless consonant, 薄 a voiced one. Each entry also notes an alternative reading. Even here it is easier to show that the distinction existed than that everyone had to observe it.</p>
+<p>Here we have a distinction in meaning, a dispute over how to read a text and a dictionary that locates the difference at the very start of the syllable. How far back can we carry it?</p>
+<p>Baxter and Sagart propose <code class="phones">*pˤra[t]-s</code> for “defeat” and <code class="phones">*N-pˤra[t]-s</code> for “suffer defeat.” Their <code class="phones">N-</code> represents a nasal prefix that would account for the voicing of the following consonant. Rest two fingers lightly on your throat and hum. The vibration you feel is what linguists mean by voicing.</p>
+<p>In Ngraax the duke’s verb is <code class="phones">pˤraːts</code>, spelled <code class="phones">praats</code>. When the army breaks, I read <code class="phones">bˤraːts</code>, spelled <code class="phones">braats</code>. I put the contrast directly on the opening consonant, voiceless in the first verb, voiced in the second, with no separate nasal to pronounce. My historical bet is that a speaker in the Zhou period could already have made the distinction this way.</p>
+<p>Now cover the first half of each reconstruction with your thumb. How much of that evidence about voicing tells you whether <code class="phones">[t]</code> was really a <code class="phones">t</code>?</p>
+<p>None of it.</p>
+<p>The square brackets ask which sound stood there. Both <code class="phones">p</code> and <code class="phones">t</code> are stops. You cut off the air for an instant, with your lips for the first and your tongue for the second. Here, before the suffix <code class="phones">-s</code>, either stop could have produced the same result. Working back from Middle Chinese, the later stage we know from the rhyme dictionaries, we cannot tell them apart. Baxter and Sagart explicitly allow for both. To break the tie here I take the <code class="phones">t</code> they print and pronounce it before the <code class="phones">s</code>. A securely related word that preserved the stop without that suffix could do more to change my mind than a hundred further examples of generals winning and losing battles.</p>
+<p>You can have a good case for distinguishing two verbs and a much weaker case for how to finish saying either one. Try fitting that judgment into a single confidence rating for 敗.</p>
+<p>In Ngraax we keep the evidence for disputed sounds separate from the instructions for speaking. Across <code class="datum">5,426</code> characters and <code class="datum">6,709</code> readings, the speaker encounters zero unresolved symbols. You can go from the International Phonetic Alphabet to our ordinary spelling and back without losing a distinction. That tells you how completely I have specified my choices. It tells you very little about how often I am right.</p>
+<h2 id="section-3"><span class="sec-num">3.</span> The Cost of an Extra Syllable</h2>
+<p>One of those choices costs a whole syllable every time you say the word for “ruler,” 君.</p>
+<p>When Baxter and Sagart put <code class="phones">C.</code> at the beginning of this word, they posit a consonant ahead of the main syllable while leaving its identity open. That is a different claim from the one they make about the <code class="phones">r</code> in 宜. I have a reason here to allow some room before the main syllable, and much less reason to tell you which consonant to put in it.</p>
+<p>In Ngraax, 君 is <code class="phones">ə.kun</code>, spelled <code class="phones">y.kun</code>. The dot separates a light introductory syllable from the main one. Say the little vowel at the beginning of English <em><code class="phones">about</code></em>, then go straight into <code class="phones">kun</code>. That vowel, called schwa, is a choice about how to read the word. It would take separate evidence to claim that an earlier consonant actually turned into a vowel. You can hear the effect of my choice immediately. Start a fraction later, right at the <code class="phones">k</code>, and you have just said 軍, <code class="phones">kun</code>, “army.”</p>
+<p>For a case where we can say more about the consonant, take 六, “six,” which we read <code class="phones">kə.ruk</code>. In some southern Chinese varieties, the tone of this word suggests a lost voiceless consonant at the front. Comparisons with words for “six” in Hmong-Mien and Tai languages point to a place of articulation toward the back of the mouth, where you make a <code class="phones">k</code>. Even those clues together leave us to decide how much time, if any, a vowel took up between the consonants.</p>
+<p>Of <code class="datum">267</code> readings with a light first syllable that we examined, just <code class="datum">11</code>, or <code class="datum">4.12%</code>, had two independent lines of evidence for the proposed initial element. Two scholars citing the same dialect form get one vote between them. For <code class="datum">61</code> readings we had a single line of support or an analogy with related words. In <code class="datum">175</code> the shape of the opening remained unsettled. The remaining <code class="datum">20</code> were working guesses with no evidence specific enough to pick out the proposed element.</p>
+<p>So cut the guesses. What do we lose?</p>
+<p>We tried it on the <em>Analects</em>, a collection of sayings and conversations of Confucius and his circle, using the text prepared at Kyoto University for the Universal Dependencies collection. We took the first reading listed for each character. Applied to the two accounts of Changshao, that rule would give us the same sound for both uses of 敗. Here it lets us hold every other choice fixed.</p>
+<p>We removed the entire syllable to the left of the dot in those <code class="datum">20</code> readings and left everything else alone. Among characters in the text, how many previously distinct pairs now sounded alike?</p>
+<p>Zero.</p>
+<p>Cut the introductory syllable from the <code class="datum">175</code> unsettled readings as well, and <code class="datum">25</code> pairs in the <em>Analects</em> fall together. Across the whole dictionary used for the test, <code class="datum">415</code> pairs acquire a pronunciation in common. We counted each newly matched pair once, however many times it occurred. One of those pairs was 君 and 軍.</p>
+<p>I can now offer you a listening test on which you can score nearly <code class="datum">98%</code> with the sound turned off.</p>
+<p>Take every occurrence of those two characters in the <em>Analects</em>, including the ones inside longer expressions. Shuffle them. For each one, say which character you think you heard. The count is <code class="datum">159</code> for 君 and <code class="datum">4</code> for 軍. Leave your headphones on the desk, answer 君 every time, and you get <code class="datum">159</code> out of <code class="datum">163</code> right. You miss every single 軍.</p>
+<p>That is how little an impressive score can tell us about a listener’s ear. It also puts the <code class="datum">415</code> pairs in perspective. In modern Standard Mandarin, 君 and 軍 are both pronounced <em><code class="phones">jūn</code></em>. Speakers manage. A merger tells us where the surrounding words may have to do more work. It can give me a reason to keep a distinction in a reading system. It cannot put a vowel into the mouth of Confucius.</p>
+<h2 id="section-4"><span class="sec-num">4.</span> When Two Words Meet</h2>
+<p>You can feel the effect of that vowel at the boundary between two words. Asked about government, Confucius begins his answer with 君君, roughly, “Let the ruler act as a ruler.” Say <code class="phones">ə.kun</code> twice, without a pause. The first word ends in a nasal and the next begins with a vowel. Now say <code class="phones">kun</code> twice. In a careful reading your tongue moves from the <code class="phones">n</code> straight to the <code class="phones">k</code>. You have saved two syllables and given yourself a new consonant sequence to negotiate.</p>
+<p>A dictionary gives each word a line to itself. A speaker has to get to the next word.</p>
+<p>We put Ngraax and four widely used public Old Chinese reconstructions through the same computer program. Its instructions were deliberately literal. Take the first reading as printed. If it leaves a choice unresolved, flag the gap. Never skip over a missing reading and pretend the words on either side met in the original sentence.</p>
+<p>The <em>Analects</em> contains <code class="datum">15,933</code> characters, counting repetitions. With one table, <code class="datum">10.87%</code> of those positions carried alternative pronunciations or a question mark in the first listed reading. Once we accounted for gaps of every kind, the program could read <code class="datum">88.73%</code> of the text directly from that table. A skilled reader could supply many of the missing decisions.</p>
+<p>Write those decisions down before the test. If two readings have a case, try both. A result that holds for every plausible reading is stronger than one that depends on mine. But let a wildcard change its value whenever a speaker stumbles and you have insulated your pronunciation from every test a human vocal tract can give it.</p>
+<p>For the comparison of connected speech we kept only places where all five systems supplied readings for two adjacent characters in the same sentence. We examined the end of the first reading and the beginning of the next, including any light syllable. For the timing estimate we allowed <code class="datum">4.5</code> syllables a second. The light syllables count too. Holding that pace steady means a reader who adds hundreds of light syllables takes longer to finish the book.</p>
+<p>We assigned points for the difficulty we expected at each join. Both ways of saying 君君 score zero. A nasal followed by a single stop counts as easy. The loss of the distinction between ruler and army costs nothing on this scale.</p>
+<p>A simple run of three consonants can cost one point. An ordinary stop meeting another closure costs two, since the second closure can hide the release of the first. If that first stop is voiced, the cost rises to three. A run of four or more consonants across the join with two closures side by side costs four. Each join gets only its highest applicable score. Add the scores, divide by the number of joins and multiply by <code class="datum">100</code>. The ceiling is <code class="datum">400</code> points per hundred joins.</p>
+<p>Across <code class="datum">8,248</code> shared joins, the four tables scored between <code class="datum">114.44</code> and <code class="datum">145.85</code> points per hundred, averaging <code class="datum">125.26</code>. Ngraax scored <code class="datum">66.77</code>, a reduction of <code class="datum">41.7%</code> to <code class="datum">54.2%</code> in the cost as we defined it. With the present dictionary the shared sample grew to <code class="datum">8,264</code> joins and the Ngraax score came to <code class="datum">66.83</code>.</p>
+<p>If you want to challenge my result, start at the tail end of 馬, “horse.” We read it <code class="phones">mˤraːx</code>, spelled <code class="phones">mraax</code>. The final <code class="phones">x</code> stands for a fricative, a sound made by forcing air through a narrow opening. Our rules let that ending pass cheaply in many combinations. Now charge at least two points for either of the fricatives that end some Ngraax words in the traditional rising tone category. The score climbs from <code class="datum">66.83</code> to <code class="datum">95.47</code>. No speaker has moved a muscle. We have changed a judgment about what costs effort.</p>
+<h2 id="section-5"><span class="sec-num">5.</span> A Listening Test for “Ruler” and “Army”</h2>
+<p>Now pick up the headphones. Here is the experiment I would run.</p>
+<p>Give several readers equal practice with 君 and 軍. Have them say each word equally often in the same neutral sentence, first slowly and then at conversational speed. Shuffle the recordings. Play them to listeners who have learned the two readings from different speakers and cannot see the text. Count the errors in each direction. Then shorten the initial vowel in copies of the recordings of 君 and see how short it can get before the answers start to change.</p>
+<p>Finally, let the listeners hear the words in passages where the meaning helps. If they can tell the words apart only when the context comes back, give the credit to the sentence. I would have to rethink how much I was asking that vowel to do.</p>
+<p>A rival reading deserves equal time at the microphone. And even a perfect result here would leave the historical question open. A listener in the room can tell me whether the two words sound different. Only independent evidence can help me decide whether the difference belongs in the Zhou period.</p>
+<p>Go back to the peach tree. The fruit has given way to leaves. The last line is 宜其家人.</p>
+<p>If you ask what the evidence allows for that first word, I’ll write <code class="phones">*ŋ(r)aj</code>, parentheses and all. If you draw breath beside me and lift your hand to count us in, I owe you a word on the first beat.</p>
+<p><code class="phones">ŋai</code>.</p>
+<p class="essay-byline">JykGuum</p>
+    </article>
+
+    <div class="reader-links reader-end">
+      <a href="index.html"><span class="en">← Back to Home</span><span class="zh">← 返回首頁</span></a>
+      <a href="#main-content"><span class="en">Back to top ↑</span><span class="zh">回到頁首 ↑</span></a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <div class="foot-left">
+        <div class="foot-brand">
+          <span class="en">Ngraax (雅言) · Spoken Old Chinese</span>
+          <span class="zh">雅言（Ngraax）· 上古漢語口語復興</span>
+        </div>
+        <div class="foot-sub">
+          <span class="en">~Western–Eastern Zhou</span><span class="zh">兩周之際基準</span> · JykGuum
+        </div>
+      </div>
+      <div class="foot-right">
+        <div class="foot-stats">
+          <span class="en">Master lexicon · 5,426 characters · 6,709 readings · 3,615 headwords</span>
+          <span class="zh">總表 · 5,426 字 · 6,709 讀項 · 3,615 個詞頭</span>
+        </div>
+        <div class="foot-links">
+          <a href="https://ngraax.org" target="_blank" rel="noopener noreferrer">ngraax.org</a>
+          <a href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://bsky.app/profile/ngraax.org" target="_blank" rel="noopener noreferrer">Bluesky</a>
+          <a href="https://www.youtube.com/@JykGuum" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://ko-fi.com/ngraax" target="_blank" rel="noopener noreferrer">Ko-fi</a>
+          <a href="https://huggingface.co/datasets/JykGuum/ngraax-old-chinese" target="_blank" rel="noopener noreferrer">Hugging Face</a>
+          <a href="https://www.kaggle.com/datasets/jykguum/ngraax-spoken-old-chinese-dataset" target="_blank" rel="noopener noreferrer">Kaggle</a>
+          <a href="mailto:jykguum@proton.me">jykguum@proton.me</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-exp">
+      <p><span class="en">Citation</span><span class="zh">建議引用</span> · JykGuum (<a href="https://orcid.org/0009-0006-4619-6266" target="_blank" rel="noopener noreferrer">ORCID: 0009-0006-4619-6266</a>) (2026). <em>Ngraax (雅言) · Spoken Old Chinese</em> (v1.6). <a href="https://doi.org/10.5281/zenodo.25197275" target="_blank" rel="noopener noreferrer">Zenodo DOI: 10.5281/zenodo.25197275</a></p>
+      <p><span class="en">Preprints (OpenAIRE)</span><span class="zh">預印本（OpenAIRE 索引）</span> · <a href="https://doi.org/10.5281/zenodo.25234904" target="_blank" rel="noopener noreferrer">A02 v2.0 (10.5281/zenodo.25234904)</a> · <a href="https://doi.org/10.5281/zenodo.25238383" target="_blank" rel="noopener noreferrer">A03 v1 (10.5281/zenodo.25238383)</a></p>
+      <p><a href="evolution.html"><span class="en">Diachronic evolution chart</span><span class="zh">歷時演變對照頁</span></a> · <span class="en">Experimental reference (lower reliability than the default ~Western–Eastern Zhou reconstruction).</span><span class="zh">實驗性參考（可靠度低於預設兩周之際構擬基準）。</span></p>
+    </div>
+  </div>
+</footer>
+<script>
+window.toggleNav = function() {
+    var menu = document.getElementById('nav-menu');
+    var btn = document.getElementById('nav-toggle');
+    if (!menu || !btn) return;
+    var open = !menu.classList.contains('open');
+    menu.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  };
+(function () {
+  function showLanguage(lang) {
+    const zh = lang === 'zh';
+    document.documentElement.lang = zh ? 'zh-Hant' : 'en';
+    document.querySelectorAll('.lang-btn').forEach(function (button) {
+      const active = button.dataset.lang === (zh ? 'zh' : 'en');
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-pressed', String(active));
+    });
+    const jumpEl = document.querySelector('.jump'); if (jumpEl) jumpEl.setAttribute('aria-label', zh ? '跳至章節' : 'Jump to section');
+  }
+  window.setNgraaxLang = function (lang) {
+    const choice = lang === 'zh' ? 'zh' : 'en';
+    try { localStorage.setItem('ngraax_lang', choice); } catch (e) {}
+    showLanguage(choice);
+  };
+  window.applyCurrentNgraaxLang = function () {
+    const lang = new URLSearchParams(window.location.search).get('lang');
+    let choice = 'en';
+    try { choice = localStorage.getItem('ngraax_lang'); } catch (e) {}
+    showLanguage(lang === 'zh' || lang === 'en' ? lang : choice);
+  };
+  window.applyCurrentNgraaxLang();
+})();
+// Keep programmatic navigation and keyboard navigation in sync.
+(function () {
+  const nav = document.querySelector('.nav');
+  const menu = document.getElementById('nav-menu');
+  const toggle = document.getElementById('nav-toggle');
+  const small = window.matchMedia('(max-width: 68em)');
+  function closeMenu(restoreFocus) {
+    if (!menu.classList.contains('open')) return;
+    menu.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+    if (restoreFocus) toggle.focus();
+  }
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape') closeMenu(true);
+  });
+  document.addEventListener('click', function (event) {
+    if (!nav.contains(event.target) || event.target.closest('.nav-item, .brand')) closeMenu(false);
+  });
+  document.addEventListener('focusin', function (event) {
+    if (!nav.contains(event.target)) closeMenu(false);
+  });
+  if (small.addEventListener) small.addEventListener('change', function () { closeMenu(false); });
+  window.addEventListener('pageshow', function () { closeMenu(false); });
+
+  function updateLabels() {
+    const zh = document.documentElement.lang === 'zh-Hant';
+    nav.setAttribute('aria-label', zh ? '主選單' : 'Primary navigation');
+    nav.querySelector('.lang-switch').setAttribute('aria-label', zh ? '介面語言' : 'Interface language');
+    nav.querySelectorAll('.lang-btn').forEach(function (btn) {
+      const selected = btn.dataset.lang === (zh ? 'zh' : 'en');
+      btn.setAttribute('aria-pressed', String(selected));
+    });
+    const search = document.querySelector('#dict-input, #home-search-input');
+    if (search) search.setAttribute('aria-label', zh ? '查詢辭典' : 'Dictionary search query');
+  }
+  updateLabels();
+  new MutationObserver(updateLabels).observe(document.documentElement, { attributeFilter: ['lang'] });
+})();
+</script>
+</body>
+</html>
