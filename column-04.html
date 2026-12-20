@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#F7F3EA">
+<title>Old Chinese from First Principles · Ngraax (雅言)</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20fill%3D%27%239E2A22%27/%3E%3Crect%20x%3D%275%27%20y%3D%275%27%20width%3D%2754%27%20height%3D%2754%27%20fill%3D%27none%27%20stroke%3D%27%23FCF9F3%27%20stroke-opacity%3D%270.52%27%20stroke-width%3D%272%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2745%27%20text-anchor%3D%27middle%27%20fill%3D%27%23FCF9F3%27%20font-family%3D%27serif%27%20font-size%3D%2736%27%20font-weight%3D%27700%27%3E%E9%9B%85%3C/text%3E%3C/svg%3E">
+<meta name="author" content="Tim JykGuum">
+<meta name="description" content="Rebuilding spoken Old Chinese from articulatory physiology, perceptual load, and testable pre-Qin evidence.">
+<link rel="canonical" href="https://ngraax.org/column-04.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ngraax (雅言) · Spoken Old Chinese">
+<meta property="og:title" content="Old Chinese from First Principles · Ngraax">
+<meta property="og:description" content="Rebuilding spoken Old Chinese from articulatory physiology, perceptual load, and testable pre-Qin evidence.">
+<meta property="og:url" content="https://ngraax.org/column-04.html">
+<meta property="og:image" content="https://ngraax.org/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Ngraax (雅言) · Spoken Old Chinese (~Western–Eastern Zhou)">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root {
+  --paper: #F7F3EA;
+  --paper-2: #EFE9DC;
+  --paper-3: #F4EFE4;
+  --silk: #FCF9F3;
+  --ink: #16181D;
+  --ink-soft: #2B2F38;
+  --muted: #505561;
+  --red: #9E2A22;
+  --red-deep: #7A1E17;
+  --gold: #9A7735;
+  --bronze: #6E4F19;
+  --teal: #1E373A;
+  --line: #D6CEBE;
+  --fine: #E4DDD0;
+  --rule-strong: #B2A690;
+  --cjk-serif: "Noto Serif TC", "Noto Serif CJK TC", "Songti TC", "Source Han Serif TC", PMingLiU, Georgia, serif;
+  --display: "Cormorant Garamond", "EB Garamond", Georgia, var(--cjk-serif);
+  --body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "Noto Sans CJK TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --mono: "IBM Plex Mono", "DejaVu Sans Mono", "SFMono-Regular", Consolas, "Microsoft JhengHei", monospace;
+  --ipa: "DejaVu Sans", "Charis SIL", "Doulos SIL", "Gentium Plus", "Noto Sans", "Lucida Sans Unicode", "Segoe UI", "Arial Unicode MS", "Times New Roman", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  --nav-h: 58px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--nav-h) + 14px);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+html[lang="en"] .zh,
+html[lang="zh-Hant"] .en {
+  display: none !important;
+}
+
+h1, h2, h3, p, ul, ol, dl, dd {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input {
+  font: inherit;
+  color: inherit;
+  min-width: 0;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: #E6D4B8;
+}
+
+.skip-link {
+  position: absolute;
+  top: -80px;
+  left: 12px;
+  z-index: 200;
+  background: var(--teal);
+  color: #FCF9F3;
+  padding: 8px 14px;
+  font-size: 0.875rem;
+}
+.skip-link:focus {
+  top: 10px;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 1140px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 28px;
+  padding-right: 28px;
+}
+
+.mono {
+  font-family: var(--mono);
+}
+
+.ipa {
+  font-family: var(--ipa);
+  letter-spacing: 0.01em;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+/* Navigation: solid paper header with hairline rule */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.nav-inner {
+  max-width: 1140px;
+  min-height: var(--nav-h);
+  margin-left: auto;
+  margin-right: auto;
+  padding: 8px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.brand-seal {
+  width: 30px;
+  height: 30px;
+  background: var(--red);
+  color: #FCF9F3;
+  font-family: var(--cjk-serif);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 28px;
+  text-align: center;
+  margin-right: 11px;
+  border: 1px solid var(--red-deep);
+  outline: 1px solid rgba(252, 249, 243, 0.48);
+  outline-offset: -3px;
+  flex-shrink: 0;
+}
+
+.brand-title {
+  font-family: var(--display);
+  font-size: 1.24rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  line-height: 1.05;
+  color: var(--ink);
+}
+
+.brand-sub {
+  font-size: 0.69rem;
+  color: var(--muted);
+  letter-spacing: 0.01em;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  order: 3;
+  flex-shrink: 0;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  order: 2;
+  margin-left: auto;
+  margin-right: 16px;
+}
+
+.nav-item {
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+  padding: 5px 0 4px;
+  margin-left: 17px;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+  transition: color 0.14s ease, border-color 0.14s ease;
+}
+
+.nav-item:first-child {
+  margin-left: 0;
+}
+
+.nav-item:hover {
+  color: var(--red);
+  border-bottom-color: var(--rule-strong);
+}
+
+.nav-item.active {
+  color: var(--red);
+  font-weight: 600;
+  border-bottom-color: var(--red);
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--rule-strong);
+  background: var(--silk);
+  flex-shrink: 0;
+}
+
+.lang-btn {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  color: var(--muted);
+  line-height: 1.15;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.lang-btn + .lang-btn {
+  border-left: 1px solid var(--rule-strong);
+}
+
+.lang-btn:hover {
+  color: var(--ink);
+}
+
+.lang-btn.active {
+  background: var(--ink);
+  color: #FCF9F3;
+}
+
+.nav-toggle {
+  display: none;
+  margin-left: 8px;
+  padding: 5px 10px;
+  border: 1px solid var(--rule-strong);
+  background: var(--silk);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.15;
+  flex-shrink: 0;
+}
+
+/* Footer: flat archival colophon */
+footer {
+  background: var(--ink);
+  color: rgba(252, 249, 243, 0.82);
+  padding: 26px 0 28px;
+  font-size: 0.8rem;
+  border-top: 2px solid var(--ink);
+}
+
+.foot-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.foot-left {
+  margin-right: 24px;
+  margin-bottom: 10px;
+}
+
+.foot-brand {
+  font-family: var(--display);
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #FCF9F3;
+  letter-spacing: 0.02em;
+}
+
+html[lang="zh-Hant"] .foot-brand {
+  font-family: var(--cjk-serif);
+  font-size: 0.98rem;
+}
+
+.foot-sub {
+  color: rgba(252, 249, 243, 0.68);
+  font-size: 0.77rem;
+  margin-top: 2px;
+}
+
+.foot-right {
+  text-align: right;
+  margin-bottom: 10px;
+}
+
+.foot-stats {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  color: rgba(252, 249, 243, 0.78);
+}
+
+.foot-links {
+  margin-top: 5px;
+  font-size: 0.77rem;
+  line-height: 1.75;
+}
+
+.foot-links a {
+  color: #DFC690;
+  border-bottom: 1px solid rgba(223, 198, 144, 0.35);
+  margin-left: 14px;
+}
+
+.foot-links a:first-child {
+  margin-left: 0;
+}
+
+.foot-links a:hover {
+  color: #FCF9F3;
+  border-bottom-color: #FCF9F3;
+}
+
+.foot-exp {
+  margin-top: 12px;
+  padding-top: 11px;
+  border-top: 1px solid rgba(252, 249, 243, 0.14);
+  font-size: 0.74rem;
+  color: rgba(252, 249, 243, 0.64);
+  line-height: 1.58;
+  overflow-wrap: anywhere;
+}
+
+.foot-exp a {
+  color: rgba(223, 198, 144, 0.85);
+  border-bottom: 1px solid rgba(223, 198, 144, 0.4);
+}
+
+.foot-exp a:hover {
+  color: #FCF9F3;
+  border-bottom-color: #FCF9F3;
+}
+
+/* The two controls stay together. The nine destinations form a 3 × 3 menu on narrow screens. */
+.nav-inner { column-gap: 18px; }
+.nav-menu, .nav-right { flex-wrap: nowrap; }
+.nav-item { line-height: 1.5; }
+.nav-right { gap: 0; }
+.lang-btn, .nav-toggle { min-height: 32px; white-space: nowrap; }
+.nav .lang-btn { min-width: 40px; }
+.nav-item:focus-visible, .lang-btn:focus-visible, .nav-toggle:focus-visible { outline-offset: 2px; }
+.nav .brand:focus-visible { outline-offset: 4px; }
+@media (max-width: 68em) {
+  .nav-inner { flex-wrap: wrap; padding: 9px 18px; column-gap: 8px; row-gap: 0; }
+  .nav-toggle { display: inline-flex; align-items: center; justify-content: center; }
+  .nav-right { order: 2; }
+  .nav-menu {
+    display: none;
+    order: 3;
+    width: 100%;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 0 8px;
+    margin: 9px 0 0;
+    padding: 5px 0 3px;
+    border-top: 1px solid var(--line);
+    max-height: calc(100vh - 85px);
+    max-height: calc(100dvh - 85px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .nav-menu.open { display: grid; }
+  .nav-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    margin: 0;
+    padding: 7px 1px;
+    border-bottom: 1px solid var(--fine);
+    white-space: normal;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+  .nav-item.active { border-bottom-color: var(--red); }
+  .nav-item:focus-visible { outline-offset: -2px; }
+  .lang-btn, .nav-toggle { min-height: 38px; }
+}
+@media (max-width: 640px) {
+  .nav-inner { padding-inline: 16px; }
+  .brand-sub { display: none; }
+  .brand-seal { margin-right: 8px; }
+  .nav-menu { column-gap: 5px; }
+  .wrap { padding-inline: 16px; }
+  .foot-right { text-align: left; }
+}
+@media (max-width: 360px) {
+  .nav-inner { padding-inline: 10px; }
+  .nav-toggle, .lang-btn { padding-inline: 6px; }
+  .nav-item { font-size: .79rem; }
+  .nav .lang-btn { min-width: 35px; }
+  .nav-toggle { margin-left: 5px; }
+}
+@media (max-width: 300px) {
+  .nav-menu { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .brand-title { font-size: 1.05rem; }
+  .nav-inner { row-gap: 6px; }
+}
+
+.foot-row { gap: 12px 24px; }
+.foot-left, .foot-right { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.foot-left { flex: 1 1 275px; }
+.foot-right { flex: 2 1 510px; }
+.foot-links { display: flex; flex-wrap: wrap; gap: 4px 15px; justify-content: flex-end; }
+.foot-links a { margin: 0; }
+.foot-links a, .foot-exp a { text-underline-offset: 3px; }
+.foot-exp { margin-top: 17px; padding-top: 14px; font-size: .8rem; line-height: 1.8; color: #c8c7c4; }
+.foot-exp p + p { margin-top: 3px; }
+.foot-exp a { color: #DFC690; overflow-wrap: anywhere; }
+footer :focus-visible { outline-color: var(--silk); }
+@media (max-width: 880px) {
+  .foot-row { flex-direction: column; }
+  .foot-left, .foot-right { flex: auto; max-width: 100%; text-align: left; }
+  .foot-links { justify-content: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+}
+
+/* Column */
+.reading-column {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: clamp(26px, 4vw, 55px) 0 clamp(46px, 6vw, 76px);
+}
+.reader-links, .reader-links > div {
+  display: flex;
+  align-items: center;
+  gap: 9px 16px;
+  flex-wrap: wrap;
+}
+.reader-links {
+  justify-content: space-between;
+  font: 500 .85rem/1.4 var(--body);
+  color: var(--muted);
+}
+.reader-links a { display: inline-flex; align-items: center; min-height: 36px; }
+.reader-links a:hover, .reader-links a:focus-visible {
+  color: var(--red);
+  text-decoration: underline;
+  text-underline-offset: .26em;
+}
+.reader-links .series {
+  color: var(--red);
+  letter-spacing: .09em;
+  font: 600 .78rem/1.4 var(--mono);
+  text-transform: uppercase;
+  border-left: 1px solid var(--rule-strong);
+  padding-left: 16px;
+}
+.reader-links .jump { gap: 0; }
+.jump > span { margin-right: 6px; }
+.jump a {
+  color: var(--red);
+  min-width: 34px;
+  justify-content: center;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.jump a:last-child { margin-right: -8px; }
+.reader-end {
+  margin-top: 35px;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule-strong);
+  color: var(--red);
+}
+.essay {
+  max-width: 740px;
+  line-height: 1.75;
+  font-family: var(--body);
+  font-size: clamp(1rem, calc(.95rem + .2vw), 1.1rem);
+  color: var(--ink-soft);
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+.essay h1, .essay h2, .essay h3 {
+  font-family: var(--display);
+  font-weight: 700;
+  color: var(--ink);
+  font-variant-numeric: lining-nums;
+  text-wrap: balance;
+}
+.essay h1 {
+  margin: 13px 0 24px;
+  font-size: clamp(2.02rem, 5vw, 3.08rem);
+  letter-spacing: -.023em;
+  line-height: 1.12;
+}
+.essay .edition {
+  font: 400 .86rem/1.8 var(--body);
+  margin: 0 0 29px;
+  padding: 13px 0;
+  color: var(--muted);
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--rule-strong);
+}
+.essay .edition strong { color: var(--ink); }
+.essay .edition code { font-family: var(--ipa); font-size: 1em; padding: 0; }
+.essay .edition a { display: inline; white-space: nowrap; }
+.essay .edition + p { font-size: 1.075em; color: var(--ink); }
+.essay h2 {
+  margin: 2em 0 .7em;
+  padding-top: .82em;
+  border-top: 1px solid var(--rule-strong);
+  font-size: clamp(1.55rem, 3.25vw, 2.04rem);
+  line-height: 1.22;
+  letter-spacing: -.015em;
+}
+.essay h3 {
+  margin: 1.65em 0 .65em;
+  font-size: clamp(1.25rem, 2.55vw, 1.52rem);
+  line-height: 1.32;
+}
+.essay .sec-num, .essay a { color: var(--red); }
+.essay a {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  text-decoration-thickness: 1px;
+  text-decoration-color: rgba(158,42,34,.5);
+}
+.essay a:hover, .essay a:focus-visible { color: var(--red-deep); text-decoration-color: currentColor; }
+.essay p, .essay ul, .essay ol { margin: 0 0 1.08em; }
+.essay ul, .essay ol { padding-left: 1.65em; }
+.essay li { padding-left: .28em; }
+.essay li + li { margin-top: .72em; }
+.essay li::marker { color: var(--red); font-weight: 600; }
+.essay strong { color: var(--ink); font-weight: 650; }
+.essay code {
+  font-family: var(--ipa);
+  font-size: .97em;
+  font-variant-ligatures: none;
+  color: var(--teal);
+  padding-inline: .025em;
+  letter-spacing: .01em;
+  line-height: inherit;
+}
+.essay code.datum {
+  font-family: var(--mono);
+  font-size: .9em;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0;
+}
+.essay :is(h2,h3) code { font-size: .83em; letter-spacing: 0; }
+.essay code.phones { white-space: nowrap; }
+.essay .math, .essay .entropy {
+  font-family: "Cambria Math", Cambria, Georgia, var(--ipa);
+  font-size: 1.04em;
+  line-height: 1;
+  color: var(--ink);
+  white-space: nowrap;
+}
+.essay .math i, .essay .entropy i { font-family: Cambria, Georgia, "Times New Roman", serif; }
+.essay sub { font-size: .73em; line-height: 0; }
+.essay .entropy sub { font-size: 1em; vertical-align: baseline; }
+@media (max-width: 640px) {
+  .reading-column { padding-top: 16px; }
+  .reader-links, .reader-links > div { gap: 4px 10px; font-size: .8rem; }
+  .reader-links .series { padding-left: 10px; font-size: .73rem; letter-spacing: .04em; }
+  .reader-links a { min-height: 40px; }
+  .reader-links .jump { gap: 0; }
+  .jump a { min-width: 32px; }
+  .jump > span { margin-right: 2px; }
+  .essay h1 { margin: 9px 0 19px; }
+  .essay .edition { margin-bottom: 22px; line-height: 1.7; }
+  .essay .edition code, .essay .edition a { white-space: normal; }
+  .essay .edition a { display: inline-block; max-width: 100%; }
+  .essay ul, .essay ol { padding-left: 1.35em; }
+  .essay li { padding-left: .1em; }
+}
+@media (max-width: 360px) {
+  .jump > span { display: none; }
+  .essay .math, .essay .entropy, .essay code.phones { white-space: normal; }
+}
+@media print {
+  .nav, .skip-link, .reader-links, footer { display: none; }
+  html, body { background: white; }
+  .wrap { padding: 0; }
+  .reading-column { padding: 0; max-width: none; }
+  .essay { max-width: none; font-size: 11pt; color: black; }
+  .essay h1 { font-size: 24pt; }
+  .essay h2, .essay h3 { break-after: avoid; }
+  .essay p, .essay li { orphans: 3; widows: 3; }
+}
+
+.essay-byline {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line, #E2D9C8);
+  font-family: 'Cormorant Garamond', 'Noto Serif TC', Georgia, serif;
+  font-size: 1.15rem;
+  font-style: italic;
+  color: var(--ink-soft, #5A5247);
+  text-align: right;
+}
+.reading-column {
+  padding-top: 2.5rem;
+}
+
+.col-switcher {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0 0 28px;
+  padding: 14px;
+  border: 1px solid rgba(0,0,0,.10);
+  border-radius: 10px;
+  background: rgba(0,0,0,.02);
+}
+.col-switcher a {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 7px;
+  text-decoration: none;
+  color: var(--ink);
+  border: 1px solid transparent;
+  line-height: 1.38;
+  font-size: .92em;
+  transition: background .15s ease, border-color .15s ease;
+}
+.col-switcher a:hover {
+  background: rgba(0,0,0,.04);
+  border-color: rgba(0,0,0,.12);
+}
+.col-switcher a.active {
+  background: #fff;
+  border-color: var(--red);
+  box-shadow: 0 1px 3px rgba(0,0,0,.06);
+}
+.col-switcher .col-num {
+  display: inline-block;
+  font-weight: 700;
+  color: var(--red);
+  margin-right: 6px;
+}
+@media (max-width: 42em) {
+  .col-switcher { grid-template-columns: 1fr; }
+}
+.essay table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.2em 0;
+  font-size: .92em;
+}
+.essay th, .essay td {
+  border-bottom: 1px solid rgba(0,0,0,.14);
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+.essay th {
+  font-weight: 650;
+  border-bottom: 2px solid rgba(0,0,0,.28);
+}
+
+</style>
+<noscript>
+  <style>
+    .nav-right { display: none; }
+    @media (max-width: 68em) { .nav-menu { display: grid; max-height: none; } .nav { position: static; } }
+  </style>
+</noscript>
+</head>
+<body>
+<a class="skip-link" href="#main-content">
+  <span class="en">Skip to main content</span>
+  <span class="zh">跳至主要內容</span>
+</a>
+
+<nav class="nav" aria-label="Primary Navigation">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-seal" aria-hidden="true">雅</span>
+      <div>
+        <div class="brand-title">Ngraax</div>
+        <div class="brand-sub">
+          <span class="en">Spoken Old Chinese</span>
+          <span class="zh">上古漢語口語復興</span>
+        </div>
+      </div>
+    </a>
+    <div class="nav-right">
+      <div class="lang-switch" role="group" aria-label="Language Switcher">
+        <button type="button" class="lang-btn active" lang="en" data-lang="en" aria-pressed="true" onclick="setNgraaxLang('en')">EN</button>
+        <button type="button" class="lang-btn" lang="zh-Hant" data-lang="zh" aria-pressed="false" onclick="setNgraaxLang('zh')">中文</button>
+      </div>
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" onclick="toggleNav()">
+        <span class="en">Menu</span>
+        <span class="zh">選單</span>
+      </button>
+    </div>
+    <div id="nav-menu" class="nav-menu">
+      <a class="nav-item" href="index.html"><span class="en">Home</span><span class="zh">首頁</span></a>
+      <a class="nav-item" href="learn.html"><span class="en">Learn</span><span class="zh">入門</span></a>
+      <a class="nav-item" href="classics/index.html"><span class="en">Classics</span><span class="zh">古詩文</span></a>
+      <a class="nav-item" href="starter_card.html"><span class="en">Starter Card</span><span class="zh">速查卡</span></a>
+      <a class="nav-item" href="ngraax_seal_card.html"><span class="en">Seal Card</span><span class="zh">詩印</span></a>
+      <a class="nav-item" href="dictionary.html"><span class="en">Dictionary</span><span class="zh">辭典</span></a>
+      <a class="nav-item" href="ime.html"><span class="en">IME</span><span class="zh">輸入法</span></a>
+      <a class="nav-item active" href="columns.html" aria-current="page"><span class="en">Columns</span><span class="zh">專欄</span></a>
+    </div>
+  </div>
+</nav>
+
+<main id="main-content" class="wrap">
+  <div class="reading-column">
+
+    <nav class="col-switcher" aria-label="Columns">
+      <a href="columns.html"><span class="col-num">01</span><span class="en">Two Oral Endings for Rising Tone</span><span class="zh">為什麼雅言用兩組口腔韻尾標記上古上聲</span></a>
+      <a href="column-02.html"><span class="col-num">02</span><span class="en">You Can’t Pronounce a Square Bracket</span><span class="zh">括號是讀不出來的</span></a>
+      <a href="column-03.html"><span class="col-num">03</span><span class="en">Why I Mark Type A Twice</span><span class="zh">為什麼我在上古漢語口語裡把 A 類標記兩次</span></a>
+      <a href="column-04.html" class="active" aria-current="page"><span class="col-num">04</span><span class="en">Old Chinese from First Principles</span><span class="zh">從第一性原理重建上古漢語</span></a>
+    </nav>
+
+    <article class="essay en" lang="en">
+<h1>Old Chinese from First Principles</h1>
+<p>Old Chinese was a living spoken language. Three thousand years ago, the people of Zhou were anatomically modern <em>Homo sapiens</em>: their lips, tongues, hard and soft palates, vocal folds, inner ears, and lung capacity were identical to ours. We can reconstruct a lost phonological contrast, but we cannot give historical speakers an extra organ to produce it.</p>
+<p>Regional accents and dialects certainly existed, yet pre-Qin poetry, philosophical prose, bronze inscriptions, and bamboo and silk manuscripts show that speakers across states shared a mutually intelligible common language. That shared spoken language is what I set out to reconstruct in <a href="https://ngraax.org">Ngraax</a>.</p>
+<p>Any living language must satisfy four non-negotiable conditions: speakers must articulate syllables at normal conversational speed; the full sound system must fit within a single human vocal tract; listeners must recover contrasts under rapid speech and noise; and children must acquire and transmit the system across centuries of change. If any one of those conditions is impossible to meet, the proposed language could never have existed. It is that simple. A reconstruction can be airtight algebra for working backwards from the <em>Qieyun</em> (601 CE), yet no child in the Western Zhou ever learned Chinese backwards.</p>
+<p>To see what this standard tests in practice, take four ordinary characters from the <em>Analects</em> in four widely circulated public reconstructions: 盼 <code>pʰˤrinh</code>, 體 <code>r̥ˤiʔ</code>, 察 <code>skʰre̠d</code>, and 尹 <code>ɢi̠nʔ</code>. Counting changes of articulatory target, including simultaneous ones, yields 13 shifts for 盼, 12 for 察, and 11 for 尹. In Ngraax, the same four characters are read 盼 <code>pʰˤriːns</code> (<code>phriins</code>), 體 <code>hrˤiːç</code> (<code>hriix</code>), 察 <code>tsʰˤreːt</code> (<code>creet</code>), and 尹 <code>wind</code> (<code>wind</code>).</p>
+<h2>Articulatory Cost at Syllable Boundaries</h2>
+<p>At normal conversational rates of roughly 4.5 syllables per second, adjacent gestures overlap. In English <em>that boy</em>, the bilabial closure for <em>boy</em> masks the alveolar release of <em>that</em>. A dictionary entry allows unlimited transition time between isolated readings; connected speech leaves the articulators only the brief interval between consecutive vowels.</p>
+<p>We took the <em>Analects</em> text prepared at Kyoto University for Universal Dependencies. It contains 15,933 occurrences of 1,355 distinct characters. We used the first reading listed for each character and left gaps in place wherever a definite reading was unavailable. All five systems could read 954 characters occurring 13,182 times. Within sentences that left 4,267 different adjacent pairs at 8,248 boundaries shared by all five.</p>
+<p>We scored each boundary for the difficulty of getting through it with the cues intact. A nasal leading into a single stop scores zero. A simple run of three consonants scores one. Consecutive closures score two, rising to three if the first stop is voiced. A run of at least four consonants with consecutive closures scores four. Only the highest applicable score counts at each boundary.</p>
+<p>Per hundred boundaries the four published tables scored 114.44 to 145.85, averaging 125.26. Ngraax scored 66.77 on those same boundaries and 66.83 in a separate run with the current dictionary. The average cost of joining consecutive syllables in the published tables was nearly twice ours.</p>
+<p>Now take every passage readable under the table with 100 consonants. At 35.69% of boundaries at least three consonants meet. At 8.67% at least four meet. The table has 5,028 readings with a voiced stop in the coda, the part of the syllable after the vowel. They occur 3,141 times in the text.</p>
+<p>At the start of a syllable, a strict reading of the sonority sequencing principle requires a rise in resonance toward the vowel. Just over 12.99% of onsets violate it. Among onsets with clusters, the figure is 38.17%. An English speaker breaks that rule every time she says <em>stop</em>.</p>
+<p>One <em>stop</em> is easy. Reading from this table, you meet at least three consonants at over a third of the boundaries. Nobody can pause that often to get the tongue into position. Show me which gestures overlap, which releases disappear and where the listener finds the missing information.</p>
+<p>I would hold every reconstruction to one rule, starting with mine. If you drop a consonant to make a word easier to say, you cannot put it back to make the word easier to recognize.</p>
+<h2>One Vocal Tract for the Whole System</h2>
+<p>You can defend a reconstruction by finding a precedent for the first difficult feature in one language, for the second in another, and so on down the list. Now put them all in the same throat.</p>
+<p>PHOIBLE 2.0 brings together 3,020 sound inventories for 2,186 languages. We took the median within each language so that each got one vote. Between the 5th and 95th percentiles, consonant counts run from 12 to 40, with a median of 21. Vowel counts run from 4 to 22, with a median of 9. The median ratio of consonants to vowels is 2.57. At the 95th percentile it reaches 6.67.</p>
+<p>Read literally, three of the four published tables exceed that 95th percentile for consonants. One has 56 consonants and a ratio of 9.33. Another has 60 and a ratio of 10.00. The third has 100 consonants and 22 vowels. The fourth has 31 consonants and 12 vowels. Remember that last one.</p>
+<p>In a reading of the <em>Analects</em> from the table with 100 consonants, 7.37% of consonant occurrences and 5.40% of vowel occurrences have no exact match anywhere in PHOIBLE. At least one such segment occurs at 21.71% of character positions. Recall 體. No single inventory in the sample contains all the sounds written in <code>r̥ˤiʔ</code>.</p>
+<p>In Ngraax the raised sign <code>ˤ</code> marks pharyngealization. The throat narrows and the vowel changes color. Let the vowel carry that contrast and we count 36 consonants and 18 vowels, both inside the usual range. Unmatched consonants account for 0.05% of occurrences, just 17 out of 32,379. Count the distinction on the consonant instead and we get 59 consonants, 12 vowels and an unmatched consonant rate of 3.78%.</p>
+<p>We can move a diacritic at will. Try moving a glottal stop.</p>
+<p>A familiar proposal gives every syllable later classified under the rising tone a common ending, the glottal stop <code>*-ʔ</code>. Say <em>uh-oh</em>. The catch halfway through is the easy part. Now add up the demands of the proposal.</p>
+<p>First, words have no lexical tone to help tell them apart. Second, most words last a single syllable. Third, the closure comes due constantly. Of 439 character positions counted in “Xue Er” (學而), the opening chapter of the <em>Analects</em>, at least 20.5% belong to the rising class. They come in runs in 未之有也, “there has never been such a case,” 可也, “that will do,” and the common turn of phrase 也者.</p>
+<p>Fourth, the glottis must close after nasals and liquids in endings like <code>-mʔ</code>, <code>-nʔ</code>, <code>-ŋʔ</code> and <code>-rʔ</code>. Fifth, the throat is already busy. In a dictionary sample, about 37.4% of rising readings also carried pharyngealization. We checked 45 studies covering 32 groups of languages. We found no living language documented with all five conditions together.</p>
+<p>Just swallow the ending? Remove the marker from 1,209 rising readings without replacing it and 787 of them, or 65.10%, become identical to readings already in the level class. The work you spare the throat you hand to the listener.</p>
+<p>Where else could that work be done? Wolfgang Behr assembled rhyme evidence from 196 Zhou bronze inscriptions. Look at the Western Zhou portion. How often did rising syllables rhyme with stop-final syllables of the entering class? In 28/258 cases (10.85%). For level syllables the figure was 19/328 (5.79%). The rate for rising syllables is nearly twice as high. A two-sided Fisher exact test gives p = 0.031.</p>
+<p>In the <em>Book of Songs</em> (“Zhao Min” 召旻), 玷 and 貶 rhyme with 業, which ends in <code>-p</code>. Articulatory phonetics accounts for this directly: when the soft palate rises to cut off nasal airflow at the end of a labial nasal <code>-m</code>, the lips remain closed, producing a homorganic <code>-mb</code> sequence in a single labial closure (as in English <em>amber</em>).</p>
+<p>The rhymes point to an affinity with stop endings. My solution in Ngraax is to shift the work of marking the rising class from the glottis to the mouth. I use <code>-x</code> or <code>-ç</code> after a vowel and <code>-mb</code>, <code>-nd</code>, <code>-ŋg</code> or <code>-rd</code> after a nasal or liquid. After a nasal the mouth can finish a gesture it has already begun.</p>
+<h2>Auditory Redundancy and Acquisition</h2>
+<p>Real speech happens at speed and in noise. A living language learned and used in daily life cannot rely on a single fragile acoustic cue; it has to give the listener more than one chance to recover the contrast.</p>
+<p>A vowel can carry a trace of what the throat did earlier. Its length can still give away the word when the trace has faded. Sometimes the next word settles the matter. Multiple cues to the same distinction give us redundancy. That is what lets speakers hurry.</p>
+<p>We can take those chances away one at a time. Give a computer a pronunciation from the <em>Analects</em>. If several characters in the sample fit it, count each occurrence of those characters as ambiguous. We are counting the cases that need a clue beyond the sound of one syllable. To count actual mishearings takes a listening experiment.</p>
+<p>In the shared sample, Ngraax starts at 12.83% ambiguity by occurrence and 14.26% counting each distinct character once. Give the computer two adjacent readings. Ambiguity falls to 3.47% of pair occurrences and 2.39% of distinct pairs. The next syllable alone has done that much work before grammar enters the picture.</p>
+<p>The four published tables start at 18.86% or higher by occurrence. Remember the modest inventory of 31 consonants? Move its retracted vowels forward until they coincide with their partners. Ambiguity rises from 22.22% to 35.85% of distinct characters and from 23.18% to 48.22% of occurrences. A small inventory can concentrate an extraordinary amount of work in one movement of the tongue.</p>
+<p>Now start again and apply the same simulated losses to all five systems. Delete final <code>-ʔ</code> and <code>-h</code>, devoice final stops and remove secondary distinctions including vowel retraction. Ngraax stays at 12.83%.</p>
+<p>Go further. Remove pharyngealization and the stops following nasals and liquids. The four published tables now range from 39.12% to 67.40% by occurrence. Two reach 66.43% and 67.40%. For those two, the sound alone leaves roughly two characters in three ambiguous. Ngraax rises to 15.76%. Among distinct adjacent pairs it reaches 2.79%.</p>
+<p>Look at what survived in Ngraax. Vowel length still carries a distinction once shared with pharyngealization. The simulation also preserves both fricative endings of the rising class. Those are the cues to attack next. Have speakers read sentences their listeners have never heard, increase the pace, mask the endings with noise and ask who did what to whom.</p>
+<p>In early texts, the character 敗 can describe either army in a battle. In Ngraax, to defeat an enemy is <code>pˤraːts</code>; to suffer defeat is <code>bˤraːts</code>. Voice the first consonant and the subject switches from victor to vanquished.</p>
+<p>Now we come to the fourth condition. The child has to learn how her language makes words, well enough to use the pattern in a sentence nobody has taught her.</p>
+<p>Here is a way to tell when a reconstruction has crossed the line. Erase a distinction. Suppose every sentence the child ever hears, including every form of every word, still sounds exactly as it did before. By what means could she learn to pronounce that distinction? The only person who can see what has been lost is the one holding the pencil.</p>
+<p>Listen for the suffix <code>-s</code> in the relationship between 聞 <code>mun</code>, “hear,” and 問 <code>ə.muns</code>, “ask,” and between 買 <code>mˤraːiç</code>, “buy,” and 賣 <code>mˤraːis</code>, “sell.” The word, the sound and the written sign each have a history. A later commentator can prescribe a special reading. A scribe can borrow a similar-sounding character on a bamboo slip. Neither act by itself gives a Zhou child a rule for forming a verb.</p>
+<p>For a question about Zhou speech I give the first hearing to pre-Qin verse, then to shared phonetic components in characters and to spellings on bronze, bamboo and silk. Next come Han and Wei explanations of words by their sound. Then the <em>Qieyun</em>. However many modern tables repeat an inference from one passage, we still have one witness.</p>
+<p>Twenty well-chosen examples will carry a lecture. A child inherits the whole system.</p>
+<p>We compared 11 configurations along five axes. We measured inventory fit against PHOIBLE, the frequency of runs of at least three consonants, violations of sonority sequencing in onsets, ambiguity of single characters and ambiguity of adjacent pairs of whole words. A word can span several characters.</p>
+<p>Ngraax lies on the Pareto frontier. Every configuration that beats it on one measure loses to it on another. Giving each measure equal weight puts Ngraax first with a mean rank of 3.40. Counting pharyngealization on consonants puts it second at 4.40.</p>
+<p>The dictionary covers 5,426 characters with 6,709 readings and 3,504 distinct sound forms. The share of unresolved placeholders is 0.00%. Of 457,905 character positions drawn from the <em>Records of the Grand Historian</em>, 99.59% had a reading. In a separate test, a single simulated change to a frequent multisyllabic word produced another listed word in 0.57% of trials on late Warring States texts and 0.87% on the <em>Records</em>.</p>
+<p>We drew entries at random, blind to their contents, then inspected the proposed readings against the dictionary’s rules. The tally of clear errors was 0/240. The upper end of the 95% Wilson interval is 1.58%.</p>
+<p>On the shared passages of the <em>Analects</em>, Ngraax has both the lowest cost at the joins and the lowest ambiguity after the simulated losses. We can ask for both and test for both.</p>
+<p><img alt="Ngraax vs. Four Published Old Chinese Reconstructions: Analects Boundary Cost and Cue-Erosion Ambiguity" src="chart_col04_benchmark_en.png" /></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">First-Principles Test</th>
+<th style="text-align: left;">Ngraax</th>
+<th style="text-align: left;">Four Published Tables</th>
+<th style="text-align: left;">Why It Matters for a Living Language</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>PHOIBLE 2.0 Inventory Fit</strong></td>
+<td style="text-align: left;">36 consonants / 18 vowels; 0.05% unmatched (17/32,379)</td>
+<td style="text-align: left;">3 of 4 exceed 95th percentile (56–100 consonants); up to 7.37% unmatched</td>
+<td style="text-align: left;">Sits inside the attested range of natural human sound systems</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>11-Configuration Pareto Rank</strong></td>
+<td style="text-align: left;"><strong>#1 on Pareto frontier</strong> (mean rank 3.40; consonant-marked #2 at 4.40)</td>
+<td style="text-align: left;">Any configuration ahead on one axis falls behind on another</td>
+<td style="text-align: left;">Smooth flow and clear perception achieved together</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><em>Analects</em> Boundary Cost</strong></td>
+<td style="text-align: left;"><strong>66.77</strong> (66.83 current dictionary)</td>
+<td style="text-align: left;">114.44 to 145.85 (average 125.26)</td>
+<td style="text-align: left;">Nearly half the articulatory transition cost at 8,248 shared joins</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Ambiguity After Cue Erosion</strong></td>
+<td style="text-align: left;"><strong>15.76%</strong> tokens (2.79% distinct bigrams)</td>
+<td style="text-align: left;">39.12% to 67.40% (two exceed 66%)</td>
+<td style="text-align: left;">Preserves auditory redundancy under rapid speech and noise</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Rising-Tone Bronze Rhymes</strong></td>
+<td style="text-align: left;">Western Zhou rising-entering <strong>10.85%</strong> vs. level 5.79% (p = 0.031)</td>
+<td style="text-align: left;">Dropping rising marker causes 65.10% (787/1,209) level-tone collisions</td>
+<td style="text-align: left;">Oral codas relieve glottal overload while matching bronze rhymes</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Large-Corpus Coverage &amp; Blind Audit</strong></td>
+<td style="text-align: left;"><em>Records</em> <strong>99.59%</strong> coverage; 0.57%–0.87% multisyllabic collisions; <strong>0/240</strong> clear errors (95% CI ≤ 1.58%)</td>
+<td style="text-align: left;">Unresolved placeholders or missing readings across full texts</td>
+<td style="text-align: left;">Scales cleanly to full classical prose with verified consistency</td>
+</tr>
+</tbody>
+</table>
+<h2>What First Principles Rule Out</h2>
+<p>One PHOIBLE inventory for Lak, spoken in the Caucasus, lists 60 consonants. Lak speakers have settled the question of whether a community can manage that many. Anyone proposing as many for Old Chinese owes us an account of how the people of Zhou managed theirs.</p>
+<p>A newly excavated bamboo slip could overturn a perfectly pronounceable reading tomorrow. Meeting every condition for a living language gives us no time machine back to 900 BCE. But a demonstrated failure of any necessary condition rules a reconstruction out, however beautifully its correspondences work on paper. A possible language can be historically wrong. An impossible one cannot be historically right.</p>
+<p>The full dictionary, standardized readings, and evaluation data are open for direct inspection at <a href="https://ngraax.org">ngraax.org</a>.</p>
+<p>JykGuum</p>
+<p class="essay-byline">JykGuum</p>
+    </article>
+
+    <article class="essay zh" lang="zh-Hant">
+<h1>從第一性原理重建上古漢語</h1>
+<p>上古漢語曾是一門真實存在過的活語言。三千年前，周人和我們一樣，都是解剖學上的現代智人，嘴脣、舌頭、硬顎、軟顎、聲帶、內耳與肺活量的生理構造都與今人無異。我們可以構擬一組已經消失的音韻對立，卻不可能替周人多長出一個器官來發音。</p>
+<p>各地固然存在口音與方言差異，但先秦詩歌押韻、諸子散文、青銅器銘文與簡帛文獻清楚表明，跨諸侯國的人們共享同一門可彼此溝通的語言。<a href="https://ngraax.org">雅言（Ngraax）</a>要復原的，正是這門當時真實通用的口語。</p>
+<p>任何活語言都必須滿足四項不可妥協的條件：說話者能在正常語速下完成音節銜接；整套音系的發音負荷能由同一副人類聲道承擔；聽者在快語速與雜訊中仍能辨義；兒童能在數百年間代代習得並傳承這套系統。只要其中一項必要條件確定無法滿足，這套構擬就不可能是真實存在過的活語言，道理就這麼簡單。從公元 601 年《切韻》往回推，它可以是一套算得滴水不漏的代數，但西周沒有任何一個孩子是倒著學會說話的。</p>
+<p>用這個標準檢視四個見於《論語》的常見字。在四套廣泛流通的公開上古音構擬表中，「盼」擬作 <code>pʰˤrinh</code>、「體」<code>r̥ˤiʔ</code>、「察」<code>skʰre̠d</code>、「尹」<code>ɢi̠nʔ</code>。逐一計算發音目標的轉換（同時變動者分開計數），「盼」需 13 次、「察」需 12 次、「尹」需 11 次。在雅言中，這四字分別讀作「盼」<code>pʰˤriːns</code>（<code>phriins</code>）、「體」<code>hrˤiːç</code>（<code>hriix</code>）、「察」<code>tsʰˤreːt</code>（<code>creet</code>）與「尹」<code>wind</code>（<code>wind</code>）。</p>
+<h2>語流中的字界代價</h2>
+<p>在每秒約 4.5 個音節的正常語速下，相鄰音段的發音動作必然重疊。例如英語 <em>that boy</em> 中，<em>boy</em> 的雙脣閉合會直接掩蔽 <em>that</em> 末尾的齒齦除阻。單字詞條允許發音器官無限停頓，但進入連續語句後，音節銜接只剩下兩個元音之間極短的空檔。</p>
+<p>我們採用京都大學為 Universal Dependencies 整理的《論語》語料。全文 15,933 字次，合 1,355 字種。每字取表中列在首位的讀音，查不到確定讀音的地方，原位留空。五套系統共同讀得出的有 954 字種，出現 13,182 次。只取原句中相鄰的兩個字，便有 4,267 種組合，分布在五套系統共有的 8,248 處字界上。</p>
+<p>每處字界都要打分，衡量保住辨音線索、順利念過去有多難。鼻音接單個塞音，零分。簡單的三連輔音，一分。兩次閉塞相接，兩分，若前一個是濁塞音，就升到三分。至少四個輔音連在一起，當中又有相接的閉塞，四分。每處只取符合條件的最高分。</p>
+<p>每百處字界，四套公開表得分從 114.44 到 145.85，平均 125.26。雅言在同一批字界上得 66.77，另用現行字表重算，得 66.83。四套公開表把音節接起來的平均代價，將近雅言的兩倍。</p>
+<p>再把有 100 個輔音的那套表能讀的正文全算進來。35.69% 的字界連著至少三個輔音，8.67% 連著至少四個。韻尾裡帶濁塞音的讀音，全表有 5,028 條，在正文裡出現 3,141 次。</p>
+<p>按嚴格的響度排序原則，音節開頭的音越靠近元音，響度就得越高。略多於 12.99% 的音節起首違反了這條規則。只看複輔音起首的音節，比例是 38.17%。講英語的人每念一次 <em>stop</em>，就違反一次。</p>
+<p>一個 <em>stop</em> 當然念得出來。可用這套擬音說話，超過三分之一的字界會碰到三連輔音或更長的輔音串。誰也不能這麼頻繁地停下來擺好舌頭。那麼，哪些動作重疊？哪些爆破聲消失？聽者從哪裡找回丟掉的線索？</p>
+<p>有條規矩，從我自己的擬音開始，哪一套都得遵守。為了讓人好念而省掉的輔音，等到算有多少詞還分得清時，不能又把它填回去。</p>
+<h2>同一副聲道的總負荷</h2>
+<p>頭一件難事，在這門語言裡找個先例。第二件難事，換一門語言再找。這樣一路找下去，樣樣都能舉出例子。現在，把這些事全交給同一副嗓子。</p>
+<p>PHOIBLE 2.0 收錄了 3,020 份音位清單，涵蓋 2,186 種語言。我們先在各語言內取中位數，讓每種語言各佔一票。從第 5 百分位到第 95 百分位，輔音數介於 12 和 40 之間，中位數是 21。元音數介於 4 和 22 之間，中位數是 9。輔音數與元音數之比，中位數是 2.57，到第 95 百分位達到 6.67。</p>
+<p>按字面標音來數，四套公開表裡有三套的輔音數超過第 95 百分位。一套有 56 個輔音，輔音與元音之比為 9.33。另一套有 60 個，比值為 10.00。第三套有 100 個輔音、22 個元音。第四套有 31 個輔音、12 個元音。請記住最後這一套。</p>
+<p>拿有 100 個輔音的那套來讀《論語》，按出現次數計，7.37% 的輔音和 5.40% 的元音在整個 PHOIBLE 裡找不到完全相同的記錄。全文有 21.71% 的字次，至少碰上一個這樣的音段。還記得「體」嗎？樣本裡沒有一份清單同時收齊 <code>r̥ˤiʔ</code> 所寫的各個音段。</p>
+<p>雅言裡，右上角的 <code>ˤ</code> 表示咽化。咽腔收窄，元音的音色跟著變。讓元音承擔這個對立，就有 36 個輔音、18 個元音，兩項都落在常見的區間裡。在 PHOIBLE 裡找不到完全相同記錄的輔音，按出現次數算，只佔 0.05%（17 / 32,379）。把這個對立算在輔音上，則有 59 個輔音、12 個元音，找不到對應記錄的輔音佔 3.78%。</p>
+<p>紙上的附標，想往哪裡挪都行。喉頭那一下閉塞，試著挪挪看。</p>
+<p>依照一種常見的說法，後世歸入上聲的音節原先一律收在喉塞音 <code>*-ʔ</code> 上。念一句英語 <em>uh-oh</em>，中間喉頭頓一下，很容易。現在按這套說法，算算喉頭總共得做多少事。</p>
+<p>第一，沒有詞彙聲調幫忙辨義。第二，詞大多只有一個音節。第三，這一下閉塞隔不多久就要做一回。《論語》首篇〈學而〉所統計的 439 字次裡，至少 20.5% 屬上聲。說從來沒有過這種事，用「未之有也」。答一句這樣就行了，用「可也」。再看常見的「也者」。幾處的上聲字都緊挨在一起。</p>
+<p>第四，鼻音和流音之後，聲門還得閉合，形成 <code>-mʔ</code>、<code>-nʔ</code>、<code>-ŋʔ</code>、<code>-rʔ</code> 這樣的複韻尾。第五，喉頭本來就忙。在一組字典樣本裡，約有 37.4% 的上聲讀音兼帶咽化。我們查了 45 篇研究，涉及 32 組語言。在這些記錄裡，同時具備五個條件的活語言，一種也沒找到。</p>
+<p>把韻尾吞掉呢？取 1,209 個上聲讀音，去掉上聲標記，也不補上別的線索，結果有 787 個，也就是 65.10%，與原有的平聲讀音完全相同。喉頭省下的力氣，得由耳朵來還。</p>
+<p>這份工夫還能交給哪裡來做？Wolfgang Behr 整理了 196 篇周代金文的押韻材料。單看西周部分，上聲和以塞音收尾的入聲有多常通押？比例為 28/258（10.85%）。平聲與入聲通押的比例為 19/328（5.79%）。前者將近後者的兩倍。用 Fisher 雙側精確檢驗，得 p = 0.031。</p>
+<p>《詩經·召旻》中，「玷」「貶」與收 <code>-p</code> 尾的「業」通押。從發音語音學看，雙脣鼻音收尾時軟顎抬起截斷鼻腔氣流，雙脣保持閉合，便能在單次合脣動作內自然形成同部位的 <code>-mb</code>（與英語 <em>amber</em> 相同）。</p>
+<p>押韻材料顯示上聲和塞音尾格外相近。我在雅言裡的做法，是把標示上聲的工作從聲門移到口腔。元音後用 <code>-x</code> 或 <code>-ç</code>，鼻音或流音後用 <code>-mb</code>、<code>-nd</code>、<code>-ŋg</code> 或 <code>-rd</code>。遇到鼻音，口腔就順著原來的動作收尾。</p>
+<h2>聽覺冗餘與習得條件</h2>
+<p>日常口語總是在快語速與環境雜訊中進行的。一門在生活中學會並代代相傳的活語言，不能把辨義全押在單一脆弱的聲學線索上，它必須給聽者多留幾條辨認對立的線索。</p>
+<p>元音的音色能留下先前咽腔收窄的痕跡。痕跡淡了，元音的長短還能透露這是哪個詞。有時下一個詞一出口，意思就明白了。同一個區別，多留一條線索，語言學上叫作冗餘。人能把話說得這麼快，靠的正是這一點餘裕。</p>
+<p>這些機會，我們可以逐一拿掉。把《論語》裡的一個讀音交給電腦。樣本裡要是有幾個字都對得上，這些字每出現一次，就記一次歧義。這樣數出來的，是光聽一個音節還得另找線索才能認字的情形。人究竟有多常聽錯，要靠聽辨實驗來測。</p>
+<p>在五套系統共用的樣本裡，雅言的歧義率按字次算是 12.83%，按字種算是 14.26%。把相鄰兩個字的讀音一起交給電腦，歧義率按雙字出現次數算，降到 3.47%，每種雙字組合只算一次，則降到 2.39%。聽者還沒用上半點語法知識，下一個音節已經透露了這麼多。</p>
+<p>四套公開表按字次算，起初的歧義率最低也有 18.86%。還記得輔音只有 31 個的那套嗎？讓後縮元音往前移，直到和各自相對的元音重合。按字種算，歧義率從 22.22% 升到 35.85%，按字次算，從 23.18% 升到 48.22%。音位不多，辨義的重擔照樣能集中在舌頭的一個小動作上。</p>
+<p>現在從頭來過，讓五套系統在模擬中丟掉同樣的線索。去掉韻尾 <code>-ʔ</code> 和 <code>-h</code>，把韻尾的濁塞音清化，再抹去元音後縮等次要區別。雅言的字次歧義率維持在 12.83%。</p>
+<p>再往下，去掉咽化和鼻音、流音後面的塞音。四套公開表的字次歧義率落在 39.12% 到 67.40% 之間，其中兩套分別達 66.43% 和 67.40%。按這兩套來讀，平均每三個字就有兩個單憑讀音認不出是哪個字。雅言升到 15.76%。相鄰兩字的組合，每種只算一次，則升到 2.79%。</p>
+<p>看看雅言還剩下哪些線索。原先由元音長短和咽化共同承擔的對立，現在還有元音長短撐著。模擬中，上聲的兩個擦音韻尾也都保留了。下一步就挑這幾條線索下手。選一批聽者從未聽過的句子，請人實讀，逐漸加快語速，用雜音蓋住韻尾，再問聽的人，誰對誰做了什麼？</p>
+<p>先秦文獻裡，「敗」字既可指擊敗敵人，也可指自己戰敗。雅言裡，前者讀 <code>pˤraːts</code>，後者讀 <code>bˤraːts</code>。聲母由清轉濁，主語就從勝方換成了敗方。</p>
+<p>這就到了第四個條件。孩子得從聽來的話裡摸清楚這門語言怎樣構詞，還得能用這套規律，說出一句從來沒人教過她的話。</p>
+<p>要看一套擬音在哪裡越過了界線，有個辦法。拿筆抹掉一組對立。假如孩子這輩子聽到的每一句話，連同每個詞的每一種變化，聽起來都跟原先分毫不差，她憑什麼學會把這個區別念出來？看得出少了什麼的，只有手裡握著筆的那個人。</p>
+<p>聽聽後綴 <code>-s</code> 在哪裡。先比較表示聽見的「聞」<code>mun</code> 和表示發問的「問」<code>ə.muns</code>，再比較「買」<code>mˤraːiç</code> 和「賣」<code>mˤraːis</code>。詞、音、字，各有各的歷史。後世經師可以給一個字定下破讀，抄手也可以在竹簡上借用一個音近的字。單憑其中任何一件事，都推不出周代孩子用來構成動詞的規律。</p>
+<p>考證周人怎麼說話，我先聽先秦韻文的證詞，再看諧聲系列和金文、簡帛裡的實際用字。接著查漢魏聲訓，然後才到《切韻》。從同一條材料推出來的說法，今天有再多張表照著寫，證人仍舊只有一位。</p>
+<p>精挑二十個例字，足夠講一堂好課。孩子接手的卻是整門語言。</p>
+<p>我們從五方面比較了 11 種音系配置。先看音位規模和比例離 PHOIBLE 的常見範圍有多遠，再看至少三個輔音相連的頻率、音節起首違反響度排序的比例，最後比較單字歧義率和相鄰詞對的歧義率。這裡兩兩相鄰的是完整的詞，一個詞可以有好幾個字。</p>
+<p>雅言位於帕累托前緣。凡有一項勝過雅言的配置，總有另一項落在它後面。五項權重相同，雅言以平均名次 3.40 排第一。把咽化算在輔音上，則以 4.40 排第二。</p>
+<p>雅言字典收 5,426 個字、6,709 條讀音，合計 3,504 種音形。仍留有待定符號的讀音佔 0.00%。取《史記》正文 457,905 字次，99.59% 查得到讀音。另拿常用的多音節詞做試驗，每次模擬一處讀音變化，看看會不會恰好撞上詞表裡另一個詞。用戰國末期的文獻作樣本，撞詞率是 0.57%，用《史記》則是 0.87%。</p>
+<p>抽查時先盲抽條目，再對照字典的判讀規則逐條審核擬音。明確錯誤為 0/240，按 Wilson 法估計，95% 信賴區間的上限是 1.58%。</p>
+<p>回到《論語》裡五套系統都能讀的段落。雅言的字界銜接代價最低，模擬線索磨損後的字次歧義率也最低。這兩件事，可以同時要求，也可以同時檢驗。</p>
+<p><img alt="雅言（Ngraax）對比四套公開上古音構擬表：《論語》字界連讀代價與線索磨損歧義率" src="chart_col04_benchmark_zh.png" /></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">第一性原理檢驗項目</th>
+<th style="text-align: left;">雅言（Ngraax）表現</th>
+<th style="text-align: left;">四套公開構擬表</th>
+<th style="text-align: left;">活語言條件意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>PHOIBLE 2.0 音位配適</strong></td>
+<td style="text-align: left;">36 輔音 / 18 元音；未匹配僅 0.05%（17/32,379）</td>
+<td style="text-align: left;">三套超第 95 百分位（56–100 輔音）；最高未匹配 7.37%</td>
+<td style="text-align: left;">落於人類自然語言常態音位規模</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>11 組配置帕累托排名</strong></td>
+<td style="text-align: left;"><strong>帕累托前緣第 1 名</strong>（均排 3.40；輔音咽化 4.40 第 2）</td>
+<td style="text-align: left;">凡單項勝出者，必於另一指標落後</td>
+<td style="text-align: left;">兼顧語流順暢與辨義清晰</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>《論語》字界連讀代價</strong></td>
+<td style="text-align: left;"><strong>66.77</strong>（現行字表 66.83）</td>
+<td style="text-align: left;">114.44 至 145.85（平均 125.26）</td>
+<td style="text-align: left;">8,248 處共有字界銜接負擔近乎減半</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>線索磨損後字次歧義率</strong></td>
+<td style="text-align: left;"><strong>15.76%</strong>（相鄰雙字 2.79%）</td>
+<td style="text-align: left;">39.12% 至 67.40%（兩套逾 66%）</td>
+<td style="text-align: left;">快語速與雜訊下維持高聽覺冗餘</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>上聲西周金文通押檢驗</strong></td>
+<td style="text-align: left;">上入通押 <strong>10.85%</strong> vs. 平入 5.79%（p = 0.031）</td>
+<td style="text-align: left;">去上聲標記致 65.10%（787/1,209）撞入平聲</td>
+<td style="text-align: left;">口腔韻尾化解喉塞過載並吻合通押</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>大型語料覆蓋與盲抽</strong></td>
+<td style="text-align: left;">《史記》覆蓋 <strong>99.59%</strong>；撞詞 0.57%–0.87%；<strong>0/240</strong> 明確錯誤（95% CI ≤ 1.58%）</td>
+<td style="text-align: left;">傳統字表常留有未定佔位符或漏字</td>
+<td style="text-align: left;">足以承載完整先秦兩漢文獻閱讀</td>
+</tr>
+</tbody>
+</table>
+<h2>第一性原理淘汰什麼</h2>
+<p>翻開 PHOIBLE 收錄的高加索拉克語（Lak）音位清單，其中一份就列了 60 個輔音。一個社群能不能用得了這麼多輔音，講拉克語的人已經回答了。誰給上古漢語擬出同樣多的輔音，誰就得說清楚周人是怎麼用的。</p>
+<p>明天新出土的一枚竹簡，就可能推翻一個念得極順的擬音。滿足了活語言的全部條件，也不能把我們送回公元前 900 年，親耳聽周人說話。可是只要證實有一項必要條件無法滿足，紙上的對應再漂亮，這套方案也得淘汰。能用來說話，未必就擬對了。根本無法用來說話，就一定擬錯了。</p>
+<p>完整的字表、標準化讀音與各項檢驗數據均已開放於 <a href="https://ngraax.org">ngraax.org</a>，可供直接核驗。</p>
+<p>JykGuum</p>
+<p class="essay-byline">JykGuum</p>
+    </article>
+
+    <div class="reader-links reader-end">
+      <a href="index.html"><span class="en">← Back to Home</span><span class="zh">← 返回首頁</span></a>
+      <a href="#main-content"><span class="en">Back to top ↑</span><span class="zh">回到頁首 ↑</span></a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <div class="foot-left">
+        <div class="foot-brand">
+          <span class="en">Ngraax (雅言) · Spoken Old Chinese</span>
+          <span class="zh">雅言（Ngraax）· 上古漢語口語復興</span>
+        </div>
+        <div class="foot-sub">
+          <span class="en">~Western–Eastern Zhou</span><span class="zh">兩周之際基準</span> · Tim JykGuum
+        </div>
+      </div>
+      <div class="foot-right">
+        <div class="foot-stats">
+          <span class="en">Master lexicon · 5,426 characters · 6,709 readings · 3,615 headwords</span>
+          <span class="zh">總表 · 5,426 字 · 6,709 讀項 · 3,615 個詞頭</span>
+        </div>
+        <div class="foot-links">
+          <a href="https://ngraax.org" target="_blank" rel="noopener noreferrer">ngraax.org</a>
+          <a href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://bsky.app/profile/ngraax.org" target="_blank" rel="noopener noreferrer">Bluesky</a>
+          <a href="https://www.youtube.com/@JykGuum" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://ko-fi.com/ngraax" target="_blank" rel="noopener noreferrer">Ko-fi</a>
+          <a href="https://huggingface.co/datasets/JykGuum/ngraax-old-chinese" target="_blank" rel="noopener noreferrer">Hugging Face</a>
+          <a href="https://www.kaggle.com/datasets/jykguum/ngraax-spoken-old-chinese-dataset" target="_blank" rel="noopener noreferrer">Kaggle</a>
+          <a href="mailto:jykguum@proton.me">jykguum@proton.me</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-exp">
+      <p><span class="en">Citation</span><span class="zh">建議引用</span> · Tim JykGuum (<a href="https://orcid.org/0009-0006-4619-6266" target="_blank" rel="noopener noreferrer">ORCID: 0009-0006-4619-6266</a>) (2026). <em>Ngraax (雅言) · Spoken Old Chinese</em> (v1.6). <a href="https://doi.org/10.5281/zenodo.25197275" target="_blank" rel="noopener noreferrer">Zenodo DOI: 10.5281/zenodo.25197275</a></p>
+      <p><span class="en">Preprints (OpenAIRE)</span><span class="zh">預印本（OpenAIRE 索引）</span> · <a href="https://doi.org/10.5281/zenodo.25234904" target="_blank" rel="noopener noreferrer">A02 v2.0 (10.5281/zenodo.25234904)</a> · <a href="https://doi.org/10.5281/zenodo.25238383" target="_blank" rel="noopener noreferrer">A03 v1 (10.5281/zenodo.25238383)</a></p>
+      <p><a href="evolution.html"><span class="en">Diachronic evolution chart</span><span class="zh">歷時演變對照頁</span></a> · <span class="en">Experimental reference (lower reliability than the default ~Western–Eastern Zhou reconstruction).</span><span class="zh">實驗性參考（可靠度低於預設兩周之際構擬基準）。</span></p>
+    </div>
+  </div>
+</footer>
+<script>
+window.toggleNav = function() {
+    var menu = document.getElementById('nav-menu');
+    var btn = document.getElementById('nav-toggle');
+    if (!menu || !btn) return;
+    var open = !menu.classList.contains('open');
+    menu.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  };
+(function () {
+  function showLanguage(lang) {
+    const zh = lang === 'zh';
+    document.documentElement.lang = zh ? 'zh-Hant' : 'en';
+    document.querySelectorAll('.lang-btn').forEach(function (button) {
+      const active = button.dataset.lang === (zh ? 'zh' : 'en');
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-pressed', String(active));
+    });
+    const jumpEl = document.querySelector('.jump'); if (jumpEl) jumpEl.setAttribute('aria-label', zh ? '跳至章節' : 'Jump to section');
+  }
+  window.setNgraaxLang = function (lang) {
+    const choice = lang === 'zh' ? 'zh' : 'en';
+    try { localStorage.setItem('ngraax_lang', choice); } catch (e) {}
+    showLanguage(choice);
+  };
+  window.applyCurrentNgraaxLang = function () {
+    const lang = new URLSearchParams(window.location.search).get('lang');
+    let choice = 'en';
+    try { choice = localStorage.getItem('ngraax_lang'); } catch (e) {}
+    showLanguage(lang === 'zh' || lang === 'en' ? lang : choice);
+  };
+  window.applyCurrentNgraaxLang();
+})();
+// Keep programmatic navigation and keyboard navigation in sync.
+(function () {
+  const nav = document.querySelector('.nav');
+  const menu = document.getElementById('nav-menu');
+  const toggle = document.getElementById('nav-toggle');
+  const small = window.matchMedia('(max-width: 68em)');
+  function closeMenu(restoreFocus) {
+    if (!menu.classList.contains('open')) return;
+    menu.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+    if (restoreFocus) toggle.focus();
+  }
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape') closeMenu(true);
+  });
+  document.addEventListener('click', function (event) {
+    if (!nav.contains(event.target) || event.target.closest('.nav-item, .brand')) closeMenu(false);
+  });
+  document.addEventListener('focusin', function (event) {
+    if (!nav.contains(event.target)) closeMenu(false);
+  });
+  if (small.addEventListener) small.addEventListener('change', function () { closeMenu(false); });
+  window.addEventListener('pageshow', function () { closeMenu(false); });
+
+  function updateLabels() {
+    const zh = document.documentElement.lang === 'zh-Hant';
+    nav.setAttribute('aria-label', zh ? '主選單' : 'Primary navigation');
+    nav.querySelector('.lang-switch').setAttribute('aria-label', zh ? '介面語言' : 'Interface language');
+    nav.querySelectorAll('.lang-btn').forEach(function (btn) {
+      const selected = btn.dataset.lang === (zh ? 'zh' : 'en');
+      btn.setAttribute('aria-pressed', String(selected));
+    });
+    const search = document.querySelector('#dict-input, #home-search-input');
+    if (search) search.setAttribute('aria-label', zh ? '查詢辭典' : 'Dictionary search query');
+  }
+  updateLabels();
+  new MutationObserver(updateLabels).observe(document.documentElement, { attributeFilter: ['lang'] });
+})();
+</script>
+</body>
+</html>

@@ -637,6 +637,63 @@ footer :focus-visible { outline-color: var(--silk); }
 .reading-column {
   padding-top: 2.5rem;
 }
+
+.col-switcher {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0 0 28px;
+  padding: 14px;
+  border: 1px solid rgba(0,0,0,.10);
+  border-radius: 10px;
+  background: rgba(0,0,0,.02);
+}
+.col-switcher a {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 7px;
+  text-decoration: none;
+  color: var(--ink);
+  border: 1px solid transparent;
+  line-height: 1.38;
+  font-size: .92em;
+  transition: background .15s ease, border-color .15s ease;
+}
+.col-switcher a:hover {
+  background: rgba(0,0,0,.04);
+  border-color: rgba(0,0,0,.12);
+}
+.col-switcher a.active {
+  background: #fff;
+  border-color: var(--red);
+  box-shadow: 0 1px 3px rgba(0,0,0,.06);
+}
+.col-switcher .col-num {
+  display: inline-block;
+  font-weight: 700;
+  color: var(--red);
+  margin-right: 6px;
+}
+@media (max-width: 42em) {
+  .col-switcher { grid-template-columns: 1fr; }
+}
+.essay table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.2em 0;
+  font-size: .92em;
+}
+.essay th, .essay td {
+  border-bottom: 1px solid rgba(0,0,0,.14);
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+.essay th {
+  font-weight: 650;
+  border-bottom: 2px solid rgba(0,0,0,.28);
+}
+
 </style>
 <noscript>
   <style>
@@ -688,6 +745,13 @@ footer :focus-visible { outline-color: var(--silk); }
 
 <main id="main-content" class="wrap">
   <div class="reading-column">
+
+    <nav class="col-switcher" aria-label="Columns">
+      <a href="columns.html" class="active" aria-current="page"><span class="col-num">01</span><span class="en">Two Oral Endings for Rising Tone</span><span class="zh">為什麼雅言用兩組口腔韻尾標記上古上聲</span></a>
+      <a href="column-02.html"><span class="col-num">02</span><span class="en">You Can’t Pronounce a Square Bracket</span><span class="zh">括號是讀不出來的</span></a>
+      <a href="column-03.html"><span class="col-num">03</span><span class="en">Why I Mark Type A Twice</span><span class="zh">為什麼我在上古漢語口語裡把 A 類標記兩次</span></a>
+      <a href="column-04.html"><span class="col-num">04</span><span class="en">Old Chinese from First Principles</span><span class="zh">從第一性原理重建上古漢語</span></a>
+    </nav>
 
     <article class="essay" lang="en">
 <h1>Why Ngraax Uses Two Oral Endings for Old Chinese Rising Tone</h1>

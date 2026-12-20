@@ -54,4 +54,16 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://ngraax.org/column-02.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ngraax.org/column-03.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ngraax.org/column-04.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
 </urlset>
