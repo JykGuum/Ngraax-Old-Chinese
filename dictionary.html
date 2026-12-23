@@ -610,6 +610,46 @@ html[lang="zh-Hant"] .page-hero h1 em { display: inline-block; font-style: norma
   .dict-search-box, .d-card { padding: 14px 11px; }
   .d-tab { font-size: .75rem; padding-inline: 4px; }
 }
+
+/* Expandable Philological Evidence Chain Drawer */
+.d-ev-wrap { margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--line, #DDD5C7); }
+.d-ev-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 4px 10px; font-family: var(--body); font-size: 0.78rem; font-weight: 600;
+  color: var(--ink-soft, #3A3530); background: var(--paper, #FAF7F2);
+  border: 1px solid var(--line, #DDD5C7); border-radius: 3px; cursor: pointer;
+  transition: color 0.14s ease, border-color 0.14s ease, background 0.14s ease;
+}
+.d-ev-btn:hover, .d-ev-btn[aria-expanded="true"] {
+  color: var(--red, #9E2A22); border-color: var(--red, #9E2A22); background: #FFFFFF;
+}
+.d-ev-caret { display: inline-block; transition: transform 0.16s ease; font-size: 0.72rem; }
+.d-ev-btn[aria-expanded="true"] .d-ev-caret { transform: rotate(180deg); }
+.d-ev-panel {
+  margin-top: 8px; padding: 10px 12px; background: #FBF9F4;
+  border-left: 3px solid var(--red, #9E2A22); border-radius: 0 3px 3px 0;
+  font-size: 0.82rem; line-height: 1.62; color: var(--ink-soft, #3A3530);
+}
+.d-ev-panel[hidden] { display: none; }
+.d-ev-row { margin-bottom: 6px; }
+.d-ev-row:last-child { margin-bottom: 0; }
+.d-ev-lbl {
+  display: inline-block; font-weight: 700; font-size: 0.75rem;
+  color: var(--ink, #1A1816); margin-right: 6px;
+}
+.d-ev-pill {
+  display: inline-block; padding: 1px 6px; border-radius: 2px;
+  font-size: 0.72rem; font-weight: 600; vertical-align: middle; margin-right: 6px;
+  background: rgba(158, 42, 34, 0.09); color: var(--red, #9E2A22);
+}
+.d-ev-pill.tier-rule { background: rgba(23, 93, 89, 0.09); color: var(--jade, #175d59); }
+.d-ev-pill.tier-mc { background: rgba(112, 80, 33, 0.10); color: var(--gold-deep, #705021); }
+.d-ev-foot {
+  margin-top: 7px; padding-top: 6px; border-top: 1px solid rgba(0,0,0,0.06);
+  font-size: 0.74rem; color: var(--ink-muted, #555b66);
+}
+.d-ev-foot a { color: var(--red, #9E2A22); text-decoration: underline; text-underline-offset: 2px; }
+
 </style>
 <noscript>
   <style>
@@ -737,6 +777,7 @@ html[lang="zh-Hant"] .page-hero h1 em { display: inline-block; font-style: norma
           <a href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener noreferrer">GitHub</a>
           <a href="https://bsky.app/profile/ngraax.org" target="_blank" rel="noopener noreferrer">Bluesky</a>
           <a href="https://www.youtube.com/@JykGuum" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://discord.gg/pHgW9wxp6d" target="_blank" rel="noopener noreferrer">Discord</a>
           <a href="https://ko-fi.com/ngraax" target="_blank" rel="noopener noreferrer">Ko-fi</a>
           <a href="https://huggingface.co/datasets/JykGuum/ngraax-old-chinese" target="_blank" rel="noopener noreferrer">Hugging Face</a>
           <a href="https://www.kaggle.com/datasets/jykguum/ngraax-spoken-old-chinese-dataset" target="_blank" rel="noopener noreferrer">Kaggle</a>
@@ -850,7 +891,96 @@ function renderCharCard(c) {
     </div>
     ${en ? `<div class="d-en">${escHtml(en)}</div>` : ''}
     ${gl ? `<div class="d-meta">${escHtml(gl)}</div>` : ''}
+    <div class="d-ev-wrap">
+      <button type="button" class="d-ev-btn" aria-expanded="false" data-han="${escHtml(han)}" data-sp="${escHtml(sp)}" data-mc="${escHtml(mc || '')}" onclick="toggleEvidence(this)">
+        <span class="en">Evidence &amp; Historical Sources</span><span class="zh">考據證據鏈與中古參照</span>
+        <span class="d-ev-caret" aria-hidden="true">▾</span>
+      </button>
+      <div class="d-ev-panel" hidden></div>
+    </div>
   </div>`;
+}
+
+
+const EVIDENCE_CACHE = {};
+async function loadEvidenceShard(shardId) {
+  if (EVIDENCE_CACHE[shardId]) return EVIDENCE_CACHE[shardId];
+  const resp = await fetch('evidence/' + shardId + '.json');
+  if (!resp.ok) throw new Error('HTTP ' + resp.status);
+  const data = await resp.json();
+  EVIDENCE_CACHE[shardId] = data;
+  return data;
+}
+
+async function toggleEvidence(btn) {
+  const panel = btn.nextElementSibling;
+  if (!panel) return;
+  const isOpen = btn.getAttribute('aria-expanded') === 'true';
+  if (isOpen) {
+    btn.setAttribute('aria-expanded', 'false');
+    panel.hidden = true;
+    return;
+  }
+  btn.setAttribute('aria-expanded', 'true');
+  panel.hidden = false;
+  if (panel.dataset.loaded === '1') return;
+
+  const han = btn.dataset.han || '';
+  const sp = btn.dataset.sp || '';
+  const fallbackMc = btn.dataset.mc || '';
+  panel.innerHTML = '<span class="en">Loading philological notes…</span><span class="zh">正在載入考據證據鏈…</span>';
+
+  try {
+    const cp = han.codePointAt(0) || 0;
+    const shardId = (cp & 0xF).toString(16);
+    const shard = await loadEvidenceShard(shardId);
+    const rec = shard[han + '|' + sp] || null;
+
+    const mc = (rec && rec.mc) ? rec.mc : fallbackMc;
+    const md = (rec && rec.md) ? rec.md : '';
+    const tier = (rec && rec.t) ? rec.t : 'mc';
+    const note = (rec && rec.n) ? rec.n : '';
+    const glyph = (rec && rec.g) ? rec.g : '';
+
+    let tierBadge = '';
+    if (tier === 'rich') {
+      tierBadge = '<span class="d-ev-pill"><span class="en">Attested Notes</span><span class="zh">實據考訂</span></span>';
+    } else if (tier === 'rule') {
+      tierBadge = '<span class="d-ev-pill tier-rule"><span class="en">Rule-Derived</span><span class="zh">常規音變推導</span></span>';
+    } else {
+      tierBadge = '<span class="d-ev-pill tier-mc"><span class="en">MC Reference</span><span class="zh">中古地位對照</span></span>';
+    }
+
+    const rows = [];
+    if (mc || md) {
+      rows.push(
+        `<div class="d-ev-row">${tierBadge}<span class="d-ev-lbl"><span class="en">Guangyun / MC:</span><span class="zh">廣韻／中古地位：</span></span>` +
+        `${escHtml(mc || '—')}${md ? ` · <span class="en">Regular reflex:</span><span class="zh">常規今音推導：</span> <code>${escHtml(md)}</code>` : ''}</div>`
+      );
+    }
+    if (note) {
+      rows.push(
+        `<div class="d-ev-row"><span class="d-ev-lbl"><span class="en">Philological Evidence:</span><span class="zh">先秦語料與音韻考據：</span></span>${escHtml(note)}</div>`
+      );
+    } else if (tier === 'rule') {
+      rows.push(
+        `<div class="d-ev-row"><span class="en">Derived systematically from phonetic-series and Middle Chinese phonological correspondences under the frozen v1.6.1 rule set.</span><span class="zh">依凍結 v1.6.1 音韻規則、先秦諧聲系列與中古地位系統推導。</span></div>`
+      );
+    }
+    if (glyph) {
+      rows.push(
+        `<div class="d-ev-row"><span class="d-ev-lbl"><span class="en">Early Glyph &amp; Paleography:</span><span class="zh">古文字形與初文：</span></span>${escHtml(glyph)}</div>`
+      );
+    }
+    rows.push(
+      `<div class="d-ev-foot"><span class="en">Evidence hierarchy: pre-Qin rhymes &amp; excavated texts &gt; early glosses &gt; Middle Chinese rhyme books. </span><span class="zh">取證層級：先秦押韻與出土簡帛 &gt; 漢魏音注 &gt; 中古韻書。</span><a href="column-04.html"><span class="en">Read methodology →</span><span class="zh">檢視方法論專欄 →</span></a></div>`
+    );
+
+    panel.innerHTML = rows.join('');
+    panel.dataset.loaded = '1';
+  } catch (err) {
+    panel.innerHTML = '<span class="en">Could not load evidence shard. Please refresh or check that the <code>evidence/</code> folder is deployed.</span><span class="zh">無法載入考據分片，請確認已一併上傳 <code>evidence/</code> 資料夾。</span>';
+  }
 }
 
 const CLASSICAL_VOCAB_CATS = new Set(['實詞複詞','歷史專名','官職稱謂','凝固虛詞','聯綿重言']);
