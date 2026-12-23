@@ -730,6 +730,37 @@ footer .wrap{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:
 }
 
 
+
+/* Progressive Step-by-Step Course (#course) */
+#course { padding: 40px 0 28px; border-top: 1px solid var(--line, #DDD5C7); }
+.course-head { margin-bottom: 20px; }
+.course-kicker { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em; color: #9E2A22; text-transform: uppercase; margin-bottom: 6px; }
+.course-head h2 { margin: 0 0 8px; font-size: clamp(1.45rem, 3vw, 1.9rem); line-height: 1.25; }
+.course-head p { margin: 0; max-width: 72ch; font-size: 0.94rem; line-height: 1.68; opacity: 0.86; }
+.lesson-stack { display: flex; flex-direction: column; gap: 14px; }
+details.lesson-card { background: #FFFFFF; border: 1px solid #DDD5C7; border-radius: 4px; overflow: hidden; }
+details.lesson-card[open] { border-left: 3px solid #9E2A22; }
+details.lesson-card summary { list-style: none; cursor: pointer; padding: 15px 18px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-weight: 700; font-size: 1rem; color: #1A1816; }
+details.lesson-card summary::-webkit-details-marker { display: none; }
+details.lesson-card summary::after { content: '+'; font-size: 1.2rem; color: #9E2A22; flex-shrink: 0; }
+details.lesson-card[open] summary::after { content: '−'; }
+.lesson-tag { display: inline-block; font-size: 0.74rem; font-weight: 700; color: #9E2A22; background: rgba(158,42,34,0.08); padding: 2px 8px; border-radius: 2px; margin-right: 8px; vertical-align: middle; }
+.lesson-body { padding: 14px 18px 18px; border-top: 1px solid rgba(0,0,0,0.06); background: #FCFBF8; color: #2B2724; font-size: 0.92rem; line-height: 1.68; }
+.lesson-block-title { font-size: 0.82rem; font-weight: 700; color: #705021; text-transform: uppercase; letter-spacing: 0.04em; margin: 14px 0 8px; }
+.lesson-block-title:first-child { margin-top: 0; }
+.vocab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 8px; }
+.v-chip { background: #FFFFFF; border: 1px solid #E5DDD0; border-radius: 3px; padding: 8px 10px; }
+.v-han { font-size: 1.15rem; font-weight: 700; color: #1A1816; margin-right: 6px; }
+.v-sp { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.86rem; font-weight: 700; color: #9E2A22; }
+.v-ipa { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.76rem; color: #666; display: block; margin-top: 2px; }
+.v-gl { font-size: 0.8rem; color: #3A3530; display: block; margin-top: 2px; }
+.sent-list { display: flex; flex-direction: column; gap: 8px; }
+.sent-row { background: #FFFFFF; border: 1px solid #E5DDD0; border-left: 3px solid #175D59; padding: 9px 12px; border-radius: 2px; }
+.sent-han { font-size: 1.02rem; font-weight: 700; color: #1A1816; margin-right: 8px; }
+.sent-sp { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.88rem; font-weight: 600; color: #9E2A22; }
+.sent-tr { font-size: 0.84rem; color: #4A4540; margin-top: 3px; }
+.course-next { margin-top: 16px; padding: 12px 15px; background: #F7F3EA; border: 1px dashed #CBBFA9; font-size: 0.86rem; color: #4A4540; border-radius: 3px; }
+
 </style>
 </head>
 <body id="top">
@@ -737,7 +768,7 @@ footer .wrap{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:
 <nav>
   <div class="wrap mast">
     <div class="brand"><img class="seal" alt="雅" width="44" height="44"><div>NGRAAX<small><span class="en" lang="en">Spoken Old Chinese</span><span class="zh" lang="zh-Hant">上古漢語口語復興</span></small></div></div>
-    <div class="navlinks"><a href="index.html"><span class="en" lang="en">Home</span><span class="zh" lang="zh-Hant">首頁</span></a><a href="learn.html" aria-current="page"><span class="en" lang="en">Learn</span><span class="zh" lang="zh-Hant">入門</span></a><a href="classics/index.html"><span class="en" lang="en">Classics</span><span class="zh" lang="zh-Hant">古詩文</span></a><a href="starter_card.html"><span class="en" lang="en">Starter Card</span><span class="zh" lang="zh-Hant">速查卡</span></a><a href="ngraax_seal_card.html"><span class="en" lang="en">Seal Card</span><span class="zh" lang="zh-Hant">詩印</span></a><a href="dictionary.html"><span class="en" lang="en">Dictionary</span><span class="zh" lang="zh-Hant">辭典</span></a><a href="ime.html"><span class="en" lang="en">IME</span><span class="zh" lang="zh-Hant">輸入法</span></a><a href="columns.html"><span class="en" lang="en">Columns</span><span class="zh" lang="zh-Hant">專欄</span></a></div>
+    <div class="navlinks"><a href="index.html"><span class="en" lang="en">Home</span><span class="zh" lang="zh-Hant">首頁</span></a><a href="learn.html" aria-current="page"><span class="en" lang="en">Learn</span><span class="zh" lang="zh-Hant">入門</span></a><a href="classics/index.html"><span class="en" lang="en">Classics</span><span class="zh" lang="zh-Hant">古詩文</span></a><a href="starter_card.html"><span class="en" lang="en">Starter Card</span><span class="zh" lang="zh-Hant">速查卡</span></a><a href="dictionary.html"><span class="en" lang="en">Dictionary</span><span class="zh" lang="zh-Hant">辭典</span></a><a href="ime.html"><span class="en" lang="en">IME</span><span class="zh" lang="zh-Hant">輸入法</span></a><a href="columns.html"><span class="en" lang="en">Columns</span><span class="zh" lang="zh-Hant">專欄</span></a></div>
     <div class="langs"><button data-lang="en" lang="en">EN</button><i></i><button data-lang="zh" lang="zh-Hant">繁中</button></div>
   </div>
 </nav>
@@ -808,6 +839,107 @@ footer .wrap{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:
     <div class="lineup lab-controls"><p><span class="en">Turn a card to see how the ending changes the meaning.</span><span class="zh">點選任一張卡，看看韻尾一變，詞義如何跟著變。</span></p><button class="action" id="turn-all" data-action="all"></button></div>
     <div id="deck"></div>
   </section>
+    <section id="course">
+    <div class="course-head">
+      <span class="course-kicker"><span class="en">Step-by-Step Course · Ongoing Series</span><span class="zh">循序漸進課程 · 持續連載更新</span></span>
+      <h2><span class="en">Unit 1: From Sounds to Real Sentences</span><span class="zh">第一單元：從發音走進先秦語法與日常造句</span></h2>
+      <p><span class="en">Once you have gone through the vowels, initials, minor syllables, and codas above, start here in order. Each lesson introduces one core grammar pattern, 8 to 9 high-frequency words (verified against v1.6.1), and practical sentences.</span><span class="zh">熟悉上面的元音、聲母、輕次音節與韻尾後，直接按順序從第 1 課開始。每課只講一兩個最實用的語法規則、配 8 到 9 個高頻字（全經 v1.6.1 核驗），再帶你造出能開口說的句子。</span></p>
+    </div>
+
+    <div class="lesson-stack">
+      <details class="lesson-card" id="lesson-1" open>
+        <summary><span><span class="lesson-tag">Lesson 1</span><span class="en">Basic Word Order, Pronouns &amp; "X is Y"</span><span class="zh">第一課：基本語序、人稱代詞與「……也」判斷句</span></span></summary>
+        <div class="lesson-body">
+          <div class="lesson-block-title"><span class="en">1. Core Grammar</span><span class="zh">一、本課語法（由淺入深）</span></div>
+          <p><span class="en">Pre-Qin Old Chinese uses <strong>Subject – Verb – Object (SVO)</strong> order, just like English and Mandarin. To say "A is B", do not put a verb in the middle; place the sentence-final particle <strong>也 (laix)</strong> at the end. For pronouns, <strong>吾 (ngaa)</strong> is normally used as subject or possessive ("I / my"), <strong>我 (ngaaix)</strong> works in any position, <strong>汝 (nax)</strong> is "you", and <strong>之 (ty)</strong> is strictly an object ("him / her / it", never a subject).</span><span class="zh">先秦雅言的基本語序是<strong>主語—動詞—賓語（SVO）</strong>。表示「甲是乙」的判斷句不用在中間加「是」，直接在句尾加語氣詞 <strong>也（laix）</strong>。人稱代詞分格：<strong>吾（ngaa）</strong>通常作主語或定語（我／我的），<strong>我（ngaaix）</strong>主賓通用，<strong>汝（nax）</strong>是「你」，<strong>之（ty）</strong>專門作賓語（他／它，絕不作主語）。</span></p>
+
+          <div class="lesson-block-title"><span class="en">2. Lesson Vocabulary (9 Words · v1.6.1)</span><span class="zh">二、本課生詞（9 詞 · v1.6.1 核驗）</span></div>
+          <div class="vocab-grid">
+            <div class="v-chip"><span class="v-han">吾</span><span class="v-sp">ngaa</span><span class="v-ipa">/ŋˤaː/</span><span class="v-gl">I, my (subj./poss.) · 我（主／定）</span></div>
+            <div class="v-chip"><span class="v-han">我</span><span class="v-sp">ngaaix</span><span class="v-ipa">/ŋˤaːiç/</span><span class="v-gl">I, me, we · 我、我們</span></div>
+            <div class="v-chip"><span class="v-han">汝</span><span class="v-sp">nax</span><span class="v-ipa">/nax/</span><span class="v-gl">you · 你</span></div>
+            <div class="v-chip"><span class="v-han">之</span><span class="v-sp">ty</span><span class="v-ipa">/tə/</span><span class="v-gl">him, her, it (obj.) · 他、它（賓）</span></div>
+            <div class="v-chip"><span class="v-han">人</span><span class="v-sp">ning</span><span class="v-ipa">/niŋ/</span><span class="v-gl">person, human · 人</span></div>
+            <div class="v-chip"><span class="v-han">見</span><span class="v-sp">keens</span><span class="v-ipa">/kˤeːns/</span><span class="v-gl">to see, meet · 看見、會見</span></div>
+            <div class="v-chip"><span class="v-han">言</span><span class="v-sp">ngan</span><span class="v-ipa">/ŋan/</span><span class="v-gl">to speak, say · 說話、談論</span></div>
+            <div class="v-chip"><span class="v-han">知</span><span class="v-sp">tre</span><span class="v-ipa">/tre/</span><span class="v-gl">to know · 知道、了解</span></div>
+            <div class="v-chip"><span class="v-han">也</span><span class="v-sp">laix</span><span class="v-ipa">/laiç/</span><span class="v-gl">copula / assertion particle · 判斷語氣詞</span></div>
+          </div>
+
+          <div class="lesson-block-title"><span class="en">3. Practice Sentences</span><span class="zh">三、開口實戰句</span></div>
+          <div class="sent-list">
+            <div class="sent-row"><span class="sent-han">吾見汝。</span><span class="sent-sp">ngaa keens nax.</span><div class="sent-tr">I see you. / 我看見你。</div></div>
+            <div class="sent-row"><span class="sent-han">汝知之。</span><span class="sent-sp">nax tre ty.</span><div class="sent-tr">You know it. / 你知道這件事。</div></div>
+            <div class="sent-row"><span class="sent-han">我言之。</span><span class="sent-sp">ngaaix ngan ty.</span><div class="sent-tr">I speak of it. / 我來說它。</div></div>
+            <div class="sent-row"><span class="sent-han">汝，人也。</span><span class="sent-sp">nax, ning laix.</span><div class="sent-tr">You are a person. / 你是人。</div></div>
+          </div>
+        </div>
+      </details>
+
+      <details class="lesson-card" id="lesson-2">
+        <summary><span><span class="lesson-tag">Lesson 2</span><span class="en">Existence (有 / 無), Everyday Actions &amp; Yes/No Questions (乎)</span><span class="zh">第二課：有無存在、日常動作與「乎」是非問句</span></span></summary>
+        <div class="lesson-body">
+          <div class="lesson-block-title"><span class="en">1. Core Grammar</span><span class="zh">一、本課語法</span></div>
+          <p><span class="en">Use <strong>有 (wyx)</strong> for "to have / there is" and <strong>無 (ma)</strong> for "not to have / there is no". To turn any statement into a yes/no question, simply add <strong>乎 (ghaa)</strong> at the end of the sentence. Notice the dotted minor-syllable prefixes in <strong>木 (y.mook)</strong> and <strong>來 (my.ryy)</strong>: keep the first syllable very short and unstressed.</span><span class="zh">表達「有／存在」用 <strong>有（wyx）</strong>，表達「沒有」用 <strong>無（ma）</strong>。把任何陳述句變成是非問句，只要在句末加 <strong>乎（ghaa）</strong> 即可。順便練習圓點輕次音節 <strong>木（y.mook）</strong> 與 <strong>來（my.ryy）</strong>，前面輕點一下就滑進主音節。</span></p>
+
+          <div class="lesson-block-title"><span class="en">2. Lesson Vocabulary (9 Words · v1.6.1)</span><span class="zh">二、本課生詞（9 詞 · v1.6.1 核驗）</span></div>
+          <div class="vocab-grid">
+            <div class="v-chip"><span class="v-han">有</span><span class="v-sp">wyx</span><span class="v-ipa">/wəx/</span><span class="v-gl">to have, exist · 有、存在</span></div>
+            <div class="v-chip"><span class="v-han">無</span><span class="v-sp">ma</span><span class="v-ipa">/ma/</span><span class="v-gl">not to have, without · 沒有、無</span></div>
+            <div class="v-chip"><span class="v-han">水</span><span class="v-sp">stuix</span><span class="v-ipa">/stuiç/</span><span class="v-gl">water, river · 水</span></div>
+            <div class="v-chip"><span class="v-han">木</span><span class="v-sp">y.mook</span><span class="v-ipa">/ə.mˤoːk/</span><span class="v-gl">tree, wood · 樹木、木料</span></div>
+            <div class="v-chip"><span class="v-han">食</span><span class="v-sp">mlyk</span><span class="v-ipa">/mlək/</span><span class="v-gl">to eat; food · 吃；食物</span></div>
+            <div class="v-chip"><span class="v-han">飲</span><span class="v-sp">qumb</span><span class="v-ipa">/qumb/</span><span class="v-gl">to drink · 喝</span></div>
+            <div class="v-chip"><span class="v-han">來</span><span class="v-sp">my.ryy</span><span class="v-ipa">/mə.rˤəː/</span><span class="v-gl">to come · 來、到來</span></div>
+            <div class="v-chip"><span class="v-han">去</span><span class="v-sp">khas</span><span class="v-ipa">/kʰas/</span><span class="v-gl">to leave, depart · 離開、離去</span></div>
+            <div class="v-chip"><span class="v-han">乎</span><span class="v-sp">ghaa</span><span class="v-ipa">/ʁaː/</span><span class="v-gl">yes/no question particle · 疑問語氣詞</span></div>
+          </div>
+
+          <div class="lesson-block-title"><span class="en">3. Practice Sentences</span><span class="zh">三、開口實戰句</span></div>
+          <div class="sent-list">
+            <div class="sent-row"><span class="sent-han">有水乎？</span><span class="sent-sp">wyx stuix ghaa?</span><div class="sent-tr">Is there water? / 有水嗎？</div></div>
+            <div class="sent-row"><span class="sent-han">無水。</span><span class="sent-sp">ma stuix.</span><div class="sent-tr">There is no water. / 沒水。</div></div>
+            <div class="sent-row"><span class="sent-han">吾飲水，汝食之。</span><span class="sent-sp">ngaa qumb stuix, nax mlyk ty.</span><div class="sent-tr">I drink water; you eat it. / 我喝水，你吃它。</div></div>
+            <div class="sent-row"><span class="sent-han">汝來乎？吾去。</span><span class="sent-sp">nax my.ryy ghaa? ngaa khas.</span><div class="sent-tr">Are you coming? I am leaving. / 你來嗎？我走了。</div></div>
+          </div>
+        </div>
+      </details>
+
+      <details class="lesson-card" id="lesson-3">
+        <summary><span><span class="lesson-tag">Lesson 3</span><span class="en">Negation (不 / 莫), Pronoun Object Fronting &amp; -s Suffixes</span><span class="zh">第三課：否定句、代詞賓語前置與去聲 -s 派生</span></span></summary>
+        <div class="lesson-body">
+          <div class="lesson-block-title"><span class="en">1. Core Grammar</span><span class="zh">一、本課語法</span></div>
+          <p><span class="en">Negate verbs with <strong>不 (py)</strong> and use <strong>莫 (maak)</strong> for "no one / nothing". A signature pre-Qin rule: in a negative clause, a <strong>pronoun object</strong> (such as 我, 汝, 之) regularly moves <strong>in front of the verb</strong> (<code>Negator + Pronoun + Verb</code>), as in <strong>不汝見</strong> ("do not see you") or <strong>莫我知</strong> ("nobody knows me"). Also notice how the suffix <strong>-s</strong> flips word direction directly: <strong>買 (mraaix)</strong> "buy" vs. <strong>賣 (mraais)</strong> "sell".</span><span class="zh">一般動詞否定用 <strong>不（py）</strong>，「沒有人／沒有什麼」用 <strong>莫（maak）</strong>。先秦最標誌性的語法規則：在否定句裡，如果賓語是<strong>代詞</strong>（我、汝、之），通常會自然<strong>前置到動詞前面</strong>（<code>否定詞 + 代詞 + 動詞</code>），如 <strong>不汝見</strong>（不見你）、<strong>莫我知</strong>（沒人了解我）。同時感受上古漢語真實的去聲 <strong>-s</strong> 構詞對立：<strong>買（mraaix）</strong>對<strong>賣（mraais）</strong>。</span></p>
+
+          <div class="lesson-block-title"><span class="en">2. Lesson Vocabulary (8 Words · v1.6.1)</span><span class="zh">二、本課生詞（8 詞 · v1.6.1 核驗）</span></div>
+          <div class="vocab-grid">
+            <div class="v-chip"><span class="v-han">不</span><span class="v-sp">py</span><span class="v-ipa">/pə/</span><span class="v-gl">not · 不</span></div>
+            <div class="v-chip"><span class="v-han">莫</span><span class="v-sp">maak</span><span class="v-ipa">/mˤaːk/</span><span class="v-gl">no one, nothing · 沒有誰、沒有什麼</span></div>
+            <div class="v-chip"><span class="v-han">誰</span><span class="v-sp">dui</span><span class="v-ipa">/dui/</span><span class="v-gl">who · 誰</span></div>
+            <div class="v-chip"><span class="v-han">何</span><span class="v-sp">gaai</span><span class="v-ipa">/gˤaːi/</span><span class="v-gl">what, how · 什麼、怎麼</span></div>
+            <div class="v-chip"><span class="v-han">問</span><span class="v-sp">y.muns</span><span class="v-ipa">/ə.muns/</span><span class="v-gl">to ask · 詢問</span></div>
+            <div class="v-chip"><span class="v-han">愛</span><span class="v-sp">yyts</span><span class="v-ipa">/ʔˤəːts/</span><span class="v-gl">to love, cherish · 愛、喜愛</span></div>
+            <div class="v-chip"><span class="v-han">買</span><span class="v-sp">mraaix</span><span class="v-ipa">/mˤraːiç/</span><span class="v-gl">to buy · 買</span></div>
+            <div class="v-chip"><span class="v-han">賣</span><span class="v-sp">mraais</span><span class="v-ipa">/mˤraːis/</span><span class="v-gl">to sell · 賣</span></div>
+          </div>
+
+          <div class="lesson-block-title"><span class="en">3. Practice Sentences</span><span class="zh">三、開口實戰句</span></div>
+          <div class="sent-list">
+            <div class="sent-row"><span class="sent-han">吾不汝見。</span><span class="sent-sp">ngaa py nax keens.</span><div class="sent-tr">I do not see you. (Pronoun object fronted before verb) / 我沒看見你（否定句代詞賓語前置）。</div></div>
+            <div class="sent-row"><span class="sent-han">莫我知也。</span><span class="sent-sp">maak ngaaix tre laix.</span><div class="sent-tr">No one knows me. / 沒有人了解我。</div></div>
+            <div class="sent-row"><span class="sent-han">汝問誰？</span><span class="sent-sp">nax y.muns dui?</span><div class="sent-tr">Who are you asking? / 你問誰？</div></div>
+            <div class="sent-row"><span class="sent-han">汝買之乎？吾不賣。</span><span class="sent-sp">nax mraaix ty ghaa? ngaa py mraais.</span><div class="sent-tr">Are you buying it? I am not selling. / 你買嗎？我不賣。</div></div>
+          </div>
+        </div>
+      </details>
+    </div>
+
+    <div class="course-next">
+      <span class="en"><strong>Upcoming Lessons (Ongoing):</strong> Lesson 4 (Time &amp; Place) · Lesson 5 (Prepositions 於 / 以 &amp; Instrument) · Lesson 6 (Everyday Conversation). Practice sentences from Unit 1 anytime in our <a href="https://discord.gg/pHgW9wxp6d" target="_blank" rel="noopener noreferrer">Official Discord</a>.</span>
+      <span class="zh"><strong>長期連載預告：</strong>第 4 課（時間與方位）· 第 5 課（介詞「於」「以」與工具）· 第 6 課（日常問答實戰）將陸續更新。學完前三課就能直接進 <a href="https://discord.gg/pHgW9wxp6d" target="_blank" rel="noopener noreferrer">官方 Discord</a> 用雅言拼寫造句對練。</span>
+    </div>
+  </section>
+
   <section id="readings">
     <div class="heading"></div>
     <div class="lineup">
@@ -839,7 +971,7 @@ footer .wrap{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:
   <div class="wrap">
     <div class="endmark"><img class="seal" width="46" height="46" alt="雅"><div><strong>Ngraax · 雅言</strong><div>5,426 <span class="en" lang="en">Characters</span><span class="zh" lang="zh-Hant">字</span> · 6,709 <span class="en" lang="en">Readings</span><span class="zh" lang="zh-Hant">讀項</span> · 3,615 <span class="en" lang="en">Vocabulary</span><span class="zh" lang="zh-Hant">詞</span></div></div></div>
     <div class="secondary"><a href="evolution.html"><span class="en" lang="en">Evolution (Experimental)</span><span class="zh" lang="zh-Hant">三階段演變（實驗參考）</span></a>
-<a href="ngraax_seal_card.html"><span class="en" lang="en">Seal Card Studio</span><span class="zh" lang="zh-Hant">詩印工坊</span></a>
+
 <a href="https://github.com/JykGuum/Ngraax-Old-Chinese"><span class="en" lang="en">GitHub</span><span class="zh" lang="zh-Hant">GitHub</span></a></div>
     <div class="lineup credit"><span>JykGuum &nbsp; · &nbsp; ngraax.org</span><a href="#top"><span class="en">Back to top</span><span class="zh">回到頁首</span> ↑</a></div>
   </div>
@@ -916,9 +1048,9 @@ footer .wrap{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:
       "zh": "三階段演變（實驗參考）"
     },
     {
-      "href": "ngraax_seal_card.html",
-      "en": "Seal Card Studio",
-      "zh": "詩印工坊"
+      "href": "faq.html",
+      "en": "Twelve Core Questions",
+      "zh": "硬核十二問"
     },
     {
       "href": "https://github.com/JykGuum/Ngraax-Old-Chinese",
