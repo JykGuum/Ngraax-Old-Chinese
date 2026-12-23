@@ -1,0 +1,14 @@
+.faq-main { padding:var(--space) 0 }
+.faq-main .wrap { max-width:900px }
+.faq-hero .wrap { max-width:900px }
+.faq-bar,.faq-cta-links { display:flex; flex-wrap:wrap; gap:10px; align-items:center }
+.faq-bar { justify-content:space-between; margin-bottom:16px }
+.faq-bar h2 { font:700 1.48rem/1.35 var(--display) }
+.faq-list { display:grid; gap:12px }
+.faq-item:target { border-color:var(--red) }
+.faq-ans p+p { margin-top:.8em }
+.faq-ans-foot { display:flex; flex-wrap:wrap; justify-content:flex-end; align-items:center; gap:8px; margin-top:10px }
+.faq-ans-foot input { flex:1; min-width:10em; color:var(--teal); font-size:.85rem }
+.faq-cta { margin-top:32px; padding:var(--pad); border-left:3px solid var(--red) }
+.faq-cta h3 { font:700 1.25rem/1.45 var(--display) }
+.faq-cta p { margin:9px 0 14px; color:var(--ink-soft) }

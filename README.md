@@ -2,14 +2,14 @@
   <img src="logo-seal.png" alt="Ngraax (雅言) Ancient Seal" width="140" />
   <h1>Ngraax (雅言) · Spoken Old Chinese（上古漢語口語復興）</h1>
   <p><strong>Ngraax (雅言, ŋˤraːx) · Spoken Old Chinese (~Western–Eastern Zhou): a philologically grounded reconstruction structured for spoken recitation</strong></p>
-  <p><strong>雅言（Ngraax）· 上古漢語口語復興（兩周之際）· 古詩文注音 · 詩印工坊 · Rime 輸入法 · 豎排八思巴文</strong></p>
+  <p><strong>雅言（Ngraax）· 上古漢語口語復興（兩周之際）· 古詩文注音 · Rime 輸入法 · 豎排八思巴文</strong></p>
   <p>
     <a href="https://ngraax.org"><img src="https://img.shields.io/badge/Live%20Site-ngraax.org-C43B2E?style=for-the-badge" alt="Live Site"></a>
     <a href="https://ngraax.org/dictionary.html"><img src="https://img.shields.io/badge/Dictionary-6,709%20Readings-1F6F6B?style=for-the-badge" alt="Dictionary"></a>
-    <a href="https://ngraax.org/dictionary.html"><img src="https://img.shields.io/badge/Vocabulary-3,615%20Entries-2E5A88?style=for-the-badge" alt="Vocabulary"></a>
+    <a href="https://ngraax.org/dictionary.html"><img src="https://img.shields.io/badge/Online%20Vocabulary-3,604%20Headwords-2E5A88?style=for-the-badge" alt="Vocabulary"></a>
     <a href="https://huggingface.co/datasets/JykGuum/ngraax-old-chinese"><img src="https://img.shields.io/badge/Hugging%20Face-Dataset-FFD21E?style=for-the-badge" alt="Hugging Face Dataset"></a>
     <a href="https://www.kaggle.com/datasets/jykguum/ngraax-spoken-old-chinese-dataset"><img src="https://img.shields.io/badge/Kaggle-Dataset-20BEFF?style=for-the-badge" alt="Kaggle Dataset"></a>
-    <a href="https://ngraax.org/papers.html"><img src="https://img.shields.io/badge/Working%20Papers-30%20Monographs-D4AF6A?style=for-the-badge" alt="Working Papers"></a>
+    <a href="https://ngraax.org/columns.html"><img src="https://img.shields.io/badge/Columns-4%20Essays-D4AF6A?style=for-the-badge" alt="Columns"></a>
     <a href="https://doi.org/10.5281/zenodo.25197275"><img src="https://img.shields.io/badge/Dataset%20DOI-10.5281%2Fzenodo.25197275-007EC6?style=for-the-badge" alt="Zenodo Dataset DOI"></a>
     <a href="https://doi.org/10.5281/zenodo.25234904"><img src="https://img.shields.io/badge/Preprint%20%231-10.5281%2Fzenodo.25234904-1F6F6B?style=for-the-badge" alt="Zenodo Preprint #1 DOI"></a>
     <a href="https://doi.org/10.5281/zenodo.25238383"><img src="https://img.shields.io/badge/Preprint%20%232-10.5281%2Fzenodo.25238383-9E2A22?style=for-the-badge" alt="Zenodo Preprint #2 DOI"></a>
@@ -51,13 +51,11 @@ Historical phonology rarely converges with quantitative phonotactic evaluation, 
 | Module / 模組 | Live Link | Description / 說明 |
 | :--- | :--- | :--- |
 | **Home · 主頁入口** | [ngraax.org](https://ngraax.org/) | Overview, interactive reading specimens, corpus checks & portal to core tools · 兩周之際雅言總入口、例句檢覽與核心工具索引 |
-| **1-Page Starter Card · 新手一頁速查卡** | [ngraax.org/starter_card.html](https://ngraax.org/starter_card.html) | Offline printable A4 quick-reference card covering key spelling & pronunciation cues · 離線單頁 A4 列印版核心發音速查卡 |
 | **Learn Ngraax · 雙層發音入門頁** | [ngraax.org/learn.html](https://ngraax.org/learn.html) | Dual-layer (Beginner / Dual / Scholar) guide to vowels, voicing, laterals, 273 presyllables & annotated readings · 入門／雙層／學者三視角互動發音指南與測驗 |
 | **Classics Reader (36) · 36 篇古詩文注音頁** | [ngraax.org/classics/index.html](https://ngraax.org/classics/index.html) | 36 static pre-Qin poetry and prose pages (*Shijing*, *Chuci*, *Laozi*, *Lunyu*, *Mengzi*, *Daxue*, *Zhuangzi*) with character-by-character IPA & spelling · 逐字對照雅言音標、拼寫與韻腳 |
-| **Seal Studio · 詩印工坊圖卡** | [ngraax.org/ngraax_seal_card.html](https://ngraax.org/ngraax_seal_card.html) | Offline bilingual poetry & seal card generator with Rev 7 readings, optional local ancient-script font hooks & PNG export · 離線雙語古詩詞書籤與印章圖卡製作 |
-| **Full Dictionary · 上古漢語線上字典** | [ngraax.org/dictionary.html](https://ngraax.org/dictionary.html) | Search 6,709 readings (5,426 chars) & 3,615 words (Traditional/Simplified/English/Ngraax) · 支援繁體、簡體、現代漢語釋義、英文與雅言拼寫即時檢索 |
+| **Full Dictionary · 上古漢語線上字典** | [ngraax.org/dictionary.html](https://ngraax.org/dictionary.html) | Search 6,709 readings (5,426 chars) & 3,604 online headwords / 3,758 records (Traditional/Simplified/English/Ngraax) · 支援繁體、簡體、現代漢語釋義、英文與雅言拼寫即時檢索 |
 | **Core 1,000 English Glosses · 核心 1,000 讀項英譯表** | [data/ngraax_core1000_en_gloss.tsv](data/ngraax_core1000_en_gloss.tsv) | Open TSV table providing English glosses for 1,000 core Rev 7 readings · 修訂版 7 核心 1,000 讀項英文釋義資料表 |
-| **Working Papers (30) · 音韻專論（30 篇）** | [ngraax.org/papers.html](https://ngraax.org/papers.html) | 30 English phonological working papers backed by epigraphic & corpus statistics · 涵蓋長短元音、咽化（RTR）、次音節證據分級、`/dzr-/` 構音音段分析與跨語詞級冗餘度 |
+| **Columns · 專欄** | [ngraax.org/columns.html](https://ngraax.org/columns.html) | English essays on Old Chinese phonology · 上古音韻英文專欄 |
 | **Rime IME · Rime 輸入法** | [ngraax.org/ime.html](https://ngraax.org/ime.html) · [zip](ngraax_rime_ime.zip) · [recipe](ngraax.recipe.yaml) | Rev 7 Rime package (`13,331` entries; `2,204` compounds) plus Plum recipe (`rime install JykGuum/Ngraax-Old-Chinese:ngraax --deploy --frontend auto`) & 5 root `.yaml` files |
 | **Vertical ’Phags-pa · 豎排八思巴文** | [ngraax.org/phagspa.html](https://ngraax.org/phagspa.html) | Traditional vertical right-to-left ’Phags-pa orthography specimens · 傳統右行直排八思巴文拼寫與書法展示 |
 | **Evolution Matrix · 歷時演變總表** *(Experimental)* | [ngraax.org/evolution.html](https://ngraax.org/evolution.html) | *(Experimental reference)* Hypothetical 3-stage onset, division & tonogenesis illustration · （實驗性參考）連續三階段音變示意矩陣 |
@@ -89,7 +87,7 @@ Historical phonology rarely converges with quantitative phonotactic evaluation, 
 
 - **Zenodo Permanent DOI (`v1.6` / `v1.6.1`)**: Minted permanent archival identifier [`10.5281/zenodo.25197275`](https://doi.org/10.5281/zenodo.25197275) and added formal citation metadata to `index.html`, `README.md`, and `llms.txt`.
 - **Scholarly Copy Alignment (`v1.6.1`)**: Audited core bilingual front-facing pages (`index.html`, `README.md`, `llms.txt`) to ensure explicit reconstruction framing, accurate non-tonal coda terminology, and restrained academic register across English and Chinese.
-- **v1.6 Portal & Open Resources**: Consolidated the editorial homepage (`index.html`), offline 1-page starter card (`starter_card.html`), dual-layer pronunciation guide (`learn.html`), 36 static annotated pre-Qin texts (`classics/`), Seal Studio (`ngraax_seal_card.html`), Core 1,000 English gloss table (`data/ngraax_core1000_en_gloss.tsv`), and Rime Plum recipe (`ngraax.recipe.yaml`).
+- **v1.6 Portal & Open Resources**: Consolidated the editorial homepage (`index.html`), dual-layer pronunciation guide (`learn.html`), 36 static annotated pre-Qin texts (`classics/`), Core 1,000 English gloss table (`data/ngraax_core1000_en_gloss.tsv`), and Rime Plum recipe (`ngraax.recipe.yaml`).
 
 ## What’s New (2026-12-14 · v1.5) · 更新日誌
 
@@ -104,7 +102,7 @@ Historical phonology rarely converges with quantitative phonotactic evaluation, 
 - **Vocabulary doubled**: Expanded from 1,891 to **3,615 unique classical vocabulary entries** (excluding 11 incomplete entries queued for annotation), and updated `乘` (chariot counter) from `mlyng` to `mlyngs`.
 - **Rime IME upgraded (2026-12-11 Rev 7)**: `13,331` total entries (`9,933` three-stage single-char codes, `2,204` multi-char compounds + `1,194` fused shorthand codes), rebuilt `6,709`-reading reverse-lookup table, removed deprecated `-q` rising codas and `hr-`/`χr-` overlaps, and locked `dzr-`.
 - **Working Papers expanded (24 → 30)**: Added six neutral English empirical monographs (`NP-26`, `NP-27`, `NP-28`, `NP-29`, `NP-30`, `NP-30b`) covering connected-speech benchmarks, minor-syllable evidence grading, `/dzr-/` articulatory assessment, and cross-linguistic word-level redundancy — and fixed sections 3–4 rendering on `NP-21`, `NP-22`, `NP-23`, and `NP-25`.
-- **Interactive & UI fixes**: Fixed Late-period double-vowel shortening (`\1` regex), `hr-`/`sə.ŋr-` derivation, and oral rising-coda orthography in `dictionary.html`; replaced the stale placeholder card on `ime.html` with a direct download & 4-step guide; improved callout-box contrast on `index.html` and `learn.html`; synced `lang.js` and `sitemap.xml` (`2026-12-13`).
+- **Interactive & UI fixes**: Fixed Late-period double-vowel shortening (`\1` regex), `hr-`/`sə.ŋr-` derivation, and oral rising-coda orthography in `dictionary.html`; replaced the stale placeholder card on `ime.html` with a direct download & 4-step guide; improved callout-box contrast on `index.html` and `learn.html`; synced the language switcher and `sitemap.xml` (`2026-12-13`).
 
 ---
 
@@ -124,7 +122,7 @@ For the optional experimental 3-stage reference (`evolution.html`), Ngraax adopt
 
 - **98.9% Qieyun Tone-to-Coda Internal Rule Consistency（切韻規則內部一致性 98.9%，屬表內規則一致檢驗而非獨立歷史證明）**: Level `98.8%` · Rising `99.0%` · Departing `99.0%` · Entering `99.1%` · Type B no-`r` → Div III `99.6%` · Type A no-`r` → Div I/IV `98.6%` · Type A gutturals `ʔˤ/χ/ʁ` → 影曉匣 `182/182 (100%)`.
 - **Evidence Hierarchy（取證優先級）**: 出土金文簡帛 > 先秦早詩押韻 > 古文字諧聲 > 漢魏聲訓注音 > 601 CE《切韻》 > 現代各家擬音。
-- **Bilingual Interface（雙語介面）**: Client-side `EN | 中文` switching across core interface pages, with working papers published in English.
+- **Bilingual Interface（雙語介面）**: Client-side `EN | 中文` switching across core interface pages, with the four columns in English.
 
 ---
 
