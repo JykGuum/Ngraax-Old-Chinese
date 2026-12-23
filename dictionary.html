@@ -610,6 +610,46 @@ html[lang="zh-Hant"] .page-hero h1 em { display: inline-block; font-style: norma
   .dict-search-box, .d-card { padding: 14px 11px; }
   .d-tab { font-size: .75rem; padding-inline: 4px; }
 }
+
+/* Expandable Philological Evidence Chain Drawer */
+.d-ev-wrap { margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--line, #DDD5C7); }
+.d-ev-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 4px 10px; font-family: var(--body); font-size: 0.78rem; font-weight: 600;
+  color: var(--ink-soft, #3A3530); background: var(--paper, #FAF7F2);
+  border: 1px solid var(--line, #DDD5C7); border-radius: 3px; cursor: pointer;
+  transition: color 0.14s ease, border-color 0.14s ease, background 0.14s ease;
+}
+.d-ev-btn:hover, .d-ev-btn[aria-expanded="true"] {
+  color: var(--red, #9E2A22); border-color: var(--red, #9E2A22); background: #FFFFFF;
+}
+.d-ev-caret { display: inline-block; transition: transform 0.16s ease; font-size: 0.72rem; }
+.d-ev-btn[aria-expanded="true"] .d-ev-caret { transform: rotate(180deg); }
+.d-ev-panel {
+  margin-top: 8px; padding: 10px 12px; background: #FBF9F4;
+  border-left: 3px solid var(--red, #9E2A22); border-radius: 0 3px 3px 0;
+  font-size: 0.82rem; line-height: 1.62; color: var(--ink-soft, #3A3530);
+}
+.d-ev-panel[hidden] { display: none; }
+.d-ev-row { margin-bottom: 6px; }
+.d-ev-row:last-child { margin-bottom: 0; }
+.d-ev-lbl {
+  display: inline-block; font-weight: 700; font-size: 0.75rem;
+  color: var(--ink, #1A1816); margin-right: 6px;
+}
+.d-ev-pill {
+  display: inline-block; padding: 1px 6px; border-radius: 2px;
+  font-size: 0.72rem; font-weight: 600; vertical-align: middle; margin-right: 6px;
+  background: rgba(158, 42, 34, 0.09); color: var(--red, #9E2A22);
+}
+.d-ev-pill.tier-rule { background: rgba(23, 93, 89, 0.09); color: var(--jade, #175d59); }
+.d-ev-pill.tier-mc { background: rgba(112, 80, 33, 0.10); color: var(--gold-deep, #705021); }
+.d-ev-foot {
+  margin-top: 7px; padding-top: 6px; border-top: 1px solid rgba(0,0,0,0.06);
+  font-size: 0.74rem; color: var(--ink-muted, #555b66);
+}
+.d-ev-foot a { color: var(--red, #9E2A22); text-decoration: underline; text-underline-offset: 2px; }
+
 </style>
 <noscript>
   <style>
@@ -617,6 +657,7 @@ html[lang="zh-Hant"] .page-hero h1 em { display: inline-block; font-style: norma
     @media (max-width: 68em) { .nav-menu { display: grid; max-height: none; } .nav { position: static; } }
   </style>
 </noscript>
+<link rel="stylesheet" href="ngraax-shell.css">
 </head>
 <body>
 <a class="skip-link" href="#main-content">
@@ -624,40 +665,7 @@ html[lang="zh-Hant"] .page-hero h1 em { display: inline-block; font-style: norma
   <span class="zh">跳至主要內容</span>
 </a>
 
-<nav class="nav" aria-label="Primary Navigation">
-  <div class="nav-inner">
-    <a class="brand" href="index.html">
-      <span class="brand-seal" aria-hidden="true">雅</span>
-      <div>
-        <div class="brand-title">Ngraax</div>
-        <div class="brand-sub">
-          <span class="en">Spoken Old Chinese</span>
-          <span class="zh">上古漢語口語復興</span>
-        </div>
-      </div>
-    </a>
-    <div class="nav-right">
-      <div class="lang-switch" role="group" aria-label="Language Switcher">
-        <button type="button" class="lang-btn active" lang="en" data-lang="en" aria-pressed="true" onclick="setNgraaxLang('en')">EN</button>
-        <button type="button" class="lang-btn" lang="zh-Hant" data-lang="zh" aria-pressed="false" onclick="setNgraaxLang('zh')">中文</button>
-      </div>
-      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" onclick="toggleNav()">
-        <span class="en">Menu</span>
-        <span class="zh">選單</span>
-      </button>
-    </div>
-    <div id="nav-menu" class="nav-menu">
-      <a class="nav-item" href="index.html"><span class="en">Home</span><span class="zh">首頁</span></a>
-      <a class="nav-item" href="learn.html"><span class="en">Learn</span><span class="zh">入門</span></a>
-      <a class="nav-item" href="classics/index.html"><span class="en">Classics</span><span class="zh">古詩文</span></a>
-      <a class="nav-item" href="starter_card.html"><span class="en">Starter Card</span><span class="zh">速查卡</span></a>
-      <a class="nav-item" href="ngraax_seal_card.html"><span class="en">Seal Card</span><span class="zh">詩印</span></a>
-      <a class="nav-item active" href="dictionary.html" aria-current="page"><span class="en">Dictionary</span><span class="zh">辭典</span></a>
-      <a class="nav-item" href="ime.html"><span class="en">IME</span><span class="zh">輸入法</span></a>
-      <a class="nav-item" href="columns.html"><span class="en">Columns</span><span class="zh">專欄</span></a>
-    </div>
-  </div>
-</nav>
+<div id="ng-nav"></div>
 
 <main id="main-content">
 <header class="page-hero">
@@ -715,42 +723,7 @@ html[lang="zh-Hant"] .page-hero h1 em { display: inline-block; font-style: norma
 
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="foot-row">
-      <div class="foot-left">
-        <div class="foot-brand">
-          <span class="en">Ngraax (雅言) · Spoken Old Chinese</span>
-          <span class="zh">雅言（Ngraax）· 上古漢語口語復興</span>
-        </div>
-        <div class="foot-sub">
-          <span class="ipa">ŋˤraːx</span> · <span class="en">~Western–Eastern Zhou</span><span class="zh">兩周之際基準</span> · JykGuum
-        </div>
-      </div>
-      <div class="foot-right">
-        <div class="foot-stats">
-          <span class="en">Master lexicon · 5,426 characters · 6,709 readings · 3,615 headwords</span>
-          <span class="zh">總表 · 5,426 字 · 6,709 讀項 · 3,615 個詞頭</span>
-        </div>
-        <div class="foot-links">
-          <a href="https://ngraax.org" target="_blank" rel="noopener noreferrer">ngraax.org</a>
-          <a href="https://github.com/JykGuum/Ngraax-Old-Chinese" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href="https://bsky.app/profile/ngraax.org" target="_blank" rel="noopener noreferrer">Bluesky</a>
-          <a href="https://www.youtube.com/@JykGuum" target="_blank" rel="noopener noreferrer">YouTube</a>
-          <a href="https://ko-fi.com/ngraax" target="_blank" rel="noopener noreferrer">Ko-fi</a>
-          <a href="https://huggingface.co/datasets/JykGuum/ngraax-old-chinese" target="_blank" rel="noopener noreferrer">Hugging Face</a>
-          <a href="https://www.kaggle.com/datasets/jykguum/ngraax-spoken-old-chinese-dataset" target="_blank" rel="noopener noreferrer">Kaggle</a>
-          <a href="mailto:jykguum@proton.me">jykguum@proton.me</a>
-        </div>
-      </div>
-    </div>
-    <div class="foot-exp">
-      <p><span class="en">Citation</span><span class="zh">建議引用</span> · JykGuum (<a href="https://orcid.org/0009-0006-4619-6266" target="_blank" rel="noopener noreferrer">ORCID: 0009-0006-4619-6266</a>) (2026). <em>Ngraax (雅言) · Spoken Old Chinese</em> (v1.6). <a href="https://doi.org/10.5281/zenodo.25197275" target="_blank" rel="noopener noreferrer">Zenodo DOI: 10.5281/zenodo.25197275</a></p>
-      <p><span class="en">Preprints (OpenAIRE)</span><span class="zh">預印本（OpenAIRE 索引）</span> · <a href="https://doi.org/10.5281/zenodo.25234904" target="_blank" rel="noopener noreferrer">A02 v2.0 (10.5281/zenodo.25234904)</a> · <a href="https://doi.org/10.5281/zenodo.25238383" target="_blank" rel="noopener noreferrer">A03 v1 (10.5281/zenodo.25238383)</a></p>
-      <p><a href="evolution.html"><span class="en">Diachronic evolution chart</span><span class="zh">歷時演變對照頁</span></a> · <span class="en">Experimental reference (lower reliability than the default ~Western–Eastern Zhou reconstruction).</span><span class="zh">實驗性參考（可靠度低於預設兩周之際構擬基準）。</span></p>
-    </div>
-  </div>
-</footer>
+<div id="ng-footer"></div>
 
 <script src="dict_data.js"></script>
 <script>
@@ -850,7 +823,96 @@ function renderCharCard(c) {
     </div>
     ${en ? `<div class="d-en">${escHtml(en)}</div>` : ''}
     ${gl ? `<div class="d-meta">${escHtml(gl)}</div>` : ''}
+    <div class="d-ev-wrap">
+      <button type="button" class="d-ev-btn" aria-expanded="false" data-han="${escHtml(han)}" data-sp="${escHtml(sp)}" data-mc="${escHtml(mc || '')}" onclick="toggleEvidence(this)">
+        <span class="en">Evidence &amp; Historical Sources</span><span class="zh">考據證據鏈與中古參照</span>
+        <span class="d-ev-caret" aria-hidden="true">▾</span>
+      </button>
+      <div class="d-ev-panel" hidden></div>
+    </div>
   </div>`;
+}
+
+
+const EVIDENCE_CACHE = {};
+async function loadEvidenceShard(shardId) {
+  if (EVIDENCE_CACHE[shardId]) return EVIDENCE_CACHE[shardId];
+  const resp = await fetch('evidence/' + shardId + '.json');
+  if (!resp.ok) throw new Error('HTTP ' + resp.status);
+  const data = await resp.json();
+  EVIDENCE_CACHE[shardId] = data;
+  return data;
+}
+
+async function toggleEvidence(btn) {
+  const panel = btn.nextElementSibling;
+  if (!panel) return;
+  const isOpen = btn.getAttribute('aria-expanded') === 'true';
+  if (isOpen) {
+    btn.setAttribute('aria-expanded', 'false');
+    panel.hidden = true;
+    return;
+  }
+  btn.setAttribute('aria-expanded', 'true');
+  panel.hidden = false;
+  if (panel.dataset.loaded === '1') return;
+
+  const han = btn.dataset.han || '';
+  const sp = btn.dataset.sp || '';
+  const fallbackMc = btn.dataset.mc || '';
+  panel.innerHTML = '<span class="en">Loading philological notes…</span><span class="zh">正在載入考據證據鏈…</span>';
+
+  try {
+    const cp = han.codePointAt(0) || 0;
+    const shardId = (cp & 0xF).toString(16);
+    const shard = await loadEvidenceShard(shardId);
+    const rec = shard[han + '|' + sp] || null;
+
+    const mc = (rec && rec.mc) ? rec.mc : fallbackMc;
+    const md = (rec && rec.md) ? rec.md : '';
+    const tier = (rec && rec.t) ? rec.t : 'mc';
+    const note = (rec && rec.n) ? rec.n : '';
+    const glyph = (rec && rec.g) ? rec.g : '';
+
+    let tierBadge = '';
+    if (tier === 'rich') {
+      tierBadge = '<span class="d-ev-pill"><span class="en">Attested Notes</span><span class="zh">實據考訂</span></span>';
+    } else if (tier === 'rule') {
+      tierBadge = '<span class="d-ev-pill tier-rule"><span class="en">Rule-Derived</span><span class="zh">常規音變推導</span></span>';
+    } else {
+      tierBadge = '<span class="d-ev-pill tier-mc"><span class="en">MC Reference</span><span class="zh">中古地位對照</span></span>';
+    }
+
+    const rows = [];
+    if (mc || md) {
+      rows.push(
+        `<div class="d-ev-row">${tierBadge}<span class="d-ev-lbl"><span class="en">Guangyun / MC:</span><span class="zh">廣韻／中古地位：</span></span>` +
+        `${escHtml(mc || '—')}${md ? ` · <span class="en">Regular reflex:</span><span class="zh">常規今音推導：</span> <code>${escHtml(md)}</code>` : ''}</div>`
+      );
+    }
+    if (note) {
+      rows.push(
+        `<div class="d-ev-row"><span class="d-ev-lbl"><span class="en">Philological Evidence:</span><span class="zh">先秦語料與音韻考據：</span></span>${escHtml(note)}</div>`
+      );
+    } else if (tier === 'rule') {
+      rows.push(
+        `<div class="d-ev-row"><span class="en">Derived systematically from phonetic-series and Middle Chinese phonological correspondences under the frozen v1.6.1 rule set.</span><span class="zh">依凍結 v1.6.1 音韻規則、先秦諧聲系列與中古地位系統推導。</span></div>`
+      );
+    }
+    if (glyph) {
+      rows.push(
+        `<div class="d-ev-row"><span class="d-ev-lbl"><span class="en">Early Glyph &amp; Paleography:</span><span class="zh">古文字形與初文：</span></span>${escHtml(glyph)}</div>`
+      );
+    }
+    rows.push(
+      `<div class="d-ev-foot"><span class="en">Evidence hierarchy: pre-Qin rhymes &amp; excavated texts &gt; early glosses &gt; Middle Chinese rhyme books. </span><span class="zh">取證層級：先秦押韻與出土簡帛 &gt; 漢魏音注 &gt; 中古韻書。</span><a href="column-04.html"><span class="en">Read methodology →</span><span class="zh">檢視方法論專欄 →</span></a></div>`
+    );
+
+    panel.innerHTML = rows.join('');
+    panel.dataset.loaded = '1';
+  } catch (err) {
+    panel.innerHTML = '<span class="en">Could not load evidence shard. Please refresh or check that the <code>evidence/</code> folder is deployed.</span><span class="zh">無法載入考據分片，請確認已一併上傳 <code>evidence/</code> 資料夾。</span>';
+  }
 }
 
 const CLASSICAL_VOCAB_CATS = new Set(['實詞複詞','歷史專名','官職稱謂','凝固虛詞','聯綿重言']);
@@ -1009,7 +1071,6 @@ function runDictSearch(updateUrl) {
   runDictSearch(false);
 })();
 </script>
-<script src="lang.js"></script>
 <script>
 window.toggleNav = function() {
     var menu = document.getElementById('nav-menu');
@@ -1065,5 +1126,6 @@ window.toggleNav = function() {
   new MutationObserver(updateLabels).observe(document.documentElement, { attributeFilter: ['lang'] });
 })();
 </script>
+<script src="ngraax-shell.js"></script>
 </body>
 </html>
