@@ -2,13 +2,13 @@ cff-version: 1.2.0
 message: "If you use Ngraax (雅言) Old Chinese data, orthography, or tools in your research, please cite it as below."
 title: "Ngraax (雅言): Open Spoken Old Chinese Dataset and Reference Tools"
 version: "1.6"
-date-released: "2026-12-14"
+date-released: "2026-12-10"
 doi: "10.5281/zenodo.25197275"
 url: "https://ngraax.org"
 repository-code: "https://github.com/JykGuum/Ngraax-Old-Chinese"
-license: "MIT"
+license: "CC-BY-4.0"
 authors:
-  - name: "JykGuum"
+  - name: "Tim JykGuum"
     orcid: "https://orcid.org/0009-0006-4619-6266"
 keywords:
   - "Old Chinese"
