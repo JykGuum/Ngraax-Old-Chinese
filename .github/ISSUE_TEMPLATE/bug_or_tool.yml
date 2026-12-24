@@ -1,0 +1,22 @@
+name: Bug Report / Tool Improvement
+description: Report a bug in Ngraax Hover, dictionary search, or open-source scripts
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Ngraax Hover (Chrome/Edge Extension)
+        - Online Dictionary (ngraax.org)
+        - Pleco / Yomitan / Anki Export
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Expected behavior
+      placeholder: Browser version, webpage tested, and what happened.
+    validations:
+      required: true

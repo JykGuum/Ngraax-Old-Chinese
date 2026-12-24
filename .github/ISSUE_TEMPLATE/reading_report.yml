@@ -1,0 +1,23 @@
+name: Character Reading / Gloss Report
+description: Report a typo, missing polyphone, or gloss issue in the Ngraax v1.6.1 lexicon
+labels: ["lexicon"]
+body:
+  - type: input
+    id: char
+    attributes:
+      label: Character (Traditional / Simplified)
+      placeholder: e.g., 行 / 食 / 處
+    validations:
+      required: true
+  - type: input
+    id: current_reading
+    attributes:
+      label: Current Ngraax spelling / IPA shown
+      placeholder: e.g., y.graang /ə.gˤraːŋ/
+  - type: textarea
+    id: details
+    attributes:
+      label: Issue details & primary text citation
+      description: Explain the issue and cite a Pre-Qin or Han passage if applicable.
+    validations:
+      required: true
